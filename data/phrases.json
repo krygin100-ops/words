@@ -1,0 +1,3089 @@
+[
+ {
+  "id": "no_end_in_sight",
+  "word": "no end in sight",
+  "category": "оценка",
+  "translation": "конца не видно; и конца-края нет",
+  "note": "Про то, что тянется и не заканчивается. Часто с усталостью или тревогой. Обычно в конце фразы.",
+  "examples": [
+   {
+    "en": "The rain has lasted a week with #no end in sight#.",
+    "ru": "Дождь идёт уже неделю, и конца не видно."
+   },
+   {
+    "en": "Prices keep rising, and there's #no end in sight#.",
+    "ru": "Цены растут, и конца этому не видно."
+   },
+   {
+    "en": "The repairs dragged on with #no end in sight#.",
+    "ru": "Ремонт тянулся, и конца-края ему не было."
+   }
+  ]
+ },
+ {
+  "id": "in_the_long_run",
+  "word": "in the long run",
+  "category": "обстоятельство",
+  "translation": "в долгосрочной перспективе; в конечном счёте",
+  "note": "Противопоставляется in the short run / short term.",
+  "examples": [
+   {
+    "en": "Exercise pays off #in the long run#.",
+    "ru": "Спорт окупается в долгосрочной перспективе."
+   },
+   {
+    "en": "#In the long run#, renting costs more.",
+    "ru": "В конечном счёте аренда обходится дороже."
+   },
+   {
+    "en": "It's cheaper #in the long run#.",
+    "ru": "В итоге это выходит дешевле."
+   }
+  ]
+ },
+ {
+  "id": "for_good",
+  "word": "for good",
+  "category": "обстоятельство",
+  "translation": "навсегда, окончательно",
+  "note": "Не путать с «для добра». Часто с leave, quit, move.",
+  "examples": [
+   {
+    "en": "She left the city #for good#.",
+    "ru": "Она уехала из города навсегда."
+   },
+   {
+    "en": "I quit smoking #for good#.",
+    "ru": "Я бросил курить окончательно."
+   },
+   {
+    "en": "Is he gone #for good#?",
+    "ru": "Он ушёл насовсем?"
+   }
+  ]
+ },
+ {
+  "id": "by_and_large",
+  "word": "by and large",
+  "category": "обстоятельство",
+  "translation": "в целом, в общем и целом",
+  "note": "Немного книжное, но частое в речи. Синоним on the whole.",
+  "examples": [
+   {
+    "en": "#By and large#, the trip went well.",
+    "ru": "В целом поездка прошла хорошо."
+   },
+   {
+    "en": "People here are friendly, #by and large#.",
+    "ru": "Люди здесь в общем дружелюбные."
+   },
+   {
+    "en": "#By and large#, I agree with you.",
+    "ru": "В общем и целом я с тобой согласен."
+   }
+  ]
+ },
+ {
+  "id": "all_of_a_sudden",
+  "word": "all of a sudden",
+  "category": "обстоятельство",
+  "translation": "вдруг, внезапно",
+  "note": "Разговорное, чуть эмоциональнее, чем suddenly.",
+  "examples": [
+   {
+    "en": "#All of a sudden#, the lights went out.",
+    "ru": "Вдруг погас свет."
+   },
+   {
+    "en": "#All of a sudden# he started crying.",
+    "ru": "Внезапно он заплакал."
+   },
+   {
+    "en": "Why are you so nice #all of a sudden#?",
+    "ru": "С чего это ты вдруг такой милый?"
+   }
+  ]
+ },
+ {
+  "id": "sooner_or_later",
+  "word": "sooner or later",
+  "category": "обстоятельство",
+  "translation": "рано или поздно",
+  "note": "Как в русском.",
+  "examples": [
+   {
+    "en": "#Sooner or later# you'll have to tell her.",
+    "ru": "Рано или поздно тебе придётся ей сказать."
+   },
+   {
+    "en": "Everyone makes mistakes #sooner or later#.",
+    "ru": "Все рано или поздно ошибаются."
+   },
+   {
+    "en": "#Sooner or later#, the truth comes out.",
+    "ru": "Рано или поздно правда всплывает."
+   }
+  ]
+ },
+ {
+  "id": "in_no_time",
+  "word": "in no time",
+  "category": "обстоятельство",
+  "translation": "мигом, в два счёта",
+  "note": "Очень быстро. Синоним in no time at all.",
+  "examples": [
+   {
+    "en": "I'll be back #in no time#.",
+    "ru": "Я мигом вернусь."
+   },
+   {
+    "en": "She learned it #in no time#.",
+    "ru": "Она выучила это в два счёта."
+   },
+   {
+    "en": "The pizza was gone #in no time#.",
+    "ru": "Пиццу смели моментально."
+   }
+  ]
+ },
+ {
+  "id": "on_the_spot",
+  "word": "on the spot",
+  "category": "обстоятельство",
+  "translation": "на месте; сразу, тут же",
+  "note": "Также put someone on the spot — поставить в неловкое положение.",
+  "examples": [
+   {
+    "en": "They hired him #on the spot#.",
+    "ru": "Его наняли прямо на месте."
+   },
+   {
+    "en": "I can't answer #on the spot#.",
+    "ru": "Я не могу ответить сразу."
+   },
+   {
+    "en": "The driver paid the fine #on the spot#.",
+    "ru": "Водитель тут же заплатил штраф."
+   }
+  ]
+ },
+ {
+  "id": "at_all_costs",
+  "word": "at all costs",
+  "category": "обстоятельство",
+  "translation": "любой ценой",
+  "note": "Также at any cost.",
+  "examples": [
+   {
+    "en": "We must win #at all costs#.",
+    "ru": "Мы должны победить любой ценой."
+   },
+   {
+    "en": "Avoid that road #at all costs#.",
+    "ru": "Избегай той дороги во что бы то ни стало."
+   },
+   {
+    "en": "He protects his privacy #at all costs#.",
+    "ru": "Он любой ценой охраняет свою личную жизнь."
+   }
+  ]
+ },
+ {
+  "id": "once_and_for_all",
+  "word": "once and for all",
+  "category": "обстоятельство",
+  "translation": "раз и навсегда",
+  "note": "Решить окончательно.",
+  "examples": [
+   {
+    "en": "Let's settle this #once and for all#.",
+    "ru": "Давай решим это раз и навсегда."
+   },
+   {
+    "en": "I want to fix the roof #once and for all#.",
+    "ru": "Хочу починить крышу раз и навсегда."
+   },
+   {
+    "en": "Tell him #once and for all# to stop calling.",
+    "ru": "Скажи ему раз и навсегда, чтобы перестал звонить."
+   }
+  ]
+ },
+ {
+  "id": "in_the_meantime",
+  "word": "in the meantime",
+  "category": "обстоятельство",
+  "translation": "тем временем; пока что",
+  "note": "Синоним meanwhile.",
+  "examples": [
+   {
+    "en": "The doctor is coming. #In the meantime#, rest.",
+    "ru": "Врач идёт. А пока отдыхай."
+   },
+   {
+    "en": "#In the meantime#, I'll make coffee.",
+    "ru": "Тем временем я сварю кофе."
+   },
+   {
+    "en": "We'll move in June; #in the meantime# we're renting.",
+    "ru": "Переезжаем в июне, а пока снимаем."
+   }
+  ]
+ },
+ {
+  "id": "on_purpose",
+  "word": "on purpose",
+  "category": "обстоятельство",
+  "translation": "нарочно, специально",
+  "note": "Противоположность by accident.",
+  "examples": [
+   {
+    "en": "He did it #on purpose#!",
+    "ru": "Он сделал это нарочно!"
+   },
+   {
+    "en": "I didn't break it #on purpose#.",
+    "ru": "Я не специально это сломал."
+   },
+   {
+    "en": "She was late #on purpose#.",
+    "ru": "Она опоздала специально."
+   }
+  ]
+ },
+ {
+  "id": "by_accident",
+  "word": "by accident",
+  "category": "обстоятельство",
+  "translation": "случайно",
+  "note": "Также by chance.",
+  "examples": [
+   {
+    "en": "I found the letter #by accident#.",
+    "ru": "Я нашёл письмо случайно."
+   },
+   {
+    "en": "We met #by accident# at the airport.",
+    "ru": "Мы случайно встретились в аэропорту."
+   },
+   {
+    "en": "I deleted the file #by accident#.",
+    "ru": "Я случайно удалил файл."
+   }
+  ]
+ },
+ {
+  "id": "at_first_sight",
+  "word": "at first sight",
+  "category": "обстоятельство",
+  "translation": "с первого взгляда",
+  "note": "Чаще всего: love at first sight.",
+  "examples": [
+   {
+    "en": "It was love #at first sight#.",
+    "ru": "Это была любовь с первого взгляда."
+   },
+   {
+    "en": "#At first sight#, the task looks easy.",
+    "ru": "На первый взгляд задача кажется простой."
+   },
+   {
+    "en": "I liked the house #at first sight#.",
+    "ru": "Дом мне понравился с первого взгляда."
+   }
+  ]
+ },
+ {
+  "id": "from_scratch",
+  "word": "from scratch",
+  "category": "обстоятельство",
+  "translation": "с нуля",
+  "note": "Изначально спорт: стартовая черта. Также про готовку «не из полуфабрикатов».",
+  "examples": [
+   {
+    "en": "We built the company #from scratch#.",
+    "ru": "Мы построили компанию с нуля."
+   },
+   {
+    "en": "She bakes bread #from scratch#.",
+    "ru": "Она печёт хлеб сама, с нуля."
+   },
+   {
+    "en": "I had to start #from scratch#.",
+    "ru": "Мне пришлось начать всё сначала."
+   }
+  ]
+ },
+ {
+  "id": "on_the_go",
+  "word": "on the go",
+  "category": "обстоятельство",
+  "translation": "на ходу; в движении, в делах",
+  "note": "Про занятых людей и еду на бегу.",
+  "examples": [
+   {
+    "en": "She's always #on the go#.",
+    "ru": "Она вечно в бегах."
+   },
+   {
+    "en": "I eat breakfast #on the go#.",
+    "ru": "Я завтракаю на ходу."
+   },
+   {
+    "en": "Snacks for people #on the go#.",
+    "ru": "Перекусы для тех, кто в пути."
+   }
+  ]
+ },
+ {
+  "id": "on_the_way",
+  "word": "on the way",
+  "category": "обстоятельство",
+  "translation": "по пути; в пути",
+  "note": "Также be on the way — скоро будет.",
+  "examples": [
+   {
+    "en": "I'll buy milk #on the way# home.",
+    "ru": "Куплю молоко по дороге домой."
+   },
+   {
+    "en": "The pizza is #on the way#.",
+    "ru": "Пицца уже едет."
+   },
+   {
+    "en": "She has a baby #on the way#.",
+    "ru": "Она ждёт ребёнка."
+   }
+  ]
+ },
+ {
+  "id": "in_the_way",
+  "word": "in the way",
+  "category": "обстоятельство",
+  "translation": "мешая, на пути",
+  "note": "Не путать с on the way. get in the way — мешать.",
+  "examples": [
+   {
+    "en": "Your car is #in the way#.",
+    "ru": "Твоя машина мешает проезду."
+   },
+   {
+    "en": "Don't let fear get #in the way#.",
+    "ru": "Не позволяй страху мешать."
+   },
+   {
+    "en": "Sorry, am I #in the way#?",
+    "ru": "Извини, я мешаю?"
+   }
+  ]
+ },
+ {
+  "id": "by_heart",
+  "word": "by heart",
+  "category": "обстоятельство",
+  "translation": "наизусть",
+  "note": "Обычно с learn, know.",
+  "examples": [
+   {
+    "en": "I know the poem #by heart#.",
+    "ru": "Я знаю это стихотворение наизусть."
+   },
+   {
+    "en": "Learn these words #by heart#.",
+    "ru": "Выучи эти слова наизусть."
+   },
+   {
+    "en": "She knows his number #by heart#.",
+    "ru": "Она знает его номер наизусть."
+   }
+  ]
+ },
+ {
+  "id": "at_the_last_minute",
+  "word": "at the last minute",
+  "category": "обстоятельство",
+  "translation": "в последний момент",
+  "note": "Также last-minute как прилагательное: a last-minute change.",
+  "examples": [
+   {
+    "en": "He cancelled #at the last minute#.",
+    "ru": "Он отменил всё в последний момент."
+   },
+   {
+    "en": "I always pack #at the last minute#.",
+    "ru": "Я всегда собираю вещи в последний момент."
+   },
+   {
+    "en": "We got tickets #at the last minute#.",
+    "ru": "Мы достали билеты в последний момент."
+   }
+  ]
+ },
+ {
+  "id": "for_the_time_being",
+  "word": "for the time being",
+  "category": "обстоятельство",
+  "translation": "пока что, на данный момент",
+  "note": "Временно, пока не изменится ситуация.",
+  "examples": [
+   {
+    "en": "I'm staying with friends #for the time being#.",
+    "ru": "Пока что я живу у друзей."
+   },
+   {
+    "en": "Let's leave it #for the time being#.",
+    "ru": "Давай пока оставим это."
+   },
+   {
+    "en": "#For the time being#, the shop is closed.",
+    "ru": "Пока магазин закрыт."
+   }
+  ]
+ },
+ {
+  "id": "in_a_row",
+  "word": "in a row",
+  "category": "обстоятельство",
+  "translation": "подряд",
+  "note": "three days in a row — три дня подряд.",
+  "examples": [
+   {
+    "en": "It rained five days #in a row#.",
+    "ru": "Дождь шёл пять дней подряд."
+   },
+   {
+    "en": "They won three games #in a row#.",
+    "ru": "Они выиграли три игры подряд."
+   },
+   {
+    "en": "I've been late twice #in a row#.",
+    "ru": "Я опоздал два раза подряд."
+   }
+  ]
+ },
+ {
+  "id": "on_and_off",
+  "word": "on and off",
+  "category": "обстоятельство",
+  "translation": "время от времени, с перерывами",
+  "note": "Также off and on.",
+  "examples": [
+   {
+    "en": "It rained #on and off# all day.",
+    "ru": "Весь день то шёл дождь, то переставал."
+   },
+   {
+    "en": "We dated #on and off# for years.",
+    "ru": "Мы встречались с перерывами много лет."
+   },
+   {
+    "en": "I've worked there #on and off#.",
+    "ru": "Я работал там время от времени."
+   }
+  ]
+ },
+ {
+  "id": "every_now_and_then",
+  "word": "every now and then",
+  "category": "обстоятельство",
+  "translation": "время от времени, иногда",
+  "note": "Синонимы: every so often, now and again.",
+  "examples": [
+   {
+    "en": "I see him #every now and then#.",
+    "ru": "Я вижу его время от времени."
+   },
+   {
+    "en": "#Every now and then# I eat fast food.",
+    "ru": "Иногда я ем фастфуд."
+   },
+   {
+    "en": "Call me #every now and then#.",
+    "ru": "Звони мне иногда."
+   }
+  ]
+ },
+ {
+  "id": "at_times",
+  "word": "at times",
+  "category": "обстоятельство",
+  "translation": "порой, временами",
+  "note": "Чуть формальнее, чем sometimes.",
+  "examples": [
+   {
+    "en": "#At times# I feel lonely.",
+    "ru": "Порой мне одиноко."
+   },
+   {
+    "en": "The road was dangerous #at times#.",
+    "ru": "Временами дорога была опасной."
+   },
+   {
+    "en": "He can be rude #at times#.",
+    "ru": "Он бывает грубым."
+   }
+  ]
+ },
+ {
+  "id": "at_once",
+  "word": "at once",
+  "category": "обстоятельство",
+  "translation": "сразу, немедленно; одновременно",
+  "note": "Два значения: «сейчас же» и «одновременно».",
+  "examples": [
+   {
+    "en": "Come here #at once#!",
+    "ru": "Иди сюда немедленно!"
+   },
+   {
+    "en": "Don't all talk #at once#.",
+    "ru": "Не говорите все одновременно."
+   },
+   {
+    "en": "I recognized her #at once#.",
+    "ru": "Я сразу её узнал."
+   }
+  ]
+ },
+ {
+  "id": "at_least",
+  "word": "at least",
+  "category": "обстоятельство",
+  "translation": "по крайней мере, хотя бы; минимум",
+  "note": "Очень частое. Утешение или минимальное количество.",
+  "examples": [
+   {
+    "en": "#At least# nobody got hurt.",
+    "ru": "По крайней мере, никто не пострадал."
+   },
+   {
+    "en": "It costs #at least# fifty dollars.",
+    "ru": "Это стоит минимум пятьдесят долларов."
+   },
+   {
+    "en": "You could #at least# say thanks.",
+    "ru": "Мог бы хотя бы сказать спасибо."
+   }
+  ]
+ },
+ {
+  "id": "after_all",
+  "word": "after all",
+  "category": "обстоятельство",
+  "translation": "всё-таки; в конце концов, ведь",
+  "note": "В начале фразы — «ведь»; в конце — «всё-таки (вопреки ожиданиям)».",
+  "examples": [
+   {
+    "en": "He came #after all#.",
+    "ru": "Он всё-таки пришёл."
+   },
+   {
+    "en": "Let him rest. #After all#, he's only five.",
+    "ru": "Пусть отдохнёт. Ему ведь всего пять."
+   },
+   {
+    "en": "Maybe you were right #after all#.",
+    "ru": "Может, ты всё-таки был прав."
+   }
+  ]
+ },
+ {
+  "id": "in_any_case",
+  "word": "in any case",
+  "category": "обстоятельство",
+  "translation": "в любом случае",
+  "note": "Синоним anyway, either way.",
+  "examples": [
+   {
+    "en": "#In any case#, I'll call you tomorrow.",
+    "ru": "В любом случае я позвоню завтра."
+   },
+   {
+    "en": "It might rain. Take an umbrella #in any case#.",
+    "ru": "Может пойти дождь. Возьми зонт на всякий случай."
+   },
+   {
+    "en": "#In any case#, it's not your fault.",
+    "ru": "Как бы то ни было, это не твоя вина."
+   }
+  ]
+ },
+ {
+  "id": "just_in_case",
+  "word": "just in case",
+  "category": "обстоятельство",
+  "translation": "на всякий случай",
+  "note": "Очень частое в речи.",
+  "examples": [
+   {
+    "en": "Take a jacket #just in case#.",
+    "ru": "Возьми куртку на всякий случай."
+   },
+   {
+    "en": "I saved a copy #just in case#.",
+    "ru": "Я сохранил копию на всякий случай."
+   },
+   {
+    "en": "Here's my number, #just in case#.",
+    "ru": "Вот мой номер, на всякий пожарный."
+   }
+  ]
+ },
+ {
+  "id": "on_time",
+  "word": "on time",
+  "category": "обстоятельство",
+  "translation": "вовремя, по расписанию",
+  "note": "on time — точно в срок; in time — успеть заранее.",
+  "examples": [
+   {
+    "en": "The train left #on time#.",
+    "ru": "Поезд ушёл по расписанию."
+   },
+   {
+    "en": "Please be #on time#.",
+    "ru": "Пожалуйста, не опаздывай."
+   },
+   {
+    "en": "She always pays #on time#.",
+    "ru": "Она всегда платит вовремя."
+   }
+  ]
+ },
+ {
+  "id": "in_time",
+  "word": "in time",
+  "category": "обстоятельство",
+  "translation": "вовремя, успеть; со временем",
+  "note": "Успеть до чего-то; или «со временем».",
+  "examples": [
+   {
+    "en": "We got there #in time# for dinner.",
+    "ru": "Мы успели к ужину."
+   },
+   {
+    "en": "You'll forget him #in time#.",
+    "ru": "Со временем ты его забудешь."
+   },
+   {
+    "en": "Did you finish #in time#?",
+    "ru": "Ты успел закончить?"
+   }
+  ]
+ },
+ {
+  "id": "for_a_change",
+  "word": "for a change",
+  "category": "обстоятельство",
+  "translation": "для разнообразия",
+  "note": "Сделать иначе, чем обычно.",
+  "examples": [
+   {
+    "en": "Let's eat out #for a change#.",
+    "ru": "Давай поедим вне дома для разнообразия."
+   },
+   {
+    "en": "It's nice to see the sun #for a change#.",
+    "ru": "Приятно увидеть солнце для разнообразия."
+   },
+   {
+    "en": "Why don't you cook #for a change#?",
+    "ru": "Может, ты приготовишь для разнообразия?"
+   }
+  ]
+ },
+ {
+  "id": "at_the_moment",
+  "word": "at the moment",
+  "category": "обстоятельство",
+  "translation": "сейчас, в данный момент",
+  "note": "Синоним right now, currently.",
+  "examples": [
+   {
+    "en": "He's busy #at the moment#.",
+    "ru": "Он сейчас занят."
+   },
+   {
+    "en": "#At the moment#, I live in Denver.",
+    "ru": "Сейчас я живу в Денвере."
+   },
+   {
+    "en": "We're out of stock #at the moment#.",
+    "ru": "В данный момент товара нет."
+   }
+  ]
+ },
+ {
+  "id": "on_the_whole",
+  "word": "on the whole",
+  "category": "обстоятельство",
+  "translation": "в целом",
+  "note": "Синоним by and large, overall.",
+  "examples": [
+   {
+    "en": "#On the whole#, I'm happy here.",
+    "ru": "В целом мне здесь хорошо."
+   },
+   {
+    "en": "The film was good #on the whole#.",
+    "ru": "Фильм в целом хороший."
+   },
+   {
+    "en": "#On the whole#, sales went up.",
+    "ru": "В целом продажи выросли."
+   }
+  ]
+ },
+ {
+  "id": "at_a_loss",
+  "word": "at a loss",
+  "category": "обстоятельство",
+  "translation": "в растерянности; в убыток",
+  "note": "at a loss for words — не находить слов.",
+  "examples": [
+   {
+    "en": "I was #at a loss# for words.",
+    "ru": "Я не нашёл слов."
+   },
+   {
+    "en": "They sold the car #at a loss#.",
+    "ru": "Они продали машину в убыток."
+   },
+   {
+    "en": "She was #at a loss# what to do.",
+    "ru": "Она растерялась и не знала, что делать."
+   }
+  ]
+ },
+ {
+  "id": "behind_the_scenes",
+  "word": "behind the scenes",
+  "category": "обстоятельство",
+  "translation": "за кулисами; негласно",
+  "note": "Про то, что делается незаметно для публики.",
+  "examples": [
+   {
+    "en": "A lot of work happens #behind the scenes#.",
+    "ru": "Много работы идёт за кулисами."
+   },
+   {
+    "en": "She helped #behind the scenes#.",
+    "ru": "Она помогала негласно."
+   },
+   {
+    "en": "Deals were made #behind the scenes#.",
+    "ru": "Сделки заключались за кулисами."
+   }
+  ]
+ },
+ {
+  "id": "off_the_record",
+  "word": "off the record",
+  "category": "обстоятельство",
+  "translation": "не для протокола, неофициально",
+  "note": "Журналистское, но и в обычной речи.",
+  "examples": [
+   {
+    "en": "#Off the record#, the plan failed.",
+    "ru": "Между нами, план провалился."
+   },
+   {
+    "en": "He spoke #off the record#.",
+    "ru": "Он говорил неофициально."
+   },
+   {
+    "en": "Can I tell you something #off the record#?",
+    "ru": "Могу сказать тебе кое-что не для протокола?"
+   }
+  ]
+ },
+ {
+  "id": "from_time_to_time",
+  "word": "from time to time",
+  "category": "обстоятельство",
+  "translation": "время от времени",
+  "note": "Нейтральное, чуть книжнее, чем every now and then.",
+  "examples": [
+   {
+    "en": "I visit my aunt #from time to time#.",
+    "ru": "Я время от времени навещаю тётю."
+   },
+   {
+    "en": "#From time to time# we argue.",
+    "ru": "Иногда мы спорим."
+   },
+   {
+    "en": "Check the oil #from time to time#.",
+    "ru": "Проверяй масло время от времени."
+   }
+  ]
+ },
+ {
+  "id": "in_person",
+  "word": "in person",
+  "category": "обстоятельство",
+  "translation": "лично",
+  "note": "Противоположность online, by phone.",
+  "examples": [
+   {
+    "en": "I'd like to thank you #in person#.",
+    "ru": "Хочу поблагодарить вас лично."
+   },
+   {
+    "en": "Have you met her #in person#?",
+    "ru": "Ты встречал её вживую?"
+   },
+   {
+    "en": "Apply #in person#.",
+    "ru": "Подавайте заявление лично."
+   }
+  ]
+ },
+ {
+  "id": "in_a_hurry",
+  "word": "in a hurry",
+  "category": "обстоятельство",
+  "translation": "в спешке, торопясь",
+  "note": "be in a hurry — спешить.",
+  "examples": [
+   {
+    "en": "Sorry, I'm #in a hurry#.",
+    "ru": "Извини, я тороплюсь."
+   },
+   {
+    "en": "He left #in a hurry#.",
+    "ru": "Он ушёл в спешке."
+   },
+   {
+    "en": "Don't do it #in a hurry#.",
+    "ru": "Не делай это впопыхах."
+   }
+  ]
+ },
+ {
+  "id": "on_second_thought",
+  "word": "on second thought",
+  "category": "обстоятельство",
+  "translation": "хотя, подумав; передумав",
+  "note": "Меняешь решение прямо в разговоре.",
+  "examples": [
+   {
+    "en": "#On second thought#, I'll stay home.",
+    "ru": "Хотя нет, я останусь дома."
+   },
+   {
+    "en": "Coffee? #On second thought#, tea.",
+    "ru": "Кофе? Хотя нет, чай."
+   },
+   {
+    "en": "#On second thought#, that's a bad idea.",
+    "ru": "Подумав, это плохая идея."
+   }
+  ]
+ },
+ {
+  "id": "in_the_first_place",
+  "word": "in the first place",
+  "category": "обстоятельство",
+  "translation": "вообще; с самого начала; во-первых",
+  "note": "В вопросах и упрёках: «зачем вообще?».",
+  "examples": [
+   {
+    "en": "Why did you go there #in the first place#?",
+    "ru": "Зачем ты вообще туда пошёл?"
+   },
+   {
+    "en": "I never wanted this #in the first place#.",
+    "ru": "Я с самого начала этого не хотел."
+   },
+   {
+    "en": "#In the first place#, it's too expensive.",
+    "ru": "Во-первых, это слишком дорого."
+   }
+  ]
+ },
+ {
+  "id": "by_far",
+  "word": "by far",
+  "category": "обстоятельство",
+  "translation": "намного, безусловно",
+  "note": "Усиливает превосходную степень: by far the best.",
+  "examples": [
+   {
+    "en": "This is #by far# the best pizza.",
+    "ru": "Это безусловно лучшая пицца."
+   },
+   {
+    "en": "She's #by far# the smartest.",
+    "ru": "Она намного умнее всех."
+   },
+   {
+    "en": "It's #by far# my favorite city.",
+    "ru": "Это однозначно мой любимый город."
+   }
+  ]
+ },
+ {
+  "id": "so_far",
+  "word": "so far",
+  "category": "обстоятельство",
+  "translation": "пока что, до сих пор",
+  "note": "Часто с Present Perfect. so far so good — пока всё хорошо.",
+  "examples": [
+   {
+    "en": "#So far#, so good.",
+    "ru": "Пока всё хорошо."
+   },
+   {
+    "en": "I've read two chapters #so far#.",
+    "ru": "Я пока прочитал две главы."
+   },
+   {
+    "en": "How do you like it #so far#?",
+    "ru": "Как тебе пока что?"
+   }
+  ]
+ },
+ {
+  "id": "more_often_than_not",
+  "word": "more often than not",
+  "category": "обстоятельство",
+  "translation": "чаще всего, как правило",
+  "note": "Больше чем в половине случаев.",
+  "examples": [
+   {
+    "en": "#More often than not#, he's late.",
+    "ru": "Чаще всего он опаздывает."
+   },
+   {
+    "en": "#More often than not# the cheap option breaks.",
+    "ru": "Как правило, дешёвый вариант ломается."
+   },
+   {
+    "en": "She's right #more often than not#.",
+    "ru": "Она чаще права, чем нет."
+   }
+  ]
+ },
+ {
+  "id": "safe_and_sound",
+  "word": "safe and sound",
+  "category": "парное",
+  "translation": "цел и невредим",
+  "note": "Целым и в безопасности.",
+  "examples": [
+   {
+    "en": "They came home #safe and sound#.",
+    "ru": "Они вернулись домой целы и невредимы."
+   },
+   {
+    "en": "The kids are #safe and sound#.",
+    "ru": "Дети в полном порядке."
+   },
+   {
+    "en": "I'm glad you're #safe and sound#.",
+    "ru": "Рад, что ты цел и невредим."
+   }
+  ]
+ },
+ {
+  "id": "sick_and_tired",
+  "word": "sick and tired",
+  "category": "парное",
+  "translation": "сыт по горло",
+  "note": "be sick and tired of — до смерти надоело.",
+  "examples": [
+   {
+    "en": "I'm #sick and tired# of waiting.",
+    "ru": "Мне до смерти надоело ждать."
+   },
+   {
+    "en": "She's #sick and tired# of his excuses.",
+    "ru": "Она сыта по горло его отговорками."
+   },
+   {
+    "en": "We're #sick and tired# of this noise.",
+    "ru": "Нам осточертел этот шум."
+   }
+  ]
+ },
+ {
+  "id": "more_or_less",
+  "word": "more or less",
+  "category": "парное",
+  "translation": "более или менее; примерно",
+  "note": "Почти, приблизительно.",
+  "examples": [
+   {
+    "en": "I'm #more or less# ready.",
+    "ru": "Я более-менее готов."
+   },
+   {
+    "en": "It costs a hundred bucks, #more or less#.",
+    "ru": "Стоит примерно сто баксов."
+   },
+   {
+    "en": "We #more or less# agree.",
+    "ru": "Мы в целом согласны."
+   }
+  ]
+ },
+ {
+  "id": "back_and_forth",
+  "word": "back and forth",
+  "category": "парное",
+  "translation": "туда-сюда; взад-вперёд",
+  "note": "Также о споре или переписке «туда-обратно».",
+  "examples": [
+   {
+    "en": "He walked #back and forth#.",
+    "ru": "Он ходил взад-вперёд."
+   },
+   {
+    "en": "We emailed #back and forth# all day.",
+    "ru": "Мы переписывались весь день."
+   },
+   {
+    "en": "The kids ran #back and forth#.",
+    "ru": "Дети бегали туда-сюда."
+   }
+  ]
+ },
+ {
+  "id": "pros_and_cons",
+  "word": "pros and cons",
+  "category": "парное",
+  "translation": "плюсы и минусы, за и против",
+  "note": "Обычно weigh the pros and cons.",
+  "examples": [
+   {
+    "en": "Let's weigh the #pros and cons#.",
+    "ru": "Давай взвесим все за и против."
+   },
+   {
+    "en": "Every job has its #pros and cons#.",
+    "ru": "У любой работы есть плюсы и минусы."
+   },
+   {
+    "en": "What are the #pros and cons# of renting?",
+    "ru": "Какие плюсы и минусы у аренды?"
+   }
+  ]
+ },
+ {
+  "id": "trial_and_error",
+  "word": "trial and error",
+  "category": "парное",
+  "translation": "метод проб и ошибок",
+  "note": "Учиться, пробуя и ошибаясь.",
+  "examples": [
+   {
+    "en": "I learned to cook by #trial and error#.",
+    "ru": "Я научился готовить методом проб и ошибок."
+   },
+   {
+    "en": "It took some #trial and error#.",
+    "ru": "Пришлось немало поэкспериментировать."
+   },
+   {
+    "en": "Science is often #trial and error#.",
+    "ru": "Наука — это часто пробы и ошибки."
+   }
+  ]
+ },
+ {
+  "id": "ups_and_downs",
+  "word": "ups and downs",
+  "category": "парное",
+  "translation": "взлёты и падения, всякое бывало",
+  "note": "Хорошие и плохие периоды.",
+  "examples": [
+   {
+    "en": "Every marriage has its #ups and downs#.",
+    "ru": "В любом браке бывают взлёты и падения."
+   },
+   {
+    "en": "The market has #ups and downs#.",
+    "ru": "У рынка бывают подъёмы и спады."
+   },
+   {
+    "en": "We've had our #ups and downs#.",
+    "ru": "У нас всякое бывало."
+   }
+  ]
+ },
+ {
+  "id": "first_and_foremost",
+  "word": "first and foremost",
+  "category": "парное",
+  "translation": "прежде всего, в первую очередь",
+  "note": "Усиленное first.",
+  "examples": [
+   {
+    "en": "#First and foremost#, stay calm.",
+    "ru": "Прежде всего, сохраняй спокойствие."
+   },
+   {
+    "en": "She's #first and foremost# a mother.",
+    "ru": "Она в первую очередь мать."
+   },
+   {
+    "en": "#First and foremost#, thank you all.",
+    "ru": "Прежде всего, спасибо всем."
+   }
+  ]
+ },
+ {
+  "id": "now_and_then",
+  "word": "now and then",
+  "category": "парное",
+  "translation": "иногда, время от времени",
+  "note": "Короткая форма every now and then.",
+  "examples": [
+   {
+    "en": "I play guitar #now and then#.",
+    "ru": "Я иногда играю на гитаре."
+   },
+   {
+    "en": "We meet #now and then#.",
+    "ru": "Мы встречаемся время от времени."
+   },
+   {
+    "en": "#Now and then# she calls.",
+    "ru": "Иногда она звонит."
+   }
+  ]
+ },
+ {
+  "id": "peace_and_quiet",
+  "word": "peace and quiet",
+  "category": "парное",
+  "translation": "тишина и покой",
+  "note": "Почти всегда с want, need, get.",
+  "examples": [
+   {
+    "en": "I need some #peace and quiet#.",
+    "ru": "Мне нужна тишина и покой."
+   },
+   {
+    "en": "We came here for #peace and quiet#.",
+    "ru": "Мы приехали сюда за тишиной."
+   },
+   {
+    "en": "Finally, #peace and quiet#!",
+    "ru": "Наконец-то тишина!"
+   }
+  ]
+ },
+ {
+  "id": "odds_and_ends",
+  "word": "odds and ends",
+  "category": "парное",
+  "translation": "всякая мелочь, всякая всячина",
+  "note": "Разные мелкие предметы или дела.",
+  "examples": [
+   {
+    "en": "The drawer is full of #odds and ends#.",
+    "ru": "Ящик полон всякой мелочи."
+   },
+   {
+    "en": "I have some #odds and ends# to finish.",
+    "ru": "Мне надо доделать кое-какие мелочи."
+   },
+   {
+    "en": "She sells #odds and ends# online.",
+    "ru": "Она продаёт всякую всячину онлайн."
+   }
+  ]
+ },
+ {
+  "id": "touch_and_go",
+  "word": "touch and go",
+  "category": "парное",
+  "translation": "неопределённо, на волоске",
+  "note": "Исход неясен, может кончиться плохо.",
+  "examples": [
+   {
+    "en": "It was #touch and go# for a while.",
+    "ru": "Какое-то время всё висело на волоске."
+   },
+   {
+    "en": "His recovery is #touch and go#.",
+    "ru": "Его выздоровление под вопросом."
+   },
+   {
+    "en": "The game was #touch and go#.",
+    "ru": "Исход игры был неясен до конца."
+   }
+  ]
+ },
+ {
+  "id": "bits_and_pieces",
+  "word": "bits and pieces",
+  "category": "парное",
+  "translation": "обрывки; кусочки; мелочи",
+  "note": "Частями, понемногу.",
+  "examples": [
+   {
+    "en": "I remember #bits and pieces#.",
+    "ru": "Я помню только обрывки."
+   },
+   {
+    "en": "Grab your #bits and pieces# and go.",
+    "ru": "Хватай свои пожитки и пошли."
+   },
+   {
+    "en": "He told me the story in #bits and pieces#.",
+    "ru": "Он рассказал мне историю по кусочкам."
+   }
+  ]
+ },
+ {
+  "id": "give_and_take",
+  "word": "give and take",
+  "category": "парное",
+  "translation": "взаимные уступки, компромисс",
+  "note": "Отношения, где обе стороны уступают.",
+  "examples": [
+   {
+    "en": "Marriage is all about #give and take#.",
+    "ru": "Брак — это взаимные уступки."
+   },
+   {
+    "en": "There must be some #give and take#.",
+    "ru": "Нужен какой-то компромисс."
+   },
+   {
+    "en": "It's a #give and take# relationship.",
+    "ru": "Это отношения на равных."
+   }
+  ]
+ },
+ {
+  "id": "wear_and_tear",
+  "word": "wear and tear",
+  "category": "парное",
+  "translation": "износ",
+  "note": "Естественный износ от использования.",
+  "examples": [
+   {
+    "en": "Normal #wear and tear# isn't covered.",
+    "ru": "Обычный износ не покрывается."
+   },
+   {
+    "en": "The car shows #wear and tear#.",
+    "ru": "У машины видны следы износа."
+   },
+   {
+    "en": "Stress causes #wear and tear# on the body.",
+    "ru": "Стресс изнашивает организм."
+   }
+  ]
+ },
+ {
+  "id": "sooner_rather_than_later",
+  "word": "sooner rather than later",
+  "category": "парное",
+  "translation": "скорее раньше, чем позже; поскорее",
+  "note": "Лучше сделать побыстрее.",
+  "examples": [
+   {
+    "en": "Fix it #sooner rather than later#.",
+    "ru": "Почини это поскорее."
+   },
+   {
+    "en": "I'd like an answer #sooner rather than later#.",
+    "ru": "Хотелось бы получить ответ поскорее."
+   },
+   {
+    "en": "Book #sooner rather than later#.",
+    "ru": "Бронируй лучше заранее."
+   }
+  ]
+ },
+ {
+  "id": "few_and_far_between",
+  "word": "few and far between",
+  "category": "парное",
+  "translation": "редко встречающийся, наперечёт",
+  "note": "Таких мало и попадаются редко.",
+  "examples": [
+   {
+    "en": "Good jobs are #few and far between#.",
+    "ru": "Хорошие вакансии наперечёт."
+   },
+   {
+    "en": "Gas stations are #few and far between# here.",
+    "ru": "Заправки здесь встречаются редко."
+   },
+   {
+    "en": "Sunny days are #few and far between#.",
+    "ru": "Солнечные дни здесь редкость."
+   }
+  ]
+ },
+ {
+  "id": "nice_and_easy",
+  "word": "nice and easy",
+  "category": "парное",
+  "translation": "спокойно, не спеша",
+  "note": "Также nice and slow. nice and + прил. = «приятно/как надо».",
+  "examples": [
+   {
+    "en": "Take it #nice and easy#.",
+    "ru": "Давай спокойно, не спеша."
+   },
+   {
+    "en": "The soup is #nice and# hot.",
+    "ru": "Суп горячий, как надо."
+   },
+   {
+    "en": "Lift it #nice and easy#.",
+    "ru": "Поднимай аккуратно."
+   }
+  ]
+ },
+ {
+  "id": "far_and_wide",
+  "word": "far and wide",
+  "category": "парное",
+  "translation": "повсюду, вдоль и поперёк",
+  "note": "Отовсюду, на большой территории.",
+  "examples": [
+   {
+    "en": "People came from #far and wide#.",
+    "ru": "Люди съехались отовсюду."
+   },
+   {
+    "en": "We searched #far and wide#.",
+    "ru": "Мы искали повсюду."
+   },
+   {
+    "en": "His fame spread #far and wide#.",
+    "ru": "Его слава разнеслась повсюду."
+   }
+  ]
+ },
+ {
+  "id": "loud_and_clear",
+  "word": "loud and clear",
+  "category": "парное",
+  "translation": "громко и чётко; предельно ясно",
+  "note": "Из радиосвязи: «понял вас».",
+  "examples": [
+   {
+    "en": "I hear you #loud and clear#.",
+    "ru": "Понял тебя, всё ясно."
+   },
+   {
+    "en": "The message was #loud and clear#.",
+    "ru": "Посыл был предельно ясен."
+   },
+   {
+    "en": "Got it, #loud and clear#.",
+    "ru": "Понял, яснее некуда."
+   }
+  ]
+ },
+ {
+  "id": "short_and_sweet",
+  "word": "short and sweet",
+  "category": "парное",
+  "translation": "кратко и по делу",
+  "note": "Коротко и приятно.",
+  "examples": [
+   {
+    "en": "Keep the speech #short and sweet#.",
+    "ru": "Сделай речь короткой и ёмкой."
+   },
+   {
+    "en": "The meeting was #short and sweet#.",
+    "ru": "Встреча была короткой и по делу."
+   },
+   {
+    "en": "Her answer was #short and sweet#.",
+    "ru": "Её ответ был кратким и ясным."
+   }
+  ]
+ },
+ {
+  "id": "black_and_white",
+  "word": "black and white",
+  "category": "парное",
+  "translation": "чёрно-белый; однозначно; в письменном виде",
+  "note": "in black and white — чёрным по белому.",
+  "examples": [
+   {
+    "en": "It's in #black and white# in the contract.",
+    "ru": "Это чёрным по белому в договоре."
+   },
+   {
+    "en": "Life isn't #black and white#.",
+    "ru": "Жизнь не делится на чёрное и белое."
+   },
+   {
+    "en": "The rules are #black and white#.",
+    "ru": "Правила однозначны."
+   }
+  ]
+ },
+ {
+  "id": "through_thick_and_thin",
+  "word": "through thick and thin",
+  "category": "парное",
+  "translation": "в горе и в радости, несмотря ни на что",
+  "note": "Про верность в трудные времена.",
+  "examples": [
+   {
+    "en": "She stood by me #through thick and thin#.",
+    "ru": "Она была рядом несмотря ни на что."
+   },
+   {
+    "en": "Friends #through thick and thin#.",
+    "ru": "Друзья и в горе, и в радости."
+   },
+   {
+    "en": "We stayed together #through thick and thin#.",
+    "ru": "Мы были вместе в любых передрягах."
+   }
+  ]
+ },
+ {
+  "id": "part_and_parcel",
+  "word": "part and parcel",
+  "category": "парное",
+  "translation": "неотъемлемая часть",
+  "note": "be part and parcel of.",
+  "examples": [
+   {
+    "en": "Stress is #part and parcel# of the job.",
+    "ru": "Стресс — неотъемлемая часть этой работы."
+   },
+   {
+    "en": "Travel is #part and parcel# of her life.",
+    "ru": "Путешествия — неотъемлемая часть её жизни."
+   },
+   {
+    "en": "Mistakes are #part and parcel# of learning.",
+    "ru": "Ошибки — часть учёбы."
+   }
+  ]
+ },
+ {
+  "id": "by_leaps_and_bounds",
+  "word": "by leaps and bounds",
+  "category": "парное",
+  "translation": "семимильными шагами, стремительно",
+  "note": "Очень быстрый рост или прогресс.",
+  "examples": [
+   {
+    "en": "Her English improved #by leaps and bounds#.",
+    "ru": "Её английский улучшался семимильными шагами."
+   },
+   {
+    "en": "The town grew #by leaps and bounds#.",
+    "ru": "Город рос стремительно."
+   },
+   {
+    "en": "Sales are growing #by leaps and bounds#.",
+    "ru": "Продажи растут на глазах."
+   }
+  ]
+ },
+ {
+  "id": "again_and_again",
+  "word": "again and again",
+  "category": "парное",
+  "translation": "снова и снова",
+  "note": "Синоним over and over.",
+  "examples": [
+   {
+    "en": "I told him #again and again#.",
+    "ru": "Я говорил ему снова и снова."
+   },
+   {
+    "en": "She watched the video #again and again#.",
+    "ru": "Она пересматривала видео снова и снова."
+   },
+   {
+    "en": "We tried #again and again#.",
+    "ru": "Мы пробовали раз за разом."
+   }
+  ]
+ },
+ {
+  "id": "over_and_over",
+  "word": "over and over",
+  "category": "парное",
+  "translation": "снова и снова, без конца",
+  "note": "Часто over and over again.",
+  "examples": [
+   {
+    "en": "He plays that song #over and over#.",
+    "ru": "Он крутит эту песню без конца."
+   },
+   {
+    "en": "Don't ask me #over and over#.",
+    "ru": "Не спрашивай меня по сто раз."
+   },
+   {
+    "en": "I read the letter #over and over#.",
+    "ru": "Я перечитывал письмо снова и снова."
+   }
+  ]
+ },
+ {
+  "id": "little_by_little",
+  "word": "little by little",
+  "category": "парное",
+  "translation": "мало-помалу, постепенно",
+  "note": "Синоним bit by bit, step by step.",
+  "examples": [
+   {
+    "en": "#Little by little#, he got better.",
+    "ru": "Мало-помалу ему стало лучше."
+   },
+   {
+    "en": "Save money #little by little#.",
+    "ru": "Копи деньги понемногу."
+   },
+   {
+    "en": "She learned #little by little#.",
+    "ru": "Она училась постепенно."
+   }
+  ]
+ },
+ {
+  "id": "side_by_side",
+  "word": "side by side",
+  "category": "парное",
+  "translation": "бок о бок, рядом",
+  "note": "Рядом друг с другом.",
+  "examples": [
+   {
+    "en": "They walked #side by side#.",
+    "ru": "Они шли бок о бок."
+   },
+   {
+    "en": "We worked #side by side# for years.",
+    "ru": "Мы годами работали плечом к плечу."
+   },
+   {
+    "en": "Put the photos #side by side#.",
+    "ru": "Положи фотографии рядом."
+   }
+  ]
+ },
+ {
+  "id": "face_to_face",
+  "word": "face to face",
+  "category": "парное",
+  "translation": "лицом к лицу, лично",
+  "note": "Также face-to-face meeting.",
+  "examples": [
+   {
+    "en": "Let's talk #face to face#.",
+    "ru": "Давай поговорим лично."
+   },
+   {
+    "en": "They finally met #face to face#.",
+    "ru": "Они наконец встретились вживую."
+   },
+   {
+    "en": "I came #face to face# with a bear.",
+    "ru": "Я столкнулся нос к носу с медведем."
+   }
+  ]
+ },
+ {
+  "id": "day_by_day",
+  "word": "day by day",
+  "category": "парное",
+  "translation": "день за днём, с каждым днём",
+  "note": "Постепенно, каждый день.",
+  "examples": [
+   {
+    "en": "She's getting stronger #day by day#.",
+    "ru": "Она крепнет с каждым днём."
+   },
+   {
+    "en": "Take it #day by day#.",
+    "ru": "Живи одним днём."
+   },
+   {
+    "en": "Prices change #day by day#.",
+    "ru": "Цены меняются день ото дня."
+   }
+  ]
+ },
+ {
+  "id": "one_by_one",
+  "word": "one by one",
+  "category": "парное",
+  "translation": "по одному, один за другим",
+  "note": "По очереди.",
+  "examples": [
+   {
+    "en": "They left #one by one#.",
+    "ru": "Они уходили один за другим."
+   },
+   {
+    "en": "Come in #one by one#.",
+    "ru": "Заходите по одному."
+   },
+   {
+    "en": "I checked the boxes #one by one#.",
+    "ru": "Я проверил коробки одну за другой."
+   }
+  ]
+ },
+ {
+  "id": "word_for_word",
+  "word": "word for word",
+  "category": "парное",
+  "translation": "слово в слово, дословно",
+  "note": "Точно, без изменений.",
+  "examples": [
+   {
+    "en": "He repeated it #word for word#.",
+    "ru": "Он повторил это слово в слово."
+   },
+   {
+    "en": "Don't translate #word for word#.",
+    "ru": "Не переводи дословно."
+   },
+   {
+    "en": "I copied the text #word for word#.",
+    "ru": "Я переписал текст дословно."
+   }
+  ]
+ },
+ {
+  "id": "head_over_heels",
+  "word": "head over heels",
+  "category": "парное",
+  "translation": "по уши (влюбиться)",
+  "note": "head over heels in love.",
+  "examples": [
+   {
+    "en": "He's #head over heels# for her.",
+    "ru": "Он влюблён в неё по уши."
+   },
+   {
+    "en": "They fell #head over heels# in love.",
+    "ru": "Они влюбились без памяти."
+   },
+   {
+    "en": "I'm #head over heels#!",
+    "ru": "Я втрескался по уши!"
+   }
+  ]
+ },
+ {
+  "id": "take_a_toll",
+  "word": "take a toll",
+  "category": "глагол + сущ.",
+  "translation": "сказываться, подрывать",
+  "note": "take a toll on — плохо влиять на здоровье, силы.",
+  "examples": [
+   {
+    "en": "Stress #took a toll# on his health.",
+    "ru": "Стресс подорвал его здоровье."
+   },
+   {
+    "en": "Night shifts #take a toll#.",
+    "ru": "Ночные смены дают о себе знать."
+   },
+   {
+    "en": "The war #took a heavy toll#.",
+    "ru": "Война унесла много жизней."
+   }
+  ]
+ },
+ {
+  "id": "come_to_terms_with",
+  "word": "come to terms with",
+  "category": "глагол + сущ.",
+  "translation": "смириться с, принять",
+  "note": "Принять тяжёлую ситуацию.",
+  "examples": [
+   {
+    "en": "She #came to terms with# the loss.",
+    "ru": "Она смирилась с потерей."
+   },
+   {
+    "en": "I'm still #coming to terms with# it.",
+    "ru": "Я всё ещё пытаюсь это принять."
+   },
+   {
+    "en": "He never #came to terms with# his past.",
+    "ru": "Он так и не примирился со своим прошлым."
+   }
+  ]
+ },
+ {
+  "id": "keep_track_of",
+  "word": "keep track of",
+  "category": "глагол + сущ.",
+  "translation": "следить за, отслеживать",
+  "note": "Противоположность lose track of.",
+  "examples": [
+   {
+    "en": "I #keep track of# my expenses.",
+    "ru": "Я веду учёт своих расходов."
+   },
+   {
+    "en": "It's hard to #keep track of# everyone.",
+    "ru": "Трудно уследить за всеми."
+   },
+   {
+    "en": "Apps help #keep track of# sleep.",
+    "ru": "Приложения помогают отслеживать сон."
+   }
+  ]
+ },
+ {
+  "id": "lose_track_of",
+  "word": "lose track of",
+  "category": "глагол + сущ.",
+  "translation": "потерять счёт, забыть следить",
+  "note": "lose track of time — потерять счёт времени.",
+  "examples": [
+   {
+    "en": "I #lost track of# time.",
+    "ru": "Я потерял счёт времени."
+   },
+   {
+    "en": "We #lost track of# each other.",
+    "ru": "Мы потеряли друг друга из виду."
+   },
+   {
+    "en": "I've #lost track of# how many times.",
+    "ru": "Я уже сбился со счёта, сколько раз."
+   }
+  ]
+ },
+ {
+  "id": "lose_touch",
+  "word": "lose touch",
+  "category": "глагол + сущ.",
+  "translation": "потерять связь",
+  "note": "lose touch with — перестать общаться.",
+  "examples": [
+   {
+    "en": "We #lost touch# after college.",
+    "ru": "После колледжа мы потеряли связь."
+   },
+   {
+    "en": "Don't #lose touch#!",
+    "ru": "Не пропадай!"
+   },
+   {
+    "en": "He's #lost touch# with reality.",
+    "ru": "Он оторвался от реальности."
+   }
+  ]
+ },
+ {
+  "id": "take_for_granted",
+  "word": "take for granted",
+  "category": "глагол + сущ.",
+  "translation": "принимать как должное",
+  "note": "Не ценить, считать само собой разумеющимся.",
+  "examples": [
+   {
+    "en": "Don't #take# your parents #for granted#.",
+    "ru": "Не принимай родителей как должное."
+   },
+   {
+    "en": "We #take# clean water #for granted#.",
+    "ru": "Мы считаем чистую воду чем-то само собой разумеющимся."
+   },
+   {
+    "en": "I felt #taken for granted#.",
+    "ru": "Я чувствовал, что меня не ценят."
+   }
+  ]
+ },
+ {
+  "id": "make_a_point_of",
+  "word": "make a point of",
+  "category": "глагол + сущ.",
+  "translation": "взять за правило, обязательно делать",
+  "note": "Делать что-то специально и регулярно.",
+  "examples": [
+   {
+    "en": "I #make a point of# calling mom every Sunday.",
+    "ru": "Я взял за правило звонить маме каждое воскресенье."
+   },
+   {
+    "en": "She #made a point of# thanking everyone.",
+    "ru": "Она обязательно поблагодарила каждого."
+   },
+   {
+    "en": "He #makes a point of# being early.",
+    "ru": "Он всегда старается прийти пораньше."
+   }
+  ]
+ },
+ {
+  "id": "make_sense",
+  "word": "make sense",
+  "category": "глагол + сущ.",
+  "translation": "иметь смысл; быть понятным",
+  "note": "make sense of — разобраться в.",
+  "examples": [
+   {
+    "en": "That #makes sense#.",
+    "ru": "Логично."
+   },
+   {
+    "en": "It doesn't #make sense# to wait.",
+    "ru": "Нет смысла ждать."
+   },
+   {
+    "en": "I can't #make sense# of this map.",
+    "ru": "Не могу разобраться в этой карте."
+   }
+  ]
+ },
+ {
+  "id": "make_a_difference",
+  "word": "make a difference",
+  "category": "глагол + сущ.",
+  "translation": "иметь значение, менять ситуацию",
+  "note": "make a big / no difference.",
+  "examples": [
+   {
+    "en": "Your help #made a difference#.",
+    "ru": "Твоя помощь очень помогла."
+   },
+   {
+    "en": "It #makes no difference# to me.",
+    "ru": "Мне без разницы."
+   },
+   {
+    "en": "One person can #make a difference#.",
+    "ru": "Один человек может многое изменить."
+   }
+  ]
+ },
+ {
+  "id": "take_advantage_of",
+  "word": "take advantage of",
+  "category": "глагол + сущ.",
+  "translation": "воспользоваться; злоупотребить",
+  "note": "О людях — использовать в своих целях.",
+  "examples": [
+   {
+    "en": "#Take advantage of# the sale.",
+    "ru": "Воспользуйся распродажей."
+   },
+   {
+    "en": "He #took advantage of# her kindness.",
+    "ru": "Он злоупотребил её добротой."
+   },
+   {
+    "en": "I don't want to #take advantage of# you.",
+    "ru": "Не хочу тебя использовать."
+   }
+  ]
+ },
+ {
+  "id": "take_part_in",
+  "word": "take part in",
+  "category": "глагол + сущ.",
+  "translation": "принимать участие",
+  "note": "Синоним participate.",
+  "examples": [
+   {
+    "en": "I #took part in# the race.",
+    "ru": "Я участвовал в забеге."
+   },
+   {
+    "en": "Everyone can #take part#.",
+    "ru": "Участвовать могут все."
+   },
+   {
+    "en": "She #takes part in# local events.",
+    "ru": "Она участвует в местных мероприятиях."
+   }
+  ]
+ },
+ {
+  "id": "take_place",
+  "word": "take place",
+  "category": "глагол + сущ.",
+  "translation": "происходить, проходить",
+  "note": "О событиях по плану.",
+  "examples": [
+   {
+    "en": "The wedding will #take place# in June.",
+    "ru": "Свадьба пройдёт в июне."
+   },
+   {
+    "en": "Where did the accident #take place#?",
+    "ru": "Где произошла авария?"
+   },
+   {
+    "en": "The story #takes place# in Texas.",
+    "ru": "Действие происходит в Техасе."
+   }
+  ]
+ },
+ {
+  "id": "pay_attention",
+  "word": "pay attention",
+  "category": "глагол + сущ.",
+  "translation": "обращать внимание",
+  "note": "pay attention to.",
+  "examples": [
+   {
+    "en": "#Pay attention# to the road!",
+    "ru": "Следи за дорогой!"
+   },
+   {
+    "en": "Nobody #paid attention#.",
+    "ru": "Никто не обратил внимания."
+   },
+   {
+    "en": "You're not #paying attention#.",
+    "ru": "Ты не слушаешь."
+   }
+  ]
+ },
+ {
+  "id": "catch_up_on",
+  "word": "catch up on",
+  "category": "глагол + сущ.",
+  "translation": "наверстать, нагнать",
+  "note": "catch up on sleep / work / news.",
+  "examples": [
+   {
+    "en": "I need to #catch up on# sleep.",
+    "ru": "Мне надо отоспаться."
+   },
+   {
+    "en": "Let's meet and #catch up#.",
+    "ru": "Давай встретимся, поболтаем, как дела."
+   },
+   {
+    "en": "I'm #catching up on# emails.",
+    "ru": "Разгребаю накопившуюся почту."
+   }
+  ]
+ },
+ {
+  "id": "run_out_of",
+  "word": "run out of",
+  "category": "глагол + сущ.",
+  "translation": "закончиться, израсходовать",
+  "note": "We ran out of milk — у нас кончилось молоко.",
+  "examples": [
+   {
+    "en": "We #ran out of# gas.",
+    "ru": "У нас кончился бензин."
+   },
+   {
+    "en": "I'm #running out of# patience.",
+    "ru": "У меня кончается терпение."
+   },
+   {
+    "en": "They #ran out of# time.",
+    "ru": "У них закончилось время."
+   }
+  ]
+ },
+ {
+  "id": "get_rid_of",
+  "word": "get rid of",
+  "category": "глагол + сущ.",
+  "translation": "избавиться от",
+  "note": "Очень частое.",
+  "examples": [
+   {
+    "en": "I want to #get rid of# this sofa.",
+    "ru": "Хочу избавиться от этого дивана."
+   },
+   {
+    "en": "How do I #get rid of# a cold?",
+    "ru": "Как избавиться от простуды?"
+   },
+   {
+    "en": "We finally #got rid of# him.",
+    "ru": "Мы наконец от него отделались."
+   }
+  ]
+ },
+ {
+  "id": "make_up_one_s_mind",
+  "word": "make up one's mind",
+  "category": "глагол + сущ.",
+  "translation": "решиться, определиться",
+  "note": "Принять решение.",
+  "examples": [
+   {
+    "en": "I can't #make up my mind#.",
+    "ru": "Не могу решиться."
+   },
+   {
+    "en": "#Make up your mind#!",
+    "ru": "Определись уже!"
+   },
+   {
+    "en": "She #made up her mind# to move.",
+    "ru": "Она решила переехать."
+   }
+  ]
+ },
+ {
+  "id": "change_one_s_mind",
+  "word": "change one's mind",
+  "category": "глагол + сущ.",
+  "translation": "передумать",
+  "note": "Изменить решение.",
+  "examples": [
+   {
+    "en": "I #changed my mind#.",
+    "ru": "Я передумал."
+   },
+   {
+    "en": "Nothing will #change his mind#.",
+    "ru": "Ничто его не переубедит."
+   },
+   {
+    "en": "If you #change your mind#, call me.",
+    "ru": "Если передумаешь, звони."
+   }
+  ]
+ },
+ {
+  "id": "give_a_hand",
+  "word": "give a hand",
+  "category": "глагол + сущ.",
+  "translation": "помочь",
+  "note": "give someone a hand — подсобить.",
+  "examples": [
+   {
+    "en": "Can you #give me a hand#?",
+    "ru": "Можешь помочь?"
+   },
+   {
+    "en": "Let me #give you a hand# with that.",
+    "ru": "Давай я тебе помогу."
+   },
+   {
+    "en": "He #gave us a hand# moving.",
+    "ru": "Он помог нам с переездом."
+   }
+  ]
+ },
+ {
+  "id": "take_a_break",
+  "word": "take a break",
+  "category": "глагол + сущ.",
+  "translation": "сделать перерыв",
+  "note": "Отдохнуть немного.",
+  "examples": [
+   {
+    "en": "Let's #take a break#.",
+    "ru": "Давай сделаем перерыв."
+   },
+   {
+    "en": "I need to #take a break# from social media.",
+    "ru": "Мне надо отдохнуть от соцсетей."
+   },
+   {
+    "en": "We #took a short break#.",
+    "ru": "Мы немного передохнули."
+   }
+  ]
+ },
+ {
+  "id": "do_one_s_best",
+  "word": "do one's best",
+  "category": "глагол + сущ.",
+  "translation": "сделать всё возможное, постараться",
+  "note": "try one's best — то же.",
+  "examples": [
+   {
+    "en": "I'll #do my best#.",
+    "ru": "Я постараюсь."
+   },
+   {
+    "en": "She #did her best# to help.",
+    "ru": "Она сделала всё, чтобы помочь."
+   },
+   {
+    "en": "Just #do your best#.",
+    "ru": "Просто сделай что можешь."
+   }
+  ]
+ },
+ {
+  "id": "make_a_living",
+  "word": "make a living",
+  "category": "глагол + сущ.",
+  "translation": "зарабатывать на жизнь",
+  "note": "make a living as / by.",
+  "examples": [
+   {
+    "en": "He #makes a living# as a driver.",
+    "ru": "Он зарабатывает на жизнь водителем."
+   },
+   {
+    "en": "It's hard to #make a living# from art.",
+    "ru": "Трудно прожить на доход от искусства."
+   },
+   {
+    "en": "What do you do to #make a living#?",
+    "ru": "Чем ты зарабатываешь на жизнь?"
+   }
+  ]
+ },
+ {
+  "id": "take_a_chance",
+  "word": "take a chance",
+  "category": "глагол + сущ.",
+  "translation": "рискнуть",
+  "note": "take chances — рисковать.",
+  "examples": [
+   {
+    "en": "Let's #take a chance#.",
+    "ru": "Давай рискнём."
+   },
+   {
+    "en": "I'm not #taking any chances#.",
+    "ru": "Я не буду рисковать."
+   },
+   {
+    "en": "She #took a chance# on me.",
+    "ru": "Она дала мне шанс."
+   }
+  ]
+ },
+ {
+  "id": "get_the_hang_of",
+  "word": "get the hang of",
+  "category": "глагол + сущ.",
+  "translation": "наловчиться, освоиться",
+  "note": "Понять, как это делается.",
+  "examples": [
+   {
+    "en": "You'll #get the hang of# it.",
+    "ru": "Ты наловчишься."
+   },
+   {
+    "en": "I'm #getting the hang of# driving.",
+    "ru": "Я осваиваюсь за рулём."
+   },
+   {
+    "en": "It took me a week to #get the hang of# it.",
+    "ru": "Мне понадобилась неделя, чтобы приноровиться."
+   }
+  ]
+ },
+ {
+  "id": "make_fun_of",
+  "word": "make fun of",
+  "category": "глагол + сущ.",
+  "translation": "смеяться над, высмеивать",
+  "note": "Дразнить.",
+  "examples": [
+   {
+    "en": "Don't #make fun of# him.",
+    "ru": "Не смейся над ним."
+   },
+   {
+    "en": "They #made fun of# my accent.",
+    "ru": "Они высмеивали мой акцент."
+   },
+   {
+    "en": "Are you #making fun of# me?",
+    "ru": "Ты надо мной издеваешься?"
+   }
+  ]
+ },
+ {
+  "id": "get_in_touch",
+  "word": "get in touch",
+  "category": "глагол + сущ.",
+  "translation": "связаться",
+  "note": "get in touch with.",
+  "examples": [
+   {
+    "en": "I'll #get in touch# next week.",
+    "ru": "Я свяжусь на следующей неделе."
+   },
+   {
+    "en": "How can I #get in touch with# you?",
+    "ru": "Как с тобой связаться?"
+   },
+   {
+    "en": "Please #get in touch# if you have questions.",
+    "ru": "Свяжитесь с нами, если есть вопросы."
+   }
+  ]
+ },
+ {
+  "id": "keep_in_mind",
+  "word": "keep in mind",
+  "category": "глагол + сущ.",
+  "translation": "иметь в виду, учитывать",
+  "note": "Также bear in mind.",
+  "examples": [
+   {
+    "en": "#Keep in mind# that it's cold there.",
+    "ru": "Учти, что там холодно."
+   },
+   {
+    "en": "I'll #keep# that #in mind#.",
+    "ru": "Я буду иметь это в виду."
+   },
+   {
+    "en": "#Keep in mind#, stores close early.",
+    "ru": "Имей в виду, магазины закрываются рано."
+   }
+  ]
+ },
+ {
+  "id": "take_into_account",
+  "word": "take into account",
+  "category": "глагол + сущ.",
+  "translation": "учитывать, принимать во внимание",
+  "note": "Синоним take into consideration.",
+  "examples": [
+   {
+    "en": "#Take into account# the traffic.",
+    "ru": "Учти пробки."
+   },
+   {
+    "en": "They didn't #take# the weather #into account#.",
+    "ru": "Они не учли погоду."
+   },
+   {
+    "en": "We'll #take# your opinion #into account#.",
+    "ru": "Мы примем ваше мнение во внимание."
+   }
+  ]
+ },
+ {
+  "id": "make_room_for",
+  "word": "make room for",
+  "category": "глагол + сущ.",
+  "translation": "освободить место для",
+  "note": "Буквально и переносно.",
+  "examples": [
+   {
+    "en": "#Make room for# grandma.",
+    "ru": "Подвиньтесь, дайте место бабушке."
+   },
+   {
+    "en": "I threw out clothes to #make room#.",
+    "ru": "Я выбросил одежду, чтобы освободить место."
+   },
+   {
+    "en": "#Make room for# new ideas.",
+    "ru": "Освободи место для новых идей."
+   }
+  ]
+ },
+ {
+  "id": "out_of_reach",
+  "word": "out of reach",
+  "category": "оценка",
+  "translation": "вне досягаемости; недоступный",
+  "note": "Буквально и про цены, мечты.",
+  "examples": [
+   {
+    "en": "Keep medicine #out of reach# of children.",
+    "ru": "Храните лекарства в недоступном для детей месте."
+   },
+   {
+    "en": "A house is #out of reach# for us.",
+    "ru": "Дом нам не по карману."
+   },
+   {
+    "en": "The top shelf is #out of reach#.",
+    "ru": "До верхней полки не дотянуться."
+   }
+  ]
+ },
+ {
+  "id": "up_for_grabs",
+  "word": "up for grabs",
+  "category": "оценка",
+  "translation": "доступно любому, ничейное",
+  "note": "Можно получить, если успеешь.",
+  "examples": [
+   {
+    "en": "The last ticket is #up for grabs#.",
+    "ru": "Последний билет свободен — кто первый."
+   },
+   {
+    "en": "The title is #up for grabs#.",
+    "ru": "Титул может достаться любому."
+   },
+   {
+    "en": "Free pizza #up for grabs#!",
+    "ru": "Бесплатная пицца — налетай!"
+   }
+  ]
+ },
+ {
+  "id": "beside_the_point",
+  "word": "beside the point",
+  "category": "оценка",
+  "translation": "не по делу, не относится к делу",
+  "note": "Неважно для обсуждаемого.",
+  "examples": [
+   {
+    "en": "That's #beside the point#.",
+    "ru": "Это к делу не относится."
+   },
+   {
+    "en": "Whether he's rich is #beside the point#.",
+    "ru": "Богат он или нет — не важно."
+   },
+   {
+    "en": "Price is #beside the point# here.",
+    "ru": "Цена тут ни при чём."
+   }
+  ]
+ },
+ {
+  "id": "a_far_cry_from",
+  "word": "a far cry from",
+  "category": "оценка",
+  "translation": "совсем не то, что; далеко до",
+  "note": "Сильно отличается.",
+  "examples": [
+   {
+    "en": "This is #a far cry from# home.",
+    "ru": "Это совсем не похоже на дом."
+   },
+   {
+    "en": "His new film is #a far cry from# his best.",
+    "ru": "Его новому фильму далеко до лучших."
+   },
+   {
+    "en": "The hotel was #a far cry from# the photos.",
+    "ru": "Отель сильно отличался от фотографий."
+   }
+  ]
+ },
+ {
+  "id": "a_matter_of_time",
+  "word": "a matter of time",
+  "category": "оценка",
+  "translation": "вопрос времени",
+  "note": "It's only a matter of time.",
+  "examples": [
+   {
+    "en": "It's only #a matter of time#.",
+    "ru": "Это лишь вопрос времени."
+   },
+   {
+    "en": "It was #a matter of time# before he quit.",
+    "ru": "Его уход был вопросом времени."
+   },
+   {
+    "en": "Success is #a matter of time#.",
+    "ru": "Успех — вопрос времени."
+   }
+  ]
+ },
+ {
+  "id": "out_of_the_question",
+  "word": "out of the question",
+  "category": "оценка",
+  "translation": "исключено, и речи быть не может",
+  "note": "Категорический отказ.",
+  "examples": [
+   {
+    "en": "Another loan is #out of the question#.",
+    "ru": "Ещё один кредит исключён."
+   },
+   {
+    "en": "Going out tonight is #out of the question#.",
+    "ru": "О том, чтобы пойти гулять сегодня, и речи нет."
+   },
+   {
+    "en": "That's #out of the question#.",
+    "ru": "Это исключено."
+   }
+  ]
+ },
+ {
+  "id": "out_of_order",
+  "word": "out of order",
+  "category": "оценка",
+  "translation": "не работает, сломан; неуместно",
+  "note": "Табличка на технике. В Британии ещё «перебор».",
+  "examples": [
+   {
+    "en": "The elevator is #out of order#.",
+    "ru": "Лифт не работает."
+   },
+   {
+    "en": "The ATM was #out of order#.",
+    "ru": "Банкомат был сломан."
+   },
+   {
+    "en": "The pages are #out of order#.",
+    "ru": "Страницы перепутаны."
+   }
+  ]
+ },
+ {
+  "id": "out_of_control",
+  "word": "out of control",
+  "category": "оценка",
+  "translation": "вышедший из-под контроля",
+  "note": "get out of control.",
+  "examples": [
+   {
+    "en": "The fire is #out of control#.",
+    "ru": "Пожар вышел из-под контроля."
+   },
+   {
+    "en": "Things got #out of control#.",
+    "ru": "Всё пошло вразнос."
+   },
+   {
+    "en": "Prices are #out of control#.",
+    "ru": "Цены бешеные."
+   }
+  ]
+ },
+ {
+  "id": "out_of_date",
+  "word": "out of date",
+  "category": "оценка",
+  "translation": "устаревший; просроченный",
+  "note": "Противоположность up to date.",
+  "examples": [
+   {
+    "en": "This map is #out of date#.",
+    "ru": "Эта карта устарела."
+   },
+   {
+    "en": "My passport is #out of date#.",
+    "ru": "Мой паспорт просрочен."
+   },
+   {
+    "en": "The info is #out of date#.",
+    "ru": "Информация неактуальна."
+   }
+  ]
+ },
+ {
+  "id": "up_to_date",
+  "word": "up to date",
+  "category": "оценка",
+  "translation": "актуальный, современный",
+  "note": "keep someone up to date — держать в курсе.",
+  "examples": [
+   {
+    "en": "Keep me #up to date#.",
+    "ru": "Держи меня в курсе."
+   },
+   {
+    "en": "Is the software #up to date#?",
+    "ru": "Программа обновлена?"
+   },
+   {
+    "en": "The list is #up to date#.",
+    "ru": "Список актуален."
+   }
+  ]
+ },
+ {
+  "id": "out_of_stock",
+  "word": "out of stock",
+  "category": "оценка",
+  "translation": "нет в наличии",
+  "note": "Противоположность in stock.",
+  "examples": [
+   {
+    "en": "The shoes are #out of stock#.",
+    "ru": "Этих туфель нет в наличии."
+   },
+   {
+    "en": "Sorry, it's #out of stock#.",
+    "ru": "Извините, закончилось."
+   },
+   {
+    "en": "Masks were #out of stock# everywhere.",
+    "ru": "Масок нигде не было."
+   }
+  ]
+ },
+ {
+  "id": "out_of_shape",
+  "word": "out of shape",
+  "category": "оценка",
+  "translation": "не в форме",
+  "note": "Физически. Противоположность in shape.",
+  "examples": [
+   {
+    "en": "I'm so #out of shape#.",
+    "ru": "Я совсем не в форме."
+   },
+   {
+    "en": "He got #out of shape# over winter.",
+    "ru": "За зиму он потерял форму."
+   },
+   {
+    "en": "You're not #out of shape#, just tired.",
+    "ru": "Ты не потерял форму, просто устал."
+   }
+  ]
+ },
+ {
+  "id": "out_of_place",
+  "word": "out of place",
+  "category": "оценка",
+  "translation": "неуместный, не к месту",
+  "note": "feel out of place — чувствовать себя чужим.",
+  "examples": [
+   {
+    "en": "I felt #out of place# at the party.",
+    "ru": "Я чувствовал себя не в своей тарелке на вечеринке."
+   },
+   {
+    "en": "That comment was #out of place#.",
+    "ru": "Это замечание было неуместным."
+   },
+   {
+    "en": "Nothing is #out of place# in her room.",
+    "ru": "В её комнате всё на своих местах."
+   }
+  ]
+ },
+ {
+  "id": "out_of_the_way",
+  "word": "out of the way",
+  "category": "оценка",
+  "translation": "в стороне; с дороги; разобрались",
+  "note": "get something out of the way — разделаться с чем-то.",
+  "examples": [
+   {
+    "en": "Let's get the boring part #out of the way#.",
+    "ru": "Давай сначала разделаемся со скучной частью."
+   },
+   {
+    "en": "The café is a bit #out of the way#.",
+    "ru": "Кафе немного в стороне."
+   },
+   {
+    "en": "Move the boxes #out of the way#.",
+    "ru": "Убери коробки с дороги."
+   }
+  ]
+ },
+ {
+  "id": "under_control",
+  "word": "under control",
+  "category": "оценка",
+  "translation": "под контролем",
+  "note": "Всё в порядке, ситуация управляема.",
+  "examples": [
+   {
+    "en": "Don't worry, it's #under control#.",
+    "ru": "Не волнуйся, всё под контролем."
+   },
+   {
+    "en": "The fire is #under control#.",
+    "ru": "Пожар локализован."
+   },
+   {
+    "en": "Keep your temper #under control#.",
+    "ru": "Держи себя в руках."
+   }
+  ]
+ },
+ {
+  "id": "under_pressure",
+  "word": "under pressure",
+  "category": "оценка",
+  "translation": "под давлением, в напряжении",
+  "note": "work under pressure.",
+  "examples": [
+   {
+    "en": "I work well #under pressure#.",
+    "ru": "Я хорошо работаю в стрессовых условиях."
+   },
+   {
+    "en": "She's #under# a lot of #pressure#.",
+    "ru": "На неё сильно давят."
+   },
+   {
+    "en": "Don't make decisions #under pressure#.",
+    "ru": "Не принимай решений под давлением."
+   }
+  ]
+ },
+ {
+  "id": "on_the_verge_of",
+  "word": "on the verge of",
+  "category": "оценка",
+  "translation": "на грани, вот-вот",
+  "note": "on the verge of tears — чуть не плакать.",
+  "examples": [
+   {
+    "en": "She was #on the verge of# tears.",
+    "ru": "Она была на грани слёз."
+   },
+   {
+    "en": "The company is #on the verge of# collapse.",
+    "ru": "Компания на грани краха."
+   },
+   {
+    "en": "We're #on the verge of# a deal.",
+    "ru": "Мы вот-вот заключим сделку."
+   }
+  ]
+ },
+ {
+  "id": "in_charge",
+  "word": "in charge",
+  "category": "оценка",
+  "translation": "ответственный, главный",
+  "note": "be in charge of — отвечать за.",
+  "examples": [
+   {
+    "en": "Who's #in charge# here?",
+    "ru": "Кто здесь главный?"
+   },
+   {
+    "en": "She's #in charge of# marketing.",
+    "ru": "Она отвечает за маркетинг."
+   },
+   {
+    "en": "I'm #in charge# while he's away.",
+    "ru": "Пока его нет, за главного я."
+   }
+  ]
+ },
+ {
+  "id": "in_the_dark",
+  "word": "in the dark",
+  "category": "оценка",
+  "translation": "в неведении",
+  "note": "keep someone in the dark — держать в неведении.",
+  "examples": [
+   {
+    "en": "They kept me #in the dark#.",
+    "ru": "Меня держали в неведении."
+   },
+   {
+    "en": "We're still #in the dark# about the plan.",
+    "ru": "Мы до сих пор не знаем плана."
+   },
+   {
+    "en": "I'm totally #in the dark# here.",
+    "ru": "Я тут совершенно не в курсе."
+   }
+  ]
+ },
+ {
+  "id": "on_the_same_page",
+  "word": "on the same page",
+  "category": "оценка",
+  "translation": "на одной волне, одинаково понимать",
+  "note": "Деловое и бытовое: согласованы.",
+  "examples": [
+   {
+    "en": "Let's make sure we're #on the same page#.",
+    "ru": "Давай убедимся, что мы понимаем друг друга."
+   },
+   {
+    "en": "We're finally #on the same page#.",
+    "ru": "Наконец мы пришли к согласию."
+   },
+   {
+    "en": "Are we #on the same page#?",
+    "ru": "Мы одинаково это понимаем?"
+   }
+  ]
+ },
+ {
+  "id": "out_of_one_s_depth",
+  "word": "out of one's depth",
+  "category": "оценка",
+  "translation": "не в своей стихии, не по силам",
+  "note": "Изначально «на глубине, где не достаёшь дна».",
+  "examples": [
+   {
+    "en": "I'm #out of my depth# here.",
+    "ru": "Тут я ничего не понимаю."
+   },
+   {
+    "en": "He felt #out of his depth# in the new job.",
+    "ru": "На новой работе ему было не по силам."
+   },
+   {
+    "en": "She was #out of her depth# with math.",
+    "ru": "В математике она была слаба."
+   }
+  ]
+ },
+ {
+  "id": "on_the_other_hand",
+  "word": "on the other hand",
+  "category": "связка",
+  "translation": "с другой стороны",
+  "note": "Часто в паре с on the one hand.",
+  "examples": [
+   {
+    "en": "It's cheap. #On the other hand#, it's ugly.",
+    "ru": "Это дёшево. С другой стороны, некрасиво."
+   },
+   {
+    "en": "#On the other hand#, we save time.",
+    "ru": "Зато мы экономим время."
+   },
+   {
+    "en": "I want to go, but #on the other hand# I'm tired.",
+    "ru": "Я хочу пойти, но, с другой стороны, устал."
+   }
+  ]
+ },
+ {
+  "id": "that_being_said",
+  "word": "that being said",
+  "category": "связка",
+  "translation": "при этом, тем не менее",
+  "note": "Синоним having said that.",
+  "examples": [
+   {
+    "en": "It's expensive. #That being said#, it's worth it.",
+    "ru": "Это дорого. Тем не менее оно того стоит."
+   },
+   {
+    "en": "#That being said#, I'm not sure.",
+    "ru": "И всё же я не уверен."
+   },
+   {
+    "en": "He's strict. #That being said#, he's fair.",
+    "ru": "Он строгий. При этом он справедливый."
+   }
+  ]
+ },
+ {
+  "id": "for_what_it_s_worth",
+  "word": "for what it's worth",
+  "category": "связка",
+  "translation": "если это что-то значит; как бы то ни было",
+  "note": "Скромно предлагая своё мнение.",
+  "examples": [
+   {
+    "en": "#For what it's worth#, I think you're right.",
+    "ru": "Если моё мнение что-то значит, ты прав."
+   },
+   {
+    "en": "#For what it's worth#, I'm sorry.",
+    "ru": "Как бы то ни было, мне жаль."
+   },
+   {
+    "en": "Here's my advice, #for what it's worth#.",
+    "ru": "Вот мой совет, если пригодится."
+   }
+  ]
+ },
+ {
+  "id": "in_other_words",
+  "word": "in other words",
+  "category": "связка",
+  "translation": "другими словами",
+  "note": "Перефразировать проще.",
+  "examples": [
+   {
+    "en": "#In other words#, you're fired.",
+    "ru": "Другими словами, вы уволены."
+   },
+   {
+    "en": "#In other words#, we're broke.",
+    "ru": "Иначе говоря, у нас нет денег."
+   },
+   {
+    "en": "So, #in other words#, no.",
+    "ru": "То есть нет."
+   }
+  ]
+ },
+ {
+  "id": "in_fact",
+  "word": "in fact",
+  "category": "связка",
+  "translation": "фактически; на самом деле, более того",
+  "note": "Уточняет или усиливает.",
+  "examples": [
+   {
+    "en": "I'm not tired. #In fact#, I feel great.",
+    "ru": "Я не устал. Наоборот, чувствую себя отлично."
+   },
+   {
+    "en": "#In fact#, he's never been there.",
+    "ru": "На самом деле он там никогда не был."
+   },
+   {
+    "en": "It's cheap — #in fact#, it's free.",
+    "ru": "Это дёшево — точнее, бесплатно."
+   }
+  ]
+ },
+ {
+  "id": "as_far_as_i_know",
+  "word": "as far as I know",
+  "category": "связка",
+  "translation": "насколько я знаю",
+  "note": "Также AFAIK в переписке.",
+  "examples": [
+   {
+    "en": "#As far as I know#, she's single.",
+    "ru": "Насколько я знаю, она не замужем."
+   },
+   {
+    "en": "#As far as I know#, the shop is open.",
+    "ru": "Насколько я знаю, магазин открыт."
+   },
+   {
+    "en": "He's fine, #as far as I know#.",
+    "ru": "С ним всё нормально, насколько мне известно."
+   }
+  ]
+ },
+ {
+  "id": "as_far_as_i_m_concerned",
+  "word": "as far as I'm concerned",
+  "category": "связка",
+  "translation": "что касается меня; по-моему",
+  "note": "Личное мнение.",
+  "examples": [
+   {
+    "en": "#As far as I'm concerned#, it's over.",
+    "ru": "Для меня всё кончено."
+   },
+   {
+    "en": "#As far as I'm concerned#, you can go.",
+    "ru": "Что касается меня, можешь идти."
+   },
+   {
+    "en": "He's a hero, #as far as I'm concerned#.",
+    "ru": "По-моему, он герой."
+   }
+  ]
+ },
+ {
+  "id": "to_tell_the_truth",
+  "word": "to tell the truth",
+  "category": "связка",
+  "translation": "по правде говоря",
+  "note": "Признание.",
+  "examples": [
+   {
+    "en": "#To tell the truth#, I forgot.",
+    "ru": "По правде говоря, я забыл."
+   },
+   {
+    "en": "#To tell the truth#, I don't like him.",
+    "ru": "Честно говоря, он мне не нравится."
+   },
+   {
+    "en": "#To tell the truth#, I was scared.",
+    "ru": "Сказать по правде, мне было страшно."
+   }
+  ]
+ },
+ {
+  "id": "not_to_mention",
+  "word": "not to mention",
+  "category": "связка",
+  "translation": "не говоря уже о",
+  "note": "Добавляет ещё один, более весомый довод.",
+  "examples": [
+   {
+    "en": "It's far, #not to mention# expensive.",
+    "ru": "Это далеко, не говоря уже о цене."
+   },
+   {
+    "en": "He speaks French, #not to mention# Spanish.",
+    "ru": "Он говорит по-французски, не говоря уж об испанском."
+   },
+   {
+    "en": "The food was cold, #not to mention# late.",
+    "ru": "Еда была холодной, да ещё и опоздала."
+   }
+  ]
+ },
+ {
+  "id": "in_that_case",
+  "word": "in that case",
+  "category": "связка",
+  "translation": "в таком случае",
+  "note": "Ответ на новую информацию.",
+  "examples": [
+   {
+    "en": "#In that case#, I'll drive.",
+    "ru": "В таком случае я поведу."
+   },
+   {
+    "en": "Oh, #in that case#, never mind.",
+    "ru": "А, тогда не важно."
+   },
+   {
+    "en": "#In that case#, let's wait.",
+    "ru": "Тогда давай подождём."
+   }
+  ]
+ },
+ {
+  "id": "as_long_as",
+  "word": "as long as",
+  "category": "связка",
+  "translation": "пока; при условии, что",
+  "note": "Условие: только если.",
+  "examples": [
+   {
+    "en": "You can stay #as long as# you're quiet.",
+    "ru": "Можешь остаться, если будешь вести себя тихо."
+   },
+   {
+    "en": "#As long as# you're happy.",
+    "ru": "Лишь бы ты был счастлив."
+   },
+   {
+    "en": "I'll wait #as long as# it takes.",
+    "ru": "Я буду ждать столько, сколько нужно."
+   }
+  ]
+ },
+ {
+  "id": "even_so",
+  "word": "even so",
+  "category": "связка",
+  "translation": "и всё же, тем не менее",
+  "note": "Несмотря на сказанное.",
+  "examples": [
+   {
+    "en": "It was raining. #Even so#, we went out.",
+    "ru": "Шёл дождь. И всё же мы вышли."
+   },
+   {
+    "en": "He apologized. #Even so#, I'm angry.",
+    "ru": "Он извинился. И всё равно я злюсь."
+   },
+   {
+    "en": "#Even so#, thanks for trying.",
+    "ru": "Всё равно спасибо, что попытался."
+   }
+  ]
+ },
+ {
+  "id": "all_in_all",
+  "word": "all in all",
+  "category": "связка",
+  "translation": "в общем, в итоге",
+  "note": "Подводя итог.",
+  "examples": [
+   {
+    "en": "#All in all#, it was a good day.",
+    "ru": "В общем, день был хороший."
+   },
+   {
+    "en": "#All in all#, I'm satisfied.",
+    "ru": "В итоге я доволен."
+   },
+   {
+    "en": "#All in all#, the trip was worth it.",
+    "ru": "В целом поездка того стоила."
+   }
+  ]
+ },
+ {
+  "id": "needless_to_say",
+  "word": "needless to say",
+  "category": "связка",
+  "translation": "само собой разумеется, нечего и говорить",
+  "note": "Очевидное следствие.",
+  "examples": [
+   {
+    "en": "#Needless to say#, I was shocked.",
+    "ru": "Нечего и говорить, я был в шоке."
+   },
+   {
+    "en": "#Needless to say#, we missed the flight.",
+    "ru": "Само собой, мы опоздали на рейс."
+   },
+   {
+    "en": "#Needless to say#, he got fired.",
+    "ru": "Понятное дело, его уволили."
+   }
+  ]
+ },
+ {
+  "id": "as_opposed_to",
+  "word": "as opposed to",
+  "category": "связка",
+  "translation": "в отличие от, а не",
+  "note": "Противопоставление.",
+  "examples": [
+   {
+    "en": "I prefer tea #as opposed to# coffee.",
+    "ru": "Я предпочитаю чай, а не кофе."
+   },
+   {
+    "en": "Walk, #as opposed to# drive.",
+    "ru": "Иди пешком, а не на машине."
+   },
+   {
+    "en": "It's real leather, #as opposed to# fake.",
+    "ru": "Это настоящая кожа, в отличие от подделки."
+   }
+  ]
+ },
+ {
+  "id": "let_alone",
+  "word": "let alone",
+  "category": "связка",
+  "translation": "не говоря уже о, а уж тем более",
+  "note": "После отрицания: «а уж ... тем более».",
+  "examples": [
+   {
+    "en": "I can't boil an egg, #let alone# cook dinner.",
+    "ru": "Я яйцо сварить не могу, а уж ужин тем более."
+   },
+   {
+    "en": "He can't walk, #let alone# run.",
+    "ru": "Он ходить не может, не то что бегать."
+   },
+   {
+    "en": "We can't afford a car, #let alone# a house.",
+    "ru": "Нам машина не по карману, не говоря уже о доме."
+   }
+  ]
+ },
+ {
+  "id": "on_top_of_that",
+  "word": "on top of that",
+  "category": "связка",
+  "translation": "вдобавок, к тому же",
+  "note": "Ещё одна неприятность или довод.",
+  "examples": [
+   {
+    "en": "I was late, and #on top of that# I forgot my keys.",
+    "ru": "Я опоздал, да ещё и ключи забыл."
+   },
+   {
+    "en": "It's cheap, and #on top of that# it's tasty.",
+    "ru": "Дёшево, да к тому же вкусно."
+   },
+   {
+    "en": "#On top of that#, it started raining.",
+    "ru": "Вдобавок пошёл дождь."
+   }
+  ]
+ }
+]
