@@ -12304,5 +12304,1139 @@
     "ru": "Извини, слишком много всего навалилось."
    }
   ]
+ },
+ {
+  "id": "in_a_bad_mood",
+  "word": "in a bad mood",
+  "category": "оценка",
+  "translation": "в плохом настроении",
+  "note": "Противоположность in a good mood.",
+  "examples": [
+   {
+    "en": "He's #in a bad mood# today.",
+    "ru": "У него сегодня плохое настроение."
+   },
+   {
+    "en": "Don't talk to me, I'm #in a bad mood#.",
+    "ru": "Не трогай меня, я не в духе."
+   },
+   {
+    "en": "Why are you #in a bad mood#?",
+    "ru": "Чего ты не в духе?"
+   }
+  ]
+ },
+ {
+  "id": "at_one_s_wits_end",
+  "word": "at one's wits' end",
+  "category": "оценка",
+  "translation": "в отчаянии, не знаю что делать",
+  "note": "Исчерпаны все идеи.",
+  "examples": [
+   {
+    "en": "I'm #at my wits' end#.",
+    "ru": "Я уже не знаю, что делать."
+   },
+   {
+    "en": "She was #at her wits' end# with the baby.",
+    "ru": "Она была в отчаянии с малышом."
+   },
+   {
+    "en": "We're #at our wits' end#.",
+    "ru": "Мы на пределе."
+   }
+  ]
+ },
+ {
+  "id": "scared_to_death",
+  "word": "scared to death",
+  "category": "оценка",
+  "translation": "до смерти напуган",
+  "note": "Также bored to death, sick to death.",
+  "examples": [
+   {
+    "en": "I was #scared to death#.",
+    "ru": "Я был до смерти напуган."
+   },
+   {
+    "en": "I'm #bored to death#.",
+    "ru": "Мне до смерти скучно."
+   },
+   {
+    "en": "She's #sick to death# of it.",
+    "ru": "Ей это до смерти надоело."
+   }
+  ]
+ },
+ {
+  "id": "out_of_one_s_mind",
+  "word": "out of one's mind",
+  "category": "оценка",
+  "translation": "не в своём уме; вне себя",
+  "note": "out of my mind with worry — с ума схожу от волнения.",
+  "examples": [
+   {
+    "en": "Are you #out of your mind#?",
+    "ru": "Ты в своём уме?"
+   },
+   {
+    "en": "I was #out of my mind# with worry.",
+    "ru": "Я с ума сходил от волнения."
+   },
+   {
+    "en": "He's gone #out of his mind#.",
+    "ru": "Он спятил."
+   }
+  ]
+ },
+ {
+  "id": "in_tears",
+  "word": "in tears",
+  "category": "оценка",
+  "translation": "в слезах",
+  "note": "burst into tears — расплакаться.",
+  "examples": [
+   {
+    "en": "She was #in tears#.",
+    "ru": "Она была в слезах."
+   },
+   {
+    "en": "The movie left me #in tears#.",
+    "ru": "Фильм довёл меня до слёз."
+   },
+   {
+    "en": "He came home #in tears#.",
+    "ru": "Он пришёл домой весь в слезах."
+   }
+  ]
+ },
+ {
+  "id": "in_shock",
+  "word": "in shock",
+  "category": "оценка",
+  "translation": "в шоке",
+  "note": "be in shock.",
+  "examples": [
+   {
+    "en": "I'm still #in shock#.",
+    "ru": "Я до сих пор в шоке."
+   },
+   {
+    "en": "She was #in shock# after the accident.",
+    "ru": "После аварии она была в шоке."
+   },
+   {
+    "en": "We stared #in shock#.",
+    "ru": "Мы ошеломлённо смотрели."
+   }
+  ]
+ },
+ {
+  "id": "in_love",
+  "word": "in love",
+  "category": "оценка",
+  "translation": "влюблён",
+  "note": "be in love with.",
+  "examples": [
+   {
+    "en": "I'm #in love# with you.",
+    "ru": "Я в тебя влюблён."
+   },
+   {
+    "en": "They're still #in love#.",
+    "ru": "Они всё ещё влюблены."
+   },
+   {
+    "en": "She's #madly in love#.",
+    "ru": "Она безумно влюблена."
+   }
+  ]
+ },
+ {
+  "id": "on_good_terms",
+  "word": "on good terms",
+  "category": "оценка",
+  "translation": "в хороших отношениях",
+  "note": "Также on bad terms.",
+  "examples": [
+   {
+    "en": "We're #on good terms#.",
+    "ru": "У нас хорошие отношения."
+   },
+   {
+    "en": "They parted #on good terms#.",
+    "ru": "Они расстались по-хорошему."
+   },
+   {
+    "en": "I'm not #on speaking terms# with him.",
+    "ru": "Мы с ним не разговариваем."
+   }
+  ]
+ },
+ {
+  "id": "just_friends",
+  "word": "just friends",
+  "category": "оценка",
+  "translation": "просто друзья",
+  "note": "Не пара.",
+  "examples": [
+   {
+    "en": "We're #just friends#.",
+    "ru": "Мы просто друзья."
+   },
+   {
+    "en": "Are you #just friends#?",
+    "ru": "Вы просто друзья?"
+   },
+   {
+    "en": "I want to be more than #just friends#.",
+    "ru": "Я хочу быть больше, чем просто друзьями."
+   }
+  ]
+ },
+ {
+  "id": "ask_someone_out",
+  "word": "ask someone out",
+  "category": "глагол + сущ.",
+  "translation": "пригласить на свидание",
+  "note": "go out with — встречаться.",
+  "examples": [
+   {
+    "en": "He #asked me out#.",
+    "ru": "Он пригласил меня на свидание."
+   },
+   {
+    "en": "Are you #going out with# her?",
+    "ru": "Ты с ней встречаешься?"
+   },
+   {
+    "en": "I want to #ask her out#.",
+    "ru": "Хочу пригласить её на свидание."
+   }
+  ]
+ },
+ {
+  "id": "go_on_a_date",
+  "word": "go on a date",
+  "category": "глагол + сущ.",
+  "translation": "пойти на свидание",
+  "note": "first date — первое свидание.",
+  "examples": [
+   {
+    "en": "We #went on a date#.",
+    "ru": "Мы сходили на свидание."
+   },
+   {
+    "en": "How was your #first date#?",
+    "ru": "Как прошло первое свидание?"
+   },
+   {
+    "en": "I have #a date# tonight.",
+    "ru": "У меня сегодня свидание."
+   }
+  ]
+ },
+ {
+  "id": "get_married",
+  "word": "get married",
+  "category": "глагол + сущ.",
+  "translation": "пожениться",
+  "note": "be married — быть женатым.",
+  "examples": [
+   {
+    "en": "They #got married# in June.",
+    "ru": "Они поженились в июне."
+   },
+   {
+    "en": "Are you #married#?",
+    "ru": "Вы женаты?"
+   },
+   {
+    "en": "We're #getting married#!",
+    "ru": "Мы женимся!"
+   }
+  ]
+ },
+ {
+  "id": "get_divorced",
+  "word": "get divorced",
+  "category": "глагол + сущ.",
+  "translation": "развестись",
+  "note": "be divorced.",
+  "examples": [
+   {
+    "en": "They #got divorced#.",
+    "ru": "Они развелись."
+   },
+   {
+    "en": "My parents are #divorced#.",
+    "ru": "Мои родители в разводе."
+   },
+   {
+    "en": "Why did they #get divorced#?",
+    "ru": "Почему они развелись?"
+   }
+  ]
+ },
+ {
+  "id": "have_a_fight",
+  "word": "have a fight",
+  "category": "глагол + сущ.",
+  "translation": "поссориться",
+  "note": "Также have an argument.",
+  "examples": [
+   {
+    "en": "We #had a fight#.",
+    "ru": "Мы поссорились."
+   },
+   {
+    "en": "They #had a big argument#.",
+    "ru": "Они сильно поругались."
+   },
+   {
+    "en": "Did you #have a fight#?",
+    "ru": "Вы что, поссорились?"
+   }
+  ]
+ },
+ {
+  "id": "get_on_well",
+  "word": "get on well",
+  "category": "глагол + сущ.",
+  "translation": "хорошо ладить",
+  "note": "Синоним get along.",
+  "examples": [
+   {
+    "en": "We #get on well#.",
+    "ru": "Мы хорошо ладим."
+   },
+   {
+    "en": "Do you #get on well# with your boss?",
+    "ru": "Ты ладишь с начальником?"
+   },
+   {
+    "en": "The kids #get on really well#.",
+    "ru": "Дети прекрасно ладят."
+   }
+  ]
+ },
+ {
+  "id": "let_someone_down",
+  "word": "let someone down",
+  "category": "глагол + сущ.",
+  "translation": "подвести",
+  "note": "Разочаровать.",
+  "examples": [
+   {
+    "en": "Don't #let me down#.",
+    "ru": "Не подведи меня."
+   },
+   {
+    "en": "I'm sorry I #let you down#.",
+    "ru": "Прости, что подвёл."
+   },
+   {
+    "en": "He never #lets us down#.",
+    "ru": "Он никогда нас не подводит."
+   }
+  ]
+ },
+ {
+  "id": "stand_by_someone",
+  "word": "stand by someone",
+  "category": "глагол + сущ.",
+  "translation": "поддерживать, быть рядом",
+  "note": "В трудной ситуации.",
+  "examples": [
+   {
+    "en": "I'll #stand by you#.",
+    "ru": "Я буду рядом."
+   },
+   {
+    "en": "She #stood by him# through everything.",
+    "ru": "Она поддерживала его во всём."
+   },
+   {
+    "en": "Friends #stand by# each other.",
+    "ru": "Друзья поддерживают друг друга."
+   }
+  ]
+ },
+ {
+  "id": "have_someone_s_back",
+  "word": "have someone's back",
+  "category": "глагол + сущ.",
+  "translation": "прикрыть, поддержать",
+  "note": "I've got your back — я тебя прикрою.",
+  "examples": [
+   {
+    "en": "Don't worry, #I've got your back#.",
+    "ru": "Не волнуйся, я тебя прикрою."
+   },
+   {
+    "en": "He always #has my back#.",
+    "ru": "Он всегда за меня."
+   },
+   {
+    "en": "We #have each other's backs#.",
+    "ru": "Мы друг за друга горой."
+   }
+  ]
+ },
+ {
+  "id": "cheer_someone_on",
+  "word": "cheer someone on",
+  "category": "глагол + сущ.",
+  "translation": "болеть за, подбадривать",
+  "note": "На соревнованиях.",
+  "examples": [
+   {
+    "en": "We #cheered him on#.",
+    "ru": "Мы за него болели."
+   },
+   {
+    "en": "Fans #cheered the team on#.",
+    "ru": "Болельщики подбадривали команду."
+   },
+   {
+    "en": "Come #cheer me on#!",
+    "ru": "Приходи поболеть за меня!"
+   }
+  ]
+ },
+ {
+  "id": "keep_someone_company",
+  "word": "keep someone company",
+  "category": "глагол + сущ.",
+  "translation": "составить компанию",
+  "note": "Чтобы не было скучно.",
+  "examples": [
+   {
+    "en": "I'll #keep you company#.",
+    "ru": "Я составлю тебе компанию."
+   },
+   {
+    "en": "The dog #keeps me company#.",
+    "ru": "Собака скрашивает мне одиночество."
+   },
+   {
+    "en": "Thanks for #keeping me company#.",
+    "ru": "Спасибо, что побыл со мной."
+   }
+  ]
+ },
+ {
+  "id": "make_someone_s_day",
+  "word": "make someone's day",
+  "category": "глагол + сущ.",
+  "translation": "сделать день, очень порадовать",
+  "note": "You made my day!",
+  "examples": [
+   {
+    "en": "Your message #made my day#.",
+    "ru": "Твоё сообщение меня очень порадовало."
+   },
+   {
+    "en": "That #made my day#!",
+    "ru": "Это сделало мой день!"
+   },
+   {
+    "en": "A smile can #make someone's day#.",
+    "ru": "Улыбка может кого-то осчастливить."
+   }
+  ]
+ },
+ {
+  "id": "lose_sleep_over",
+  "word": "lose sleep over",
+  "category": "глагол + сущ.",
+  "translation": "переживать из-за",
+  "note": "Обычно с отрицанием.",
+  "examples": [
+   {
+    "en": "Don't #lose sleep over# it.",
+    "ru": "Не переживай из-за этого."
+   },
+   {
+    "en": "I'm not #losing sleep over# him.",
+    "ru": "Я из-за него не парюсь."
+   },
+   {
+    "en": "It's not worth #losing sleep over#.",
+    "ru": "Из-за этого не стоит переживать."
+   }
+  ]
+ },
+ {
+  "id": "feel_sorry_for",
+  "word": "feel sorry for",
+  "category": "глагол + сущ.",
+  "translation": "жалеть, сочувствовать",
+  "note": "feel sorry for oneself — жалеть себя.",
+  "examples": [
+   {
+    "en": "I #feel sorry for# him.",
+    "ru": "Мне его жаль."
+   },
+   {
+    "en": "Stop #feeling sorry for yourself#.",
+    "ru": "Хватит жалеть себя."
+   },
+   {
+    "en": "Don't #feel sorry for# me.",
+    "ru": "Не надо меня жалеть."
+   }
+  ]
+ },
+ {
+  "id": "take_it_out_on",
+  "word": "take it out on",
+  "category": "глагол + сущ.",
+  "translation": "срываться на ком-то",
+  "note": "Вымещать злость.",
+  "examples": [
+   {
+    "en": "Don't #take it out on# me!",
+    "ru": "Не срывайся на мне!"
+   },
+   {
+    "en": "He #takes his stress out on# his family.",
+    "ru": "Он срывает стресс на семье."
+   },
+   {
+    "en": "Sorry, I #took it out on# you.",
+    "ru": "Прости, что сорвался на тебе."
+   }
+  ]
+ },
+ {
+  "id": "move_on",
+  "word": "move on",
+  "category": "глагол + сущ.",
+  "translation": "двигаться дальше, отпустить",
+  "note": "Оставить прошлое.",
+  "examples": [
+   {
+    "en": "It's time to #move on#.",
+    "ru": "Пора двигаться дальше."
+   },
+   {
+    "en": "She #moved on# after the breakup.",
+    "ru": "После расставания она пошла дальше."
+   },
+   {
+    "en": "Let's #move on# to the next topic.",
+    "ru": "Перейдём к следующей теме."
+   }
+  ]
+ },
+ {
+  "id": "in_the_middle_of",
+  "word": "in the middle of",
+  "category": "обстоятельство",
+  "translation": "посреди, в разгаре",
+  "note": "I'm in the middle of something — я занят.",
+  "examples": [
+   {
+    "en": "I'm #in the middle of# something.",
+    "ru": "Я сейчас занят."
+   },
+   {
+    "en": "He called #in the middle of# the night.",
+    "ru": "Он позвонил посреди ночи."
+   },
+   {
+    "en": "We're #in the middle of# dinner.",
+    "ru": "Мы как раз ужинаем."
+   }
+  ]
+ },
+ {
+  "id": "at_the_beginning_of",
+  "word": "at the beginning of",
+  "category": "обстоятельство",
+  "translation": "в начале",
+  "note": "Противоположность at the end of.",
+  "examples": [
+   {
+    "en": "#At the beginning of# the year.",
+    "ru": "В начале года."
+   },
+   {
+    "en": "I was nervous #at the beginning#.",
+    "ru": "Вначале я нервничал."
+   },
+   {
+    "en": "#At the end of# the day we went home.",
+    "ru": "В конце дня мы пошли домой."
+   }
+  ]
+ },
+ {
+  "id": "in_the_beginning",
+  "word": "in the beginning",
+  "category": "обстоятельство",
+  "translation": "поначалу, вначале",
+  "note": "Синоним at first.",
+  "examples": [
+   {
+    "en": "#In the beginning#, it was hard.",
+    "ru": "Поначалу было трудно."
+   },
+   {
+    "en": "#In the beginning# we lived with my parents.",
+    "ru": "Сначала мы жили у моих родителей."
+   },
+   {
+    "en": "I liked him #in the beginning#.",
+    "ru": "Вначале он мне нравился."
+   }
+  ]
+ },
+ {
+  "id": "in_the_future",
+  "word": "in the future",
+  "category": "обстоятельство",
+  "translation": "в будущем",
+  "note": "in future (брит.) — впредь.",
+  "examples": [
+   {
+    "en": "#In the future#, call first.",
+    "ru": "Впредь сначала звони."
+   },
+   {
+    "en": "What do you want to do #in the future#?",
+    "ru": "Чем хочешь заниматься в будущем?"
+   },
+   {
+    "en": "Maybe #in the near future#.",
+    "ru": "Может, в ближайшем будущем."
+   }
+  ]
+ },
+ {
+  "id": "in_the_past",
+  "word": "in the past",
+  "category": "обстоятельство",
+  "translation": "в прошлом, раньше",
+  "note": "Leave it in the past.",
+  "examples": [
+   {
+    "en": "#In the past#, people wrote letters.",
+    "ru": "Раньше люди писали письма."
+   },
+   {
+    "en": "Let's leave it #in the past#.",
+    "ru": "Давай оставим это в прошлом."
+   },
+   {
+    "en": "I've made mistakes #in the past#.",
+    "ru": "Я ошибался в прошлом."
+   }
+  ]
+ },
+ {
+  "id": "at_night",
+  "word": "at night",
+  "category": "обстоятельство",
+  "translation": "ночью; вечером",
+  "note": "in the morning / afternoon / evening, но at night.",
+  "examples": [
+   {
+    "en": "I can't sleep #at night#.",
+    "ru": "Я не могу спать по ночам."
+   },
+   {
+    "en": "It's cold #at night#.",
+    "ru": "Ночью холодно."
+   },
+   {
+    "en": "We work #at night#.",
+    "ru": "Мы работаем по ночам."
+   }
+  ]
+ },
+ {
+  "id": "over_the_weekend",
+  "word": "over the weekend",
+  "category": "обстоятельство",
+  "translation": "за выходные, на выходных",
+  "note": "Также on the weekend (США).",
+  "examples": [
+   {
+    "en": "What did you do #over the weekend#?",
+    "ru": "Что делал на выходных?"
+   },
+   {
+    "en": "I'll finish it #over the weekend#.",
+    "ru": "Доделаю за выходные."
+   },
+   {
+    "en": "#On the weekend# we relax.",
+    "ru": "На выходных мы отдыхаем."
+   }
+  ]
+ },
+ {
+  "id": "right_now",
+  "word": "right now",
+  "category": "обстоятельство",
+  "translation": "прямо сейчас",
+  "note": "Также right here — прямо здесь.",
+  "examples": [
+   {
+    "en": "I'm busy #right now#.",
+    "ru": "Я сейчас занят."
+   },
+   {
+    "en": "Do it #right now#!",
+    "ru": "Сделай это прямо сейчас!"
+   },
+   {
+    "en": "Not #right now#.",
+    "ru": "Не сейчас."
+   }
+  ]
+ },
+ {
+  "id": "from_now_on",
+  "word": "from now on",
+  "category": "обстоятельство",
+  "translation": "отныне, впредь",
+  "note": "С этого момента.",
+  "examples": [
+   {
+    "en": "#From now on#, I'll be on time.",
+    "ru": "Отныне я буду приходить вовремя."
+   },
+   {
+    "en": "#From now on#, no phones at dinner.",
+    "ru": "С этого момента — никаких телефонов за ужином."
+   },
+   {
+    "en": "Things will change #from now on#.",
+    "ru": "Теперь всё изменится."
+   }
+  ]
+ },
+ {
+  "id": "up_to_now",
+  "word": "up to now",
+  "category": "обстоятельство",
+  "translation": "до сих пор, до настоящего момента",
+  "note": "Синоним until now, so far.",
+  "examples": [
+   {
+    "en": "#Up to now#, it's been easy.",
+    "ru": "До сих пор было легко."
+   },
+   {
+    "en": "#Until now#, I didn't know.",
+    "ru": "До сих пор я не знал."
+   },
+   {
+    "en": "#Up to now#, no problems.",
+    "ru": "Пока никаких проблем."
+   }
+  ]
+ },
+ {
+  "id": "at_this_point",
+  "word": "at this point",
+  "category": "обстоятельство",
+  "translation": "на данный момент, сейчас уже",
+  "note": "На текущем этапе.",
+  "examples": [
+   {
+    "en": "#At this point#, I don't care.",
+    "ru": "Сейчас мне уже всё равно."
+   },
+   {
+    "en": "#At this point#, we can't stop.",
+    "ru": "На данном этапе мы не можем остановиться."
+   },
+   {
+    "en": "What can we do #at this point#?",
+    "ru": "Что мы можем сделать сейчас?"
+   }
+  ]
+ },
+ {
+  "id": "in_the_near_future",
+  "word": "in the near future",
+  "category": "обстоятельство",
+  "translation": "в ближайшем будущем",
+  "note": "Скоро.",
+  "examples": [
+   {
+    "en": "We'll move #in the near future#.",
+    "ru": "Мы переедем в ближайшее время."
+   },
+   {
+    "en": "No plans #in the near future#.",
+    "ru": "В ближайшее время планов нет."
+   },
+   {
+    "en": "Prices will rise #in the near future#.",
+    "ru": "Цены скоро вырастут."
+   }
+  ]
+ },
+ {
+  "id": "once_upon_a_time",
+  "word": "once upon a time",
+  "category": "обстоятельство",
+  "translation": "жили-были; когда-то давным-давно",
+  "note": "Начало сказки; или ностальгия.",
+  "examples": [
+   {
+    "en": "#Once upon a time#, there was a king.",
+    "ru": "Жил-был король."
+   },
+   {
+    "en": "#Once upon a time#, I was young.",
+    "ru": "Когда-то и я был молодым."
+   },
+   {
+    "en": "#Once upon a time# this was a farm.",
+    "ru": "Давным-давно здесь была ферма."
+   }
+  ]
+ },
+ {
+  "id": "at_the_time",
+  "word": "at the time",
+  "category": "обстоятельство",
+  "translation": "в то время, тогда",
+  "note": "О прошлом.",
+  "examples": [
+   {
+    "en": "#At the time#, I didn't know.",
+    "ru": "Тогда я не знал."
+   },
+   {
+    "en": "It seemed like a good idea #at the time#.",
+    "ru": "Тогда это казалось хорошей идеей."
+   },
+   {
+    "en": "I was ten #at the time#.",
+    "ru": "Мне тогда было десять."
+   }
+  ]
+ },
+ {
+  "id": "in_time_for",
+  "word": "in time for",
+  "category": "обстоятельство",
+  "translation": "как раз к",
+  "note": "Успеть к событию.",
+  "examples": [
+   {
+    "en": "We got home #in time for# dinner.",
+    "ru": "Мы пришли домой как раз к ужину."
+   },
+   {
+    "en": "It'll be ready #in time for# Christmas.",
+    "ru": "Будет готово к Рождеству."
+   },
+   {
+    "en": "Just #in time for# the show.",
+    "ru": "Как раз к началу шоу."
+   }
+  ]
+ },
+ {
+  "id": "not_anymore",
+  "word": "not anymore",
+  "category": "обстоятельство",
+  "translation": "больше нет, уже нет",
+  "note": "Также not any longer, no longer.",
+  "examples": [
+   {
+    "en": "I don't smoke #anymore#.",
+    "ru": "Я больше не курю."
+   },
+   {
+    "en": "\"Do you live here?\" — \"#Not anymore#.\"",
+    "ru": "«Ты здесь живёшь?» — «Уже нет»."
+   },
+   {
+    "en": "He's #no longer# my friend.",
+    "ru": "Он мне больше не друг."
+   }
+  ]
+ },
+ {
+  "id": "every_other_day",
+  "word": "every other day",
+  "category": "обстоятельство",
+  "translation": "через день",
+  "note": "Также every other week.",
+  "examples": [
+   {
+    "en": "I run #every other day#.",
+    "ru": "Я бегаю через день."
+   },
+   {
+    "en": "She calls #every other week#.",
+    "ru": "Она звонит раз в две недели."
+   },
+   {
+    "en": "Water the plant #every other day#.",
+    "ru": "Поливай растение через день."
+   }
+  ]
+ },
+ {
+  "id": "once_a_week",
+  "word": "once a week",
+  "category": "обстоятельство",
+  "translation": "раз в неделю",
+  "note": "twice a month — дважды в месяц.",
+  "examples": [
+   {
+    "en": "I go to the gym #once a week#.",
+    "ru": "Я хожу в зал раз в неделю."
+   },
+   {
+    "en": "We meet #twice a month#.",
+    "ru": "Мы встречаемся два раза в месяц."
+   },
+   {
+    "en": "Take it #three times a day#.",
+    "ru": "Принимай три раза в день."
+   }
+  ]
+ },
+ {
+  "id": "year_after_year",
+  "word": "year after year",
+  "category": "обстоятельство",
+  "translation": "год за годом",
+  "note": "Также time after time — раз за разом.",
+  "examples": [
+   {
+    "en": "#Year after year#, nothing changes.",
+    "ru": "Год за годом ничего не меняется."
+   },
+   {
+    "en": "He wins #year after year#.",
+    "ru": "Он побеждает год за годом."
+   },
+   {
+    "en": "#Time after time# she forgives him.",
+    "ru": "Раз за разом она его прощает."
+   }
+  ]
+ },
+ {
+  "id": "at_the_age_of",
+  "word": "at the age of",
+  "category": "обстоятельство",
+  "translation": "в возрасте",
+  "note": "at the age of five — в пять лет.",
+  "examples": [
+   {
+    "en": "She started piano #at the age of# five.",
+    "ru": "Она начала играть на пианино в пять лет."
+   },
+   {
+    "en": "He retired #at the age of# sixty.",
+    "ru": "Он вышел на пенсию в шестьдесят."
+   },
+   {
+    "en": "#At your age#, I was working.",
+    "ru": "В твоём возрасте я уже работал."
+   }
+  ]
+ },
+ {
+  "id": "for_the_first_time",
+  "word": "for the first time",
+  "category": "оценка",
+  "translation": "впервые",
+  "note": "Не путать с at first.",
+  "examples": [
+   {
+    "en": "I saw the ocean #for the first time#.",
+    "ru": "Я впервые увидел океан."
+   },
+   {
+    "en": "#For the first time# in years, I'm happy.",
+    "ru": "Впервые за много лет я счастлив."
+   },
+   {
+    "en": "Is this your #first time#?",
+    "ru": "Ты здесь впервые?"
+   }
+  ]
+ },
+ {
+  "id": "for_the_last_time",
+  "word": "for the last time",
+  "category": "обстоятельство",
+  "translation": "в последний раз",
+  "note": "С раздражением: «последний раз говорю».",
+  "examples": [
+   {
+    "en": "I'm telling you #for the last time#!",
+    "ru": "Последний раз тебе говорю!"
+   },
+   {
+    "en": "I saw her #for the last time# in May.",
+    "ru": "В последний раз я видел её в мае."
+   },
+   {
+    "en": "#For the last time#, no!",
+    "ru": "В последний раз — нет!"
+   }
+  ]
+ },
+ {
+  "id": "all_day_long",
+  "word": "all day long",
+  "category": "обстоятельство",
+  "translation": "весь день напролёт",
+  "note": "Также all night long.",
+  "examples": [
+   {
+    "en": "It rained #all day long#.",
+    "ru": "Дождь шёл весь день."
+   },
+   {
+    "en": "We danced #all night long#.",
+    "ru": "Мы танцевали всю ночь напролёт."
+   },
+   {
+    "en": "He plays games #all day long#.",
+    "ru": "Он целыми днями играет в игры."
+   }
+  ]
+ },
+ {
+  "id": "the_whole_time",
+  "word": "the whole time",
+  "category": "обстоятельство",
+  "translation": "всё время, всё это время",
+  "note": "Синоним all along.",
+  "examples": [
+   {
+    "en": "He was here #the whole time#.",
+    "ru": "Он всё это время был здесь."
+   },
+   {
+    "en": "I was nervous #the whole time#.",
+    "ru": "Я всё время нервничал."
+   },
+   {
+    "en": "She talked #the whole time#.",
+    "ru": "Она болтала без умолку."
+   }
+  ]
+ },
+ {
+  "id": "in_a_while",
+  "word": "in a while",
+  "category": "обстоятельство",
+  "translation": "скоро, через некоторое время",
+  "note": "Также in a bit. See you in a while.",
+  "examples": [
+   {
+    "en": "See you #in a while#.",
+    "ru": "Скоро увидимся."
+   },
+   {
+    "en": "I'll call you #in a bit#.",
+    "ru": "Скоро позвоню."
+   },
+   {
+    "en": "I haven't seen him #in a while#.",
+    "ru": "Я давно его не видел."
+   }
+  ]
+ },
+ {
+  "id": "for_years",
+  "word": "for years",
+  "category": "обстоятельство",
+  "translation": "годами, много лет",
+  "note": "Также for decades.",
+  "examples": [
+   {
+    "en": "I've known him #for years#.",
+    "ru": "Я знаю его много лет."
+   },
+   {
+    "en": "She's lived here #for years#.",
+    "ru": "Она живёт здесь много лет."
+   },
+   {
+    "en": "We haven't talked #for years#.",
+    "ru": "Мы годами не разговаривали."
+   }
+  ]
+ },
+ {
+  "id": "in_years",
+  "word": "in years",
+  "category": "обстоятельство",
+  "translation": "за много лет, давно",
+  "note": "After negative: haven't... in years.",
+  "examples": [
+   {
+    "en": "I haven't seen her #in years#.",
+    "ru": "Я не видел её много лет."
+   },
+   {
+    "en": "The best day #in years#.",
+    "ru": "Лучший день за многие годы."
+   },
+   {
+    "en": "I haven't danced #in years#.",
+    "ru": "Сто лет не танцевал."
+   }
+  ]
+ },
+ {
+  "id": "at_the_moment_of",
+  "word": "at the moment of",
+  "category": "обстоятельство",
+  "translation": "в момент",
+  "note": "Точно когда.",
+  "examples": [
+   {
+    "en": "#At the moment of# the crash, I was asleep.",
+    "ru": "В момент аварии я спал."
+   },
+   {
+    "en": "I was happy #at that moment#.",
+    "ru": "В тот момент я был счастлив."
+   },
+   {
+    "en": "#At that moment#, the phone rang.",
+    "ru": "В этот момент зазвонил телефон."
+   }
+  ]
+ },
+ {
+  "id": "every_single_day",
+  "word": "every single day",
+  "category": "обстоятельство",
+  "translation": "каждый божий день",
+  "note": "Усиленное every day.",
+  "examples": [
+   {
+    "en": "I think about you #every single day#.",
+    "ru": "Я думаю о тебе каждый божий день."
+   },
+   {
+    "en": "He's late #every single day#.",
+    "ru": "Он опаздывает каждый день без исключения."
+   },
+   {
+    "en": "I practice #every single day#.",
+    "ru": "Я занимаюсь абсолютно каждый день."
+   }
+  ]
  }
 ]
