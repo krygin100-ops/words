@@ -6,5 +6,78 @@
  "en": "verb + preposition (1)",
  "section": "preps",
  "file": "15_prepositions/gu132_verb_prep_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu132a",
+   "letter": "A",
+   "title": "to: говорить, писать, слушать",
+   "level": "A2",
+   "form": "talk / speak / listen / write / explain / apologise + to + кто-то",
+   "rule": "Кому направлено действие.",
+   "examples": [
+    {
+     "en": "Who were you talking to?",
+     "ru": "С кем ты говорил?"
+    },
+    {
+     "en": "Listen to me.",
+     "ru": "Послушай меня."
+    },
+    {
+     "en": "I apologised to her.",
+     "ru": "Я извинился перед ней."
+    }
+   ],
+   "note": "Без to: phone / call / email / text somebody.",
+   "image": null
+  },
+  {
+   "id": "gu132b",
+   "letter": "B",
+   "title": "at: смотреть, улыбаться, кричать",
+   "level": "A2",
+   "form": "look / stare / smile / laugh / shout / point + at",
+   "rule": "at — направленность на цель.",
+   "examples": [
+    {
+     "en": "Look at this!",
+     "ru": "Посмотри на это!"
+    },
+    {
+     "en": "Why are you laughing at me?",
+     "ru": "Почему ты надо мной смеёшься?"
+    },
+    {
+     "en": "Don't shout at the kids.",
+     "ru": "Не кричи на детей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu132c",
+   "letter": "C",
+   "title": "shout at / shout to, throw at / throw to",
+   "level": "B1",
+   "form": "shout at (со злостью) · shout to (чтобы услышали)",
+   "rule": "at — агрессивно, to — передать.",
+   "examples": [
+    {
+     "en": "She shouted at me.",
+     "ru": "Она на меня наорала."
+    },
+    {
+     "en": "I shouted to him to stop.",
+     "ru": "Я крикнул ему, чтобы остановился."
+    },
+    {
+     "en": "Throw the ball to me!",
+     "ru": "Брось мне мяч!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

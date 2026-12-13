@@ -6,5 +6,102 @@
  "en": "adjective + preposition (2)",
  "section": "preps",
  "file": "15_prepositions/gu131_adj_prep_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu131a",
+   "letter": "A",
+   "title": "afraid of, proud of, tired of",
+   "level": "B1",
+   "form": "afraid / scared / proud / tired / fond / aware / full + of",
+   "rule": "Частые прилагательные с of.",
+   "examples": [
+    {
+     "en": "I'm afraid of spiders.",
+     "ru": "Я боюсь пауков."
+    },
+    {
+     "en": "I'm proud of you.",
+     "ru": "Я горжусь тобой."
+    },
+    {
+     "en": "I'm tired of waiting.",
+     "ru": "Я устал ждать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu131b",
+   "letter": "B",
+   "title": "interested in, keen on, fond of",
+   "level": "B1",
+   "form": "interested in · keen on · fond of · crazy about",
+   "rule": "Интерес и увлечение.",
+   "examples": [
+    {
+     "en": "I'm interested in history.",
+     "ru": "Мне интересна история."
+    },
+    {
+     "en": "She's keen on tennis.",
+     "ru": "Она увлекается теннисом."
+    },
+    {
+     "en": "He's crazy about football.",
+     "ru": "Он без ума от футбола."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu131c",
+   "letter": "C",
+   "title": "similar to, different from, famous for",
+   "level": "B1",
+   "form": "similar to · different from (США: than) · famous for · responsible for · ready for",
+   "rule": "Ещё набор прилагательных с предлогами.",
+   "examples": [
+    {
+     "en": "Your bag is similar to mine.",
+     "ru": "Твоя сумка похожа на мою."
+    },
+    {
+     "en": "This is different from what I expected.",
+     "ru": "Это отличается от того, что я ожидал."
+    },
+    {
+     "en": "The city is famous for its food.",
+     "ru": "Город славится своей едой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu131d",
+   "letter": "D",
+   "title": "sorry about / for",
+   "level": "B1",
+   "form": "sorry about + ситуация · sorry for + действие / человек",
+   "rule": "Сочувствие и извинение.",
+   "examples": [
+    {
+     "en": "I'm sorry about the noise.",
+     "ru": "Простите за шум."
+    },
+    {
+     "en": "I'm sorry for shouting.",
+     "ru": "Прости, что накричал."
+    },
+    {
+     "en": "I feel sorry for him.",
+     "ru": "Мне его жаль."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

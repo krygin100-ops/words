@@ -1,0 +1,83 @@
+{
+ "id": "adv091",
+ "book": "adv",
+ "unit": 91,
+ "title": "across, through, along, past",
+ "en": "across / through",
+ "section": "preps",
+ "file": "15_prepositions/adv091_across_through.json",
+ "cards": [
+  {
+   "id": "adv091a",
+   "letter": "A",
+   "title": "across / through / along",
+   "level": "B2",
+   "form": "across (поперёк, на другую сторону) · through (сквозь) · along (вдоль)",
+   "rule": "Разные типы движения.",
+   "examples": [
+    {
+     "en": "We walked across the street.",
+     "ru": "Мы перешли улицу."
+    },
+    {
+     "en": "The train went through a tunnel.",
+     "ru": "Поезд прошёл через туннель."
+    },
+    {
+     "en": "They walked along the beach.",
+     "ru": "Они шли вдоль пляжа."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv091b",
+   "letter": "B",
+   "title": "past / over / round",
+   "level": "B2",
+   "form": "past (мимо) · over (через верх) · round / around (вокруг)",
+   "rule": "Ещё направления.",
+   "examples": [
+    {
+     "en": "We drove past your house.",
+     "ru": "Мы проехали мимо твоего дома."
+    },
+    {
+     "en": "He jumped over the fence.",
+     "ru": "Он перепрыгнул через забор."
+    },
+    {
+     "en": "We walked around the lake.",
+     "ru": "Мы обошли озеро."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv091c",
+   "letter": "C",
+   "title": "towards / up / down",
+   "level": "B2",
+   "form": "towards (по направлению к) · up / down (вверх / вниз по)",
+   "rule": "Направление без цели или вдоль улицы.",
+   "examples": [
+    {
+     "en": "She ran towards me.",
+     "ru": "Она побежала ко мне."
+    },
+    {
+     "en": "Go up the stairs.",
+     "ru": "Поднимись по лестнице."
+    },
+    {
+     "en": "Walk down the street.",
+     "ru": "Иди вниз по улице."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

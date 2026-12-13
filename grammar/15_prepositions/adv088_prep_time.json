@@ -1,0 +1,83 @@
+{
+ "id": "adv088",
+ "book": "adv",
+ "unit": 88,
+ "title": "Углубление: within, since, prior to",
+ "en": "prepositions of time",
+ "section": "preps",
+ "file": "15_prepositions/adv088_prep_time.json",
+ "cards": [
+  {
+   "id": "adv088a",
+   "letter": "A",
+   "title": "Время: in / within / during",
+   "level": "B2",
+   "form": "in (через / за) · within (в пределах) · during (во время)",
+   "rule": "within — не позже чем через.",
+   "examples": [
+    {
+     "en": "Reply within 24 hours.",
+     "ru": "Ответьте в течение 24 часов."
+    },
+    {
+     "en": "I finished in two hours.",
+     "ru": "Я закончил за два часа."
+    },
+    {
+     "en": "It happened during the night.",
+     "ru": "Это случилось ночью."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088b",
+   "letter": "B",
+   "title": "from … to / until · since",
+   "level": "B2",
+   "form": "from … to / until (от и до) · since (с тех пор и до сейчас)",
+   "rule": "Период с началом и концом или от момента до сейчас.",
+   "examples": [
+    {
+     "en": "The shop is open from 9 to 5.",
+     "ru": "Магазин работает с 9 до 5."
+    },
+    {
+     "en": "I've been here since Monday.",
+     "ru": "Я здесь с понедельника."
+    },
+    {
+     "en": "We worked from morning till night.",
+     "ru": "Мы работали с утра до ночи."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088c",
+   "letter": "C",
+   "title": "before / after / prior to",
+   "level": "B2",
+   "form": "before / after + время / событие · prior to (официально)",
+   "rule": "Последовательность.",
+   "examples": [
+    {
+     "en": "Wash your hands before eating.",
+     "ru": "Мойте руки перед едой."
+    },
+    {
+     "en": "Let's meet after work.",
+     "ru": "Встретимся после работы."
+    },
+    {
+     "en": "Please arrive prior to 9 a.m.",
+     "ru": "Пожалуйста, прибудьте до 9 утра."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

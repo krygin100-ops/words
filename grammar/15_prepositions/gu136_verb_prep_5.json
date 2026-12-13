@@ -6,5 +6,102 @@
  "en": "verb + preposition (5)",
  "section": "preps",
  "file": "15_prepositions/gu136_verb_prep_5.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu136a",
+   "letter": "A",
+   "title": "in: верить, участвовать, специализироваться",
+   "level": "B1",
+   "form": "believe in · succeed in · specialise in · take part in · invest in",
+   "rule": "Глаголы с in.",
+   "examples": [
+    {
+     "en": "Do you believe in ghosts?",
+     "ru": "Ты веришь в привидения?"
+    },
+    {
+     "en": "She specialises in tax law.",
+     "ru": "Она специализируется на налоговом праве."
+    },
+    {
+     "en": "He invested in real estate.",
+     "ru": "Он вложился в недвижимость."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu136b",
+   "letter": "B",
+   "title": "into: врезаться, превратиться",
+   "level": "B1",
+   "form": "crash / bump / run into · turn / change into · translate into",
+   "rule": "Движение внутрь или превращение.",
+   "examples": [
+    {
+     "en": "The car crashed into a tree.",
+     "ru": "Машина врезалась в дерево."
+    },
+    {
+     "en": "I bumped into an old friend.",
+     "ru": "Я случайно встретил старого друга."
+    },
+    {
+     "en": "Translate this into English.",
+     "ru": "Переведи это на английский."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu136c",
+   "letter": "C",
+   "title": "with: согласиться, справиться",
+   "level": "B1",
+   "form": "agree with · deal with · cope with · fill with · provide with",
+   "rule": "Глаголы с with.",
+   "examples": [
+    {
+     "en": "I agree with you.",
+     "ru": "Я с тобой согласен."
+    },
+    {
+     "en": "I'll deal with it.",
+     "ru": "Я с этим разберусь."
+    },
+    {
+     "en": "They provided us with food.",
+     "ru": "Нас обеспечили едой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu136d",
+   "letter": "D",
+   "title": "to: случаться, принадлежать",
+   "level": "B1",
+   "form": "happen to · belong to · react to · prefer to · listen to",
+   "rule": "Глаголы с to.",
+   "examples": [
+    {
+     "en": "What happened to you?",
+     "ru": "Что с тобой случилось?"
+    },
+    {
+     "en": "This bag belongs to me.",
+     "ru": "Эта сумка моя."
+    },
+    {
+     "en": "How did she react to the news?",
+     "ru": "Как она отреагировала на новость?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

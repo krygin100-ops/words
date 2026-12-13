@@ -6,5 +6,102 @@
  "en": "verb + preposition (2)",
  "section": "preps",
  "file": "15_prepositions/gu133_verb_prep_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu133a",
+   "letter": "A",
+   "title": "about: говорить, думать, беспокоиться",
+   "level": "A2",
+   "form": "talk / think / worry / know / hear + about",
+   "rule": "О чём-то.",
+   "examples": [
+    {
+     "en": "What are you thinking about?",
+     "ru": "О чём ты думаешь?"
+    },
+    {
+     "en": "Don't worry about it.",
+     "ru": "Не беспокойся об этом."
+    },
+    {
+     "en": "Did you hear about Tom?",
+     "ru": "Ты слышал про Тома?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu133b",
+   "letter": "B",
+   "title": "for: ждать, искать, просить, платить",
+   "level": "A2",
+   "form": "wait / look / ask / pay / apply + for",
+   "rule": "Что хотим получить.",
+   "examples": [
+    {
+     "en": "I'm waiting for the bus.",
+     "ru": "Я жду автобус."
+    },
+    {
+     "en": "I'm looking for my keys.",
+     "ru": "Я ищу ключи."
+    },
+    {
+     "en": "Can I ask for the bill?",
+     "ru": "Можно попросить счёт?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu133c",
+   "letter": "C",
+   "title": "ask for / ask somebody",
+   "level": "B1",
+   "form": "ask for + что · ask + кого (без for)",
+   "rule": "Просим что-то — for, спрашиваем кого-то — без предлога.",
+   "examples": [
+    {
+     "en": "She asked for a glass of water.",
+     "ru": "Она попросила стакан воды."
+    },
+    {
+     "en": "Ask your teacher.",
+     "ru": "Спроси учителя."
+    },
+    {
+     "en": "He asked me for help.",
+     "ru": "Он попросил у меня помощи."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu133d",
+   "letter": "D",
+   "title": "look after / look for / look at",
+   "level": "A2",
+   "form": "look after (присматривать) · look for (искать) · look at (смотреть)",
+   "rule": "Один глагол, разные предлоги — разный смысл.",
+   "examples": [
+    {
+     "en": "Can you look after my cat?",
+     "ru": "Присмотришь за моей кошкой?"
+    },
+    {
+     "en": "I'm looking for a job.",
+     "ru": "Я ищу работу."
+    },
+    {
+     "en": "Look at the sky!",
+     "ru": "Посмотри на небо!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

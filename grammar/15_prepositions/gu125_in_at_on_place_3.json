@@ -6,5 +6,102 @@
  "en": "in / at / on (3)",
  "section": "preps",
  "file": "15_prepositions/gu125_in_at_on_place_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu125a",
+   "letter": "A",
+   "title": "in / on транспорте",
+   "level": "A2",
+   "form": "in a car / taxi · on a bus / train / plane / bike",
+   "rule": "В маленьком транспорте — in, в большом общественном и на велосипеде — on.",
+   "examples": [
+    {
+     "en": "We came in my car.",
+     "ru": "Мы приехали на моей машине."
+    },
+    {
+     "en": "I read on the train.",
+     "ru": "Я читаю в поезде."
+    },
+    {
+     "en": "She's on the bus.",
+     "ru": "Она в автобусе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu125b",
+   "letter": "B",
+   "title": "in the corner / at the corner / on the corner",
+   "level": "B1",
+   "form": "in the corner (комнаты) · at / on the corner (улицы)",
+   "rule": "Внутри комнаты — in; на углу улицы — at / on.",
+   "examples": [
+    {
+     "en": "The TV is in the corner.",
+     "ru": "Телевизор в углу."
+    },
+    {
+     "en": "There's a café on the corner.",
+     "ru": "На углу есть кафе."
+    },
+    {
+     "en": "Meet me at the corner of 5th and Main.",
+     "ru": "Встретимся на углу 5-й и Мейн."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu125c",
+   "letter": "C",
+   "title": "at the front / in the front / at the back",
+   "level": "B1",
+   "form": "at / in the front · at / in the back · at the top / bottom",
+   "rule": "Расположение в ряду или внутри.",
+   "examples": [
+    {
+     "en": "Sit at the front of the class.",
+     "ru": "Сядь впереди в классе."
+    },
+    {
+     "en": "The kids are in the back of the car.",
+     "ru": "Дети на заднем сиденье."
+    },
+    {
+     "en": "Write your name at the top.",
+     "ru": "Напиши своё имя вверху."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu125d",
+   "letter": "D",
+   "title": "on the left / right, in the middle",
+   "level": "A2",
+   "form": "on the left / right · in the middle · on the first floor",
+   "rule": "Сторона — on, середина — in, этаж — on.",
+   "examples": [
+    {
+     "en": "The bank is on the right.",
+     "ru": "Банк справа."
+    },
+    {
+     "en": "Stand in the middle.",
+     "ru": "Встань посередине."
+    },
+    {
+     "en": "We live on the third floor.",
+     "ru": "Мы живём на третьем этаже."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

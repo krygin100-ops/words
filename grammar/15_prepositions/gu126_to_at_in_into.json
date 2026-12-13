@@ -6,5 +6,126 @@
  "en": "to / at / in / into",
  "section": "preps",
  "file": "15_prepositions/gu126_to_at_in_into.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu126a",
+   "letter": "A",
+   "title": "to — направление",
+   "level": "A1",
+   "form": "go / come / travel / fly / move + to + место",
+   "rule": "Куда движемся.",
+   "examples": [
+    {
+     "en": "I'm going to the gym.",
+     "ru": "Я иду в зал."
+    },
+    {
+     "en": "We flew to Miami.",
+     "ru": "Мы полетели в Майами."
+    },
+    {
+     "en": "When did you move to Texas?",
+     "ru": "Когда ты переехал в Техас?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu126b",
+   "letter": "B",
+   "title": "home — без to",
+   "level": "A1",
+   "form": "go / come / get home (без to)",
+   "rule": "home само значит направление.",
+   "examples": [
+    {
+     "en": "I'm going home.",
+     "ru": "Я иду домой."
+    },
+    {
+     "en": "What time did you get home?",
+     "ru": "Во сколько ты пришёл домой?"
+    },
+    {
+     "en": "Come home early.",
+     "ru": "Приходи домой пораньше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu126c",
+   "letter": "C",
+   "title": "arrive in / at — не to",
+   "level": "A2",
+   "form": "arrive in + город / страна · arrive at + здание / точка",
+   "rule": "После arrive нет to.",
+   "examples": [
+    {
+     "en": "We arrived in London at night.",
+     "ru": "Мы прибыли в Лондон ночью."
+    },
+    {
+     "en": "She arrived at the hotel late.",
+     "ru": "Она приехала в отель поздно."
+    },
+    {
+     "en": "What time did you arrive at work?",
+     "ru": "Во сколько ты пришёл на работу?"
+    }
+   ],
+   "note": "Ошибка: arrive to London.",
+   "image": null
+  },
+  {
+   "id": "gu126d",
+   "letter": "D",
+   "title": "into / out of — внутрь / наружу",
+   "level": "A2",
+   "form": "go / get + into · out of",
+   "rule": "Движение внутрь или наружу.",
+   "examples": [
+    {
+     "en": "She went into the shop.",
+     "ru": "Она зашла в магазин."
+    },
+    {
+     "en": "Get into the car.",
+     "ru": "Садись в машину."
+    },
+    {
+     "en": "He jumped out of the window.",
+     "ru": "Он выпрыгнул из окна."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu126e",
+   "letter": "E",
+   "title": "get on / off, get in / out",
+   "level": "A2",
+   "form": "get on / off a bus, train, plane · get in / out of a car, taxi",
+   "rule": "Пара для транспорта.",
+   "examples": [
+    {
+     "en": "Get off the bus at the next stop.",
+     "ru": "Выходи из автобуса на следующей остановке."
+    },
+    {
+     "en": "She got out of the taxi.",
+     "ru": "Она вышла из такси."
+    },
+    {
+     "en": "We got on the plane.",
+     "ru": "Мы сели в самолёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

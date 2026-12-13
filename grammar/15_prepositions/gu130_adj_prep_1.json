@@ -6,5 +6,102 @@
  "en": "adjective + preposition (1)",
  "section": "preps",
  "file": "15_prepositions/gu130_adj_prep_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu130a",
+   "letter": "A",
+   "title": "Прилагательное + to: доброта к",
+   "level": "B1",
+   "form": "nice / kind / rude / polite / friendly + to + кто-то",
+   "rule": "Отношение к человеку.",
+   "examples": [
+    {
+     "en": "She's always nice to me.",
+     "ru": "Она всегда со мной мила."
+    },
+    {
+     "en": "Don't be rude to your mother.",
+     "ru": "Не груби матери."
+    },
+    {
+     "en": "They were very kind to us.",
+     "ru": "Они были к нам очень добры."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu130b",
+   "letter": "B",
+   "title": "Прилагательное + of: kind of you",
+   "level": "B1",
+   "form": "It's kind / nice / stupid + of + кто-то + (to V)",
+   "rule": "Оценка поступка.",
+   "examples": [
+    {
+     "en": "It's kind of you to help.",
+     "ru": "Как мило с твоей стороны помочь."
+    },
+    {
+     "en": "That was stupid of me.",
+     "ru": "Это было глупо с моей стороны."
+    },
+    {
+     "en": "How nice of you!",
+     "ru": "Как мило с твоей стороны!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu130c",
+   "letter": "C",
+   "title": "Чувства + about / with",
+   "level": "B1",
+   "form": "angry / upset / excited / worried + about (что-то) · angry / annoyed + with (кто-то)",
+   "rule": "О ситуации — about, о человеке — with.",
+   "examples": [
+    {
+     "en": "I'm worried about the exam.",
+     "ru": "Я переживаю из-за экзамена."
+    },
+    {
+     "en": "She's angry with me.",
+     "ru": "Она на меня злится."
+    },
+    {
+     "en": "We're excited about the trip.",
+     "ru": "Мы в восторге от предстоящей поездки."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu130d",
+   "letter": "D",
+   "title": "Прилагательное + at / by",
+   "level": "B1",
+   "form": "good / bad / brilliant + at · surprised / shocked / amazed + at / by",
+   "rule": "Способность — at; удивление — at / by.",
+   "examples": [
+    {
+     "en": "She's good at maths.",
+     "ru": "Она хороша в математике."
+    },
+    {
+     "en": "I'm terrible at cooking.",
+     "ru": "Я ужасно готовлю."
+    },
+    {
+     "en": "We were surprised by the news.",
+     "ru": "Нас удивила новость."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

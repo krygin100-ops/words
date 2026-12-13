@@ -296,3 +296,12 @@ ADV.update({
     82: ('adv_purpose', 'Цель: so that, in order that, for fear of', 'purpose'),
     87: ('adv_linking', 'Связки между предложениями', 'linking words'),
 })
+
+ADV.update({
+    88: ('adv_prep_time', 'Углубление: within, since, prior to', 'prepositions of time'),
+    89: ('adv_between_among', 'between / among, beside / besides, except', 'between / among'),
+    90: ('adv_above_over', 'above, below, over, under', 'above / over'),
+    91: ('adv_across_through', 'across, through, along, past', 'across / through'),
+    92: ('adv_complex_prep', 'Сложные предлоги; предлог в конце', 'complex prepositions'),
+    93: ('adv_prep_meaning', 'Один глагол — разные предлоги; без предлога', 'prepositions and meaning'),
+})

@@ -6,5 +6,102 @@
  "en": "verb + preposition (4)",
  "section": "preps",
  "file": "15_prepositions/gu135_verb_prep_4.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu135a",
+   "letter": "A",
+   "title": "of: состоять, обвинять",
+   "level": "B1",
+   "form": "consist of · accuse of · suspect of · approve of · die of",
+   "rule": "Глаголы с of.",
+   "examples": [
+    {
+     "en": "The team consists of five people.",
+     "ru": "Команда состоит из пяти человек."
+    },
+    {
+     "en": "They accused him of lying.",
+     "ru": "Его обвинили во лжи."
+    },
+    {
+     "en": "My parents don't approve of my boyfriend.",
+     "ru": "Родители не одобряют моего парня."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu135b",
+   "letter": "B",
+   "title": "for: благодарить, винить",
+   "level": "B1",
+   "form": "thank for · blame for · apologise for · forgive for",
+   "rule": "За что.",
+   "examples": [
+    {
+     "en": "Thanks for everything.",
+     "ru": "Спасибо за всё."
+    },
+    {
+     "en": "Don't blame me for this.",
+     "ru": "Не вини меня в этом."
+    },
+    {
+     "en": "Forgive me for being late.",
+     "ru": "Прости за опоздание."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu135c",
+   "letter": "C",
+   "title": "from: страдать, защищать, мешать",
+   "level": "B1",
+   "form": "suffer from · protect from · prevent / stop from · borrow from",
+   "rule": "Источник или защита.",
+   "examples": [
+    {
+     "en": "She suffers from headaches.",
+     "ru": "Она страдает головными болями."
+    },
+    {
+     "en": "Sunscreen protects you from the sun.",
+     "ru": "Солнцезащитный крем защищает от солнца."
+    },
+    {
+     "en": "Can I borrow some money from you?",
+     "ru": "Можно у тебя занять денег?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu135d",
+   "letter": "D",
+   "title": "on: зависеть, рассчитывать, настаивать",
+   "level": "B1",
+   "form": "depend on · rely on · count on · insist on · concentrate on · spend on",
+   "rule": "Глаголы с on.",
+   "examples": [
+    {
+     "en": "It depends on the weather.",
+     "ru": "Это зависит от погоды."
+    },
+    {
+     "en": "You can count on me.",
+     "ru": "Можешь на меня рассчитывать."
+    },
+    {
+     "en": "I spend too much on clothes.",
+     "ru": "Я трачу слишком много на одежду."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

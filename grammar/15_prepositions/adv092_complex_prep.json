@@ -1,0 +1,83 @@
+{
+ "id": "adv092",
+ "book": "adv",
+ "unit": 92,
+ "title": "Сложные предлоги; предлог в конце",
+ "en": "complex prepositions",
+ "section": "preps",
+ "file": "15_prepositions/adv092_complex_prep.json",
+ "cards": [
+  {
+   "id": "adv092a",
+   "letter": "A",
+   "title": "Сложные предлоги",
+   "level": "B2",
+   "form": "because of · instead of · in front of · next to · according to · in spite of",
+   "rule": "Предлоги из нескольких слов.",
+   "examples": [
+    {
+     "en": "Park in front of the house.",
+     "ru": "Припаркуйся перед домом."
+    },
+    {
+     "en": "She sat next to me.",
+     "ru": "Она села рядом со мной."
+    },
+    {
+     "en": "I'll have tea instead of coffee.",
+     "ru": "Я буду чай вместо кофе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv092b",
+   "letter": "B",
+   "title": "Предлог в конце вопроса и придаточного",
+   "level": "B2",
+   "form": "Where are you from? · the house I live in",
+   "rule": "В разговоре предлог отрывается от вопросительного слова.",
+   "examples": [
+    {
+     "en": "What are you waiting for?",
+     "ru": "Чего ты ждёшь?"
+    },
+    {
+     "en": "Who did you go with?",
+     "ru": "С кем ты ходил?"
+    },
+    {
+     "en": "That's the girl I told you about.",
+     "ru": "Это та девушка, о которой я тебе рассказывал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv092c",
+   "letter": "C",
+   "title": "Предлог после пассива и инфинитива",
+   "level": "B2",
+   "form": "be looked after · something to write with",
+   "rule": "Предлог остаётся после глагола.",
+   "examples": [
+    {
+     "en": "The kids are well looked after.",
+     "ru": "О детях хорошо заботятся."
+    },
+    {
+     "en": "I need something to write with.",
+     "ru": "Мне нужно чем-нибудь писать."
+    },
+    {
+     "en": "She has nobody to talk to.",
+     "ru": "Ей не с кем поговорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

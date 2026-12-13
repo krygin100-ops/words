@@ -6,5 +6,126 @@
  "en": "at / on / in (time)",
  "section": "preps",
  "file": "15_prepositions/gu121_at_on_in_time.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu121a",
+   "letter": "A",
+   "title": "at — точное время",
+   "level": "A1",
+   "form": "at + час · at noon · at night · at the weekend (брит.)",
+   "rule": "at — точка во времени.",
+   "examples": [
+    {
+     "en": "The film starts at 8 p.m.",
+     "ru": "Фильм начинается в 8 вечера."
+    },
+    {
+     "en": "I'll see you at lunchtime.",
+     "ru": "Увидимся в обед."
+    },
+    {
+     "en": "I can't sleep at night.",
+     "ru": "Я не могу спать по ночам."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu121b",
+   "letter": "B",
+   "title": "on — дни и даты",
+   "level": "A1",
+   "form": "on + день недели / дата / on my birthday / on the weekend (США)",
+   "rule": "on — конкретный день.",
+   "examples": [
+    {
+     "en": "I'll call you on Monday.",
+     "ru": "Позвоню в понедельник."
+    },
+    {
+     "en": "She was born on May 5th.",
+     "ru": "Она родилась 5 мая."
+    },
+    {
+     "en": "What are you doing on the weekend?",
+     "ru": "Что делаешь на выходных?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu121c",
+   "letter": "C",
+   "title": "in — месяцы, годы, части дня",
+   "level": "A1",
+   "form": "in + месяц / год / сезон / век · in the morning / afternoon / evening",
+   "rule": "in — длинный период.",
+   "examples": [
+    {
+     "en": "We met in 2015.",
+     "ru": "Мы познакомились в 2015 году."
+    },
+    {
+     "en": "It's cold in winter.",
+     "ru": "Зимой холодно."
+    },
+    {
+     "en": "I work in the morning.",
+     "ru": "Я работаю по утрам."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu121d",
+   "letter": "D",
+   "title": "Без предлога: next, last, this, every",
+   "level": "A2",
+   "form": "next / last / this / every + время (без at / on / in)",
+   "rule": "Перед этими словами предлог не ставим.",
+   "examples": [
+    {
+     "en": "I'll see you next week.",
+     "ru": "Увидимся на следующей неделе."
+    },
+    {
+     "en": "We met last year.",
+     "ru": "Мы познакомились в прошлом году."
+    },
+    {
+     "en": "I go there every Friday.",
+     "ru": "Я хожу туда каждую пятницу."
+    }
+   ],
+   "note": "Ошибка: on next Monday, in last year.",
+   "image": null
+  },
+  {
+   "id": "gu121e",
+   "letter": "E",
+   "title": "in + срок: через",
+   "level": "B1",
+   "form": "in + период (= через столько от сейчас)",
+   "rule": "in five minutes — через пять минут.",
+   "examples": [
+    {
+     "en": "I'll be ready in ten minutes.",
+     "ru": "Буду готов через десять минут."
+    },
+    {
+     "en": "The train leaves in an hour.",
+     "ru": "Поезд отправляется через час."
+    },
+    {
+     "en": "See you in a week.",
+     "ru": "Увидимся через неделю."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu121e.png"
+  }
+ ]
 }

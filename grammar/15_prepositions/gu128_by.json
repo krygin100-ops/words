@@ -6,5 +6,126 @@
  "en": "by",
  "section": "preps",
  "file": "15_prepositions/gu128_by.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu128a",
+   "letter": "A",
+   "title": "by — способ передвижения и связи",
+   "level": "A2",
+   "form": "by car / bus / train / plane / email / phone / post",
+   "rule": "by — каким способом, без артикля.",
+   "examples": [
+    {
+     "en": "I go to work by bus.",
+     "ru": "Я езжу на работу на автобусе."
+    },
+    {
+     "en": "Send it by email.",
+     "ru": "Пришли по электронной почте."
+    },
+    {
+     "en": "Can I pay by card?",
+     "ru": "Можно оплатить картой?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu128b",
+   "letter": "B",
+   "title": "by — автор, исполнитель",
+   "level": "B1",
+   "form": "a book / song / painting + by + автор",
+   "rule": "Кто создал.",
+   "examples": [
+    {
+     "en": "It's a song by Taylor Swift.",
+     "ru": "Это песня Тейлор Свифт."
+    },
+    {
+     "en": "A painting by Monet.",
+     "ru": "Картина Моне."
+    },
+    {
+     "en": "The window was broken by a ball.",
+     "ru": "Окно разбили мячом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu128c",
+   "letter": "C",
+   "title": "by — рядом",
+   "level": "B1",
+   "form": "by + место (= рядом, у)",
+   "rule": "«Около, возле».",
+   "examples": [
+    {
+     "en": "Come and sit by me.",
+     "ru": "Сядь рядом со мной."
+    },
+    {
+     "en": "We have a house by the sea.",
+     "ru": "У нас дом у моря."
+    },
+    {
+     "en": "She was standing by the window.",
+     "ru": "Она стояла у окна."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu128d",
+   "letter": "D",
+   "title": "by — на сколько",
+   "level": "B2",
+   "form": "increase / win / miss + by + число",
+   "rule": "Разница в количестве.",
+   "examples": [
+    {
+     "en": "Prices went up by 10%.",
+     "ru": "Цены выросли на 10%."
+    },
+    {
+     "en": "We won by two goals.",
+     "ru": "Мы выиграли с разницей в два гола."
+    },
+    {
+     "en": "I missed the bus by a minute.",
+     "ru": "Я опоздал на автобус на минуту."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu128e",
+   "letter": "E",
+   "title": "by mistake, by chance, by heart",
+   "level": "B1",
+   "form": "by mistake · by accident · by chance · by heart",
+   "rule": "Устойчивые выражения.",
+   "examples": [
+    {
+     "en": "I took your pen by mistake.",
+     "ru": "Я взял твою ручку по ошибке."
+    },
+    {
+     "en": "We met by chance.",
+     "ru": "Мы встретились случайно."
+    },
+    {
+     "en": "Learn it by heart.",
+     "ru": "Выучи наизусть."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

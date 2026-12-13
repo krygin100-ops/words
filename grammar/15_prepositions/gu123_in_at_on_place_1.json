@@ -6,5 +6,102 @@
  "en": "in / at / on (1)",
  "section": "preps",
  "file": "15_prepositions/gu123_in_at_on_place_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu123a",
+   "letter": "A",
+   "title": "in — внутри",
+   "level": "A1",
+   "form": "in + помещение / город / страна / контейнер",
+   "rule": "Внутри пространства.",
+   "examples": [
+    {
+     "en": "She's in the kitchen.",
+     "ru": "Она на кухне."
+    },
+    {
+     "en": "I live in Denver.",
+     "ru": "Я живу в Денвере."
+    },
+    {
+     "en": "The keys are in my bag.",
+     "ru": "Ключи в сумке."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu123b",
+   "letter": "B",
+   "title": "at — в точке",
+   "level": "A1",
+   "form": "at + место как точка: at the door, at the bus stop",
+   "rule": "Место как точка, а не объём.",
+   "examples": [
+    {
+     "en": "I'll wait at the bus stop.",
+     "ru": "Я подожду на остановке."
+    },
+    {
+     "en": "Someone's at the door.",
+     "ru": "Кто-то у двери."
+    },
+    {
+     "en": "Turn left at the lights.",
+     "ru": "Поверни налево на светофоре."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu123c",
+   "letter": "C",
+   "title": "on — на поверхности",
+   "level": "A1",
+   "form": "on + поверхность: on the table, on the wall, on the floor",
+   "rule": "На поверхности.",
+   "examples": [
+    {
+     "en": "Your phone is on the table.",
+     "ru": "Твой телефон на столе."
+    },
+    {
+     "en": "There's a picture on the wall.",
+     "ru": "На стене картина."
+    },
+    {
+     "en": "Don't sit on the floor.",
+     "ru": "Не сиди на полу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu123d",
+   "letter": "D",
+   "title": "in / on: в картинке, на странице",
+   "level": "B1",
+   "form": "in a picture / in the photo · on a page / on a map",
+   "rule": "Изображение — in, лист и карта — on.",
+   "examples": [
+    {
+     "en": "Who's that in the photo?",
+     "ru": "Кто это на фотографии?"
+    },
+    {
+     "en": "It's on page 12.",
+     "ru": "Это на 12-й странице."
+    },
+    {
+     "en": "Find it on the map.",
+     "ru": "Найди это на карте."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

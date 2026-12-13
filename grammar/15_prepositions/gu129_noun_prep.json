@@ -6,5 +6,102 @@
  "en": "noun + preposition",
  "section": "preps",
  "file": "15_prepositions/gu129_noun_prep.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu129a",
+   "letter": "A",
+   "title": "Существительное + for",
+   "level": "B1",
+   "form": "reason for · need for · demand for · cheque / check for",
+   "rule": "for после этих существительных.",
+   "examples": [
+    {
+     "en": "What's the reason for the delay?",
+     "ru": "В чём причина задержки?"
+    },
+    {
+     "en": "There's no need for that.",
+     "ru": "В этом нет необходимости."
+    },
+    {
+     "en": "Demand for electric cars is growing.",
+     "ru": "Спрос на электромобили растёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu129b",
+   "letter": "B",
+   "title": "Существительное + of",
+   "level": "B1",
+   "form": "cause of · picture / photo of · advantage of · way of",
+   "rule": "of после этих существительных.",
+   "examples": [
+    {
+     "en": "What was the cause of the fire?",
+     "ru": "Что стало причиной пожара?"
+    },
+    {
+     "en": "Here's a photo of my dog.",
+     "ru": "Вот фото моей собаки."
+    },
+    {
+     "en": "One advantage of living here is the weather.",
+     "ru": "Одно из преимуществ жизни здесь — погода."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu129c",
+   "letter": "C",
+   "title": "Существительное + in / to / with",
+   "level": "B1",
+   "form": "increase / rise / fall in · solution / answer / reaction to · relationship / problem with",
+   "rule": "Разные предлоги после разных существительных.",
+   "examples": [
+    {
+     "en": "There's been a rise in prices.",
+     "ru": "Цены выросли."
+    },
+    {
+     "en": "Is there a solution to this?",
+     "ru": "У этого есть решение?"
+    },
+    {
+     "en": "I have a problem with my phone.",
+     "ru": "У меня проблема с телефоном."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu129d",
+   "letter": "D",
+   "title": "Существительное + between / towards",
+   "level": "B2",
+   "form": "difference between · contact between · attitude towards",
+   "rule": "Ещё несколько полезных пар.",
+   "examples": [
+    {
+     "en": "What's the difference between them?",
+     "ru": "Какая между ними разница?"
+    },
+    {
+     "en": "His attitude towards work is great.",
+     "ru": "У него отличное отношение к работе."
+    },
+    {
+     "en": "There's no connection between the two.",
+     "ru": "Между ними нет связи."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

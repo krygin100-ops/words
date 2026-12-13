@@ -6,5 +6,126 @@
  "en": "in / on / at (other)",
  "section": "preps",
  "file": "15_prepositions/gu127_in_on_at_other.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu127a",
+   "letter": "A",
+   "title": "in: в книге, в фильме, в газете",
+   "level": "B1",
+   "form": "in a book / film / newspaper / song / email",
+   "rule": "in — содержание.",
+   "examples": [
+    {
+     "en": "I read it in a magazine.",
+     "ru": "Я прочитал это в журнале."
+    },
+    {
+     "en": "Who's in the film?",
+     "ru": "Кто играет в фильме?"
+    },
+    {
+     "en": "There's a mistake in your email.",
+     "ru": "В твоём письме ошибка."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu127b",
+   "letter": "B",
+   "title": "on: по телевизору, по радио, онлайн",
+   "level": "B1",
+   "form": "on TV / the radio / the internet / the phone / social media",
+   "rule": "on — канал или средство связи.",
+   "examples": [
+    {
+     "en": "I saw it on TV.",
+     "ru": "Я видел это по телевизору."
+    },
+    {
+     "en": "She's on the phone.",
+     "ru": "Она разговаривает по телефону."
+    },
+    {
+     "en": "I found it online / on the internet.",
+     "ru": "Я нашёл это в интернете."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu127c",
+   "letter": "C",
+   "title": "at: возраст и скорость",
+   "level": "B1",
+   "form": "at the age of 20 · at 60 mph · at a price of",
+   "rule": "at с числами-характеристиками.",
+   "examples": [
+    {
+     "en": "She got married at 25.",
+     "ru": "Она вышла замуж в 25 лет."
+    },
+    {
+     "en": "We were driving at 70 mph.",
+     "ru": "Мы ехали со скоростью 70 миль в час."
+    },
+    {
+     "en": "They sold it at a loss.",
+     "ru": "Они продали это в убыток."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu127d",
+   "letter": "D",
+   "title": "in: в одежде, в цвете, в языке",
+   "level": "B1",
+   "form": "in a suit / in red · in English · in pencil · in cash",
+   "rule": "in — в каком виде.",
+   "examples": [
+    {
+     "en": "The man in the blue jacket.",
+     "ru": "Мужчина в синей куртке."
+    },
+    {
+     "en": "Say it in English.",
+     "ru": "Скажи по-английски."
+    },
+    {
+     "en": "Can I pay in cash?",
+     "ru": "Можно заплатить наличными?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu127e",
+   "letter": "E",
+   "title": "on: в устойчивых сочетаниях",
+   "level": "B1",
+   "form": "on holiday · on business · on purpose · on fire · on sale · on foot",
+   "rule": "Запоминаем.",
+   "examples": [
+    {
+     "en": "She's on holiday in Spain.",
+     "ru": "Она в отпуске в Испании."
+    },
+    {
+     "en": "He did it on purpose.",
+     "ru": "Он сделал это нарочно."
+    },
+    {
+     "en": "We came on foot.",
+     "ru": "Мы пришли пешком."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

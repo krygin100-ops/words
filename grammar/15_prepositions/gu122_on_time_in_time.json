@@ -6,5 +6,102 @@
  "en": "on time / in time",
  "section": "preps",
  "file": "15_prepositions/gu122_on_time_in_time.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu122a",
+   "letter": "A",
+   "title": "on time: точно вовремя",
+   "level": "A2",
+   "form": "on time (= по расписанию, не поздно)",
+   "rule": "Ни раньше, ни позже.",
+   "examples": [
+    {
+     "en": "The train arrived on time.",
+     "ru": "Поезд пришёл по расписанию."
+    },
+    {
+     "en": "Please be on time.",
+     "ru": "Пожалуйста, не опаздывайте."
+    },
+    {
+     "en": "She's never on time.",
+     "ru": "Она никогда не приходит вовремя."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu122b",
+   "letter": "B",
+   "title": "in time: успеть заранее",
+   "level": "A2",
+   "form": "in time (for / to V) (= не опоздать, с запасом)",
+   "rule": "Успеть к чему-то.",
+   "examples": [
+    {
+     "en": "We got there in time for dinner.",
+     "ru": "Мы успели к ужину."
+    },
+    {
+     "en": "Will you finish in time?",
+     "ru": "Успеешь закончить?"
+    },
+    {
+     "en": "I arrived just in time.",
+     "ru": "Я пришёл как раз вовремя."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu122c",
+   "letter": "C",
+   "title": "at the end / in the end",
+   "level": "B1",
+   "form": "at the end (of) — в конце чего-то · in the end — в итоге",
+   "rule": "at the end — место во времени, in the end — результат.",
+   "examples": [
+    {
+     "en": "At the end of the film, everyone cried.",
+     "ru": "В конце фильма все плакали."
+    },
+    {
+     "en": "In the end, we stayed home.",
+     "ru": "В итоге мы остались дома."
+    },
+    {
+     "en": "Pay at the end of the month.",
+     "ru": "Заплати в конце месяца."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu122d",
+   "letter": "D",
+   "title": "at the beginning / in the beginning",
+   "level": "B1",
+   "form": "at the beginning of — в начале чего-то · in the beginning — поначалу",
+   "rule": "Та же логика.",
+   "examples": [
+    {
+     "en": "At the beginning of the year, I started running.",
+     "ru": "В начале года я начал бегать."
+    },
+    {
+     "en": "In the beginning, it was hard.",
+     "ru": "Поначалу было трудно."
+    },
+    {
+     "en": "Sign at the beginning of the form.",
+     "ru": "Подпишитесь в начале формы."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

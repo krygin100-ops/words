@@ -1,0 +1,83 @@
+{
+ "id": "adv093",
+ "book": "adv",
+ "unit": 93,
+ "title": "Один глагол — разные предлоги; без предлога",
+ "en": "prepositions and meaning",
+ "section": "preps",
+ "file": "15_prepositions/adv093_prep_meaning.json",
+ "cards": [
+  {
+   "id": "adv093a",
+   "letter": "A",
+   "title": "Один глагол — разные предлоги",
+   "level": "B2",
+   "form": "agree with (кем) / on (чём) / to (на что)",
+   "rule": "Предлог меняется по смыслу.",
+   "examples": [
+    {
+     "en": "I agree with you.",
+     "ru": "Я с тобой согласен."
+    },
+    {
+     "en": "We agreed on a price.",
+     "ru": "Мы договорились о цене."
+    },
+    {
+     "en": "He agreed to the plan.",
+     "ru": "Он согласился на план."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv093b",
+   "letter": "B",
+   "title": "Прилагательное — разные предлоги",
+   "level": "B2",
+   "form": "good at (умеет) / good for (полезно) / good to (добр)",
+   "rule": "Ещё пример.",
+   "examples": [
+    {
+     "en": "She's good at drawing.",
+     "ru": "Она хорошо рисует."
+    },
+    {
+     "en": "Exercise is good for you.",
+     "ru": "Спорт полезен."
+    },
+    {
+     "en": "He's always been good to me.",
+     "ru": "Он всегда был ко мне добр."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv093c",
+   "letter": "C",
+   "title": "Без предлога: в отличие от русского",
+   "level": "B2",
+   "form": "discuss · enter · marry · approach · answer · call (без предлога)",
+   "rule": "В русском предлог есть, в английском нет.",
+   "examples": [
+    {
+     "en": "We discussed the plan.",
+     "ru": "Мы обсудили план (не discuss about)."
+    },
+    {
+     "en": "She married a doctor.",
+     "ru": "Она вышла замуж за врача."
+    },
+    {
+     "en": "Please answer the question.",
+     "ru": "Пожалуйста, ответьте на вопрос."
+    }
+   ],
+   "note": "Ошибка: discuss about, marry with, enter into the room.",
+   "image": null
+  }
+ ]
+}

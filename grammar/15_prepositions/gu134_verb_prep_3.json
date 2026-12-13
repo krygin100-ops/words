@@ -6,5 +6,102 @@
  "en": "verb + preposition (3)",
  "section": "preps",
  "file": "15_prepositions/gu134_verb_prep_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu134a",
+   "letter": "A",
+   "title": "dream of / about",
+   "level": "B1",
+   "form": "dream about (во сне) · dream of (мечтать)",
+   "rule": "Разница в смысле.",
+   "examples": [
+    {
+     "en": "I dreamt about you last night.",
+     "ru": "Ты мне снился прошлой ночью."
+    },
+    {
+     "en": "She dreams of becoming a doctor.",
+     "ru": "Она мечтает стать врачом."
+    },
+    {
+     "en": "I've always dreamed of living by the sea.",
+     "ru": "Я всегда мечтал жить у моря."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu134b",
+   "letter": "B",
+   "title": "hear about / hear of / hear from",
+   "level": "B1",
+   "form": "hear about (новость) · hear of (знать о существовании) · hear from (получить весточку)",
+   "rule": "Три значения.",
+   "examples": [
+    {
+     "en": "Did you hear about the fire?",
+     "ru": "Ты слышал про пожар?"
+    },
+    {
+     "en": "I've never heard of that band.",
+     "ru": "Никогда не слышал об этой группе."
+    },
+    {
+     "en": "Have you heard from Anna?",
+     "ru": "Есть новости от Анны?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu134c",
+   "letter": "C",
+   "title": "think about / think of",
+   "level": "B1",
+   "form": "think about (обдумывать) · think of (мнение, вспомнить, придумать)",
+   "rule": "Иногда взаимозаменяемы, иногда нет.",
+   "examples": [
+    {
+     "en": "I'm thinking about moving.",
+     "ru": "Я подумываю о переезде."
+    },
+    {
+     "en": "What do you think of my dress?",
+     "ru": "Как тебе моё платье?"
+    },
+    {
+     "en": "I can't think of his name.",
+     "ru": "Не могу вспомнить его имя."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu134d",
+   "letter": "D",
+   "title": "remind of / remind about",
+   "level": "B1",
+   "form": "remind somebody of (напоминать похожестью) · remind about (напомнить сделать)",
+   "rule": "Похож — of, не забыть — about.",
+   "examples": [
+    {
+     "en": "You remind me of my brother.",
+     "ru": "Ты напоминаешь мне брата."
+    },
+    {
+     "en": "Remind me about the meeting.",
+     "ru": "Напомни мне про совещание."
+    },
+    {
+     "en": "This song reminds me of summer.",
+     "ru": "Эта песня напоминает мне о лете."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

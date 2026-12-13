@@ -1,0 +1,83 @@
+{
+ "id": "adv089",
+ "book": "adv",
+ "unit": 89,
+ "title": "between / among, beside / besides, except",
+ "en": "between / among",
+ "section": "preps",
+ "file": "15_prepositions/adv089_between_among.json",
+ "cards": [
+  {
+   "id": "adv089a",
+   "letter": "A",
+   "title": "between и among",
+   "level": "B2",
+   "form": "between (двумя, отдельными) · among (в группе, толпе)",
+   "rule": "between — между отдельными, among — среди массы.",
+   "examples": [
+    {
+     "en": "The café is between the bank and the post office.",
+     "ru": "Кафе между банком и почтой."
+    },
+    {
+     "en": "She was among friends.",
+     "ru": "Она была среди друзей."
+    },
+    {
+     "en": "Share it between the two of you.",
+     "ru": "Поделите на двоих."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv089b",
+   "letter": "B",
+   "title": "beside и besides",
+   "level": "B2",
+   "form": "beside (рядом) · besides (кроме, к тому же)",
+   "rule": "Одна буква меняет смысл.",
+   "examples": [
+    {
+     "en": "Sit beside me.",
+     "ru": "Сядь рядом со мной."
+    },
+    {
+     "en": "Besides English, she speaks French.",
+     "ru": "Помимо английского она говорит по-французски."
+    },
+    {
+     "en": "Besides, it's too late.",
+     "ru": "К тому же уже слишком поздно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv089c",
+   "letter": "C",
+   "title": "except / except for / apart from",
+   "level": "B2",
+   "form": "except (for) · apart from · other than",
+   "rule": "«Кроме» — исключение.",
+   "examples": [
+    {
+     "en": "Everyone came except Tom.",
+     "ru": "Пришли все, кроме Тома."
+    },
+    {
+     "en": "Apart from the rain, it was perfect.",
+     "ru": "Если не считать дождя, всё было идеально."
+    },
+    {
+     "en": "I have nothing to wear other than this.",
+     "ru": "Мне нечего надеть, кроме этого."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

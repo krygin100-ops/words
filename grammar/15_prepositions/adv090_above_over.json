@@ -1,0 +1,83 @@
+{
+ "id": "adv090",
+ "book": "adv",
+ "unit": 90,
+ "title": "above, below, over, under",
+ "en": "above / over",
+ "section": "preps",
+ "file": "15_prepositions/adv090_above_over.json",
+ "cards": [
+  {
+   "id": "adv090a",
+   "letter": "A",
+   "title": "above / below — выше / ниже уровня",
+   "level": "B2",
+   "form": "above / below (без касания, уровень)",
+   "rule": "Выше или ниже, не обязательно прямо над.",
+   "examples": [
+    {
+     "en": "The temperature is above zero.",
+     "ru": "Температура выше нуля."
+    },
+    {
+     "en": "Our flat is below theirs.",
+     "ru": "Наша квартира под их квартирой."
+    },
+    {
+     "en": "Sign your name below.",
+     "ru": "Подпишитесь ниже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv090b",
+   "letter": "B",
+   "title": "over / under — прямо над / под",
+   "level": "B2",
+   "form": "over (над, накрывая) · under (под)",
+   "rule": "over — может касаться или пересекать.",
+   "examples": [
+    {
+     "en": "There's a bridge over the river.",
+     "ru": "Над рекой мост."
+    },
+    {
+     "en": "The cat is under the bed.",
+     "ru": "Кошка под кроватью."
+    },
+    {
+     "en": "Put a blanket over him.",
+     "ru": "Укрой его одеялом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv090c",
+   "letter": "C",
+   "title": "over / under с числами",
+   "level": "B2",
+   "form": "over 18 · under $50",
+   "rule": "over / under = больше / меньше.",
+   "examples": [
+    {
+     "en": "You must be over 18.",
+     "ru": "Вам должно быть больше 18 лет."
+    },
+    {
+     "en": "It costs under $50.",
+     "ru": "Это стоит меньше 50 долларов."
+    },
+    {
+     "en": "Over 100 people came.",
+     "ru": "Пришло более 100 человек."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

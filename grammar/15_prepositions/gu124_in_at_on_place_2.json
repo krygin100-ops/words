@@ -6,5 +6,102 @@
  "en": "in / at / on (2)",
  "section": "preps",
  "file": "15_prepositions/gu124_in_at_on_place_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu124a",
+   "letter": "A",
+   "title": "at — у мероприятий и мест работы",
+   "level": "A2",
+   "form": "at a party / a concert / work / school / the airport",
+   "rule": "Мероприятие или место по назначению.",
+   "examples": [
+    {
+     "en": "I met her at a party.",
+     "ru": "Я познакомился с ней на вечеринке."
+    },
+    {
+     "en": "She's at work.",
+     "ru": "Она на работе."
+    },
+    {
+     "en": "We were at the airport for hours.",
+     "ru": "Мы провели в аэропорту несколько часов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu124b",
+   "letter": "B",
+   "title": "in / at со зданием",
+   "level": "B1",
+   "form": "at the cinema (смотрим фильм) · in the cinema (внутри здания)",
+   "rule": "at — по назначению, in — внутри.",
+   "examples": [
+    {
+     "en": "We were at the cinema last night.",
+     "ru": "Вчера вечером мы были в кино."
+    },
+    {
+     "en": "It was cold in the cinema.",
+     "ru": "В кинотеатре было холодно."
+    },
+    {
+     "en": "I'm at the bank. / There were ten people in the bank.",
+     "ru": "Я в банке. / В банке было десять человек."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu124c",
+   "letter": "C",
+   "title": "at home, at sea, in bed, in hospital",
+   "level": "A2",
+   "form": "at home · at sea · in bed · in prison · in hospital (брит.)",
+   "rule": "Устойчивые сочетания.",
+   "examples": [
+    {
+     "en": "Stay at home.",
+     "ru": "Оставайся дома."
+    },
+    {
+     "en": "He's still in bed.",
+     "ru": "Он ещё в постели."
+    },
+    {
+     "en": "They were at sea for a month.",
+     "ru": "Они месяц были в море."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu124d",
+   "letter": "D",
+   "title": "at / in с адресом",
+   "level": "B1",
+   "form": "in + улица (in Oak Street, брит.) · on + улица (США) · at + номер дома",
+   "rule": "В США улица — on, точный адрес — at.",
+   "examples": [
+    {
+     "en": "She lives on Main Street.",
+     "ru": "Она живёт на Мейн-стрит."
+    },
+    {
+     "en": "We live at 25 Oak Road.",
+     "ru": "Мы живём на Оук-роуд, 25."
+    },
+    {
+     "en": "The shop is on Fifth Avenue.",
+     "ru": "Магазин на Пятой авеню."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
