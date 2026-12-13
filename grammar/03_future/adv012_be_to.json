@@ -1,0 +1,131 @@
+{
+ "id": "adv012",
+ "book": "adv",
+ "unit": 12,
+ "title": "be to и be about to",
+ "en": "be to / be about to",
+ "section": "future",
+ "file": "03_future/adv012_be_to.json",
+ "cards": [
+  {
+   "id": "adv012a",
+   "letter": "A",
+   "title": "be to: официальные планы",
+   "level": "B2",
+   "form": "be to + V",
+   "rule": "В новостях и официальных текстах: запланировано, утверждено.",
+   "examples": [
+    {
+     "en": "The President is to visit China next month.",
+     "ru": "В следующем месяце президент посетит Китай."
+    },
+    {
+     "en": "Two hundred workers are to lose their jobs.",
+     "ru": "Двести работников потеряют работу."
+    },
+    {
+     "en": "The bridge is to be closed for repairs.",
+     "ru": "Мост закроют на ремонт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv012b",
+   "letter": "B",
+   "title": "be to: приказ и инструкция",
+   "level": "B2",
+   "form": "You are to + V · You are not to + V",
+   "rule": "Строгие указания от кого-то главного.",
+   "examples": [
+    {
+     "en": "You are to stay in your room.",
+     "ru": "Ты должен оставаться в своей комнате."
+    },
+    {
+     "en": "Nobody is to leave the building.",
+     "ru": "Никто не должен покидать здание."
+    },
+    {
+     "en": "You're not to tell anyone.",
+     "ru": "Никому не говори."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv012c",
+   "letter": "C",
+   "title": "was to: так было суждено",
+   "level": "C1",
+   "form": "was / were (never) to + V",
+   "rule": "В рассказе о прошлом — что произошло позже, часто по воле судьбы.",
+   "examples": [
+    {
+     "en": "He left in 1990. He was never to see his family again.",
+     "ru": "Он уехал в 1990-м. Больше он своей семьи так и не увидел."
+    },
+    {
+     "en": "It was a decision that was to change her life.",
+     "ru": "Этому решению предстояло изменить её жизнь."
+    },
+    {
+     "en": "They didn't know they were to meet again.",
+     "ru": "Они не знали, что им суждено встретиться снова."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv012d",
+   "letter": "D",
+   "title": "be about to: вот-вот",
+   "level": "B1",
+   "form": "be about to + V",
+   "rule": "Что-то случится в ближайшие секунды или минуты.",
+   "examples": [
+    {
+     "en": "Hurry up! The film's about to start.",
+     "ru": "Быстрее! Фильм вот-вот начнётся."
+    },
+    {
+     "en": "I was about to call you.",
+     "ru": "Я как раз собирался тебе позвонить."
+    },
+    {
+     "en": "The plane is about to land.",
+     "ru": "Самолёт вот-вот приземлится."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv012d.png"
+  },
+  {
+   "id": "adv012e",
+   "letter": "E",
+   "title": "be on the point of / be on the verge of",
+   "level": "C1",
+   "form": "be on the point of + V-ing · be on the verge of + сущ. / V-ing",
+   "rule": "Ещё ближе к событию, чем about to, или эмоционально сильнее.",
+   "examples": [
+    {
+     "en": "She was on the point of leaving when he called.",
+     "ru": "Она уже совсем собралась уходить, когда он позвонил."
+    },
+    {
+     "en": "The company is on the verge of collapse.",
+     "ru": "Компания на грани краха."
+    },
+    {
+     "en": "I was on the verge of tears.",
+     "ru": "Я был на грани слёз."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

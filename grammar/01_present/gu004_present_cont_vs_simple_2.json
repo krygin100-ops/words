@@ -1,0 +1,179 @@
+{
+ "id": "gu004",
+ "book": "gu",
+ "unit": 4,
+ "title": "Глаголы состояния и другие тонкости",
+ "en": "I am doing / I do (2)",
+ "section": "present",
+ "file": "01_present/gu004_present_cont_vs_simple_2.json",
+ "cards": [
+  {
+   "id": "gu004a",
+   "letter": "A",
+   "title": "Глаголы состояния не ставим в Continuous",
+   "level": "A2",
+   "form": "know, like, want, need, believe, understand, remember, mean, belong, prefer, hate, seem",
+   "rule": "Эти глаголы описывают состояние, а не действие, поэтому даже «прямо сейчас» — Simple.",
+   "examples": [
+    {
+     "en": "I don't understand this word.",
+     "ru": "Я не понимаю это слово."
+    },
+    {
+     "en": "Do you know where she is?",
+     "ru": "Ты знаешь, где она?"
+    },
+    {
+     "en": "This bag belongs to me.",
+     "ru": "Эта сумка принадлежит мне."
+    }
+   ],
+   "note": "Ошибка: I'm knowing / I'm wanting. Правильно: I know / I want.",
+   "image": null
+  },
+  {
+   "id": "gu004b",
+   "letter": "B",
+   "title": "think: мнение или процесс",
+   "level": "B1",
+   "form": "I think (= считаю) · I'm thinking (= обдумываю)",
+   "rule": "think в значении «полагать, иметь мнение» — Simple. В значении «размышлять, думать о чём-то» — можно Continuous.",
+   "examples": [
+    {
+     "en": "I think you're right.",
+     "ru": "Я думаю, ты прав."
+    },
+    {
+     "en": "What are you thinking about?",
+     "ru": "О чём ты думаешь?"
+    },
+    {
+     "en": "I'm thinking of changing jobs.",
+     "ru": "Подумываю сменить работу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu004c",
+   "letter": "C",
+   "title": "see, hear, smell, taste",
+   "level": "B1",
+   "form": "I see / I can see · I'm seeing (= встречаюсь)",
+   "rule": "Восприятие — обычно Simple или can + глагол. I'm seeing someone — встречаюсь, у меня свидание или приём.",
+   "examples": [
+    {
+     "en": "I can hear music upstairs.",
+     "ru": "Я слышу музыку наверху."
+    },
+    {
+     "en": "This soup tastes great.",
+     "ru": "Этот суп очень вкусный."
+    },
+    {
+     "en": "I'm seeing the doctor tomorrow.",
+     "ru": "Завтра я иду к врачу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu004d",
+   "letter": "D",
+   "title": "have: обладание или действие",
+   "level": "A2",
+   "form": "I have a car · I'm having lunch",
+   "rule": "have в значении «иметь» — Simple. В устойчивых сочетаниях действия (have breakfast, a shower, fun, a good time, a party) — можно Continuous.",
+   "examples": [
+    {
+     "en": "She has two brothers.",
+     "ru": "У неё два брата."
+    },
+    {
+     "en": "We're having dinner — can I call you back?",
+     "ru": "Мы ужинаем — я перезвоню?"
+    },
+    {
+     "en": "Are you having a good time?",
+     "ru": "Хорошо проводишь время?"
+    }
+   ],
+   "note": "Ошибка: I'm having a car. Правильно: I have a car.",
+   "image": null
+  },
+  {
+   "id": "gu004e",
+   "letter": "E",
+   "title": "is / is being",
+   "level": "B1",
+   "form": "he is (какой он вообще) · he's being (как ведёт себя сейчас)",
+   "rule": "He's rude — он грубый по характеру. He's being rude — сейчас ведёт себя грубо, обычно он не такой.",
+   "examples": [
+    {
+     "en": "You're being very quiet today.",
+     "ru": "Ты сегодня какой-то тихий."
+    },
+    {
+     "en": "He's being silly — ignore him.",
+     "ru": "Он дурачится — не обращай внимания."
+    },
+    {
+     "en": "She's very kind.",
+     "ru": "Она очень добрая."
+    }
+   ],
+   "note": "Так говорят только о поведении. Нельзя: She's being tired.",
+   "image": null
+  },
+  {
+   "id": "gu004f",
+   "letter": "F",
+   "title": "look, feel — можно и так, и так",
+   "level": "B1",
+   "form": "How do you feel? = How are you feeling?",
+   "rule": "О самочувствии и внешнем виде прямо сейчас подходят обе формы, разницы почти нет.",
+   "examples": [
+    {
+     "en": "You look tired. = You're looking tired.",
+     "ru": "Ты выглядишь усталым."
+    },
+    {
+     "en": "I feel fine. = I'm feeling fine.",
+     "ru": "Я чувствую себя хорошо."
+    },
+    {
+     "en": "How's your back? Is it feeling better?",
+     "ru": "Как спина? Получше?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu004g",
+   "letter": "G",
+   "title": "I'm loving it: разговорное исключение",
+   "level": "B2",
+   "form": "I'm loving · I'm liking · I'm wanting (разговорно)",
+   "rule": "В живой речи state-глаголы иногда ставят в Continuous, чтобы подчеркнуть, что чувство временное или нарастает.",
+   "examples": [
+    {
+     "en": "I'm loving this weather!",
+     "ru": "Обожаю эту погоду!"
+    },
+    {
+     "en": "I'm liking her more and more.",
+     "ru": "Она нравится мне всё больше."
+    },
+    {
+     "en": "How are you liking your new job?",
+     "ru": "Как тебе новая работа?"
+    }
+   ],
+   "note": "В письменной и нейтральной речи безопаснее Simple: I love this weather.",
+   "image": null
+  }
+ ]
+}

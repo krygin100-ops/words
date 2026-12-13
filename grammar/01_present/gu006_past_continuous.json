@@ -1,0 +1,179 @@
+{
+ "id": "gu006",
+ "book": "gu",
+ "unit": 6,
+ "title": "Past Continuous: что шло в тот момент",
+ "en": "I was doing",
+ "section": "present",
+ "file": "01_present/gu006_past_continuous.json",
+ "cards": [
+  {
+   "id": "gu006a",
+   "letter": "A",
+   "title": "Действие в процессе в момент прошлого",
+   "level": "A2",
+   "form": "was / were + V-ing",
+   "rule": "В определённый момент прошлого действие уже шло и ещё не закончилось.",
+   "examples": [
+    {
+     "en": "At 8 o'clock last night I was having dinner.",
+     "ru": "Вчера в восемь вечера я ужинал."
+    },
+    {
+     "en": "What were you doing at midnight?",
+     "ru": "Что ты делал в полночь?"
+    },
+    {
+     "en": "This time last year we were living in Turkey.",
+     "ru": "В это время в прошлом году мы жили в Турции."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006a.png"
+  },
+  {
+   "id": "gu006b",
+   "letter": "B",
+   "title": "Длинное действие прервано коротким",
+   "level": "A2",
+   "form": "was V-ing … when + V2",
+   "rule": "Длинное фоновое действие — Past Continuous, короткое событие, которое его прервало, — Past Simple.",
+   "examples": [
+    {
+     "en": "I was cooking when the phone rang.",
+     "ru": "Я готовил, когда зазвонил телефон."
+    },
+    {
+     "en": "She was crossing the road when she saw him.",
+     "ru": "Она переходила дорогу, когда увидела его."
+    },
+    {
+     "en": "While we were walking, it started to rain.",
+     "ru": "Пока мы гуляли, начался дождь."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006b.png"
+  },
+  {
+   "id": "gu006c",
+   "letter": "C",
+   "title": "Два действия шли одновременно",
+   "level": "B1",
+   "form": "while + was V-ing, was V-ing",
+   "rule": "Оба действия длились в одно и то же время — оба в Continuous.",
+   "examples": [
+    {
+     "en": "While I was working, the kids were playing outside.",
+     "ru": "Пока я работал, дети играли на улице."
+    },
+    {
+     "en": "She was reading and he was watching TV.",
+     "ru": "Она читала, а он смотрел телевизор."
+    },
+    {
+     "en": "We were talking while we were waiting.",
+     "ru": "Мы болтали, пока ждали."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006c.png"
+  },
+  {
+   "id": "gu006d",
+   "letter": "D",
+   "title": "Past Simple или Past Continuous после when",
+   "level": "B1",
+   "form": "when he came, we left (после) · when he came, we were leaving (уже уходили)",
+   "rule": "Simple + Simple: одно за другим. Continuous: действие уже шло, когда произошло другое.",
+   "examples": [
+    {
+     "en": "When she arrived, we had dinner.",
+     "ru": "Когда она пришла, мы поужинали (после её прихода)."
+    },
+    {
+     "en": "When she arrived, we were having dinner.",
+     "ru": "Когда она пришла, мы ужинали (уже сидели за столом)."
+    },
+    {
+     "en": "When I got home, they left. / they were leaving.",
+     "ru": "Когда я пришёл, они ушли. / они как раз уходили."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006d.png"
+  },
+  {
+   "id": "gu006e",
+   "letter": "E",
+   "title": "Фон в рассказе",
+   "level": "B1",
+   "form": "was / were + V-ing — фон · V2 — события",
+   "rule": "Continuous рисует обстановку, Simple двигает сюжет вперёд.",
+   "examples": [
+    {
+     "en": "The sun was shining and birds were singing. Suddenly, a car stopped.",
+     "ru": "Светило солнце, пели птицы. Вдруг остановилась машина."
+    },
+    {
+     "en": "People were dancing. Then the music stopped.",
+     "ru": "Люди танцевали. Потом музыка смолкла."
+    },
+    {
+     "en": "It was getting dark, so we went home.",
+     "ru": "Темнело, поэтому мы пошли домой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu006f",
+   "letter": "F",
+   "title": "Образование и вопросы",
+   "level": "A2",
+   "form": "I / he / she / it was · you / we / they were + V-ing · wasn't / weren't + V-ing · Was he / Were you + V-ing?",
+   "rule": "Тот же набор правил, что в Present Continuous, только am / is / are меняем на was / were.",
+   "examples": [
+    {
+     "en": "I wasn't listening, sorry.",
+     "ru": "Извини, я не слушал."
+    },
+    {
+     "en": "Were you sleeping when I called?",
+     "ru": "Ты спал, когда я звонил?"
+    },
+    {
+     "en": "Why was she crying?",
+     "ru": "Почему она плакала?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu006g",
+   "letter": "G",
+   "title": "Глаголы состояния — в Past Simple",
+   "level": "B1",
+   "form": "I knew · I wanted · it seemed (не was knowing)",
+   "rule": "Те же глаголы, что не берут Present Continuous, не берут и Past Continuous.",
+   "examples": [
+    {
+     "en": "I knew the answer, but I didn't say it.",
+     "ru": "Я знал ответ, но не сказал."
+    },
+    {
+     "en": "At that moment I wanted to leave.",
+     "ru": "В тот момент мне хотелось уйти."
+    },
+    {
+     "en": "She seemed happy.",
+     "ru": "Она казалась счастливой."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

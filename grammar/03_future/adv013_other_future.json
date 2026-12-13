@@ -1,0 +1,107 @@
+{
+ "id": "adv013",
+ "book": "adv",
+ "unit": 13,
+ "title": "Другие способы говорить о будущем",
+ "en": "other future forms",
+ "section": "future",
+ "file": "03_future/adv013_other_future.json",
+ "cards": [
+  {
+   "id": "adv013a",
+   "letter": "A",
+   "title": "be likely to · be sure to · be bound to",
+   "level": "B2",
+   "form": "be likely to (вероятно) · be sure / bound to (точно)",
+   "rule": "Говорим, насколько вероятно будущее событие.",
+   "examples": [
+    {
+     "en": "It's likely to rain later.",
+     "ru": "Позже, вероятно, пойдёт дождь."
+    },
+    {
+     "en": "She's sure to win.",
+     "ru": "Она точно победит."
+    },
+    {
+     "en": "Prices are bound to go up.",
+     "ru": "Цены обязательно вырастут."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv013b",
+   "letter": "B",
+   "title": "be set to: всё готово к",
+   "level": "C1",
+   "form": "be set to + V",
+   "rule": "В новостях: событие подготовлено и вот-вот случится.",
+   "examples": [
+    {
+     "en": "The film is set to break records.",
+     "ru": "Фильм, по всей видимости, побьёт рекорды."
+    },
+    {
+     "en": "Prices are set to rise again.",
+     "ru": "Цены снова вырастут."
+    },
+    {
+     "en": "The team is set to sign a new player.",
+     "ru": "Команда готовится подписать нового игрока."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv013c",
+   "letter": "C",
+   "title": "intend / plan / aim / hope + to",
+   "level": "B2",
+   "form": "intend to · plan to · aim to · hope to + V",
+   "rule": "Нейтральные способы назвать намерение без особого времени.",
+   "examples": [
+    {
+     "en": "We plan to open a second café.",
+     "ru": "Мы планируем открыть второе кафе."
+    },
+    {
+     "en": "I intend to finish by Friday.",
+     "ru": "Я намерен закончить к пятнице."
+    },
+    {
+     "en": "She hopes to study abroad.",
+     "ru": "Она надеется учиться за границей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv013d",
+   "letter": "D",
+   "title": "Present Continuous и will: смена смысла",
+   "level": "C1",
+   "form": "We're having a party (план) · We'll have a party (решаем)",
+   "rule": "Выбор формы показывает, решено уже или решается сейчас.",
+   "examples": [
+    {
+     "en": "We're having a party on Saturday.",
+     "ru": "В субботу у нас вечеринка (уже решено)."
+    },
+    {
+     "en": "Let's celebrate! We'll have a party!",
+     "ru": "Давайте отпразднуем! Устроим вечеринку!"
+    },
+    {
+     "en": "I'm visiting my mum on Sunday. / I'll visit my mum then.",
+     "ru": "В воскресенье я еду к маме. / Тогда я съезжу к маме."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

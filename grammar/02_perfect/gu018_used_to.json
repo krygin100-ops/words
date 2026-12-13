@@ -1,0 +1,155 @@
+{
+ "id": "gu018",
+ "book": "gu",
+ "unit": 18,
+ "title": "used to: раньше было, теперь нет",
+ "en": "used to do",
+ "section": "perfect",
+ "file": "02_perfect/gu018_used_to.json",
+ "cards": [
+  {
+   "id": "gu018a",
+   "letter": "A",
+   "title": "used to: раньше было, теперь нет",
+   "level": "A2",
+   "form": "used to + V",
+   "rule": "То, что раньше было регулярно или постоянно, а сейчас уже не так.",
+   "examples": [
+    {
+     "en": "I used to play football every weekend.",
+     "ru": "Раньше я каждые выходные играл в футбол."
+    },
+    {
+     "en": "She used to smoke, but she quit.",
+     "ru": "Раньше она курила, но бросила."
+    },
+    {
+     "en": "We used to go to the sea every summer.",
+     "ru": "Раньше мы каждое лето ездили на море."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu018a.png"
+  },
+  {
+   "id": "gu018b",
+   "letter": "B",
+   "title": "used to и о состояниях",
+   "level": "A2",
+   "form": "used to have / be / live / like · there used to be",
+   "rule": "used to подходит и для состояний: что было раньше, но уже не так.",
+   "examples": [
+    {
+     "en": "I used to have long hair.",
+     "ru": "Раньше у меня были длинные волосы."
+    },
+    {
+     "en": "There used to be a cinema here.",
+     "ru": "Раньше здесь был кинотеатр."
+    },
+    {
+     "en": "He used to be shy.",
+     "ru": "Раньше он был застенчивым."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu018c",
+   "letter": "C",
+   "title": "Вопрос и отрицание: use to без d",
+   "level": "A2",
+   "form": "Did you use to…? · I didn't use to…",
+   "rule": "После did глагол в начальной форме: use, а не used.",
+   "examples": [
+    {
+     "en": "Did you use to live here?",
+     "ru": "Ты раньше жил здесь?"
+    },
+    {
+     "en": "I didn't use to like coffee.",
+     "ru": "Раньше я не любил кофе."
+    },
+    {
+     "en": "Where did you use to work?",
+     "ru": "Где ты раньше работал?"
+    }
+   ],
+   "note": "Ошибка: Did you used to…? Правильно: Did you use to…?",
+   "image": null
+  },
+  {
+   "id": "gu018d",
+   "letter": "D",
+   "title": "У used to нет настоящего",
+   "level": "A2",
+   "form": "сейчас: usually + Present Simple",
+   "rule": "used to бывает только о прошлом. О привычке сейчас — Present Simple, часто с usually.",
+   "examples": [
+    {
+     "en": "I usually get up at seven.",
+     "ru": "Я обычно встаю в семь."
+    },
+    {
+     "en": "I used to get up at six.",
+     "ru": "Раньше я вставал в шесть."
+    },
+    {
+     "en": "She usually walks to work now.",
+     "ru": "Сейчас она обычно ходит на работу пешком."
+    }
+   ],
+   "note": "Ошибка: I use to get up at seven.",
+   "image": null
+  },
+  {
+   "id": "gu018e",
+   "letter": "E",
+   "title": "used to do ≠ be used to doing",
+   "level": "B1",
+   "form": "used to do — раньше делал · be used to doing — привык",
+   "rule": "Похожие формы, разный смысл: первая про прошлое, вторая про привычность.",
+   "examples": [
+    {
+     "en": "I used to live alone.",
+     "ru": "Раньше я жил один."
+    },
+    {
+     "en": "I'm used to living alone.",
+     "ru": "Я привык жить один."
+    },
+    {
+     "en": "I'm not used to getting up so early.",
+     "ru": "Я не привык вставать так рано."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu018f",
+   "letter": "F",
+   "title": "Одно событие — не used to",
+   "level": "A2",
+   "form": "одно действие в прошлом → Past Simple",
+   "rule": "used to — только о повторяющемся или длительном. Единичный случай — Past Simple.",
+   "examples": [
+    {
+     "en": "I went to Rome in 2019.",
+     "ru": "В 2019 году я съездил в Рим."
+    },
+    {
+     "en": "I used to go to Rome every year.",
+     "ru": "Раньше я ездил в Рим каждый год."
+    },
+    {
+     "en": "We lived in Spain for three years. = We used to live in Spain.",
+     "ru": "Мы три года жили в Испании. = Раньше мы жили в Испании."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

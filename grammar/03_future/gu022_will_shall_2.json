@@ -1,0 +1,107 @@
+{
+ "id": "gu022",
+ "book": "gu",
+ "unit": 22,
+ "title": "will: прогноз и мнение о будущем",
+ "en": "will / shall (2)",
+ "section": "future",
+ "file": "03_future/gu022_will_shall_2.json",
+ "cards": [
+  {
+   "id": "gu022a",
+   "letter": "A",
+   "title": "will: прогноз и мнение",
+   "level": "A2",
+   "form": "I think / I'm sure / probably + will",
+   "rule": "Говорим, что, по-нашему, случится. Часто с think, expect, sure, probably, I bet.",
+   "examples": [
+    {
+     "en": "I think it'll be a great party.",
+     "ru": "Думаю, вечеринка будет классной."
+    },
+    {
+     "en": "You'll love this place.",
+     "ru": "Тебе понравится это место."
+    },
+    {
+     "en": "I'm sure she'll pass the exam.",
+     "ru": "Уверен, она сдаст экзамен."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu022a.png"
+  },
+  {
+   "id": "gu022b",
+   "letter": "B",
+   "title": "I don't think … will",
+   "level": "B1",
+   "form": "I don't think + will (не I think … won't)",
+   "rule": "Отрицание ставим к think, как и в русском «не думаю, что…».",
+   "examples": [
+    {
+     "en": "I don't think he'll come.",
+     "ru": "Не думаю, что он придёт."
+    },
+    {
+     "en": "I don't think it'll rain.",
+     "ru": "Не думаю, что пойдёт дождь."
+    },
+    {
+     "en": "I don't think you'll need a coat.",
+     "ru": "Не думаю, что тебе понадобится пальто."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu022c",
+   "letter": "C",
+   "title": "will о фактах будущего",
+   "level": "A2",
+   "form": "will + V (так будет)",
+   "rule": "То, что случится само по себе, без наших планов.",
+   "examples": [
+    {
+     "en": "I'll be thirty next year.",
+     "ru": "В следующем году мне будет тридцать."
+    },
+    {
+     "en": "The sun will set at 8:40.",
+     "ru": "Солнце сядет в 8:40."
+    },
+    {
+     "en": "It'll be dark soon.",
+     "ru": "Скоро стемнеет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu022d",
+   "letter": "D",
+   "title": "Место probably",
+   "level": "B1",
+   "form": "will probably + V · probably won't + V",
+   "rule": "probably после will, но перед won't.",
+   "examples": [
+    {
+     "en": "He'll probably be late.",
+     "ru": "Он, наверное, опоздает."
+    },
+    {
+     "en": "She probably won't call.",
+     "ru": "Она, скорее всего, не позвонит."
+    },
+    {
+     "en": "It'll probably be cheaper online.",
+     "ru": "В интернете, наверное, будет дешевле."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

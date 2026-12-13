@@ -1,0 +1,367 @@
+// Раздел 3. Будущее (синяя 19–25, зелёная 9–14)
+
+@gu19
+#a | Present Continuous: уже договорились | A2
+= am / is / are + V-ing + время в будущем
+- Личные планы, о которых уже договорились: встреча назначена, билеты куплены.
+> I'm meeting Anna for lunch tomorrow. ~ Завтра я обедаю с Анной.
+> We're flying to Rome on Friday. ~ В пятницу мы летим в Рим.
+> What are you doing this weekend? ~ Что ты делаешь на выходных?
+tl: dot -0.5 договорились;arrow -0.5 0.55 договорённость;ring 0.55 встреча
+#b | Present Simple: расписание | A2
+= V / V-s + время
+- Расписания, программы, график: поезда, фильмы, уроки, работа магазинов.
+> The train leaves at 7:15. ~ Поезд отправляется в 7:15.
+> The film starts at eight. ~ Фильм начинается в восемь.
+> What time does the shop open tomorrow? ~ Во сколько завтра открывается магазин?
+tl: ring 0.55 7:15 по расписанию
+#c | Не путаем: договорённость и расписание | B1
+= I'm leaving at 7 (мой план) · The train leaves at 7 (расписание)
+- О людях и их планах — Continuous. О расписании, которое от нас не зависит, — Simple.
+> I'm leaving tomorrow. My flight leaves at 6 a.m. ~ Я уезжаю завтра. Мой рейс в 6 утра.
+> What time are you meeting them? ~ Во сколько ты с ними встречаешься?
+> The concert begins at nine. ~ Концерт начинается в девять.
+#d | will для договорённостей — не подходит | B1
+= I'm seeing the dentist tomorrow (не I'll see)
+- I'll see the dentist звучит как решение, принятое сейчас. Для уже назначенного — Continuous.
+> I'm having dinner with my parents tonight. ~ Сегодня вечером я ужинаю с родителями.
+> She's starting her new job on Monday. ~ В понедельник она выходит на новую работу.
+> Are you coming to the party? ~ Ты придёшь на вечеринку?
+
+@gu20
+#a | going to: решил заранее | A2
+= am / is / are going to + V
+- Намерение: решение принято раньше, сейчас мы о нём сообщаем.
+> I'm going to buy a new laptop. ~ Я собираюсь купить новый ноутбук.
+> We're going to paint the bedroom this weekend. ~ На выходных мы будем красить спальню.
+> What are you going to do after college? ~ Чем ты собираешься заниматься после колледжа?
+tl: dot -0.55 решил;arrow -0.55 0.55 намерение;ring 0.55 сделаю
+#b | going to: видно, что сейчас случится | A2
+= It's going to + V (есть признаки)
+- Прогноз по тому, что видим прямо сейчас.
+> Look at those clouds. It's going to rain. ~ Посмотри на тучи. Сейчас пойдёт дождь.
+> Watch out! You're going to fall! ~ Осторожно! Ты сейчас упадёшь!
+> She's going to have a baby in May. ~ В мае у неё будет ребёнок.
+tl: seg -0.18 0 признаки;arrow 0 0.45;ring 0.45
+#c | was going to: собирался, но… | B1
+= was / were going to + V
+- Намерение в прошлом, которое часто так и не осуществилось.
+> I was going to call you, but I forgot. ~ Я собирался тебе позвонить, но забыл.
+> We were going to go out, but it started raining. ~ Мы хотели выйти, но начался дождь.
+> She was going to quit, but they gave her a raise. ~ Она собиралась уволиться, но ей подняли зарплату.
+tl: dot -0.75 собирался;arrow -0.75 -0.3;cross -0.3 не сделал
+#d | gonna: как говорят в речи | A2
+= going to → gonna (только в речи)
+- В разговорном американском going to почти всегда звучит как gonna. На письме — going to.
+> I'm gonna grab a coffee. ~ Пойду возьму кофе.
+> It's gonna be fine. ~ Всё будет хорошо.
+> What are you gonna do? ~ Что будешь делать?
+! gonna только перед глаголом: I'm going to the shop (не gonna the shop).
+#e | going to go = going to | A2
+= I'm going to go → I'm going
+- Вместо going to go и going to come часто говорят просто going / coming.
+> I'm going to the gym later. ~ Попозже я пойду в зал.
+> Are you coming with us? ~ Ты идёшь с нами?
+> We're going to Spain in July. ~ В июле мы едем в Испанию.
+
+@gu21
+#a | will: решаю прямо сейчас | A2
+= will + V · I'll
+- Решение принимается в момент речи, раньше его не было.
+> The phone's ringing. — I'll get it. ~ Телефон звонит. — Я отвечу.
+> I'm cold. — I'll close the window. ~ Мне холодно. — Я закрою окно.
+> I think I'll have the chicken. ~ Пожалуй, я возьму курицу.
+tl: bolt 0 решил сейчас;ring 0.45 сделаю
+#b | will: предложение, обещание, согласие | A2
+= I'll help · I'll pay you back · OK, I'll do it
+- Предлагаем помощь, обещаем, соглашаемся — will.
+> That bag looks heavy. I'll carry it. ~ Сумка, похоже, тяжёлая. Давай я понесу.
+> I'll pay you back tomorrow, I promise. ~ Я верну тебе завтра, обещаю.
+> Can you help me? — Sure, I'll do it. ~ Поможешь? — Конечно, сделаю.
+#c | won't: не хочет, отказывается | B1
+= won't + V (= отказывается)
+- won't о людях — «не хочет, отказывается». О вещах — «не работает, не поддаётся».
+> He won't listen to me. ~ Он не хочет меня слушать.
+> The door won't open. ~ Дверь никак не открывается.
+> My son won't eat vegetables. ~ Мой сын отказывается есть овощи.
+#d | Shall I…? Shall we…? | B1
+= Shall I + V? · Shall we + V?
+- Предлагаем что-то сделать или спрашиваем совета. В США чаще Should I…?, Do you want me to…?, Let's…
+> Shall I open the window? ~ Открыть окно?
+> Shall we go? ~ Пойдём?
+> What shall we do tonight? ~ Что будем делать вечером?
+#e | will — не для решённого заранее | A2
+= решил заранее → going to · решаю сейчас → will
+- Если решение уже принято, will звучит странно.
+> I'm going to see a film tonight. I've got tickets. ~ Вечером я иду в кино. У меня билеты.
+> Oh, there's a new film on. I'll go and see it. ~ О, вышел новый фильм. Схожу посмотрю.
+> We're going to get married next year. ~ В следующем году мы поженимся.
+
+@gu22
+#a | will: прогноз и мнение | A2
+= I think / I'm sure / probably + will
+- Говорим, что, по-нашему, случится. Часто с think, expect, sure, probably, I bet.
+> I think it'll be a great party. ~ Думаю, вечеринка будет классной.
+> You'll love this place. ~ Тебе понравится это место.
+> I'm sure she'll pass the exam. ~ Уверен, она сдаст экзамен.
+tl: ring 0.55 думаю, будет
+#b | I don't think … will | B1
+= I don't think + will (не I think … won't)
+- Отрицание ставим к think, как и в русском «не думаю, что…».
+> I don't think he'll come. ~ Не думаю, что он придёт.
+> I don't think it'll rain. ~ Не думаю, что пойдёт дождь.
+> I don't think you'll need a coat. ~ Не думаю, что тебе понадобится пальто.
+#c | will о фактах будущего | A2
+= will + V (так будет)
+- То, что случится само по себе, без наших планов.
+> I'll be thirty next year. ~ В следующем году мне будет тридцать.
+> The sun will set at 8:40. ~ Солнце сядет в 8:40.
+> It'll be dark soon. ~ Скоро стемнеет.
+#d | Место probably | B1
+= will probably + V · probably won't + V
+- probably после will, но перед won't.
+> He'll probably be late. ~ Он, наверное, опоздает.
+> She probably won't call. ~ Она, скорее всего, не позвонит.
+> It'll probably be cheaper online. ~ В интернете, наверное, будет дешевле.
+
+@gu23
+#a | will — решение принято сейчас | A2
+= I'll + V (только что решил)
+- Решение рождается в момент речи. До этого плана не было.
+> We're out of milk. — Oh, I'll buy some. ~ Молоко кончилось. — А, я куплю.
+> It's late. I'll take a taxi. ~ Уже поздно. Возьму такси.
+> I'll call him right now. ~ Позвоню ему прямо сейчас.
+tl: bolt 0 решил сейчас;ring 0.45 куплю
+#b | going to — решение принято раньше | A2
+= I'm going to + V (решил до разговора)
+- Мы уже решили раньше, а сейчас просто сообщаем о плане.
+> I'm going to buy milk on the way home. ~ По дороге домой я куплю молоко (уже решил).
+> I'm going to take a taxi — I've booked it. ~ Я поеду на такси — уже заказал.
+> I'm going to call him tonight. ~ Сегодня вечером я ему позвоню (так и задумал).
+tl: dot -0.55 решил раньше;arrow -0.55 0.45 план;ring 0.45 куплю
+#c | Одна ситуация, два момента | B1
+= — I'll do it. (решение) → позже: I'm going to do it. (план)
+- В момент решения — will. Когда рассказываем об этом решении потом — going to.
+> The car's dirty. — I'll wash it. ~ Машина грязная. — Я помою.
+> (позже) Where are you going? — I'm going to wash the car. ~ (позже) Куда ты? — Пойду помою машину.
+> I'll text her. … (через час) I'm going to text her after dinner. ~ Напишу ей. … Я напишу ей после ужина.
+#d | Прогноз: признаки или мнение | B1
+= going to — вижу признаки · will — так думаю
+- Если прогноз основан на том, что видно сейчас, — going to. Если это мнение или ожидание — will.
+> Look at the sky — it's going to snow. ~ Посмотри на небо — сейчас пойдёт снег.
+> I think it'll snow tomorrow. ~ Думаю, завтра будет снег.
+> He's driving too fast — he's going to crash! / He'll crash one day. ~ Он слишком гонит — сейчас разобьётся! / Однажды он разобьётся.
+
+@gu24
+#a | will be V-ing: будет в процессе | B1
+= will be + V-ing
+- В определённый момент в будущем действие будет идти.
+> This time tomorrow I'll be lying on the beach. ~ Завтра в это время я буду лежать на пляже.
+> Don't call at eight — we'll be having dinner. ~ Не звони в восемь — мы будем ужинать.
+> At 10 a.m. I'll be flying over the Atlantic. ~ В 10 утра я буду лететь над Атлантикой.
+tl: seg 0.3 0.75;tick 0.5 завтра в 10
+#b | will be V-ing: и так будет по ходу дела | B2
+= Will you be + V-ing? (вежливый вопрос о планах)
+- Спрашиваем о планах, не навязывая просьбу; или говорим о том, что и так случится.
+> Will you be using the car tonight? ~ Ты будешь сегодня пользоваться машиной?
+> I'll be passing the post office — I can post it. ~ Я буду проходить мимо почты — могу отправить.
+> Will you be staying for dinner? ~ Ты останешься на ужин?
+#c | will have V3: к моменту уже сделано | B1
+= will have + V3 + by…
+- К определённому моменту в будущем действие уже завершится.
+> I'll have finished the report by six. ~ К шести я уже закончу отчёт.
+> By next year they'll have built the bridge. ~ К следующему году мост уже построят.
+> Call me at 9 — the kids will have gone to bed. ~ Позвони в девять — дети уже лягут.
+tl: dot 0.35 закончу;tick 0.62 by 6;arrow 0.35 0.62
+#d | will have been V-ing: к моменту будет длиться | B2
+= will have been + V-ing + for…
+- К моменту в будущем действие будет продолжаться уже столько-то времени.
+> In June I'll have been working here for ten years. ~ В июне будет десять лет, как я здесь работаю.
+> By the time he arrives, I'll have been waiting for two hours. ~ Когда он приедет, я буду ждать уже два часа.
+> Next month we'll have been living here for a year. ~ В следующем месяце будет год, как мы здесь живём.
+tl: seg -0.6 0.62;brace -0.6 0.62 10 years;tick 0.62 June
+
+@gu25
+#a | when / after / as soon as + настоящее | A2
+= when / after / before / until / as soon as + Present Simple (о будущем)
+- В придаточных времени о будущем ставим Present Simple, а will — только в главной части.
+> I'll call you when I get home. ~ Я позвоню, когда приду домой.
+> Wait here until I come back. ~ Жди здесь, пока я не вернусь.
+> As soon as it stops raining, we'll go out. ~ Как только кончится дождь, выйдем.
+! Ошибка: when I will get home. Правильно: when I get home.
+#b | when I've done: сначала закончу | B1
+= when / after / until + Present Perfect (о будущем)
+- Present Perfect подчёркивает, что одно действие завершится до другого.
+> I'll lend you the book when I've read it. ~ Дам тебе книгу, когда дочитаю.
+> You can go after you've finished your homework. ~ Пойдёшь, когда сделаешь уроки.
+> Don't say anything until I've spoken to him. ~ Ничего не говори, пока я с ним не поговорю.
+#c | if или when | A2
+= when — точно случится · if — может, случится
+- when — событие произойдёт наверняка. if — возможно, произойдёт.
+> When I see Tom, I'll tell him. (точно увижу) ~ Когда увижу Тома, скажу ему.
+> If I see Tom, I'll tell him. (может, увижу) ~ Если увижу Тома, скажу ему.
+> If it's sunny tomorrow, we'll go to the beach. ~ Если завтра будет солнечно, поедем на пляж.
+#d | Где will после when всё-таки можно | B1
+= I don't know when he'll come (это вопрос, а не условие)
+- Если when / if вводит косвенный вопрос («не знаю, когда / ли»), будущее ставим как обычно — с will.
+> I don't know when she'll be back. ~ Не знаю, когда она вернётся.
+> I wonder if it'll rain. ~ Интересно, пойдёт ли дождь.
+> Do you know when the results will come out? ~ Ты не знаешь, когда будут результаты?
+
+@adv9
+#a | will в официальных объявлениях | B2
+= The meeting will start at 10.
+- В официальной речи и на письме о планах часто говорят will, а не going to или Continuous.
+> The museum will be closed on Monday. ~ В понедельник музей будет закрыт.
+> Flight 207 will depart from gate 12. ~ Рейс 207 отправится от выхода 12.
+> The new law will come into force in May. ~ Новый закон вступит в силу в мае.
+#b | will в главной части условного | B2
+= If…, … will + V (не going to)
+- В последствиях условия обычно will, хотя going to тоже встречается.
+> If you drop it, it'll break. ~ Если уронишь, разобьётся.
+> If we leave now, we'll catch the train. ~ Если выйдем сейчас, успеем на поезд.
+> If you're going to drive, you shouldn't drink. ~ Если собираешься садиться за руль, не пей.
+#c | going to — неформально, will — нейтрально | B2
+= разговор: going to · письмо: will
+- В живой речи о планах чаще going to. В текстах и официально — will.
+> I'm going to start running. ~ Я начну бегать.
+> The company will open three new stores. ~ Компания откроет три новых магазина.
+> We're going to need more chairs. ~ Нам понадобится больше стульев.
+#d | will для уверенных выводов о настоящем | C1
+= That'll be the postman. (= наверняка это почтальон)
+- will может выражать уверенное предположение о настоящем.
+> There's someone at the door. — That'll be Tom. ~ Кто-то пришёл. — Это, наверное, Том.
+> Don't call now, she'll be asleep. ~ Не звони сейчас, она наверняка спит.
+> You'll be tired after the trip. ~ Ты, должно быть, устал после поездки.
+
+@adv10
+#a | Present Simple о личном графике | B2
+= I start my new job on Monday.
+- О фиксированных событиях личного графика, похожих на расписание, тоже говорят Present Simple.
+> I start my new job on Monday. ~ В понедельник я выхожу на новую работу.
+> We fly out on the 15th. ~ Мы улетаем 15-го.
+> My exams finish next week. ~ Мои экзамены заканчиваются на следующей неделе.
+#b | Continuous или going to: почти одно и то же | B2
+= I'm meeting / I'm going to meet her at 6
+- Обе формы подходят для планов. Continuous подчёркивает договорённость с кем-то, going to — моё намерение.
+> I'm seeing Max tonight. (договорились) ~ Вечером я встречаюсь с Максом.
+> I'm going to see Max tonight. (собираюсь) ~ Вечером я увижусь с Максом.
+> I'm going to clean the flat. (не I'm cleaning — ни с кем не договаривался) ~ Я буду убирать квартиру.
+#c | I hope / what if + Present Simple | B2
+= I hope you have a good time · What if it rains?
+- После hope, what if, suppose о будущем часто Present Simple.
+> I hope you feel better soon. ~ Надеюсь, тебе скоро станет лучше.
+> What if they don't come? ~ А что, если они не придут?
+> Suppose you lose your job — what will you do? ~ Допустим, ты потеряешь работу — что будешь делать?
+#d | be due to: ожидается по плану | B2
+= be due to + V · be due + время
+- Событие должно произойти по расписанию или плану.
+> The train is due to arrive at 6:40. ~ Поезд должен прибыть в 6:40.
+> The baby is due in March. ~ Ребёнок должен родиться в марте.
+> The report is due on Friday. ~ Отчёт нужно сдать в пятницу.
+
+@adv11
+#a | will be V-ing о будущей рутине | B2
+= I'll be seeing him anyway.
+- Действие произойдёт само собой, как часть обычного хода вещей.
+> I'll be seeing her at work tomorrow — I'll tell her. ~ Я завтра и так увижу её на работе — скажу ей.
+> We'll be driving past your house. ~ Мы будем проезжать мимо твоего дома.
+> I'll be working late all week. ~ Всю неделю я буду задерживаться на работе.
+#b | will be V-ing: догадка о сейчас | C1
+= He'll be sleeping now. (= наверняка спит)
+- Уверенное предположение о том, что происходит в данный момент.
+> Don't call — she'll be putting the kids to bed. ~ Не звони — она наверняка укладывает детей.
+> They'll be landing about now. ~ Они, наверное, как раз садятся.
+> He'll be watching the game. ~ Он наверняка смотрит матч.
+#c | will have V3: догадка о прошлом | C1
+= You'll have heard the news. (= ты наверняка слышал)
+- Уверенное предположение о том, что уже произошло.
+> You'll have heard that Ben is leaving. ~ Ты, наверное, уже слышал, что Бен уходит.
+> They'll have arrived by now. ~ Они уже, наверное, приехали.
+> She'll have forgotten all about it. ~ Она наверняка уже обо всём забыла.
+
+@adv12
+#a | be to: официальные планы | B2
+= be to + V
+- В новостях и официальных текстах: запланировано, утверждено.
+> The President is to visit China next month. ~ В следующем месяце президент посетит Китай.
+> Two hundred workers are to lose their jobs. ~ Двести работников потеряют работу.
+> The bridge is to be closed for repairs. ~ Мост закроют на ремонт.
+#b | be to: приказ и инструкция | B2
+= You are to + V · You are not to + V
+- Строгие указания от кого-то главного.
+> You are to stay in your room. ~ Ты должен оставаться в своей комнате.
+> Nobody is to leave the building. ~ Никто не должен покидать здание.
+> You're not to tell anyone. ~ Никому не говори.
+#c | was to: так было суждено | C1
+= was / were (never) to + V
+- В рассказе о прошлом — что произошло позже, часто по воле судьбы.
+> He left in 1990. He was never to see his family again. ~ Он уехал в 1990-м. Больше он своей семьи так и не увидел.
+> It was a decision that was to change her life. ~ Этому решению предстояло изменить её жизнь.
+> They didn't know they were to meet again. ~ Они не знали, что им суждено встретиться снова.
+#d | be about to: вот-вот | B1
+= be about to + V
+- Что-то случится в ближайшие секунды или минуты.
+> Hurry up! The film's about to start. ~ Быстрее! Фильм вот-вот начнётся.
+> I was about to call you. ~ Я как раз собирался тебе позвонить.
+> The plane is about to land. ~ Самолёт вот-вот приземлится.
+tl: ring 0.1 вот-вот
+#e | be on the point of / be on the verge of | C1
+= be on the point of + V-ing · be on the verge of + сущ. / V-ing
+- Ещё ближе к событию, чем about to, или эмоционально сильнее.
+> She was on the point of leaving when he called. ~ Она уже совсем собралась уходить, когда он позвонил.
+> The company is on the verge of collapse. ~ Компания на грани краха.
+> I was on the verge of tears. ~ Я был на грани слёз.
+
+@adv13
+#a | be likely to · be sure to · be bound to | B2
+= be likely to (вероятно) · be sure / bound to (точно)
+- Говорим, насколько вероятно будущее событие.
+> It's likely to rain later. ~ Позже, вероятно, пойдёт дождь.
+> She's sure to win. ~ Она точно победит.
+> Prices are bound to go up. ~ Цены обязательно вырастут.
+#b | be set to: всё готово к | C1
+= be set to + V
+- В новостях: событие подготовлено и вот-вот случится.
+> The film is set to break records. ~ Фильм, по всей видимости, побьёт рекорды.
+> Prices are set to rise again. ~ Цены снова вырастут.
+> The team is set to sign a new player. ~ Команда готовится подписать нового игрока.
+#c | intend / plan / aim / hope + to | B2
+= intend to · plan to · aim to · hope to + V
+- Нейтральные способы назвать намерение без особого времени.
+> We plan to open a second café. ~ Мы планируем открыть второе кафе.
+> I intend to finish by Friday. ~ Я намерен закончить к пятнице.
+> She hopes to study abroad. ~ Она надеется учиться за границей.
+#d | Present Continuous и will: смена смысла | C1
+= We're having a party (план) · We'll have a party (решаем)
+- Выбор формы показывает, решено уже или решается сейчас.
+> We're having a party on Saturday. ~ В субботу у нас вечеринка (уже решено).
+> Let's celebrate! We'll have a party! ~ Давайте отпразднуем! Устроим вечеринку!
+> I'm visiting my mum on Sunday. / I'll visit my mum then. ~ В воскресенье я еду к маме. / Тогда я съезжу к маме.
+
+@adv14
+#a | would: будущее с точки зрения прошлого | B2
+= said / thought / knew + would + V
+- То, что тогда было будущим. В русском — «будет», в английском will превращается в would.
+> She said she would call. ~ Она сказала, что позвонит.
+> I knew you would like it. ~ Я знал, что тебе понравится.
+> We thought it would be easy. ~ Мы думали, что будет легко.
+tl: dot -0.6 сказала;arrow -0.6 -0.15 would;ring -0.15 позвонит
+#b | was going to: тогда собирались | B2
+= was / were going to + V (план в прошлом)
+- План или ожидание в прошлом — сбылось или нет, из формы не ясно, обычно из контекста.
+> I knew it was going to be a long day. ~ Я знал, что день будет долгим.
+> They were going to get married in June. ~ Они собирались пожениться в июне.
+> It looked like it was going to rain. ~ Было похоже, что пойдёт дождь.
+#c | was about to: тогда вот-вот | B2
+= was about to + V … when…
+- В прошлом что-то должно было вот-вот случиться, но что-то вмешалось.
+> I was about to leave when the phone rang. ~ Я уже собирался уходить, когда зазвонил телефон.
+> She was about to say something, but stopped. ~ Она хотела что-то сказать, но замолчала.
+> We were about to give up when we found it. ~ Мы уже были готовы сдаться, когда нашли это.
+#d | was V-ing: договорённость в прошлом | B2
+= was / were + V-ing (тогда было назначено)
+- Договорённость на будущее, если смотреть из прошлого.
+> She was leaving the next morning, so she went to bed early. ~ Она уезжала на следующее утро, поэтому легла рано.
+> I couldn't come — I was working that evening. ~ Я не смог прийти — в тот вечер я работал.
+> They were meeting at six, but he was late. ~ Они договорились встретиться в шесть, но он опоздал.

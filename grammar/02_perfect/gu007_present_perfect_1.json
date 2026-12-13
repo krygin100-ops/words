@@ -1,0 +1,155 @@
+{
+ "id": "gu007",
+ "book": "gu",
+ "unit": 7,
+ "title": "Present Perfect: результат сейчас",
+ "en": "I have done (1)",
+ "section": "perfect",
+ "file": "02_perfect/gu007_present_perfect_1.json",
+ "cards": [
+  {
+   "id": "gu007a",
+   "letter": "A",
+   "title": "Прошлое действие → результат сейчас",
+   "level": "A2",
+   "form": "have / has + V3",
+   "rule": "Действие произошло в прошлом, но нам важен его результат в настоящем. Когда именно — не важно.",
+   "examples": [
+    {
+     "en": "I've lost my keys. (= сейчас ключей нет)",
+     "ru": "Я потерял ключи."
+    },
+    {
+     "en": "She's broken her leg.",
+     "ru": "Она сломала ногу."
+    },
+    {
+     "en": "They've bought a new car.",
+     "ru": "Они купили новую машину."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007a.png"
+  },
+  {
+   "id": "gu007b",
+   "letter": "B",
+   "title": "Образование: have / has + третья форма",
+   "level": "A2",
+   "form": "I / you / we / they have (I've) · he / she / it has (he's) · haven't / hasn't + V3 · Have you / Has he + V3?",
+   "rule": "Третья форма правильных глаголов совпадает со второй (-ed). У неправильных её учим: go — went — gone, see — saw — seen, write — wrote — written.",
+   "examples": [
+    {
+     "en": "We've finished.",
+     "ru": "Мы закончили."
+    },
+    {
+     "en": "He hasn't called yet.",
+     "ru": "Он ещё не позвонил."
+    },
+    {
+     "en": "Have you seen my phone?",
+     "ru": "Ты не видел мой телефон?"
+    }
+   ],
+   "note": "he's может значить he is и he has: He's gone (has), He's going (is).",
+   "image": null
+  },
+  {
+   "id": "gu007c",
+   "letter": "C",
+   "title": "just: только что",
+   "level": "A2",
+   "form": "have / has + just + V3",
+   "rule": "Действие случилось совсем недавно. just ставим между have и третьей формой.",
+   "examples": [
+    {
+     "en": "I've just had lunch.",
+     "ru": "Я только что пообедал."
+    },
+    {
+     "en": "She's just left.",
+     "ru": "Она только что ушла."
+    },
+    {
+     "en": "The film has just started.",
+     "ru": "Фильм только что начался."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007c.png"
+  },
+  {
+   "id": "gu007d",
+   "letter": "D",
+   "title": "already: уже (раньше, чем ждали)",
+   "level": "A2",
+   "form": "have / has + already + V3",
+   "rule": "Говорим, что что-то произошло раньше, чем ожидалось. already — между have и V3 (иногда в конце для акцента).",
+   "examples": [
+    {
+     "en": "I've already paid.",
+     "ru": "Я уже заплатил."
+    },
+    {
+     "en": "Has he already gone?",
+     "ru": "Он что, уже ушёл?"
+    },
+    {
+     "en": "We've done it already!",
+     "ru": "Мы это уже сделали!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu007e",
+   "letter": "E",
+   "title": "yet: ещё не / уже?",
+   "level": "A2",
+   "form": "haven't + V3 + yet · Have you + V3 + yet?",
+   "rule": "yet — в отрицаниях («ещё не») и вопросах («уже?»). Стоит в конце фразы.",
+   "examples": [
+    {
+     "en": "I haven't decided yet.",
+     "ru": "Я ещё не решил."
+    },
+    {
+     "en": "Have you finished yet?",
+     "ru": "Ты уже закончил?"
+    },
+    {
+     "en": "The results haven't come yet.",
+     "ru": "Результаты ещё не пришли."
+    }
+   ],
+   "note": "В утвердительном предложении yet не ставим: I've already done it (не I've done it yet).",
+   "image": null
+  },
+  {
+   "id": "gu007f",
+   "letter": "F",
+   "title": "been или gone",
+   "level": "A2",
+   "form": "has gone to — уехал и там · has been to — побывал и вернулся",
+   "rule": "gone — человек ушёл и ещё не вернулся. been — был там когда-то, сейчас уже здесь.",
+   "examples": [
+    {
+     "en": "Anna has gone to Paris. (она сейчас в Париже)",
+     "ru": "Анна уехала в Париж."
+    },
+    {
+     "en": "Anna has been to Paris twice. (была и вернулась)",
+     "ru": "Анна дважды была в Париже."
+    },
+    {
+     "en": "Where have you been? I was looking for you.",
+     "ru": "Где ты был? Я тебя искал."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

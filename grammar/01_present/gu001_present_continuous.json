@@ -1,0 +1,151 @@
+{
+ "id": "gu001",
+ "book": "gu",
+ "unit": 1,
+ "title": "Present Continuous: что происходит сейчас",
+ "en": "I am doing",
+ "section": "present",
+ "file": "01_present/gu001_present_continuous.json",
+ "cards": [
+  {
+   "id": "gu001a",
+   "letter": "A",
+   "title": "Действие идёт прямо сейчас",
+   "level": "A1",
+   "form": "am / is / are + V-ing",
+   "rule": "Говорим о том, что происходит в момент речи: началось раньше и ещё не закончилось.",
+   "examples": [
+    {
+     "en": "Be quiet, the baby is sleeping.",
+     "ru": "Тише, ребёнок спит."
+    },
+    {
+     "en": "I can't talk now — I'm driving.",
+     "ru": "Не могу сейчас говорить, я за рулём."
+    },
+    {
+     "en": "Look! It's snowing.",
+     "ru": "Смотри! Идёт снег."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001a.png"
+  },
+  {
+   "id": "gu001b",
+   "letter": "B",
+   "title": "Временное действие «в эти дни»",
+   "level": "A2",
+   "form": "am / is / are + V-ing",
+   "rule": "Действие идёт в нынешний период, но не обязательно в эту секунду. Часто с today, this week, these days, at the moment.",
+   "examples": [
+    {
+     "en": "I'm reading a great book this week.",
+     "ru": "На этой неделе я читаю отличную книгу."
+    },
+    {
+     "en": "She's working from home these days.",
+     "ru": "Сейчас она работает из дома."
+    },
+    {
+     "en": "We're looking for a new flat.",
+     "ru": "Мы ищем новую квартиру."
+    }
+   ],
+   "note": "Даже если сейчас ты не читаешь, а пьёшь чай, всё равно I'm reading a book.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001b.png"
+  },
+  {
+   "id": "gu001c",
+   "letter": "C",
+   "title": "Изменения, которые происходят сейчас",
+   "level": "A2",
+   "form": "is / are getting, changing, rising, growing…",
+   "rule": "Ситуация меняется, процесс ещё идёт. Типичные глаголы: get, become, change, grow, rise, fall, improve.",
+   "examples": [
+    {
+     "en": "Your English is getting better.",
+     "ru": "Твой английский становится лучше."
+    },
+    {
+     "en": "Prices are rising again.",
+     "ru": "Цены снова растут."
+    },
+    {
+     "en": "The days are getting shorter.",
+     "ru": "Дни становятся короче."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001c.png"
+  },
+  {
+   "id": "gu001d",
+   "letter": "D",
+   "title": "Утверждение, отрицание, вопрос",
+   "level": "A1",
+   "form": "I am / he is / we are + V-ing · I'm not · he isn't · they aren't + V-ing · Am I / Is he / Are you + V-ing?",
+   "rule": "В вопросе am / is / are ставим перед подлежащим. В разговоре почти всегда сокращаем: I'm, he's, we're, isn't, aren't.",
+   "examples": [
+    {
+     "en": "She isn't listening to me.",
+     "ru": "Она меня не слушает."
+    },
+    {
+     "en": "Are you waiting for someone?",
+     "ru": "Ты кого-то ждёшь?"
+    },
+    {
+     "en": "What are you doing?",
+     "ru": "Что ты делаешь?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu001e",
+   "letter": "E",
+   "title": "Краткие ответы",
+   "level": "A1",
+   "form": "Yes, I am. · No, I'm not. · Yes, she is. · No, they aren't.",
+   "rule": "Отвечая на вопрос с am / is / are, повторяем только вспомогательный глагол, без -ing.",
+   "examples": [
+    {
+     "en": "Are you coming? — Yes, I am.",
+     "ru": "Ты идёшь? — Да."
+    },
+    {
+     "en": "Is it raining? — No, it isn't.",
+     "ru": "Дождь идёт? — Нет."
+    }
+   ],
+   "note": "В утвердительном кратком ответе не сокращаем: Yes, I am (не Yes, I'm).",
+   "image": null
+  },
+  {
+   "id": "gu001f",
+   "letter": "F",
+   "title": "Правописание -ing",
+   "level": "A1",
+   "form": "make → making · run → running · lie → lying",
+   "rule": "Немая -e отпадает: write → writing, come → coming. Одна гласная + одна согласная под ударением — согласная удваивается: sit → sitting, stop → stopping, begin → beginning. -ie → -y: die → dying, tie → tying.",
+   "examples": [
+    {
+     "en": "She's writing an email.",
+     "ru": "Она пишет письмо."
+    },
+    {
+     "en": "Why are you running?",
+     "ru": "Почему ты бежишь?"
+    },
+    {
+     "en": "He's lying to us.",
+     "ru": "Он нам врёт."
+    }
+   ],
+   "note": "Не удваиваем, если ударение не на последний слог: visit → visiting, open → opening. -ee остаётся: see → seeing.",
+   "image": null
+  }
+ ]
+}

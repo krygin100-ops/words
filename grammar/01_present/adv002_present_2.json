@@ -1,0 +1,131 @@
+{
+ "id": "adv002",
+ "book": "adv",
+ "unit": 2,
+ "title": "Углубление: Present Simple и Continuous (2)",
+ "en": "present simple / continuous (2)",
+ "section": "present",
+ "file": "01_present/adv002_present_2.json",
+ "cards": [
+  {
+   "id": "adv002a",
+   "letter": "A",
+   "title": "State-глаголы в Continuous: постепенно",
+   "level": "B2",
+   "form": "I'm understanding / I'm realising more and more",
+   "rule": "Если состояние меняется или нарастает, глагол состояния можно поставить в Continuous.",
+   "examples": [
+    {
+     "en": "I'm understanding the rules better now.",
+     "ru": "Теперь я лучше понимаю правила."
+    },
+    {
+     "en": "I'm realising how lucky I am.",
+     "ru": "Я начинаю понимать, как мне повезло."
+    },
+    {
+     "en": "She's resembling her mother more every year.",
+     "ru": "С каждым годом она всё больше похожа на мать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv002b",
+   "letter": "B",
+   "title": "Continuous для вежливости",
+   "level": "B2",
+   "form": "I'm hoping… · I'm wondering… · Are you wanting…?",
+   "rule": "Continuous звучит мягче и менее напористо, чем Simple. Удобно для просьб.",
+   "examples": [
+    {
+     "en": "I'm hoping you can help me.",
+     "ru": "Надеюсь, вы сможете мне помочь."
+    },
+    {
+     "en": "I'm wondering if you have a minute.",
+     "ru": "Не найдётся ли у вас минутки?"
+    },
+    {
+     "en": "Are you wanting a table for two?",
+     "ru": "Вам столик на двоих?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv002c",
+   "letter": "C",
+   "title": "I hear / I'm told: я слышал",
+   "level": "B2",
+   "form": "I hear (that)… · I'm told… · I see (that)…",
+   "rule": "Present Simple с hear, see, gather, understand — сообщаем новость, которую узнали недавно.",
+   "examples": [
+    {
+     "en": "I hear you're moving to Boston.",
+     "ru": "Слышал, ты переезжаешь в Бостон."
+    },
+    {
+     "en": "I see the price has gone up again.",
+     "ru": "Смотрю, цена опять выросла."
+    },
+    {
+     "en": "I understand you're the new manager.",
+     "ru": "Насколько я понимаю, вы новый менеджер."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv002d",
+   "letter": "D",
+   "title": "It says / she tells me",
+   "level": "B2",
+   "form": "the sign / letter / article says… · she tells me…",
+   "rule": "О том, что написано в тексте или что нам передали, говорим в Present Simple.",
+   "examples": [
+    {
+     "en": "The sign says \"No parking\".",
+     "ru": "На знаке написано «Парковка запрещена»."
+    },
+    {
+     "en": "The article says prices will fall.",
+     "ru": "В статье сказано, что цены упадут."
+    },
+    {
+     "en": "My doctor tells me I need more sleep.",
+     "ru": "Мой врач говорит, что мне нужно больше спать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv002e",
+   "letter": "E",
+   "title": "Continuous о повторении в отрезке",
+   "level": "B2",
+   "form": "I'm getting up early this week",
+   "rule": "Повторяющееся действие в ограниченный период — Continuous, потому что период временный.",
+   "examples": [
+    {
+     "en": "I'm getting up at six this week.",
+     "ru": "На этой неделе я встаю в шесть."
+    },
+    {
+     "en": "He's taking the bus while his car is in the shop.",
+     "ru": "Пока машина в ремонте, он ездит на автобусе."
+    },
+    {
+     "en": "She's visiting her grandma every day this month.",
+     "ru": "В этом месяце она навещает бабушку каждый день."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv002e.png"
+  }
+ ]
+}

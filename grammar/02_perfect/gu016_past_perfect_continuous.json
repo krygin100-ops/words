@@ -1,0 +1,107 @@
+{
+ "id": "gu016",
+ "book": "gu",
+ "unit": 16,
+ "title": "Past Perfect Continuous",
+ "en": "I had been doing",
+ "section": "perfect",
+ "file": "02_perfect/gu016_past_perfect_continuous.json",
+ "cards": [
+  {
+   "id": "gu016a",
+   "letter": "A",
+   "title": "Длилось до момента в прошлом",
+   "level": "B2",
+   "form": "had been + V-ing",
+   "rule": "Действие продолжалось какое-то время до определённого момента в прошлом.",
+   "examples": [
+    {
+     "en": "I'd been waiting for an hour when he finally came.",
+     "ru": "Я прождал час, когда он наконец пришёл."
+    },
+    {
+     "en": "We'd been driving for hours, so we stopped for a break.",
+     "ru": "Мы ехали уже несколько часов, поэтому остановились отдохнуть."
+    },
+    {
+     "en": "She'd been working there for years before she got promoted.",
+     "ru": "Она много лет работала там, прежде чем её повысили."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu016a.png"
+  },
+  {
+   "id": "gu016b",
+   "letter": "B",
+   "title": "Следы в прошлом",
+   "level": "B2",
+   "form": "was / looked … because … had been V-ing",
+   "rule": "В тот момент были видны последствия действия, которое шло до этого.",
+   "examples": [
+    {
+     "en": "His clothes were dirty — he'd been working in the garden.",
+     "ru": "Одежда у него была грязной — он работал в саду."
+    },
+    {
+     "en": "The ground was wet. It had been raining.",
+     "ru": "Земля была мокрой. Шёл дождь."
+    },
+    {
+     "en": "She was tired because she'd been studying all night.",
+     "ru": "Она устала, потому что занималась всю ночь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu016c",
+   "letter": "C",
+   "title": "was V-ing или had been V-ing",
+   "level": "B2",
+   "form": "was waiting — шло в тот момент · had been waiting — шло до того момента",
+   "rule": "Past Continuous — что было в процессе тогда. Past Perfect Continuous — сколько это уже длилось к тому моменту.",
+   "examples": [
+    {
+     "en": "When I came, she was crying.",
+     "ru": "Когда я пришёл, она плакала."
+    },
+    {
+     "en": "When I came, she'd been crying. (уже перестала, глаза красные)",
+     "ru": "Когда я пришёл, было видно, что она плакала."
+    },
+    {
+     "en": "He was sleeping. / He'd been sleeping for ten hours.",
+     "ru": "Он спал. / Он проспал десять часов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu016d",
+   "letter": "D",
+   "title": "State-глаголы — had + V3",
+   "level": "B2",
+   "form": "had known · had had · had wanted",
+   "rule": "Глаголы состояния и здесь не берут Continuous.",
+   "examples": [
+    {
+     "en": "We'd known each other for years.",
+     "ru": "Мы были знакомы много лет."
+    },
+    {
+     "en": "I'd had the car for a month when it broke down.",
+     "ru": "Машина была у меня месяц, когда сломалась."
+    },
+    {
+     "en": "She'd always wanted a dog.",
+     "ru": "Ей всегда хотелось собаку."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

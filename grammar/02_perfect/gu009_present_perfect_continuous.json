@@ -1,0 +1,131 @@
+{
+ "id": "gu009",
+ "book": "gu",
+ "unit": 9,
+ "title": "Present Perfect Continuous: делал и только что / до сих пор",
+ "en": "I have been doing",
+ "section": "perfect",
+ "file": "02_perfect/gu009_present_perfect_continuous.json",
+ "cards": [
+  {
+   "id": "gu009a",
+   "letter": "A",
+   "title": "Длилось и только что закончилось: видны следы",
+   "level": "B1",
+   "form": "have / has been + V-ing",
+   "rule": "Действие шло какое-то время и недавно прекратилось; сейчас видны последствия.",
+   "examples": [
+    {
+     "en": "You're out of breath. Have you been running?",
+     "ru": "Ты запыхался. Бегал?"
+    },
+    {
+     "en": "Her eyes are red — she's been crying.",
+     "ru": "У неё красные глаза — она плакала."
+    },
+    {
+     "en": "It's been raining. The streets are wet.",
+     "ru": "Шёл дождь. Улицы мокрые."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009a.png"
+  },
+  {
+   "id": "gu009b",
+   "letter": "B",
+   "title": "Длится до сих пор: как долго",
+   "level": "B1",
+   "form": "have been + V-ing + for / since / how long",
+   "rule": "Действие началось в прошлом и продолжается сейчас. Важно, сколько оно уже длится.",
+   "examples": [
+    {
+     "en": "I've been waiting for an hour.",
+     "ru": "Я жду уже час."
+    },
+    {
+     "en": "How long have you been learning English?",
+     "ru": "Сколько ты уже учишь английский?"
+    },
+    {
+     "en": "She's been working here since 2019.",
+     "ru": "Она работает здесь с 2019 года."
+    }
+   ],
+   "note": "По-русски «жду уже час» — настоящее время, по-английски только I've been waiting.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009b.png"
+  },
+  {
+   "id": "gu009c",
+   "letter": "C",
+   "title": "Повторялось в этот период",
+   "level": "B1",
+   "form": "have been + V-ing (много раз)",
+   "rule": "Действие повторялось снова и снова на отрезке до сейчас.",
+   "examples": [
+    {
+     "en": "She's been calling me all week.",
+     "ru": "Она звонит мне всю неделю."
+    },
+    {
+     "en": "I've been going to the gym a lot recently.",
+     "ru": "Последнее время я часто хожу в зал."
+    },
+    {
+     "en": "They've been arguing a lot lately.",
+     "ru": "Последнее время они часто ссорятся."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009c.png"
+  },
+  {
+   "id": "gu009d",
+   "letter": "D",
+   "title": "Образование и вопросы",
+   "level": "B1",
+   "form": "I've been V-ing · he's been V-ing · haven't / hasn't been V-ing · Have you been V-ing?",
+   "rule": "been не меняется: he has been, they have been.",
+   "examples": [
+    {
+     "en": "I haven't been feeling well.",
+     "ru": "Я неважно себя чувствую."
+    },
+    {
+     "en": "What have you been doing?",
+     "ru": "Чем ты занимался?"
+    },
+    {
+     "en": "Has it been snowing all night?",
+     "ru": "Снег шёл всю ночь?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu009e",
+   "letter": "E",
+   "title": "Глаголы состояния — без Continuous",
+   "level": "B1",
+   "form": "I've known · I've had · I've wanted (не been knowing)",
+   "rule": "know, like, believe, have (= иметь) и другие state-глаголы и здесь не ставим в Continuous.",
+   "examples": [
+    {
+     "en": "I've known her for ten years.",
+     "ru": "Я знаю её десять лет."
+    },
+    {
+     "en": "We've had this car since 2015.",
+     "ru": "У нас эта машина с 2015 года."
+    },
+    {
+     "en": "I've always wanted to go to Iceland.",
+     "ru": "Мне всегда хотелось съездить в Исландию."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

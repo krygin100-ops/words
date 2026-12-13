@@ -1,0 +1,107 @@
+{
+ "id": "gu019",
+ "book": "gu",
+ "unit": 19,
+ "title": "Настоящие времена о будущем",
+ "en": "present tenses for the future",
+ "section": "future",
+ "file": "03_future/gu019_present_for_future.json",
+ "cards": [
+  {
+   "id": "gu019a",
+   "letter": "A",
+   "title": "Present Continuous: уже договорились",
+   "level": "A2",
+   "form": "am / is / are + V-ing + время в будущем",
+   "rule": "Личные планы, о которых уже договорились: встреча назначена, билеты куплены.",
+   "examples": [
+    {
+     "en": "I'm meeting Anna for lunch tomorrow.",
+     "ru": "Завтра я обедаю с Анной."
+    },
+    {
+     "en": "We're flying to Rome on Friday.",
+     "ru": "В пятницу мы летим в Рим."
+    },
+    {
+     "en": "What are you doing this weekend?",
+     "ru": "Что ты делаешь на выходных?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019a.png"
+  },
+  {
+   "id": "gu019b",
+   "letter": "B",
+   "title": "Present Simple: расписание",
+   "level": "A2",
+   "form": "V / V-s + время",
+   "rule": "Расписания, программы, график: поезда, фильмы, уроки, работа магазинов.",
+   "examples": [
+    {
+     "en": "The train leaves at 7:15.",
+     "ru": "Поезд отправляется в 7:15."
+    },
+    {
+     "en": "The film starts at eight.",
+     "ru": "Фильм начинается в восемь."
+    },
+    {
+     "en": "What time does the shop open tomorrow?",
+     "ru": "Во сколько завтра открывается магазин?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019b.png"
+  },
+  {
+   "id": "gu019c",
+   "letter": "C",
+   "title": "Не путаем: договорённость и расписание",
+   "level": "B1",
+   "form": "I'm leaving at 7 (мой план) · The train leaves at 7 (расписание)",
+   "rule": "О людях и их планах — Continuous. О расписании, которое от нас не зависит, — Simple.",
+   "examples": [
+    {
+     "en": "I'm leaving tomorrow. My flight leaves at 6 a.m.",
+     "ru": "Я уезжаю завтра. Мой рейс в 6 утра."
+    },
+    {
+     "en": "What time are you meeting them?",
+     "ru": "Во сколько ты с ними встречаешься?"
+    },
+    {
+     "en": "The concert begins at nine.",
+     "ru": "Концерт начинается в девять."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu019d",
+   "letter": "D",
+   "title": "will для договорённостей — не подходит",
+   "level": "B1",
+   "form": "I'm seeing the dentist tomorrow (не I'll see)",
+   "rule": "I'll see the dentist звучит как решение, принятое сейчас. Для уже назначенного — Continuous.",
+   "examples": [
+    {
+     "en": "I'm having dinner with my parents tonight.",
+     "ru": "Сегодня вечером я ужинаю с родителями."
+    },
+    {
+     "en": "She's starting her new job on Monday.",
+     "ru": "В понедельник она выходит на новую работу."
+    },
+    {
+     "en": "Are you coming to the party?",
+     "ru": "Ты придёшь на вечеринку?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

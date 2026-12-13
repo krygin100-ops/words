@@ -1,0 +1,203 @@
+{
+ "id": "gu005",
+ "book": "gu",
+ "unit": 5,
+ "title": "Past Simple: что было и закончилось",
+ "en": "I did",
+ "section": "present",
+ "file": "01_present/gu005_past_simple.json",
+ "cards": [
+  {
+   "id": "gu005a",
+   "letter": "A",
+   "title": "Законченное действие в прошлом",
+   "level": "A1",
+   "form": "V-ed / V2",
+   "rule": "Что-то случилось и закончилось в прошлом; время известно или понятно из контекста: yesterday, last week, in 2015, when I was a child.",
+   "examples": [
+    {
+     "en": "I met her in 2018.",
+     "ru": "Я познакомился с ней в 2018 году."
+    },
+    {
+     "en": "We watched a film last night.",
+     "ru": "Вчера вечером мы смотрели фильм."
+    },
+    {
+     "en": "He left an hour ago.",
+     "ru": "Он ушёл час назад."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005a.png"
+  },
+  {
+   "id": "gu005b",
+   "letter": "B",
+   "title": "Правильные глаголы: -ed",
+   "level": "A1",
+   "form": "work → worked · live → lived · stop → stopped · study → studied",
+   "rule": "Немая -e: + d. Ударная гласная + согласная: согласная удваивается (plan → planned). Согласная + y → -ied. Гласная + y — просто -ed (play → played).",
+   "examples": [
+    {
+     "en": "We stopped for coffee.",
+     "ru": "Мы остановились выпить кофе."
+    },
+    {
+     "en": "She studied law.",
+     "ru": "Она училась на юриста."
+    },
+    {
+     "en": "They planned everything.",
+     "ru": "Они всё спланировали."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu005c",
+   "letter": "C",
+   "title": "Произношение -ed",
+   "level": "A2",
+   "form": "/t/ worked · /d/ played · /ɪd/ wanted",
+   "rule": "После глухих звуков (p, k, s, sh, ch, f) — /t/. После звонких и гласных — /d/. После t и d — отдельный слог /ɪd/.",
+   "examples": [
+    {
+     "en": "I asked him. (/t/)",
+     "ru": "Я спросил его."
+    },
+    {
+     "en": "She smiled. (/d/)",
+     "ru": "Она улыбнулась."
+    },
+    {
+     "en": "We waited and waited. (/ɪd/)",
+     "ru": "Мы всё ждали и ждали."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu005d",
+   "letter": "D",
+   "title": "Неправильные глаголы",
+   "level": "A1",
+   "form": "go → went · see → saw · buy → bought · take → took",
+   "rule": "Вторую форму неправильных глаголов просто запоминаем. Она одна для всех лиц.",
+   "examples": [
+    {
+     "en": "We went to the beach.",
+     "ru": "Мы поехали на пляж."
+    },
+    {
+     "en": "I bought a new phone.",
+     "ru": "Я купил новый телефон."
+    },
+    {
+     "en": "She took a taxi.",
+     "ru": "Она взяла такси."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu005e",
+   "letter": "E",
+   "title": "Отрицание и вопрос: did",
+   "level": "A1",
+   "form": "I didn't go · Did you go? · What did you do?",
+   "rule": "did забирает прошедшее время, поэтому смысловой глагол — в начальной форме.",
+   "examples": [
+    {
+     "en": "I didn't see him yesterday.",
+     "ru": "Я не видел его вчера."
+    },
+    {
+     "en": "Did you call your mum?",
+     "ru": "Ты позвонил маме?"
+    },
+    {
+     "en": "Where did they go?",
+     "ru": "Куда они пошли?"
+    }
+   ],
+   "note": "Ошибка: Did you saw…? / I didn't went. Правильно: Did you see…? I didn't go.",
+   "image": null
+  },
+  {
+   "id": "gu005f",
+   "letter": "F",
+   "title": "was / were — без did",
+   "level": "A1",
+   "form": "I / he / she / it was · you / we / they were · wasn't / weren't · Was he…?",
+   "rule": "С глаголом be вопрос и отрицание строятся без did.",
+   "examples": [
+    {
+     "en": "I was tired after work.",
+     "ru": "После работы я был уставшим."
+    },
+    {
+     "en": "Were you at home last night?",
+     "ru": "Ты был дома вчера вечером?"
+    },
+    {
+     "en": "The shop wasn't open.",
+     "ru": "Магазин был закрыт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu005g",
+   "letter": "G",
+   "title": "Цепочка событий",
+   "level": "A2",
+   "form": "V2, V2 and V2",
+   "rule": "Несколько действий подряд в прошлом, одно за другим, — просто Past Simple.",
+   "examples": [
+    {
+     "en": "I got up, had a shower and left.",
+     "ru": "Я встал, принял душ и ушёл."
+    },
+    {
+     "en": "He opened the door, looked around and smiled.",
+     "ru": "Он открыл дверь, огляделся и улыбнулся."
+    },
+    {
+     "en": "We landed, took a taxi and went straight to the hotel.",
+     "ru": "Мы приземлились, взяли такси и поехали сразу в отель."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005g.png"
+  },
+  {
+   "id": "gu005h",
+   "letter": "H",
+   "title": "ago: сколько времени назад",
+   "level": "A2",
+   "form": "время + ago: two days ago, a long time ago",
+   "rule": "ago отсчитывает назад от момента речи и всегда идёт с Past Simple.",
+   "examples": [
+    {
+     "en": "I saw him two days ago.",
+     "ru": "Я видел его два дня назад."
+    },
+    {
+     "en": "They moved here ten years ago.",
+     "ru": "Они переехали сюда десять лет назад."
+    },
+    {
+     "en": "How long ago did it happen?",
+     "ru": "Как давно это случилось?"
+    }
+   ],
+   "note": "ago ставится после срока: three weeks ago (не ago three weeks).",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005h.png"
+  }
+ ]
+}

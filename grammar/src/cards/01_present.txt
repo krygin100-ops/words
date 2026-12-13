@@ -1,0 +1,370 @@
+// Раздел 1. Настоящее и прошедшее (синяя 1–6, зелёная 1, 2, 4)
+
+@gu1
+#a | Действие идёт прямо сейчас | A1
+= am / is / are + V-ing
+- Говорим о том, что происходит в момент речи: началось раньше и ещё не закончилось.
+> Be quiet, the baby is sleeping. ~ Тише, ребёнок спит.
+> I can't talk now — I'm driving. ~ Не могу сейчас говорить, я за рулём.
+> Look! It's snowing. ~ Смотри! Идёт снег.
+tl: seg -0.18 0.18 идёт
+#b | Временное действие «в эти дни» | A2
+= am / is / are + V-ing
+- Действие идёт в нынешний период, но не обязательно в эту секунду. Часто с today, this week, these days, at the moment.
+> I'm reading a great book this week. ~ На этой неделе я читаю отличную книгу.
+> She's working from home these days. ~ Сейчас она работает из дома.
+> We're looking for a new flat. ~ Мы ищем новую квартиру.
+tl: soft -0.6 0.6 эти дни;seg -0.1 0.1
+! Даже если сейчас ты не читаешь, а пьёшь чай, всё равно I'm reading a book.
+#c | Изменения, которые происходят сейчас | A2
+= is / are getting, changing, rising, growing…
+- Ситуация меняется, процесс ещё идёт. Типичные глаголы: get, become, change, grow, rise, fall, improve.
+> Your English is getting better. ~ Твой английский становится лучше.
+> Prices are rising again. ~ Цены снова растут.
+> The days are getting shorter. ~ Дни становятся короче.
+tl: seg -0.55 0.25 меняется;arrow 0.05 0.55 дальше
+#d | Утверждение, отрицание, вопрос | A1
+= I am / he is / we are + V-ing
+= I'm not · he isn't · they aren't + V-ing
+= Am I / Is he / Are you + V-ing?
+- В вопросе am / is / are ставим перед подлежащим. В разговоре почти всегда сокращаем: I'm, he's, we're, isn't, aren't.
+> She isn't listening to me. ~ Она меня не слушает.
+> Are you waiting for someone? ~ Ты кого-то ждёшь?
+> What are you doing? ~ Что ты делаешь?
+#e | Краткие ответы | A1
+= Yes, I am. · No, I'm not. · Yes, she is. · No, they aren't.
+- Отвечая на вопрос с am / is / are, повторяем только вспомогательный глагол, без -ing.
+> Are you coming? — Yes, I am. ~ Ты идёшь? — Да.
+> Is it raining? — No, it isn't. ~ Дождь идёт? — Нет.
+! В утвердительном кратком ответе не сокращаем: Yes, I am (не Yes, I'm).
+#f | Правописание -ing | A1
+= make → making · run → running · lie → lying
+- Немая -e отпадает: write → writing, come → coming. Одна гласная + одна согласная под ударением — согласная удваивается: sit → sitting, stop → stopping, begin → beginning. -ie → -y: die → dying, tie → tying.
+> She's writing an email. ~ Она пишет письмо.
+> Why are you running? ~ Почему ты бежишь?
+> He's lying to us. ~ Он нам врёт.
+! Не удваиваем, если ударение не на последний слог: visit → visiting, open → opening. -ee остаётся: see → seeing.
+
+@gu2
+#a | Факты и общие истины | A1
+= I / you / we / they work · he / she / it works
+- То, что верно всегда или вообще, без привязки к моменту.
+> Water boils at 100 degrees. ~ Вода кипит при 100 градусах.
+> Cats don't like water. ~ Кошки не любят воду.
+> The sun rises in the east. ~ Солнце встаёт на востоке.
+tl: soft -0.95 0.95 всегда
+#b | Привычки и регулярные действия | A1
+= V / V-s + always, usually, often, every day…
+- То, что делаем постоянно или повторяем время от времени.
+> I go to the gym twice a week. ~ Я хожу в зал два раза в неделю.
+> He usually gets up at seven. ~ Он обычно встаёт в семь.
+> We often eat out on Fridays. ~ Мы часто ужинаем в кафе по пятницам.
+tl: dots -0.85 0.85 9
+#c | Окончание -s у he / she / it | A1
+= he works · she watches · it tries · he has · she does · it goes
+- В третьем лице единственного числа добавляем -s. После -s, -sh, -ch, -x, -o пишем -es. Согласная + y → -ies. have → has.
+> She watches a lot of films. ~ Она смотрит много фильмов.
+> My dad fixes everything himself. ~ Папа сам всё чинит.
+> The baby cries at night. ~ Малыш плачет по ночам.
+! Гласная + y — просто -s: play → plays, buy → buys.
+#d | Отрицание и вопрос: do / does | A1
+= I don't work · he doesn't work
+= Do you work? · Does she work?
+- В отрицании и вопросе нужен do / does, а смысловой глагол стоит в начальной форме, без -s: окончание забирает does.
+> He doesn't eat meat. ~ Он не ест мясо.
+> Does she speak French? ~ Она говорит по-французски?
+> Where do you live? ~ Где ты живёшь?
+! Ошибка: Does he likes…? / He doesn't likes… Правильно: Does he like…? He doesn't like…
+#e | Краткие ответы с do / does | A1
+= Yes, I do. · No, I don't. · Yes, she does. · No, he doesn't.
+- Повторяем do / does, смысловой глагол не повторяем.
+> Do you like coffee? — Yes, I do. ~ Ты любишь кофе? — Да.
+> Does it work? — No, it doesn't. ~ Это работает? — Нет.
+#f | Наречия частоты и их место | A2
+= always · usually · often · sometimes · rarely · never
+- Ставим перед смысловым глаголом, но после am / is / are. sometimes можно и в начало фразы.
+> I always forget his name. ~ Я всегда забываю его имя.
+> She's never late. ~ Она никогда не опаздывает.
+> Sometimes we walk to work. ~ Иногда мы ходим на работу пешком.
+! never уже отрицание: I never drink coffee (не I don't never…).
+#g | How often…? и выражения частоты | A2
+= every day · once a week · twice a month · on Mondays · three times a year
+- Такие выражения обычно стоят в конце фразы.
+> How often do you see your parents? ~ Как часто ты видишься с родителями?
+> I call her every evening. ~ Я звоню ей каждый вечер.
+> We go skiing once a year. ~ Мы ездим кататься на лыжах раз в год.
+#h | I promise, I suggest: слово и есть действие | B1
+= I promise · I suggest · I apologise · I agree · I insist
+- Когда само произнесение и есть поступок (обещаю, советую, извиняюсь), используем Present Simple, а не Continuous.
+> I promise I'll call you tonight. ~ Обещаю, что позвоню тебе вечером.
+> I suggest we take a taxi. ~ Предлагаю взять такси.
+> I apologise for the delay. ~ Прошу прощения за задержку.
+
+@gu3
+#a | Сейчас или вообще | A2
+= is / are + V-ing — сейчас · V / V-s — вообще, всегда
+- Continuous — то, что идёт в данный момент. Simple — то, что бывает вообще или постоянно.
+> The kettle is boiling — let's have tea. ~ Чайник кипит — давай пить чай.
+> Water boils at 100 degrees. ~ Вода кипит при 100 градусах.
+> She's speaking Spanish on the phone. She speaks four languages. ~ Она говорит по телефону по-испански. Она говорит на четырёх языках.
+tl: soft -0.95 0.95 вообще;seg -0.15 0.15 сейчас
+#b | Временно или постоянно | A2
+= I'm living (пока) · I live (постоянно)
+- Одна и та же ситуация: если она временная — Continuous, если постоянная — Simple.
+> I'm living with my parents until I find a flat. ~ Пока не найду квартиру, живу у родителей.
+> My parents live in Samara. ~ Мои родители живут в Самаре.
+> He's working nights this month. He usually works days. ~ В этом месяце он работает по ночам. Обычно днём.
+tl: soft -0.95 0.95 обычно;seg -0.4 0.4 пока
+#c | always + Continuous: «вечно он…» | B1
+= be + always + V-ing
+- Действие повторяется слишком часто, и это раздражает или удивляет. Обычная привычка — Simple: He always calls on Sundays.
+> He's always losing his keys! ~ Он вечно теряет ключи!
+> You're always complaining. ~ Ты вечно жалуешься.
+> She's always buying me presents. ~ Она постоянно дарит мне подарки.
+tl: dots -0.8 0.8 11
+#d | Описание ситуации вокруг сейчас | B1
+= It's raining (сейчас) · It rains a lot here (вообще)
+- Погода, работа, учёба: что происходит в этот период — Continuous; как обычно бывает — Simple.
+> It's raining again. ~ Опять идёт дождь.
+> It rains a lot in autumn here. ~ Осенью здесь часто идут дожди.
+> What do you do? — I'm a teacher. What are you doing? — Checking tests. ~ Кем работаешь? — Учитель. Что делаешь? — Проверяю контрольные.
+! What do you do? — вопрос о профессии, а не о том, чем занят сейчас.
+
+@gu4
+#a | Глаголы состояния не ставим в Continuous | A2
+= know, like, want, need, believe, understand, remember, mean, belong, prefer, hate, seem
+- Эти глаголы описывают состояние, а не действие, поэтому даже «прямо сейчас» — Simple.
+> I don't understand this word. ~ Я не понимаю это слово.
+> Do you know where she is? ~ Ты знаешь, где она?
+> This bag belongs to me. ~ Эта сумка принадлежит мне.
+! Ошибка: I'm knowing / I'm wanting. Правильно: I know / I want.
+#b | think: мнение или процесс | B1
+= I think (= считаю) · I'm thinking (= обдумываю)
+- think в значении «полагать, иметь мнение» — Simple. В значении «размышлять, думать о чём-то» — можно Continuous.
+> I think you're right. ~ Я думаю, ты прав.
+> What are you thinking about? ~ О чём ты думаешь?
+> I'm thinking of changing jobs. ~ Подумываю сменить работу.
+#c | see, hear, smell, taste | B1
+= I see / I can see · I'm seeing (= встречаюсь)
+- Восприятие — обычно Simple или can + глагол. I'm seeing someone — встречаюсь, у меня свидание или приём.
+> I can hear music upstairs. ~ Я слышу музыку наверху.
+> This soup tastes great. ~ Этот суп очень вкусный.
+> I'm seeing the doctor tomorrow. ~ Завтра я иду к врачу.
+#d | have: обладание или действие | A2
+= I have a car · I'm having lunch
+- have в значении «иметь» — Simple. В устойчивых сочетаниях действия (have breakfast, a shower, fun, a good time, a party) — можно Continuous.
+> She has two brothers. ~ У неё два брата.
+> We're having dinner — can I call you back? ~ Мы ужинаем — я перезвоню?
+> Are you having a good time? ~ Хорошо проводишь время?
+! Ошибка: I'm having a car. Правильно: I have a car.
+#e | is / is being | B1
+= he is (какой он вообще) · he's being (как ведёт себя сейчас)
+- He's rude — он грубый по характеру. He's being rude — сейчас ведёт себя грубо, обычно он не такой.
+> You're being very quiet today. ~ Ты сегодня какой-то тихий.
+> He's being silly — ignore him. ~ Он дурачится — не обращай внимания.
+> She's very kind. ~ Она очень добрая.
+! Так говорят только о поведении. Нельзя: She's being tired.
+#f | look, feel — можно и так, и так | B1
+= How do you feel? = How are you feeling?
+- О самочувствии и внешнем виде прямо сейчас подходят обе формы, разницы почти нет.
+> You look tired. = You're looking tired. ~ Ты выглядишь усталым.
+> I feel fine. = I'm feeling fine. ~ Я чувствую себя хорошо.
+> How's your back? Is it feeling better? ~ Как спина? Получше?
+#g | I'm loving it: разговорное исключение | B2
+= I'm loving · I'm liking · I'm wanting (разговорно)
+- В живой речи state-глаголы иногда ставят в Continuous, чтобы подчеркнуть, что чувство временное или нарастает.
+> I'm loving this weather! ~ Обожаю эту погоду!
+> I'm liking her more and more. ~ Она нравится мне всё больше.
+> How are you liking your new job? ~ Как тебе новая работа?
+! В письменной и нейтральной речи безопаснее Simple: I love this weather.
+
+@gu5
+#a | Законченное действие в прошлом | A1
+= V-ed / V2
+- Что-то случилось и закончилось в прошлом; время известно или понятно из контекста: yesterday, last week, in 2015, when I was a child.
+> I met her in 2018. ~ Я познакомился с ней в 2018 году.
+> We watched a film last night. ~ Вчера вечером мы смотрели фильм.
+> He left an hour ago. ~ Он ушёл час назад.
+tl: dot -0.5 вчера
+#b | Правильные глаголы: -ed | A1
+= work → worked · live → lived · stop → stopped · study → studied
+- Немая -e: + d. Ударная гласная + согласная: согласная удваивается (plan → planned). Согласная + y → -ied. Гласная + y — просто -ed (play → played).
+> We stopped for coffee. ~ Мы остановились выпить кофе.
+> She studied law. ~ Она училась на юриста.
+> They planned everything. ~ Они всё спланировали.
+#c | Произношение -ed | A2
+= /t/ worked · /d/ played · /ɪd/ wanted
+- После глухих звуков (p, k, s, sh, ch, f) — /t/. После звонких и гласных — /d/. После t и d — отдельный слог /ɪd/.
+> I asked him. (/t/) ~ Я спросил его.
+> She smiled. (/d/) ~ Она улыбнулась.
+> We waited and waited. (/ɪd/) ~ Мы всё ждали и ждали.
+#d | Неправильные глаголы | A1
+= go → went · see → saw · buy → bought · take → took
+- Вторую форму неправильных глаголов просто запоминаем. Она одна для всех лиц.
+> We went to the beach. ~ Мы поехали на пляж.
+> I bought a new phone. ~ Я купил новый телефон.
+> She took a taxi. ~ Она взяла такси.
+#e | Отрицание и вопрос: did | A1
+= I didn't go · Did you go? · What did you do?
+- did забирает прошедшее время, поэтому смысловой глагол — в начальной форме.
+> I didn't see him yesterday. ~ Я не видел его вчера.
+> Did you call your mum? ~ Ты позвонил маме?
+> Where did they go? ~ Куда они пошли?
+! Ошибка: Did you saw…? / I didn't went. Правильно: Did you see…? I didn't go.
+#f | was / were — без did | A1
+= I / he / she / it was · you / we / they were · wasn't / weren't · Was he…?
+- С глаголом be вопрос и отрицание строятся без did.
+> I was tired after work. ~ После работы я был уставшим.
+> Were you at home last night? ~ Ты был дома вчера вечером?
+> The shop wasn't open. ~ Магазин был закрыт.
+#g | Цепочка событий | A2
+= V2, V2 and V2
+- Несколько действий подряд в прошлом, одно за другим, — просто Past Simple.
+> I got up, had a shower and left. ~ Я встал, принял душ и ушёл.
+> He opened the door, looked around and smiled. ~ Он открыл дверь, огляделся и улыбнулся.
+> We landed, took a taxi and went straight to the hotel. ~ Мы приземлились, взяли такси и поехали сразу в отель.
+tl: dot -0.85 1;dot -0.6 2;dot -0.35 3
+#h | ago: сколько времени назад | A2
+= время + ago: two days ago, a long time ago
+- ago отсчитывает назад от момента речи и всегда идёт с Past Simple.
+> I saw him two days ago. ~ Я видел его два дня назад.
+> They moved here ten years ago. ~ Они переехали сюда десять лет назад.
+> How long ago did it happen? ~ Как давно это случилось?
+tl: dot -0.5;brace -0.5 0 two days ago
+! ago ставится после срока: three weeks ago (не ago three weeks).
+
+@gu6
+#a | Действие в процессе в момент прошлого | A2
+= was / were + V-ing
+- В определённый момент прошлого действие уже шло и ещё не закончилось.
+> At 8 o'clock last night I was having dinner. ~ Вчера в восемь вечера я ужинал.
+> What were you doing at midnight? ~ Что ты делал в полночь?
+> This time last year we were living in Turkey. ~ В это время в прошлом году мы жили в Турции.
+tl: seg -0.8 -0.3;tick -0.55 в 8 вечера
+#b | Длинное действие прервано коротким | A2
+= was V-ing … when + V2
+- Длинное фоновое действие — Past Continuous, короткое событие, которое его прервало, — Past Simple.
+> I was cooking when the phone rang. ~ Я готовил, когда зазвонил телефон.
+> She was crossing the road when she saw him. ~ Она переходила дорогу, когда увидела его.
+> While we were walking, it started to rain. ~ Пока мы гуляли, начался дождь.
+tl: seg -0.85 -0.2 готовил;dot -0.5 звонок
+#c | Два действия шли одновременно | B1
+= while + was V-ing, was V-ing
+- Оба действия длились в одно и то же время — оба в Continuous.
+> While I was working, the kids were playing outside. ~ Пока я работал, дети играли на улице.
+> She was reading and he was watching TV. ~ Она читала, а он смотрел телевизор.
+> We were talking while we were waiting. ~ Мы болтали, пока ждали.
+tl: seg -0.8 -0.2;brace -0.8 -0.2 while
+#d | Past Simple или Past Continuous после when | B1
+= when he came, we left (после) · when he came, we were leaving (уже уходили)
+- Simple + Simple: одно за другим. Continuous: действие уже шло, когда произошло другое.
+> When she arrived, we had dinner. ~ Когда она пришла, мы поужинали (после её прихода).
+> When she arrived, we were having dinner. ~ Когда она пришла, мы ужинали (уже сидели за столом).
+> When I got home, they left. / they were leaving. ~ Когда я пришёл, они ушли. / они как раз уходили.
+tl: dot -0.6 пришла;dot -0.35 ужин
+#e | Фон в рассказе | B1
+= was / were + V-ing — фон · V2 — события
+- Continuous рисует обстановку, Simple двигает сюжет вперёд.
+> The sun was shining and birds were singing. Suddenly, a car stopped. ~ Светило солнце, пели птицы. Вдруг остановилась машина.
+> People were dancing. Then the music stopped. ~ Люди танцевали. Потом музыка смолкла.
+> It was getting dark, so we went home. ~ Темнело, поэтому мы пошли домой.
+#f | Образование и вопросы | A2
+= I / he / she / it was · you / we / they were + V-ing
+= wasn't / weren't + V-ing · Was he / Were you + V-ing?
+> I wasn't listening, sorry. ~ Извини, я не слушал.
+> Were you sleeping when I called? ~ Ты спал, когда я звонил?
+> Why was she crying? ~ Почему она плакала?
+- Тот же набор правил, что в Present Continuous, только am / is / are меняем на was / were.
+#g | Глаголы состояния — в Past Simple | B1
+= I knew · I wanted · it seemed (не was knowing)
+- Те же глаголы, что не берут Present Continuous, не берут и Past Continuous.
+> I knew the answer, but I didn't say it. ~ Я знал ответ, но не сказал.
+> At that moment I wanted to leave. ~ В тот момент мне хотелось уйти.
+> She seemed happy. ~ Она казалась счастливой.
+
+@adv1
+#a | Present Simple в репортаже и инструкциях | B2
+= V / V-s — шаг за шагом
+- В спортивном комментарии, демонстрации и пошаговых инструкциях действия идут одно за другим в Present Simple, даже если происходят прямо сейчас.
+> He passes to Silva, Silva shoots — and scores! ~ Он пасует Силве, Силва бьёт — гол!
+> First you cut the onion, then you fry it for two minutes. ~ Сначала режешь лук, потом жаришь две минуты.
+> You go straight on and take the second left. ~ Идёшь прямо и поворачиваешь на второй налево.
+#b | Present Simple в живом рассказе | B2
+= So I go in, and this guy says…
+- Рассказывая анекдот или историю, американцы часто переходят на настоящее время, чтобы было живее.
+> So I walk into the bar and this guy looks at me and says… ~ Короче, захожу я в бар, а этот парень смотрит на меня и говорит…
+> She opens the box and there's nothing inside! ~ Она открывает коробку, а там ничего!
+> A man goes to the doctor and says… ~ Приходит мужик к врачу и говорит…
+#c | Заголовки и подписи | B2
+= Present Simple вместо прошедшего
+- В заголовках новостей и подписях к фото прошедшие события подают в Present Simple — коротко и свежо.
+> Storm hits coast, thousands lose power. ~ Шторм обрушился на побережье, тысячи остались без света.
+> President visits flood zone. ~ Президент посетил зону наводнения.
+> Local girl wins national prize. ~ Местная девочка выиграла национальную премию.
+#d | Тенденции вокруг сейчас | B2
+= more and more people are V-ing
+- Present Continuous описывает тренд, который развивается в наше время.
+> More and more people are working from home. ~ Всё больше людей работают из дома.
+> Young people are reading less. ~ Молодёжь читает меньше.
+> Cities are becoming more expensive. ~ Города становятся дороже.
+tl: seg -0.6 0.3 тренд;arrow 0.1 0.6
+
+@adv2
+#a | State-глаголы в Continuous: постепенно | B2
+= I'm understanding / I'm realising more and more
+- Если состояние меняется или нарастает, глагол состояния можно поставить в Continuous.
+> I'm understanding the rules better now. ~ Теперь я лучше понимаю правила.
+> I'm realising how lucky I am. ~ Я начинаю понимать, как мне повезло.
+> She's resembling her mother more every year. ~ С каждым годом она всё больше похожа на мать.
+#b | Continuous для вежливости | B2
+= I'm hoping… · I'm wondering… · Are you wanting…?
+- Continuous звучит мягче и менее напористо, чем Simple. Удобно для просьб.
+> I'm hoping you can help me. ~ Надеюсь, вы сможете мне помочь.
+> I'm wondering if you have a minute. ~ Не найдётся ли у вас минутки?
+> Are you wanting a table for two? ~ Вам столик на двоих?
+#c | I hear / I'm told: я слышал | B2
+= I hear (that)… · I'm told… · I see (that)…
+- Present Simple с hear, see, gather, understand — сообщаем новость, которую узнали недавно.
+> I hear you're moving to Boston. ~ Слышал, ты переезжаешь в Бостон.
+> I see the price has gone up again. ~ Смотрю, цена опять выросла.
+> I understand you're the new manager. ~ Насколько я понимаю, вы новый менеджер.
+#d | It says / she tells me | B2
+= the sign / letter / article says… · she tells me…
+- О том, что написано в тексте или что нам передали, говорим в Present Simple.
+> The sign says "No parking". ~ На знаке написано «Парковка запрещена».
+> The article says prices will fall. ~ В статье сказано, что цены упадут.
+> My doctor tells me I need more sleep. ~ Мой врач говорит, что мне нужно больше спать.
+#e | Continuous о повторении в отрезке | B2
+= I'm getting up early this week
+- Повторяющееся действие в ограниченный период — Continuous, потому что период временный.
+> I'm getting up at six this week. ~ На этой неделе я встаю в шесть.
+> He's taking the bus while his car is in the shop. ~ Пока машина в ремонте, он ездит на автобусе.
+> She's visiting her grandma every day this month. ~ В этом месяце она навещает бабушку каждый день.
+tl: soft -0.5 0.5 эта неделя;dots -0.4 0.4 5
+
+@adv4
+#a | Рассказ: фон, события, предыстория | B2
+= was V-ing (фон) · V2 (события) · had V3 (ещё раньше)
+- В истории три слоя: обстановка — Past Continuous, ход событий — Past Simple, то, что случилось ещё раньше, — Past Perfect.
+> It was raining. I was waiting for the bus. I had missed the first one. ~ Шёл дождь. Я ждал автобус. Первый я пропустил.
+> We were sitting in the café when Mark walked in. He had just come back from Asia. ~ Мы сидели в кафе, когда вошёл Марк. Он только что вернулся из Азии.
+> She was smiling. She had finally got the job. ~ Она улыбалась. Наконец-то она получила эту работу.
+tl: dot -0.85 раньше;seg -0.6 -0.25 фон;dot -0.4 событие
+#b | I was wondering: вежливая просьба | B2
+= I was wondering if… · I was hoping… · I was thinking…
+- Past Continuous делает просьбу или предложение ещё мягче, чем настоящее время. Речь идёт о настоящем.
+> I was wondering if you could help me. ~ Не могли бы вы мне помочь?
+> I was hoping we could talk. ~ Я надеялся, что мы сможем поговорить.
+> I was thinking we could order pizza. ~ Я тут подумал: может, закажем пиццу?
+#c | was always V-ing: раздражало | B2
+= was / were always + V-ing
+- Как и в настоящем, always с Continuous — привычка, которая раздражала.
+> My brother was always taking my things. ~ Брат вечно брал мои вещи.
+> She was always complaining about something. ~ Она вечно на что-то жаловалась.
+> The neighbours were always arguing. ~ Соседи вечно ругались.
+#d | Past Continuous о плане, который не сбылся | B2
+= I was leaving, but… · We were meeting at 6, but…
+- Continuous о договорённости в прошлом, которая сорвалась.
+> I was leaving at five, but my boss stopped me. ~ Я собирался уйти в пять, но начальник меня задержал.
+> We were having a party, but we cancelled it. ~ У нас должна была быть вечеринка, но мы её отменили.
+> She was flying to Rome, but the flight was cancelled. ~ Она должна была лететь в Рим, но рейс отменили.

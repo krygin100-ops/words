@@ -1,0 +1,107 @@
+{
+ "id": "gu014",
+ "book": "gu",
+ "unit": 14,
+ "title": "Present Perfect или Past Simple (2)",
+ "en": "I have done / I did (2)",
+ "section": "perfect",
+ "file": "02_perfect/gu014_pp_vs_past_2.json",
+ "cards": [
+  {
+   "id": "gu014a",
+   "letter": "A",
+   "title": "today, this morning: открыт или закрыт период",
+   "level": "B1",
+   "form": "this morning — ещё утро → have V3 · уже день → V2",
+   "rule": "Если отрезок ещё идёт — Perfect. Если закончился — Past.",
+   "examples": [
+    {
+     "en": "I've had two coffees this morning. (сейчас 10 утра)",
+     "ru": "Сегодня утром я выпил два кофе."
+    },
+    {
+     "en": "I had two coffees this morning. (сейчас вечер)",
+     "ru": "Утром я выпил два кофе."
+    },
+    {
+     "en": "Have you seen Kate today?",
+     "ru": "Ты видел Кейт сегодня?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu014b",
+   "letter": "B",
+   "title": "Живу до сих пор или жил раньше",
+   "level": "B1",
+   "form": "I've lived here for 5 years (живу) · I lived there for 5 years (жил)",
+   "rule": "Период с for: Perfect — продолжается сейчас, Past — закончился.",
+   "examples": [
+    {
+     "en": "He's worked at the bank for 20 years.",
+     "ru": "Он 20 лет работает в банке."
+    },
+    {
+     "en": "He worked at the bank for 20 years before he retired.",
+     "ru": "Он проработал в банке 20 лет до пенсии."
+    },
+    {
+     "en": "We've been friends since school. / We were friends at school.",
+     "ru": "Мы дружим со школы. / Мы дружили в школе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu014c",
+   "letter": "C",
+   "title": "Американская норма: Did you eat yet?",
+   "level": "B1",
+   "form": "just / already / yet + Past Simple (США)",
+   "rule": "В американском английском с just, already, yet часто говорят Past Simple. Обе формы правильные.",
+   "examples": [
+    {
+     "en": "I just saw her. = I've just seen her.",
+     "ru": "Я только что её видел."
+    },
+    {
+     "en": "Did you eat yet? = Have you eaten yet?",
+     "ru": "Ты уже поел?"
+    },
+    {
+     "en": "I already told you. = I've already told you.",
+     "ru": "Я тебе уже сказал."
+    }
+   ],
+   "note": "Это касается только just, already, yet. Опыт (ever / never) и «уже час» в США тоже Perfect.",
+   "image": null
+  },
+  {
+   "id": "gu014d",
+   "letter": "D",
+   "title": "Вопрос When…? — всегда Past",
+   "level": "A2",
+   "form": "When did you…? (не When have you…?)",
+   "rule": "Вопрос о времени события требует Past Simple.",
+   "examples": [
+    {
+     "en": "When did you buy it?",
+     "ru": "Когда ты это купил?"
+    },
+    {
+     "en": "When did she leave?",
+     "ru": "Когда она ушла?"
+    },
+    {
+     "en": "What time did the film start?",
+     "ru": "Во сколько начался фильм?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "adv010",
+ "book": "adv",
+ "unit": 10,
+ "title": "Углубление: настоящие о будущем",
+ "en": "present for future",
+ "section": "future",
+ "file": "03_future/adv010_present_for_future.json",
+ "cards": [
+  {
+   "id": "adv010a",
+   "letter": "A",
+   "title": "Present Simple о личном графике",
+   "level": "B2",
+   "form": "I start my new job on Monday.",
+   "rule": "О фиксированных событиях личного графика, похожих на расписание, тоже говорят Present Simple.",
+   "examples": [
+    {
+     "en": "I start my new job on Monday.",
+     "ru": "В понедельник я выхожу на новую работу."
+    },
+    {
+     "en": "We fly out on the 15th.",
+     "ru": "Мы улетаем 15-го."
+    },
+    {
+     "en": "My exams finish next week.",
+     "ru": "Мои экзамены заканчиваются на следующей неделе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv010b",
+   "letter": "B",
+   "title": "Continuous или going to: почти одно и то же",
+   "level": "B2",
+   "form": "I'm meeting / I'm going to meet her at 6",
+   "rule": "Обе формы подходят для планов. Continuous подчёркивает договорённость с кем-то, going to — моё намерение.",
+   "examples": [
+    {
+     "en": "I'm seeing Max tonight. (договорились)",
+     "ru": "Вечером я встречаюсь с Максом."
+    },
+    {
+     "en": "I'm going to see Max tonight. (собираюсь)",
+     "ru": "Вечером я увижусь с Максом."
+    },
+    {
+     "en": "I'm going to clean the flat. (не I'm cleaning — ни с кем не договаривался)",
+     "ru": "Я буду убирать квартиру."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv010c",
+   "letter": "C",
+   "title": "I hope / what if + Present Simple",
+   "level": "B2",
+   "form": "I hope you have a good time · What if it rains?",
+   "rule": "После hope, what if, suppose о будущем часто Present Simple.",
+   "examples": [
+    {
+     "en": "I hope you feel better soon.",
+     "ru": "Надеюсь, тебе скоро станет лучше."
+    },
+    {
+     "en": "What if they don't come?",
+     "ru": "А что, если они не придут?"
+    },
+    {
+     "en": "Suppose you lose your job — what will you do?",
+     "ru": "Допустим, ты потеряешь работу — что будешь делать?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv010d",
+   "letter": "D",
+   "title": "be due to: ожидается по плану",
+   "level": "B2",
+   "form": "be due to + V · be due + время",
+   "rule": "Событие должно произойти по расписанию или плану.",
+   "examples": [
+    {
+     "en": "The train is due to arrive at 6:40.",
+     "ru": "Поезд должен прибыть в 6:40."
+    },
+    {
+     "en": "The baby is due in March.",
+     "ru": "Ребёнок должен родиться в марте."
+    },
+    {
+     "en": "The report is due on Friday.",
+     "ru": "Отчёт нужно сдать в пятницу."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

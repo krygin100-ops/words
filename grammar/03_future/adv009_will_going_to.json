@@ -1,0 +1,107 @@
+{
+ "id": "adv009",
+ "book": "adv",
+ "unit": 9,
+ "title": "Углубление: will и going to",
+ "en": "will / going to",
+ "section": "future",
+ "file": "03_future/adv009_will_going_to.json",
+ "cards": [
+  {
+   "id": "adv009a",
+   "letter": "A",
+   "title": "will в официальных объявлениях",
+   "level": "B2",
+   "form": "The meeting will start at 10.",
+   "rule": "В официальной речи и на письме о планах часто говорят will, а не going to или Continuous.",
+   "examples": [
+    {
+     "en": "The museum will be closed on Monday.",
+     "ru": "В понедельник музей будет закрыт."
+    },
+    {
+     "en": "Flight 207 will depart from gate 12.",
+     "ru": "Рейс 207 отправится от выхода 12."
+    },
+    {
+     "en": "The new law will come into force in May.",
+     "ru": "Новый закон вступит в силу в мае."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv009b",
+   "letter": "B",
+   "title": "will в главной части условного",
+   "level": "B2",
+   "form": "If…, … will + V (не going to)",
+   "rule": "В последствиях условия обычно will, хотя going to тоже встречается.",
+   "examples": [
+    {
+     "en": "If you drop it, it'll break.",
+     "ru": "Если уронишь, разобьётся."
+    },
+    {
+     "en": "If we leave now, we'll catch the train.",
+     "ru": "Если выйдем сейчас, успеем на поезд."
+    },
+    {
+     "en": "If you're going to drive, you shouldn't drink.",
+     "ru": "Если собираешься садиться за руль, не пей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv009c",
+   "letter": "C",
+   "title": "going to — неформально, will — нейтрально",
+   "level": "B2",
+   "form": "разговор: going to · письмо: will",
+   "rule": "В живой речи о планах чаще going to. В текстах и официально — will.",
+   "examples": [
+    {
+     "en": "I'm going to start running.",
+     "ru": "Я начну бегать."
+    },
+    {
+     "en": "The company will open three new stores.",
+     "ru": "Компания откроет три новых магазина."
+    },
+    {
+     "en": "We're going to need more chairs.",
+     "ru": "Нам понадобится больше стульев."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv009d",
+   "letter": "D",
+   "title": "will для уверенных выводов о настоящем",
+   "level": "C1",
+   "form": "That'll be the postman. (= наверняка это почтальон)",
+   "rule": "will может выражать уверенное предположение о настоящем.",
+   "examples": [
+    {
+     "en": "There's someone at the door. — That'll be Tom.",
+     "ru": "Кто-то пришёл. — Это, наверное, Том."
+    },
+    {
+     "en": "Don't call now, she'll be asleep.",
+     "ru": "Не звони сейчас, она наверняка спит."
+    },
+    {
+     "en": "You'll be tired after the trip.",
+     "ru": "Ты, должно быть, устал после поездки."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

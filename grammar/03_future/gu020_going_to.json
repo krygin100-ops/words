@@ -1,0 +1,131 @@
+{
+ "id": "gu020",
+ "book": "gu",
+ "unit": 20,
+ "title": "be going to: намерение и признаки",
+ "en": "I'm going to do",
+ "section": "future",
+ "file": "03_future/gu020_going_to.json",
+ "cards": [
+  {
+   "id": "gu020a",
+   "letter": "A",
+   "title": "going to: решил заранее",
+   "level": "A2",
+   "form": "am / is / are going to + V",
+   "rule": "Намерение: решение принято раньше, сейчас мы о нём сообщаем.",
+   "examples": [
+    {
+     "en": "I'm going to buy a new laptop.",
+     "ru": "Я собираюсь купить новый ноутбук."
+    },
+    {
+     "en": "We're going to paint the bedroom this weekend.",
+     "ru": "На выходных мы будем красить спальню."
+    },
+    {
+     "en": "What are you going to do after college?",
+     "ru": "Чем ты собираешься заниматься после колледжа?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020a.png"
+  },
+  {
+   "id": "gu020b",
+   "letter": "B",
+   "title": "going to: видно, что сейчас случится",
+   "level": "A2",
+   "form": "It's going to + V (есть признаки)",
+   "rule": "Прогноз по тому, что видим прямо сейчас.",
+   "examples": [
+    {
+     "en": "Look at those clouds. It's going to rain.",
+     "ru": "Посмотри на тучи. Сейчас пойдёт дождь."
+    },
+    {
+     "en": "Watch out! You're going to fall!",
+     "ru": "Осторожно! Ты сейчас упадёшь!"
+    },
+    {
+     "en": "She's going to have a baby in May.",
+     "ru": "В мае у неё будет ребёнок."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020b.png"
+  },
+  {
+   "id": "gu020c",
+   "letter": "C",
+   "title": "was going to: собирался, но…",
+   "level": "B1",
+   "form": "was / were going to + V",
+   "rule": "Намерение в прошлом, которое часто так и не осуществилось.",
+   "examples": [
+    {
+     "en": "I was going to call you, but I forgot.",
+     "ru": "Я собирался тебе позвонить, но забыл."
+    },
+    {
+     "en": "We were going to go out, but it started raining.",
+     "ru": "Мы хотели выйти, но начался дождь."
+    },
+    {
+     "en": "She was going to quit, but they gave her a raise.",
+     "ru": "Она собиралась уволиться, но ей подняли зарплату."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020c.png"
+  },
+  {
+   "id": "gu020d",
+   "letter": "D",
+   "title": "gonna: как говорят в речи",
+   "level": "A2",
+   "form": "going to → gonna (только в речи)",
+   "rule": "В разговорном американском going to почти всегда звучит как gonna. На письме — going to.",
+   "examples": [
+    {
+     "en": "I'm gonna grab a coffee.",
+     "ru": "Пойду возьму кофе."
+    },
+    {
+     "en": "It's gonna be fine.",
+     "ru": "Всё будет хорошо."
+    },
+    {
+     "en": "What are you gonna do?",
+     "ru": "Что будешь делать?"
+    }
+   ],
+   "note": "gonna только перед глаголом: I'm going to the shop (не gonna the shop).",
+   "image": null
+  },
+  {
+   "id": "gu020e",
+   "letter": "E",
+   "title": "going to go = going to",
+   "level": "A2",
+   "form": "I'm going to go → I'm going",
+   "rule": "Вместо going to go и going to come часто говорят просто going / coming.",
+   "examples": [
+    {
+     "en": "I'm going to the gym later.",
+     "ru": "Попозже я пойду в зал."
+    },
+    {
+     "en": "Are you coming with us?",
+     "ru": "Ты идёшь с нами?"
+    },
+    {
+     "en": "We're going to Spain in July.",
+     "ru": "В июле мы едем в Испанию."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

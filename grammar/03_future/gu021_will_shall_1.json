@@ -1,0 +1,131 @@
+{
+ "id": "gu021",
+ "book": "gu",
+ "unit": 21,
+ "title": "will / shall: решение сейчас, предложение, обещание",
+ "en": "will / shall (1)",
+ "section": "future",
+ "file": "03_future/gu021_will_shall_1.json",
+ "cards": [
+  {
+   "id": "gu021a",
+   "letter": "A",
+   "title": "will: решаю прямо сейчас",
+   "level": "A2",
+   "form": "will + V · I'll",
+   "rule": "Решение принимается в момент речи, раньше его не было.",
+   "examples": [
+    {
+     "en": "The phone's ringing. — I'll get it.",
+     "ru": "Телефон звонит. — Я отвечу."
+    },
+    {
+     "en": "I'm cold. — I'll close the window.",
+     "ru": "Мне холодно. — Я закрою окно."
+    },
+    {
+     "en": "I think I'll have the chicken.",
+     "ru": "Пожалуй, я возьму курицу."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu021a.png"
+  },
+  {
+   "id": "gu021b",
+   "letter": "B",
+   "title": "will: предложение, обещание, согласие",
+   "level": "A2",
+   "form": "I'll help · I'll pay you back · OK, I'll do it",
+   "rule": "Предлагаем помощь, обещаем, соглашаемся — will.",
+   "examples": [
+    {
+     "en": "That bag looks heavy. I'll carry it.",
+     "ru": "Сумка, похоже, тяжёлая. Давай я понесу."
+    },
+    {
+     "en": "I'll pay you back tomorrow, I promise.",
+     "ru": "Я верну тебе завтра, обещаю."
+    },
+    {
+     "en": "Can you help me? — Sure, I'll do it.",
+     "ru": "Поможешь? — Конечно, сделаю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu021c",
+   "letter": "C",
+   "title": "won't: не хочет, отказывается",
+   "level": "B1",
+   "form": "won't + V (= отказывается)",
+   "rule": "won't о людях — «не хочет, отказывается». О вещах — «не работает, не поддаётся».",
+   "examples": [
+    {
+     "en": "He won't listen to me.",
+     "ru": "Он не хочет меня слушать."
+    },
+    {
+     "en": "The door won't open.",
+     "ru": "Дверь никак не открывается."
+    },
+    {
+     "en": "My son won't eat vegetables.",
+     "ru": "Мой сын отказывается есть овощи."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu021d",
+   "letter": "D",
+   "title": "Shall I…? Shall we…?",
+   "level": "B1",
+   "form": "Shall I + V? · Shall we + V?",
+   "rule": "Предлагаем что-то сделать или спрашиваем совета. В США чаще Should I…?, Do you want me to…?, Let's…",
+   "examples": [
+    {
+     "en": "Shall I open the window?",
+     "ru": "Открыть окно?"
+    },
+    {
+     "en": "Shall we go?",
+     "ru": "Пойдём?"
+    },
+    {
+     "en": "What shall we do tonight?",
+     "ru": "Что будем делать вечером?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu021e",
+   "letter": "E",
+   "title": "will — не для решённого заранее",
+   "level": "A2",
+   "form": "решил заранее → going to · решаю сейчас → will",
+   "rule": "Если решение уже принято, will звучит странно.",
+   "examples": [
+    {
+     "en": "I'm going to see a film tonight. I've got tickets.",
+     "ru": "Вечером я иду в кино. У меня билеты."
+    },
+    {
+     "en": "Oh, there's a new film on. I'll go and see it.",
+     "ru": "О, вышел новый фильм. Схожу посмотрю."
+    },
+    {
+     "en": "We're going to get married next year.",
+     "ru": "В следующем году мы поженимся."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

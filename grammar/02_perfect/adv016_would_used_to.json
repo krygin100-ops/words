@@ -1,0 +1,107 @@
+{
+ "id": "adv016",
+ "book": "adv",
+ "unit": 16,
+ "title": "Углубление: will / would о привычках, used to",
+ "en": "would / used to",
+ "section": "perfect",
+ "file": "02_perfect/adv016_would_used_to.json",
+ "cards": [
+  {
+   "id": "adv016a",
+   "letter": "A",
+   "title": "would: ностальгия о привычках",
+   "level": "B2",
+   "form": "would + V (повторялось в прошлом)",
+   "rule": "would описывает типичные повторяющиеся действия в прошлом, часто в воспоминаниях.",
+   "examples": [
+    {
+     "en": "Every summer we would go to the lake.",
+     "ru": "Каждое лето мы ездили на озеро."
+    },
+    {
+     "en": "Grandpa would tell us stories every night.",
+     "ru": "Дедушка каждый вечер рассказывал нам истории."
+    },
+    {
+     "en": "We would play outside until dark.",
+     "ru": "Мы играли на улице до темноты."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv016a.png"
+  },
+  {
+   "id": "adv016b",
+   "letter": "B",
+   "title": "would — не для состояний",
+   "level": "B2",
+   "form": "used to have / be / live (не would have)",
+   "rule": "would только для действий. Для состояний — used to.",
+   "examples": [
+    {
+     "en": "I used to have a bike.",
+     "ru": "Раньше у меня был велосипед."
+    },
+    {
+     "en": "We used to live in a small town.",
+     "ru": "Раньше мы жили в маленьком городе."
+    },
+    {
+     "en": "She used to be very shy.",
+     "ru": "Раньше она была очень застенчивой."
+    }
+   ],
+   "note": "Ошибка: I would have a bike when I was a kid.",
+   "image": null
+  },
+  {
+   "id": "adv016c",
+   "letter": "C",
+   "title": "will: типичное поведение сейчас",
+   "level": "B2",
+   "form": "will + V (так всегда бывает)",
+   "rule": "will описывает то, как человек или вещь обычно себя ведёт.",
+   "examples": [
+    {
+     "en": "He'll sit there for hours without saying a word.",
+     "ru": "Он может часами сидеть, не говоря ни слова."
+    },
+    {
+     "en": "My car won't start when it's cold.",
+     "ru": "Моя машина не заводится в холод."
+    },
+    {
+     "en": "Kids will be kids.",
+     "ru": "Дети есть дети."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv016d",
+   "letter": "D",
+   "title": "WILL / WOULD с ударением — раздражение",
+   "level": "C1",
+   "form": "She WILL leave the door open! · He WOULD say that.",
+   "rule": "Если сделать ударение на will / would, получится упрёк: «вечно он так».",
+   "examples": [
+    {
+     "en": "She will leave her shoes in the hall!",
+     "ru": "Вечно она бросает туфли в коридоре!"
+    },
+    {
+     "en": "He would forget my birthday.",
+     "ru": "Ну конечно, он забыл мой день рождения."
+    },
+    {
+     "en": "You would say that, wouldn't you?",
+     "ru": "Кто бы сомневался, что ты так скажешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

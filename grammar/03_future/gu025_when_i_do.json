@@ -1,0 +1,107 @@
+{
+ "id": "gu025",
+ "book": "gu",
+ "unit": 25,
+ "title": "when / if / as soon as + настоящее о будущем",
+ "en": "when I do / when I have done",
+ "section": "future",
+ "file": "03_future/gu025_when_i_do.json",
+ "cards": [
+  {
+   "id": "gu025a",
+   "letter": "A",
+   "title": "when / after / as soon as + настоящее",
+   "level": "A2",
+   "form": "when / after / before / until / as soon as + Present Simple (о будущем)",
+   "rule": "В придаточных времени о будущем ставим Present Simple, а will — только в главной части.",
+   "examples": [
+    {
+     "en": "I'll call you when I get home.",
+     "ru": "Я позвоню, когда приду домой."
+    },
+    {
+     "en": "Wait here until I come back.",
+     "ru": "Жди здесь, пока я не вернусь."
+    },
+    {
+     "en": "As soon as it stops raining, we'll go out.",
+     "ru": "Как только кончится дождь, выйдем."
+    }
+   ],
+   "note": "Ошибка: when I will get home. Правильно: when I get home.",
+   "image": null
+  },
+  {
+   "id": "gu025b",
+   "letter": "B",
+   "title": "when I've done: сначала закончу",
+   "level": "B1",
+   "form": "when / after / until + Present Perfect (о будущем)",
+   "rule": "Present Perfect подчёркивает, что одно действие завершится до другого.",
+   "examples": [
+    {
+     "en": "I'll lend you the book when I've read it.",
+     "ru": "Дам тебе книгу, когда дочитаю."
+    },
+    {
+     "en": "You can go after you've finished your homework.",
+     "ru": "Пойдёшь, когда сделаешь уроки."
+    },
+    {
+     "en": "Don't say anything until I've spoken to him.",
+     "ru": "Ничего не говори, пока я с ним не поговорю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu025c",
+   "letter": "C",
+   "title": "if или when",
+   "level": "A2",
+   "form": "when — точно случится · if — может, случится",
+   "rule": "when — событие произойдёт наверняка. if — возможно, произойдёт.",
+   "examples": [
+    {
+     "en": "When I see Tom, I'll tell him. (точно увижу)",
+     "ru": "Когда увижу Тома, скажу ему."
+    },
+    {
+     "en": "If I see Tom, I'll tell him. (может, увижу)",
+     "ru": "Если увижу Тома, скажу ему."
+    },
+    {
+     "en": "If it's sunny tomorrow, we'll go to the beach.",
+     "ru": "Если завтра будет солнечно, поедем на пляж."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu025d",
+   "letter": "D",
+   "title": "Где will после when всё-таки можно",
+   "level": "B1",
+   "form": "I don't know when he'll come (это вопрос, а не условие)",
+   "rule": "Если when / if вводит косвенный вопрос («не знаю, когда / ли»), будущее ставим как обычно — с will.",
+   "examples": [
+    {
+     "en": "I don't know when she'll be back.",
+     "ru": "Не знаю, когда она вернётся."
+    },
+    {
+     "en": "I wonder if it'll rain.",
+     "ru": "Интересно, пойдёт ли дождь."
+    },
+    {
+     "en": "Do you know when the results will come out?",
+     "ru": "Ты не знаешь, когда будут результаты?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

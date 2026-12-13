@@ -1,0 +1,199 @@
+{
+ "id": "gu002",
+ "book": "gu",
+ "unit": 2,
+ "title": "Present Simple: факты и привычки",
+ "en": "I do",
+ "section": "present",
+ "file": "01_present/gu002_present_simple.json",
+ "cards": [
+  {
+   "id": "gu002a",
+   "letter": "A",
+   "title": "Факты и общие истины",
+   "level": "A1",
+   "form": "I / you / we / they work · he / she / it works",
+   "rule": "То, что верно всегда или вообще, без привязки к моменту.",
+   "examples": [
+    {
+     "en": "Water boils at 100 degrees.",
+     "ru": "Вода кипит при 100 градусах."
+    },
+    {
+     "en": "Cats don't like water.",
+     "ru": "Кошки не любят воду."
+    },
+    {
+     "en": "The sun rises in the east.",
+     "ru": "Солнце встаёт на востоке."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002a.png"
+  },
+  {
+   "id": "gu002b",
+   "letter": "B",
+   "title": "Привычки и регулярные действия",
+   "level": "A1",
+   "form": "V / V-s + always, usually, often, every day…",
+   "rule": "То, что делаем постоянно или повторяем время от времени.",
+   "examples": [
+    {
+     "en": "I go to the gym twice a week.",
+     "ru": "Я хожу в зал два раза в неделю."
+    },
+    {
+     "en": "He usually gets up at seven.",
+     "ru": "Он обычно встаёт в семь."
+    },
+    {
+     "en": "We often eat out on Fridays.",
+     "ru": "Мы часто ужинаем в кафе по пятницам."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002b.png"
+  },
+  {
+   "id": "gu002c",
+   "letter": "C",
+   "title": "Окончание -s у he / she / it",
+   "level": "A1",
+   "form": "he works · she watches · it tries · he has · she does · it goes",
+   "rule": "В третьем лице единственного числа добавляем -s. После -s, -sh, -ch, -x, -o пишем -es. Согласная + y → -ies. have → has.",
+   "examples": [
+    {
+     "en": "She watches a lot of films.",
+     "ru": "Она смотрит много фильмов."
+    },
+    {
+     "en": "My dad fixes everything himself.",
+     "ru": "Папа сам всё чинит."
+    },
+    {
+     "en": "The baby cries at night.",
+     "ru": "Малыш плачет по ночам."
+    }
+   ],
+   "note": "Гласная + y — просто -s: play → plays, buy → buys.",
+   "image": null
+  },
+  {
+   "id": "gu002d",
+   "letter": "D",
+   "title": "Отрицание и вопрос: do / does",
+   "level": "A1",
+   "form": "I don't work · he doesn't work · Do you work? · Does she work?",
+   "rule": "В отрицании и вопросе нужен do / does, а смысловой глагол стоит в начальной форме, без -s: окончание забирает does.",
+   "examples": [
+    {
+     "en": "He doesn't eat meat.",
+     "ru": "Он не ест мясо."
+    },
+    {
+     "en": "Does she speak French?",
+     "ru": "Она говорит по-французски?"
+    },
+    {
+     "en": "Where do you live?",
+     "ru": "Где ты живёшь?"
+    }
+   ],
+   "note": "Ошибка: Does he likes…? / He doesn't likes… Правильно: Does he like…? He doesn't like…",
+   "image": null
+  },
+  {
+   "id": "gu002e",
+   "letter": "E",
+   "title": "Краткие ответы с do / does",
+   "level": "A1",
+   "form": "Yes, I do. · No, I don't. · Yes, she does. · No, he doesn't.",
+   "rule": "Повторяем do / does, смысловой глагол не повторяем.",
+   "examples": [
+    {
+     "en": "Do you like coffee? — Yes, I do.",
+     "ru": "Ты любишь кофе? — Да."
+    },
+    {
+     "en": "Does it work? — No, it doesn't.",
+     "ru": "Это работает? — Нет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu002f",
+   "letter": "F",
+   "title": "Наречия частоты и их место",
+   "level": "A2",
+   "form": "always · usually · often · sometimes · rarely · never",
+   "rule": "Ставим перед смысловым глаголом, но после am / is / are. sometimes можно и в начало фразы.",
+   "examples": [
+    {
+     "en": "I always forget his name.",
+     "ru": "Я всегда забываю его имя."
+    },
+    {
+     "en": "She's never late.",
+     "ru": "Она никогда не опаздывает."
+    },
+    {
+     "en": "Sometimes we walk to work.",
+     "ru": "Иногда мы ходим на работу пешком."
+    }
+   ],
+   "note": "never уже отрицание: I never drink coffee (не I don't never…).",
+   "image": null
+  },
+  {
+   "id": "gu002g",
+   "letter": "G",
+   "title": "How often…? и выражения частоты",
+   "level": "A2",
+   "form": "every day · once a week · twice a month · on Mondays · three times a year",
+   "rule": "Такие выражения обычно стоят в конце фразы.",
+   "examples": [
+    {
+     "en": "How often do you see your parents?",
+     "ru": "Как часто ты видишься с родителями?"
+    },
+    {
+     "en": "I call her every evening.",
+     "ru": "Я звоню ей каждый вечер."
+    },
+    {
+     "en": "We go skiing once a year.",
+     "ru": "Мы ездим кататься на лыжах раз в год."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu002h",
+   "letter": "H",
+   "title": "I promise, I suggest: слово и есть действие",
+   "level": "B1",
+   "form": "I promise · I suggest · I apologise · I agree · I insist",
+   "rule": "Когда само произнесение и есть поступок (обещаю, советую, извиняюсь), используем Present Simple, а не Continuous.",
+   "examples": [
+    {
+     "en": "I promise I'll call you tonight.",
+     "ru": "Обещаю, что позвоню тебе вечером."
+    },
+    {
+     "en": "I suggest we take a taxi.",
+     "ru": "Предлагаю взять такси."
+    },
+    {
+     "en": "I apologise for the delay.",
+     "ru": "Прошу прощения за задержку."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

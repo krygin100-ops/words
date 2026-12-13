@@ -1,0 +1,131 @@
+{
+ "id": "gu017",
+ "book": "gu",
+ "unit": 17,
+ "title": "have и have got",
+ "en": "have / have got",
+ "section": "perfect",
+ "file": "02_perfect/gu017_have_have_got.json",
+ "cards": [
+  {
+   "id": "gu017a",
+   "letter": "A",
+   "title": "have и have got: иметь",
+   "level": "A2",
+   "form": "I have = I've got · she has = she's got",
+   "rule": "Оба варианта значат «иметь, у меня есть». have got — разговорный, чаще в Британии. В США обычно просто have, но I've got тоже слышно.",
+   "examples": [
+    {
+     "en": "I have two sisters. = I've got two sisters.",
+     "ru": "У меня две сестры."
+    },
+    {
+     "en": "She has blue eyes. = She's got blue eyes.",
+     "ru": "У неё голубые глаза."
+    },
+    {
+     "en": "We've got a problem.",
+     "ru": "У нас проблема."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu017b",
+   "letter": "B",
+   "title": "Вопросы и отрицания",
+   "level": "A2",
+   "form": "Do you have…? · I don't have… (have) · Have you got…? · I haven't got… (have got)",
+   "rule": "С have — через do / does. С have got — переставляем have.",
+   "examples": [
+    {
+     "en": "Do you have a pen?",
+     "ru": "У тебя есть ручка?"
+    },
+    {
+     "en": "I don't have time.",
+     "ru": "У меня нет времени."
+    },
+    {
+     "en": "Has she got a car? — No, she hasn't.",
+     "ru": "У неё есть машина? — Нет."
+    }
+   ],
+   "note": "Не смешиваем: Do you have got…? — ошибка.",
+   "image": null
+  },
+  {
+   "id": "gu017c",
+   "letter": "C",
+   "title": "В прошедшем — только had",
+   "level": "A2",
+   "form": "I had · Did you have…? · I didn't have…",
+   "rule": "have got в прошедшем для обладания не используют.",
+   "examples": [
+    {
+     "en": "I had a dog when I was a kid.",
+     "ru": "В детстве у меня была собака."
+    },
+    {
+     "en": "Did you have a good time?",
+     "ru": "Хорошо провёл время?"
+    },
+    {
+     "en": "We didn't have enough money.",
+     "ru": "Нам не хватало денег."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu017d",
+   "letter": "D",
+   "title": "have для действий — без got",
+   "level": "A2",
+   "form": "have breakfast · a shower · a party · fun · a look · a baby",
+   "rule": "В значении действия have ведёт себя как обычный глагол: может быть в Continuous, вопрос — с do.",
+   "examples": [
+    {
+     "en": "I have breakfast at eight.",
+     "ru": "Я завтракаю в восемь."
+    },
+    {
+     "en": "We're having a party on Saturday.",
+     "ru": "У нас в субботу вечеринка."
+    },
+    {
+     "en": "Did you have a nice weekend?",
+     "ru": "Хорошо провёл выходные?"
+    }
+   ],
+   "note": "Нельзя: I've got breakfast at eight.",
+   "image": null
+  },
+  {
+   "id": "gu017e",
+   "letter": "E",
+   "title": "have got to = have to",
+   "level": "B1",
+   "form": "I've got to go · gotta (разговорно)",
+   "rule": "have got to — «надо, приходится». В речи американцев часто звучит как gotta.",
+   "examples": [
+    {
+     "en": "I've got to go now.",
+     "ru": "Мне пора идти."
+    },
+    {
+     "en": "You've got to try this cake!",
+     "ru": "Ты обязан попробовать этот торт!"
+    },
+    {
+     "en": "We gotta hurry.",
+     "ru": "Нам надо спешить."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

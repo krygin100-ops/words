@@ -1,0 +1,107 @@
+{
+ "id": "gu023",
+ "book": "gu",
+ "unit": 23,
+ "title": "will или going to",
+ "en": "I will / I'm going to",
+ "section": "future",
+ "file": "03_future/gu023_will_vs_going_to.json",
+ "cards": [
+  {
+   "id": "gu023a",
+   "letter": "A",
+   "title": "will — решение принято сейчас",
+   "level": "A2",
+   "form": "I'll + V (только что решил)",
+   "rule": "Решение рождается в момент речи. До этого плана не было.",
+   "examples": [
+    {
+     "en": "We're out of milk. — Oh, I'll buy some.",
+     "ru": "Молоко кончилось. — А, я куплю."
+    },
+    {
+     "en": "It's late. I'll take a taxi.",
+     "ru": "Уже поздно. Возьму такси."
+    },
+    {
+     "en": "I'll call him right now.",
+     "ru": "Позвоню ему прямо сейчас."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023a.png"
+  },
+  {
+   "id": "gu023b",
+   "letter": "B",
+   "title": "going to — решение принято раньше",
+   "level": "A2",
+   "form": "I'm going to + V (решил до разговора)",
+   "rule": "Мы уже решили раньше, а сейчас просто сообщаем о плане.",
+   "examples": [
+    {
+     "en": "I'm going to buy milk on the way home.",
+     "ru": "По дороге домой я куплю молоко (уже решил)."
+    },
+    {
+     "en": "I'm going to take a taxi — I've booked it.",
+     "ru": "Я поеду на такси — уже заказал."
+    },
+    {
+     "en": "I'm going to call him tonight.",
+     "ru": "Сегодня вечером я ему позвоню (так и задумал)."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023b.png"
+  },
+  {
+   "id": "gu023c",
+   "letter": "C",
+   "title": "Одна ситуация, два момента",
+   "level": "B1",
+   "form": "— I'll do it. (решение) → позже: I'm going to do it. (план)",
+   "rule": "В момент решения — will. Когда рассказываем об этом решении потом — going to.",
+   "examples": [
+    {
+     "en": "The car's dirty. — I'll wash it.",
+     "ru": "Машина грязная. — Я помою."
+    },
+    {
+     "en": "(позже) Where are you going? — I'm going to wash the car.",
+     "ru": "(позже) Куда ты? — Пойду помою машину."
+    },
+    {
+     "en": "I'll text her. … (через час) I'm going to text her after dinner.",
+     "ru": "Напишу ей. … Я напишу ей после ужина."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu023d",
+   "letter": "D",
+   "title": "Прогноз: признаки или мнение",
+   "level": "B1",
+   "form": "going to — вижу признаки · will — так думаю",
+   "rule": "Если прогноз основан на том, что видно сейчас, — going to. Если это мнение или ожидание — will.",
+   "examples": [
+    {
+     "en": "Look at the sky — it's going to snow.",
+     "ru": "Посмотри на небо — сейчас пойдёт снег."
+    },
+    {
+     "en": "I think it'll snow tomorrow.",
+     "ru": "Думаю, завтра будет снег."
+    },
+    {
+     "en": "He's driving too fast — he's going to crash! / He'll crash one day.",
+     "ru": "Он слишком гонит — сейчас разобьётся! / Однажды он разобьётся."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

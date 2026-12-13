@@ -1,0 +1,107 @@
+{
+ "id": "gu011",
+ "book": "gu",
+ "unit": 11,
+ "title": "How long have you (been)…?",
+ "en": "How long …?",
+ "section": "perfect",
+ "file": "02_perfect/gu011_how_long.json",
+ "cards": [
+  {
+   "id": "gu011a",
+   "letter": "A",
+   "title": "Как долго: «уже» = Present Perfect",
+   "level": "B1",
+   "form": "How long have you been V-ing? · I've been V-ing for…",
+   "rule": "Русское «я здесь уже два часа», «мы знакомы пять лет» — в английском Present Perfect (Continuous), а не настоящее время.",
+   "examples": [
+    {
+     "en": "I've been here for two hours.",
+     "ru": "Я здесь уже два часа."
+    },
+    {
+     "en": "How long have you been married?",
+     "ru": "Сколько вы уже женаты?"
+    },
+    {
+     "en": "We've been talking for ages.",
+     "ru": "Мы болтаем целую вечность."
+    }
+   ],
+   "note": "Ошибка: I'm here for two hours / I know her for years.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu011a.png"
+  },
+  {
+   "id": "gu011b",
+   "letter": "B",
+   "title": "How long have you known…?",
+   "level": "B1",
+   "form": "How long have you known / had / been…?",
+   "rule": "С глаголами состояния — Present Perfect Simple.",
+   "examples": [
+    {
+     "en": "How long have you known each other?",
+     "ru": "Сколько вы уже знакомы?"
+    },
+    {
+     "en": "How long have you had this cough?",
+     "ru": "Сколько у тебя этот кашель?"
+    },
+    {
+     "en": "I've had this jacket since school.",
+     "ru": "Эта куртка у меня со школы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu011c",
+   "letter": "C",
+   "title": "Не делал уже давно",
+   "level": "B1",
+   "form": "haven't + V3 + for / since",
+   "rule": "С отрицанием считаем, сколько времени чего-то не было.",
+   "examples": [
+    {
+     "en": "I haven't seen him for ages.",
+     "ru": "Я сто лет его не видел."
+    },
+    {
+     "en": "She hasn't called since Monday.",
+     "ru": "Она не звонила с понедельника."
+    },
+    {
+     "en": "We haven't had a holiday for two years.",
+     "ru": "У нас два года не было отпуска."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu011d",
+   "letter": "D",
+   "title": "How long … ? в прошлом",
+   "level": "B1",
+   "form": "How long have you lived…? (живёшь) · How long did you live…? (жил, уже нет)",
+   "rule": "Если период закончился, вопрос «как долго» — в Past Simple.",
+   "examples": [
+    {
+     "en": "How long have you lived in Moscow?",
+     "ru": "Сколько ты живёшь в Москве?"
+    },
+    {
+     "en": "How long did you live in Moscow?",
+     "ru": "Сколько ты прожил в Москве (раньше)?"
+    },
+    {
+     "en": "I worked there for three years, then left.",
+     "ru": "Я проработал там три года, потом ушёл."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

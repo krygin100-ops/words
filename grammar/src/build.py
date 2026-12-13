@@ -1,0 +1,118 @@
+"""Build the grammar section: card sources (src/cards/*.txt) -> JSON per topic, images, index, CSV.
+
+Card source format (one block per card):
+  @gu1                       start of a unit (gu = blue book, adv = green book)
+  #a | Title | B1            card letter, title, level
+  = am / is / are + V-ing    form (optional, may repeat)
+  - rule text                rule (may repeat; lines are joined)
+  > English ~ Русский        example (2-4)
+  ! note                     common mistake / contrast (optional, may repeat)
+  tl: spec                   timeline picture (optional, see timeline.py)
+"""
+import csv, json, os, re, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from structure import SECTIONS, GU, ADV
+import timeline
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+BASE = 'https://krygin100-ops.github.io/words/grammar/'
+
+
+def parse(path):
+    units, cur, card = {}, None, None
+    for n, raw in enumerate(open(path, encoding='utf-8'), 1):
+        line = raw.rstrip('\n').strip()
+        if not line or line.startswith('//'):
+            continue
+        where = f'{os.path.basename(path)}:{n}'
+        if line.startswith('@'):
+            m = re.fullmatch(r'@(gu|adv)(\d+)', line)
+            assert m, where
+            cur = (m.group(1), int(m.group(2)))
+            assert cur not in units, f'duplicate unit {cur} {where}'
+            units[cur] = []
+            card = None
+        elif line.startswith('#'):
+            p = [x.strip() for x in line[1:].split('|')]
+            assert len(p) == 3 and cur, where
+            card = dict(n=p[0].upper(), title=p[1], level=p[2], form=[], rule=[], examples=[], note=[], tl=None)
+            units[cur].append(card)
+        else:
+            assert card is not None, where
+            k, v = line[:1], line[1:].strip()
+            if line.startswith('tl:'):
+                card['tl'] = line[3:].strip()
+            elif k == '=':
+                card['form'].append(v)
+            elif k == '-':
+                card['rule'].append(v)
+            elif k == '>':
+                assert ' ~ ' in v, where
+                en, ru = [x.strip() for x in v.split(' ~ ', 1)]
+                card['examples'].append(dict(en=en, ru=ru))
+            elif k == '!':
+                card['note'].append(v)
+            else:
+                raise AssertionError(f'bad line {where}: {line}')
+    for u, cards in units.items():
+        for c in cards:
+            assert c['rule'] and 2 <= len(c['examples']) <= 4, f'{u} {c["n"]}'
+        letters = [c['n'] for c in cards]
+        assert len(letters) == len(set(letters)), u
+    return units
+
+
+def main():
+    units = {}
+    srcdir = os.path.join(ROOT, 'src', 'cards')
+    for fn in sorted(os.listdir(srcdir)):
+        if fn.endswith('.txt'):
+            for k, v in parse(os.path.join(srcdir, fn)).items():
+                assert k not in units, k
+                units[k] = v
+    os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
+    index, rows, total = [], [], 0
+    for sid, folder, ru, en, gu, adv in SECTIONS:
+        os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
+        topics = []
+        for book, nums, names in (('gu', gu, GU), ('adv', adv, ADV)):
+            for u in nums:
+                slug, title, label = names.get(u, (f'adv_{u:03d}', f'Углубление (Advanced, урок {u})', ''))
+                tid = f'{book}{u:03d}'
+                rel = f'{folder}/{tid}_{slug.replace(book + "_", "", 1) if book == "adv" else slug}.json'
+                cards = []
+                for c in units.get((book, u), []):
+                    cid = f'{tid}{c["n"].lower()}'
+                    img = None
+                    if c['tl']:
+                        timeline.render(c['tl'], os.path.join(ROOT, 'img', cid + '.png'))
+                        img = BASE + 'img/' + cid + '.png'
+                    card = dict(id=cid, letter=c['n'], title=c['title'], level=c['level'],
+                                form=' · '.join(c['form']) or None, rule=' '.join(c['rule']),
+                                examples=c['examples'], note=' '.join(c['note']) or None, image=img)
+                    cards.append(card)
+                    e = c['examples'] + [dict(en='', ru='')] * 4
+                    rows.append([cid, sid, tid, title, c['n'], card['title'], card['level'], card['form'] or '',
+                                 card['rule']] + [v for x in e[:4] for v in (x['en'], x['ru'])] +
+                                [card['note'] or '', img or ''])
+                total += len(cards)
+                topic = dict(id=tid, book=book, unit=u, title=title, en=label, section=sid,
+                             file=rel, cards=cards)
+                json.dump(topic, open(os.path.join(ROOT, rel), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                topics.append(dict(id=tid, book=book, unit=u, title=title, en=label, file=rel, count=len(cards)))
+        index.append(dict(id=sid, folder=folder, title=ru, en=en, count=sum(t['count'] for t in topics), topics=topics))
+    json.dump(dict(base=BASE, total=total, sections=index), open(os.path.join(ROOT, 'index.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=1)
+    with open(os.path.join(ROOT, 'cards.csv'), 'w', newline='', encoding='utf-8') as fh:
+        w = csv.writer(fh)
+        w.writerow(['id', 'section', 'topic', 'topic_title', 'letter', 'title', 'level', 'form', 'rule'] +
+                   [f'ex{i}_{l}' for i in range(1, 5) for l in ('en', 'ru')] + ['note', 'image'])
+        w.writerows(rows)
+    known = {(b, u) for _, _, _, _, gu, adv in SECTIONS for b, nums in (('gu', gu), ('adv', adv)) for u in nums}
+    stray = set(units) - known
+    assert not stray, stray
+    print('cards', total, 'topics with cards', sum(1 for k in units if units[k]))
+
+
+if __name__ == '__main__':
+    main()

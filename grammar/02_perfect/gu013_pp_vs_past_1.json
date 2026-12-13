@@ -1,0 +1,107 @@
+{
+ "id": "gu013",
+ "book": "gu",
+ "unit": 13,
+ "title": "Present Perfect или Past Simple (1)",
+ "en": "I have done / I did (1)",
+ "section": "perfect",
+ "file": "02_perfect/gu013_pp_vs_past_1.json",
+ "cards": [
+  {
+   "id": "gu013a",
+   "letter": "A",
+   "title": "Связь с сейчас или законченное прошлое",
+   "level": "B1",
+   "form": "have V3 — важно сейчас · V2 — просто было тогда",
+   "rule": "Present Perfect связывает прошлое с настоящим. Past Simple — прошлое отдельно, само по себе.",
+   "examples": [
+    {
+     "en": "I've lost my wallet. (до сих пор нет)",
+     "ru": "Я потерял кошелёк."
+    },
+    {
+     "en": "I lost my wallet last week, but I found it.",
+     "ru": "На прошлой неделе я потерял кошелёк, но нашёл."
+    },
+    {
+     "en": "He's cut his hair. / He cut his hair yesterday.",
+     "ru": "Он подстригся. / Он подстригся вчера."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu013a.png"
+  },
+  {
+   "id": "gu013b",
+   "letter": "B",
+   "title": "Новость — Perfect, подробности — Past",
+   "level": "B1",
+   "form": "have V3 (что случилось) → V2 (когда, где, как)",
+   "rule": "Сначала сообщаем новость в Present Perfect, потом детали рассказываем в Past Simple.",
+   "examples": [
+    {
+     "en": "I've hurt my hand. — How did you do that? — I fell off my bike.",
+     "ru": "Я повредил руку. — Как? — Упал с велосипеда."
+    },
+    {
+     "en": "Have you heard? Anna's had a baby. She was born on Sunday.",
+     "ru": "Слышал? Анна родила. Девочка родилась в воскресенье."
+    },
+    {
+     "en": "The police have arrested a man. They caught him at the airport.",
+     "ru": "Полиция арестовала мужчину. Его поймали в аэропорту."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu013c",
+   "letter": "C",
+   "title": "Точное время — только Past Simple",
+   "level": "A2",
+   "form": "yesterday · last week · ago · in 2010 · when I was… → V2",
+   "rule": "Если время в прошлом названо, Present Perfect нельзя.",
+   "examples": [
+    {
+     "en": "I saw him yesterday.",
+     "ru": "Я видел его вчера."
+    },
+    {
+     "en": "They got married in 2012.",
+     "ru": "Они поженились в 2012 году."
+    },
+    {
+     "en": "When did you arrive?",
+     "ru": "Когда ты приехал?"
+    }
+   ],
+   "note": "Ошибка: I've seen him yesterday. When have you arrived?",
+   "image": null
+  },
+  {
+   "id": "gu013d",
+   "letter": "D",
+   "title": "Человек или период уже в прошлом",
+   "level": "B1",
+   "form": "Past Simple — для того, что уже невозможно продолжить",
+   "rule": "Если человек умер, вещь исчезла или период закончился, используем Past Simple.",
+   "examples": [
+    {
+     "en": "Mozart wrote over 600 pieces.",
+     "ru": "Моцарт написал больше 600 произведений."
+    },
+    {
+     "en": "Have you ever been to Italy? / Did you go to Italy last summer?",
+     "ru": "Ты бывал в Италии? / Ты ездил в Италию прошлым летом?"
+    },
+    {
+     "en": "My grandmother was a teacher.",
+     "ru": "Моя бабушка была учительницей."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

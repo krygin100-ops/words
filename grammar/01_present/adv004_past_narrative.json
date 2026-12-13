@@ -1,0 +1,107 @@
+{
+ "id": "adv004",
+ "book": "adv",
+ "unit": 4,
+ "title": "Углубление: прошедшие в рассказе",
+ "en": "past tenses in narrative",
+ "section": "present",
+ "file": "01_present/adv004_past_narrative.json",
+ "cards": [
+  {
+   "id": "adv004a",
+   "letter": "A",
+   "title": "Рассказ: фон, события, предыстория",
+   "level": "B2",
+   "form": "was V-ing (фон) · V2 (события) · had V3 (ещё раньше)",
+   "rule": "В истории три слоя: обстановка — Past Continuous, ход событий — Past Simple, то, что случилось ещё раньше, — Past Perfect.",
+   "examples": [
+    {
+     "en": "It was raining. I was waiting for the bus. I had missed the first one.",
+     "ru": "Шёл дождь. Я ждал автобус. Первый я пропустил."
+    },
+    {
+     "en": "We were sitting in the café when Mark walked in. He had just come back from Asia.",
+     "ru": "Мы сидели в кафе, когда вошёл Марк. Он только что вернулся из Азии."
+    },
+    {
+     "en": "She was smiling. She had finally got the job.",
+     "ru": "Она улыбалась. Наконец-то она получила эту работу."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv004a.png"
+  },
+  {
+   "id": "adv004b",
+   "letter": "B",
+   "title": "I was wondering: вежливая просьба",
+   "level": "B2",
+   "form": "I was wondering if… · I was hoping… · I was thinking…",
+   "rule": "Past Continuous делает просьбу или предложение ещё мягче, чем настоящее время. Речь идёт о настоящем.",
+   "examples": [
+    {
+     "en": "I was wondering if you could help me.",
+     "ru": "Не могли бы вы мне помочь?"
+    },
+    {
+     "en": "I was hoping we could talk.",
+     "ru": "Я надеялся, что мы сможем поговорить."
+    },
+    {
+     "en": "I was thinking we could order pizza.",
+     "ru": "Я тут подумал: может, закажем пиццу?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv004c",
+   "letter": "C",
+   "title": "was always V-ing: раздражало",
+   "level": "B2",
+   "form": "was / were always + V-ing",
+   "rule": "Как и в настоящем, always с Continuous — привычка, которая раздражала.",
+   "examples": [
+    {
+     "en": "My brother was always taking my things.",
+     "ru": "Брат вечно брал мои вещи."
+    },
+    {
+     "en": "She was always complaining about something.",
+     "ru": "Она вечно на что-то жаловалась."
+    },
+    {
+     "en": "The neighbours were always arguing.",
+     "ru": "Соседи вечно ругались."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv004d",
+   "letter": "D",
+   "title": "Past Continuous о плане, который не сбылся",
+   "level": "B2",
+   "form": "I was leaving, but… · We were meeting at 6, but…",
+   "rule": "Continuous о договорённости в прошлом, которая сорвалась.",
+   "examples": [
+    {
+     "en": "I was leaving at five, but my boss stopped me.",
+     "ru": "Я собирался уйти в пять, но начальник меня задержал."
+    },
+    {
+     "en": "We were having a party, but we cancelled it.",
+     "ru": "У нас должна была быть вечеринка, но мы её отменили."
+    },
+    {
+     "en": "She was flying to Rome, but the flight was cancelled.",
+     "ru": "Она должна была лететь в Рим, но рейс отменили."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,2364 @@
+{
+ "base": "https://krygin100-ops.github.io/words/grammar/",
+ "total": 188,
+ "sections": [
+  {
+   "id": "present",
+   "folder": "01_present",
+   "title": "Настоящее и прошедшее",
+   "en": "Present and past",
+   "count": 53,
+   "topics": [
+    {
+     "id": "gu001",
+     "book": "gu",
+     "unit": 1,
+     "title": "Present Continuous: что происходит сейчас",
+     "en": "I am doing",
+     "file": "01_present/gu001_present_continuous.json",
+     "count": 6
+    },
+    {
+     "id": "gu002",
+     "book": "gu",
+     "unit": 2,
+     "title": "Present Simple: факты и привычки",
+     "en": "I do",
+     "file": "01_present/gu002_present_simple.json",
+     "count": 8
+    },
+    {
+     "id": "gu003",
+     "book": "gu",
+     "unit": 3,
+     "title": "Continuous или Simple: сейчас или вообще",
+     "en": "I am doing / I do (1)",
+     "file": "01_present/gu003_present_cont_vs_simple_1.json",
+     "count": 4
+    },
+    {
+     "id": "gu004",
+     "book": "gu",
+     "unit": 4,
+     "title": "Глаголы состояния и другие тонкости",
+     "en": "I am doing / I do (2)",
+     "file": "01_present/gu004_present_cont_vs_simple_2.json",
+     "count": 7
+    },
+    {
+     "id": "gu005",
+     "book": "gu",
+     "unit": 5,
+     "title": "Past Simple: что было и закончилось",
+     "en": "I did",
+     "file": "01_present/gu005_past_simple.json",
+     "count": 8
+    },
+    {
+     "id": "gu006",
+     "book": "gu",
+     "unit": 6,
+     "title": "Past Continuous: что шло в тот момент",
+     "en": "I was doing",
+     "file": "01_present/gu006_past_continuous.json",
+     "count": 7
+    },
+    {
+     "id": "adv001",
+     "book": "adv",
+     "unit": 1,
+     "title": "Углубление: Present Simple и Continuous (1)",
+     "en": "present simple / continuous (1)",
+     "file": "01_present/adv001_present_1.json",
+     "count": 4
+    },
+    {
+     "id": "adv002",
+     "book": "adv",
+     "unit": 2,
+     "title": "Углубление: Present Simple и Continuous (2)",
+     "en": "present simple / continuous (2)",
+     "file": "01_present/adv002_present_2.json",
+     "count": 5
+    },
+    {
+     "id": "adv004",
+     "book": "adv",
+     "unit": 4,
+     "title": "Углубление: прошедшие в рассказе",
+     "en": "past tenses in narrative",
+     "file": "01_present/adv004_past_narrative.json",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "perfect",
+   "folder": "02_perfect",
+   "title": "Present Perfect и прошедшее",
+   "en": "Present perfect and past",
+   "count": 81,
+   "topics": [
+    {
+     "id": "gu007",
+     "book": "gu",
+     "unit": 7,
+     "title": "Present Perfect: результат сейчас",
+     "en": "I have done (1)",
+     "file": "02_perfect/gu007_present_perfect_1.json",
+     "count": 6
+    },
+    {
+     "id": "gu008",
+     "book": "gu",
+     "unit": 8,
+     "title": "Present Perfect: опыт и «до сих пор»",
+     "en": "I have done (2)",
+     "file": "02_perfect/gu008_present_perfect_2.json",
+     "count": 6
+    },
+    {
+     "id": "gu009",
+     "book": "gu",
+     "unit": 9,
+     "title": "Present Perfect Continuous: делал и только что / до сих пор",
+     "en": "I have been doing",
+     "file": "02_perfect/gu009_present_perfect_continuous.json",
+     "count": 5
+    },
+    {
+     "id": "gu010",
+     "book": "gu",
+     "unit": 10,
+     "title": "have been doing или have done",
+     "en": "I have been doing / I have done",
+     "file": "02_perfect/gu010_pp_continuous_vs_simple.json",
+     "count": 3
+    },
+    {
+     "id": "gu011",
+     "book": "gu",
+     "unit": 11,
+     "title": "How long have you (been)…?",
+     "en": "How long …?",
+     "file": "02_perfect/gu011_how_long.json",
+     "count": 4
+    },
+    {
+     "id": "gu012",
+     "book": "gu",
+     "unit": 12,
+     "title": "for и since, when и how long",
+     "en": "for / since",
+     "file": "02_perfect/gu012_for_since.json",
+     "count": 5
+    },
+    {
+     "id": "gu013",
+     "book": "gu",
+     "unit": 13,
+     "title": "Present Perfect или Past Simple (1)",
+     "en": "I have done / I did (1)",
+     "file": "02_perfect/gu013_pp_vs_past_1.json",
+     "count": 4
+    },
+    {
+     "id": "gu014",
+     "book": "gu",
+     "unit": 14,
+     "title": "Present Perfect или Past Simple (2)",
+     "en": "I have done / I did (2)",
+     "file": "02_perfect/gu014_pp_vs_past_2.json",
+     "count": 4
+    },
+    {
+     "id": "gu015",
+     "book": "gu",
+     "unit": 15,
+     "title": "Past Perfect: раньше другого прошлого",
+     "en": "I had done",
+     "file": "02_perfect/gu015_past_perfect.json",
+     "count": 6
+    },
+    {
+     "id": "gu016",
+     "book": "gu",
+     "unit": 16,
+     "title": "Past Perfect Continuous",
+     "en": "I had been doing",
+     "file": "02_perfect/gu016_past_perfect_continuous.json",
+     "count": 4
+    },
+    {
+     "id": "gu017",
+     "book": "gu",
+     "unit": 17,
+     "title": "have и have got",
+     "en": "have / have got",
+     "file": "02_perfect/gu017_have_have_got.json",
+     "count": 5
+    },
+    {
+     "id": "gu018",
+     "book": "gu",
+     "unit": 18,
+     "title": "used to: раньше было, теперь нет",
+     "en": "used to do",
+     "file": "02_perfect/gu018_used_to.json",
+     "count": 6
+    },
+    {
+     "id": "adv003",
+     "book": "adv",
+     "unit": 3,
+     "title": "Углубление: Present Perfect и Past Simple",
+     "en": "present perfect / past simple",
+     "file": "02_perfect/adv003_pp_past_1.json",
+     "count": 4
+    },
+    {
+     "id": "adv005",
+     "book": "adv",
+     "unit": 5,
+     "title": "Углубление: Present Perfect Continuous",
+     "en": "present perfect continuous",
+     "file": "02_perfect/adv005_ppc.json",
+     "count": 4
+    },
+    {
+     "id": "adv006",
+     "book": "adv",
+     "unit": 6,
+     "title": "Углубление: Past Continuous и Past Simple",
+     "en": "past continuous / past simple",
+     "file": "02_perfect/adv006_past_cont.json",
+     "count": 4
+    },
+    {
+     "id": "adv007",
+     "book": "adv",
+     "unit": 7,
+     "title": "Углубление: Past Perfect",
+     "en": "past perfect",
+     "file": "02_perfect/adv007_past_perfect.json",
+     "count": 4
+    },
+    {
+     "id": "adv008",
+     "book": "adv",
+     "unit": 8,
+     "title": "Углубление: Past Perfect Continuous",
+     "en": "past perfect continuous",
+     "file": "02_perfect/adv008_past_perfect_cont.json",
+     "count": 3
+    },
+    {
+     "id": "adv016",
+     "book": "adv",
+     "unit": 16,
+     "title": "Углубление: will / would о привычках, used to",
+     "en": "would / used to",
+     "file": "02_perfect/adv016_would_used_to.json",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "folder": "03_future",
+   "title": "Будущее",
+   "en": "Future",
+   "count": 54,
+   "topics": [
+    {
+     "id": "gu019",
+     "book": "gu",
+     "unit": 19,
+     "title": "Настоящие времена о будущем",
+     "en": "present tenses for the future",
+     "file": "03_future/gu019_present_for_future.json",
+     "count": 4
+    },
+    {
+     "id": "gu020",
+     "book": "gu",
+     "unit": 20,
+     "title": "be going to: намерение и признаки",
+     "en": "I'm going to do",
+     "file": "03_future/gu020_going_to.json",
+     "count": 5
+    },
+    {
+     "id": "gu021",
+     "book": "gu",
+     "unit": 21,
+     "title": "will / shall: решение сейчас, предложение, обещание",
+     "en": "will / shall (1)",
+     "file": "03_future/gu021_will_shall_1.json",
+     "count": 5
+    },
+    {
+     "id": "gu022",
+     "book": "gu",
+     "unit": 22,
+     "title": "will: прогноз и мнение о будущем",
+     "en": "will / shall (2)",
+     "file": "03_future/gu022_will_shall_2.json",
+     "count": 4
+    },
+    {
+     "id": "gu023",
+     "book": "gu",
+     "unit": 23,
+     "title": "will или going to",
+     "en": "I will / I'm going to",
+     "file": "03_future/gu023_will_vs_going_to.json",
+     "count": 4
+    },
+    {
+     "id": "gu024",
+     "book": "gu",
+     "unit": 24,
+     "title": "will be doing и will have done",
+     "en": "will be doing / will have done",
+     "file": "03_future/gu024_will_be_doing_will_have_done.json",
+     "count": 4
+    },
+    {
+     "id": "gu025",
+     "book": "gu",
+     "unit": 25,
+     "title": "when / if / as soon as + настоящее о будущем",
+     "en": "when I do / when I have done",
+     "file": "03_future/gu025_when_i_do.json",
+     "count": 4
+    },
+    {
+     "id": "adv009",
+     "book": "adv",
+     "unit": 9,
+     "title": "Углубление: will и going to",
+     "en": "will / going to",
+     "file": "03_future/adv009_will_going_to.json",
+     "count": 4
+    },
+    {
+     "id": "adv010",
+     "book": "adv",
+     "unit": 10,
+     "title": "Углубление: настоящие о будущем",
+     "en": "present for future",
+     "file": "03_future/adv010_present_for_future.json",
+     "count": 4
+    },
+    {
+     "id": "adv011",
+     "book": "adv",
+     "unit": 11,
+     "title": "Углубление: Future Continuous и Future Perfect",
+     "en": "future continuous / perfect",
+     "file": "03_future/adv011_future_cont_perf.json",
+     "count": 3
+    },
+    {
+     "id": "adv012",
+     "book": "adv",
+     "unit": 12,
+     "title": "be to и be about to",
+     "en": "be to / be about to",
+     "file": "03_future/adv012_be_to.json",
+     "count": 5
+    },
+    {
+     "id": "adv013",
+     "book": "adv",
+     "unit": 13,
+     "title": "Другие способы говорить о будущем",
+     "en": "other future forms",
+     "file": "03_future/adv013_other_future.json",
+     "count": 4
+    },
+    {
+     "id": "adv014",
+     "book": "adv",
+     "unit": 14,
+     "title": "Будущее в прошедшем",
+     "en": "future in the past",
+     "file": "03_future/adv014_future_in_past.json",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "folder": "04_modals",
+   "title": "Модальные глаголы",
+   "en": "Modals",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu026",
+     "book": "gu",
+     "unit": 26,
+     "title": "can, could, be able to",
+     "en": "can / could / be able to",
+     "file": "04_modals/gu026_can_could_able.json",
+     "count": 0
+    },
+    {
+     "id": "gu027",
+     "book": "gu",
+     "unit": 27,
+     "title": "could do и could have done",
+     "en": "could / could have",
+     "file": "04_modals/gu027_could_could_have.json",
+     "count": 0
+    },
+    {
+     "id": "gu028",
+     "book": "gu",
+     "unit": 28,
+     "title": "must и can't: уверенный вывод",
+     "en": "must / can't",
+     "file": "04_modals/gu028_must_cant.json",
+     "count": 0
+    },
+    {
+     "id": "gu029",
+     "book": "gu",
+     "unit": 29,
+     "title": "may и might: возможно (1)",
+     "en": "may / might (1)",
+     "file": "04_modals/gu029_may_might_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu030",
+     "book": "gu",
+     "unit": 30,
+     "title": "may и might: возможно (2)",
+     "en": "may / might (2)",
+     "file": "04_modals/gu030_may_might_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu031",
+     "book": "gu",
+     "unit": 31,
+     "title": "have to и must",
+     "en": "have to / must",
+     "file": "04_modals/gu031_have_to_must.json",
+     "count": 0
+    },
+    {
+     "id": "gu032",
+     "book": "gu",
+     "unit": 32,
+     "title": "must, mustn't, needn't",
+     "en": "mustn't / needn't",
+     "file": "04_modals/gu032_must_mustnt_neednt.json",
+     "count": 0
+    },
+    {
+     "id": "gu033",
+     "book": "gu",
+     "unit": 33,
+     "title": "should: совет и ожидание",
+     "en": "should (1)",
+     "file": "04_modals/gu033_should_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu034",
+     "book": "gu",
+     "unit": 34,
+     "title": "should после suggest, important и т. п.",
+     "en": "should (2)",
+     "file": "04_modals/gu034_should_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu035",
+     "book": "gu",
+     "unit": 35,
+     "title": "had better и it's time",
+     "en": "had better / it's time",
+     "file": "04_modals/gu035_had_better_its_time.json",
+     "count": 0
+    },
+    {
+     "id": "gu036",
+     "book": "gu",
+     "unit": 36,
+     "title": "would: воображаемое, привычки в прошлом",
+     "en": "would",
+     "file": "04_modals/gu036_would.json",
+     "count": 0
+    },
+    {
+     "id": "gu037",
+     "book": "gu",
+     "unit": 37,
+     "title": "Просьбы, предложения, разрешение",
+     "en": "Can you…? Would you…?",
+     "file": "04_modals/gu037_requests_offers.json",
+     "count": 0
+    },
+    {
+     "id": "adv015",
+     "book": "adv",
+     "unit": 15,
+     "title": "Углубление (Advanced, урок 15)",
+     "en": "",
+     "file": "04_modals/adv015_015.json",
+     "count": 0
+    },
+    {
+     "id": "adv017",
+     "book": "adv",
+     "unit": 17,
+     "title": "Углубление (Advanced, урок 17)",
+     "en": "",
+     "file": "04_modals/adv017_017.json",
+     "count": 0
+    },
+    {
+     "id": "adv018",
+     "book": "adv",
+     "unit": 18,
+     "title": "Углубление (Advanced, урок 18)",
+     "en": "",
+     "file": "04_modals/adv018_018.json",
+     "count": 0
+    },
+    {
+     "id": "adv019",
+     "book": "adv",
+     "unit": 19,
+     "title": "Углубление (Advanced, урок 19)",
+     "en": "",
+     "file": "04_modals/adv019_019.json",
+     "count": 0
+    },
+    {
+     "id": "adv020",
+     "book": "adv",
+     "unit": 20,
+     "title": "Углубление (Advanced, урок 20)",
+     "en": "",
+     "file": "04_modals/adv020_020.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "if",
+   "folder": "05_if_wish",
+   "title": "Условные и wish",
+   "en": "If and wish",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu038",
+     "book": "gu",
+     "unit": 38,
+     "title": "if I do и if I did",
+     "en": "if I do / if I did",
+     "file": "05_if_wish/gu038_if_i_do_if_i_did.json",
+     "count": 0
+    },
+    {
+     "id": "gu039",
+     "book": "gu",
+     "unit": 39,
+     "title": "if I knew… / I wish I knew",
+     "en": "if I knew / I wish I knew",
+     "file": "05_if_wish/gu039_if_i_knew_wish_i_knew.json",
+     "count": 0
+    },
+    {
+     "id": "gu040",
+     "book": "gu",
+     "unit": 40,
+     "title": "if I had known… / I wish I had known",
+     "en": "if I had known",
+     "file": "05_if_wish/gu040_if_i_had_known.json",
+     "count": 0
+    },
+    {
+     "id": "gu041",
+     "book": "gu",
+     "unit": 41,
+     "title": "wish: все варианты",
+     "en": "wish",
+     "file": "05_if_wish/gu041_wish.json",
+     "count": 0
+    },
+    {
+     "id": "adv083",
+     "book": "adv",
+     "unit": 83,
+     "title": "Углубление (Advanced, урок 83)",
+     "en": "",
+     "file": "05_if_wish/adv083_083.json",
+     "count": 0
+    },
+    {
+     "id": "adv084",
+     "book": "adv",
+     "unit": 84,
+     "title": "Углубление (Advanced, урок 84)",
+     "en": "",
+     "file": "05_if_wish/adv084_084.json",
+     "count": 0
+    },
+    {
+     "id": "adv085",
+     "book": "adv",
+     "unit": 85,
+     "title": "Углубление (Advanced, урок 85)",
+     "en": "",
+     "file": "05_if_wish/adv085_085.json",
+     "count": 0
+    },
+    {
+     "id": "adv086",
+     "book": "adv",
+     "unit": 86,
+     "title": "Углубление (Advanced, урок 86)",
+     "en": "",
+     "file": "05_if_wish/adv086_086.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "folder": "06_passive",
+   "title": "Пассив",
+   "en": "Passive",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu042",
+     "book": "gu",
+     "unit": 42,
+     "title": "Пассив: основы",
+     "en": "passive (1)",
+     "file": "06_passive/gu042_passive_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu043",
+     "book": "gu",
+     "unit": 43,
+     "title": "Пассив: инфинитив, -ing, вопросы",
+     "en": "passive (2)",
+     "file": "06_passive/gu043_passive_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu044",
+     "book": "gu",
+     "unit": 44,
+     "title": "Пассив: два дополнения, get",
+     "en": "passive (3)",
+     "file": "06_passive/gu044_passive_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu045",
+     "book": "gu",
+     "unit": 45,
+     "title": "It is said that… / He is said to…",
+     "en": "it is said / he is said to",
+     "file": "06_passive/gu045_it_is_said.json",
+     "count": 0
+    },
+    {
+     "id": "gu046",
+     "book": "gu",
+     "unit": 46,
+     "title": "have / get something done",
+     "en": "have something done",
+     "file": "06_passive/gu046_have_something_done.json",
+     "count": 0
+    },
+    {
+     "id": "adv021",
+     "book": "adv",
+     "unit": 21,
+     "title": "Углубление (Advanced, урок 21)",
+     "en": "",
+     "file": "06_passive/adv021_021.json",
+     "count": 0
+    },
+    {
+     "id": "adv022",
+     "book": "adv",
+     "unit": 22,
+     "title": "Углубление (Advanced, урок 22)",
+     "en": "",
+     "file": "06_passive/adv022_022.json",
+     "count": 0
+    },
+    {
+     "id": "adv023",
+     "book": "adv",
+     "unit": 23,
+     "title": "Углубление (Advanced, урок 23)",
+     "en": "",
+     "file": "06_passive/adv023_023.json",
+     "count": 0
+    },
+    {
+     "id": "adv024",
+     "book": "adv",
+     "unit": 24,
+     "title": "Углубление (Advanced, урок 24)",
+     "en": "",
+     "file": "06_passive/adv024_024.json",
+     "count": 0
+    },
+    {
+     "id": "adv025",
+     "book": "adv",
+     "unit": 25,
+     "title": "Углубление (Advanced, урок 25)",
+     "en": "",
+     "file": "06_passive/adv025_025.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "reported",
+   "folder": "07_reported",
+   "title": "Косвенная речь",
+   "en": "Reported speech",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu047",
+     "book": "gu",
+     "unit": 47,
+     "title": "Косвенная речь: сдвиг времён",
+     "en": "reported speech (1)",
+     "file": "07_reported/gu047_reported_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu048",
+     "book": "gu",
+     "unit": 48,
+     "title": "Косвенная речь: когда не сдвигаем, tell и say",
+     "en": "reported speech (2)",
+     "file": "07_reported/gu048_reported_2.json",
+     "count": 0
+    },
+    {
+     "id": "adv032",
+     "book": "adv",
+     "unit": 32,
+     "title": "Углубление (Advanced, урок 32)",
+     "en": "",
+     "file": "07_reported/adv032_032.json",
+     "count": 0
+    },
+    {
+     "id": "adv033",
+     "book": "adv",
+     "unit": 33,
+     "title": "Углубление (Advanced, урок 33)",
+     "en": "",
+     "file": "07_reported/adv033_033.json",
+     "count": 0
+    },
+    {
+     "id": "adv034",
+     "book": "adv",
+     "unit": 34,
+     "title": "Углубление (Advanced, урок 34)",
+     "en": "",
+     "file": "07_reported/adv034_034.json",
+     "count": 0
+    },
+    {
+     "id": "adv035",
+     "book": "adv",
+     "unit": 35,
+     "title": "Углубление (Advanced, урок 35)",
+     "en": "",
+     "file": "07_reported/adv035_035.json",
+     "count": 0
+    },
+    {
+     "id": "adv036",
+     "book": "adv",
+     "unit": 36,
+     "title": "Углубление (Advanced, урок 36)",
+     "en": "",
+     "file": "07_reported/adv036_036.json",
+     "count": 0
+    },
+    {
+     "id": "adv037",
+     "book": "adv",
+     "unit": 37,
+     "title": "Углубление (Advanced, урок 37)",
+     "en": "",
+     "file": "07_reported/adv037_037.json",
+     "count": 0
+    },
+    {
+     "id": "adv038",
+     "book": "adv",
+     "unit": 38,
+     "title": "Углубление (Advanced, урок 38)",
+     "en": "",
+     "file": "07_reported/adv038_038.json",
+     "count": 0
+    },
+    {
+     "id": "adv039",
+     "book": "adv",
+     "unit": 39,
+     "title": "Углубление (Advanced, урок 39)",
+     "en": "",
+     "file": "07_reported/adv039_039.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "folder": "08_questions",
+   "title": "Вопросы и вспомогательные глаголы",
+   "en": "Questions and auxiliary verbs",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu049",
+     "book": "gu",
+     "unit": 49,
+     "title": "Вопросы: порядок слов",
+     "en": "questions (1)",
+     "file": "08_questions/gu049_questions_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu050",
+     "book": "gu",
+     "unit": 50,
+     "title": "Косвенные вопросы: Do you know where…?",
+     "en": "questions (2)",
+     "file": "08_questions/gu050_questions_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu051",
+     "book": "gu",
+     "unit": 51,
+     "title": "Вспомогательные: I think so, so do I",
+     "en": "auxiliary verbs",
+     "file": "08_questions/gu051_auxiliary_so_neither.json",
+     "count": 0
+    },
+    {
+     "id": "gu052",
+     "book": "gu",
+     "unit": 52,
+     "title": "Разделительные вопросы",
+     "en": "question tags",
+     "file": "08_questions/gu052_question_tags.json",
+     "count": 0
+    },
+    {
+     "id": "adv026",
+     "book": "adv",
+     "unit": 26,
+     "title": "Углубление (Advanced, урок 26)",
+     "en": "",
+     "file": "08_questions/adv026_026.json",
+     "count": 0
+    },
+    {
+     "id": "adv027",
+     "book": "adv",
+     "unit": 27,
+     "title": "Углубление (Advanced, урок 27)",
+     "en": "",
+     "file": "08_questions/adv027_027.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "verbforms",
+   "folder": "09_ing_to",
+   "title": "-ing и инфинитив",
+   "en": "-ing and to-infinitive",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu053",
+     "book": "gu",
+     "unit": 53,
+     "title": "Глагол + -ing",
+     "en": "verb + -ing",
+     "file": "09_ing_to/gu053_verb_ing.json",
+     "count": 0
+    },
+    {
+     "id": "gu054",
+     "book": "gu",
+     "unit": 54,
+     "title": "Глагол + to …",
+     "en": "verb + to",
+     "file": "09_ing_to/gu054_verb_to.json",
+     "count": 0
+    },
+    {
+     "id": "gu055",
+     "book": "gu",
+     "unit": 55,
+     "title": "Глагол + кто-то + to …",
+     "en": "verb + object + to",
+     "file": "09_ing_to/gu055_verb_object_to.json",
+     "count": 0
+    },
+    {
+     "id": "gu056",
+     "book": "gu",
+     "unit": 56,
+     "title": "-ing или to (1): remember, regret, go on",
+     "en": "-ing or to (1)",
+     "file": "09_ing_to/gu056_ing_or_to_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu057",
+     "book": "gu",
+     "unit": 57,
+     "title": "-ing или to (2): try, need, help",
+     "en": "-ing or to (2)",
+     "file": "09_ing_to/gu057_ing_or_to_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu058",
+     "book": "gu",
+     "unit": 58,
+     "title": "-ing или to (3): like, would like",
+     "en": "-ing or to (3)",
+     "file": "09_ing_to/gu058_ing_or_to_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu059",
+     "book": "gu",
+     "unit": 59,
+     "title": "prefer и would rather",
+     "en": "prefer / would rather",
+     "file": "09_ing_to/gu059_prefer_would_rather.json",
+     "count": 0
+    },
+    {
+     "id": "gu060",
+     "book": "gu",
+     "unit": 60,
+     "title": "Предлог + -ing",
+     "en": "preposition + -ing",
+     "file": "09_ing_to/gu060_preposition_ing.json",
+     "count": 0
+    },
+    {
+     "id": "gu061",
+     "book": "gu",
+     "unit": 61,
+     "title": "be / get used to doing",
+     "en": "be used to",
+     "file": "09_ing_to/gu061_be_get_used_to.json",
+     "count": 0
+    },
+    {
+     "id": "gu062",
+     "book": "gu",
+     "unit": 62,
+     "title": "Глагол + предлог + -ing",
+     "en": "verb + preposition + -ing",
+     "file": "09_ing_to/gu062_verb_prep_ing.json",
+     "count": 0
+    },
+    {
+     "id": "gu063",
+     "book": "gu",
+     "unit": 63,
+     "title": "Выражения + -ing",
+     "en": "expressions + -ing",
+     "file": "09_ing_to/gu063_expressions_ing.json",
+     "count": 0
+    },
+    {
+     "id": "gu064",
+     "book": "gu",
+     "unit": 64,
+     "title": "Цель: to, for, so that",
+     "en": "to / for / so that",
+     "file": "09_ing_to/gu064_to_for_so_that.json",
+     "count": 0
+    },
+    {
+     "id": "gu065",
+     "book": "gu",
+     "unit": 65,
+     "title": "Прилагательное + to …",
+     "en": "adjective + to",
+     "file": "09_ing_to/gu065_adjective_to.json",
+     "count": 0
+    },
+    {
+     "id": "gu066",
+     "book": "gu",
+     "unit": 66,
+     "title": "afraid to do и afraid of doing",
+     "en": "to / preposition + -ing",
+     "file": "09_ing_to/gu066_afraid_to_of.json",
+     "count": 0
+    },
+    {
+     "id": "gu067",
+     "book": "gu",
+     "unit": 67,
+     "title": "see somebody do / doing",
+     "en": "see somebody do",
+     "file": "09_ing_to/gu067_see_somebody_do.json",
+     "count": 0
+    },
+    {
+     "id": "gu068",
+     "book": "gu",
+     "unit": 68,
+     "title": "-ing-обороты",
+     "en": "-ing clauses",
+     "file": "09_ing_to/gu068_ing_clauses.json",
+     "count": 0
+    },
+    {
+     "id": "adv028",
+     "book": "adv",
+     "unit": 28,
+     "title": "Углубление (Advanced, урок 28)",
+     "en": "",
+     "file": "09_ing_to/adv028_028.json",
+     "count": 0
+    },
+    {
+     "id": "adv029",
+     "book": "adv",
+     "unit": 29,
+     "title": "Углубление (Advanced, урок 29)",
+     "en": "",
+     "file": "09_ing_to/adv029_029.json",
+     "count": 0
+    },
+    {
+     "id": "adv030",
+     "book": "adv",
+     "unit": 30,
+     "title": "Углубление (Advanced, урок 30)",
+     "en": "",
+     "file": "09_ing_to/adv030_030.json",
+     "count": 0
+    },
+    {
+     "id": "adv031",
+     "book": "adv",
+     "unit": 31,
+     "title": "Углубление (Advanced, урок 31)",
+     "en": "",
+     "file": "09_ing_to/adv031_031.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "folder": "10_articles_nouns",
+   "title": "Артикли и существительные",
+   "en": "Articles and nouns",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu069",
+     "book": "gu",
+     "unit": 69,
+     "title": "Исчисляемые и неисчисляемые (1)",
+     "en": "countable / uncountable (1)",
+     "file": "10_articles_nouns/gu069_countable_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu070",
+     "book": "gu",
+     "unit": 70,
+     "title": "Исчисляемые и неисчисляемые (2)",
+     "en": "countable / uncountable (2)",
+     "file": "10_articles_nouns/gu070_countable_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu071",
+     "book": "gu",
+     "unit": 71,
+     "title": "a / an и some",
+     "en": "a / an / some",
+     "file": "10_articles_nouns/gu071_a_an_some.json",
+     "count": 0
+    },
+    {
+     "id": "gu072",
+     "book": "gu",
+     "unit": 72,
+     "title": "a / an и the",
+     "en": "a / the",
+     "file": "10_articles_nouns/gu072_a_the.json",
+     "count": 0
+    },
+    {
+     "id": "gu073",
+     "book": "gu",
+     "unit": 73,
+     "title": "the (1)",
+     "en": "the (1)",
+     "file": "10_articles_nouns/gu073_the_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu074",
+     "book": "gu",
+     "unit": 74,
+     "title": "the (2): school / the school",
+     "en": "the (2)",
+     "file": "10_articles_nouns/gu074_the_2_school.json",
+     "count": 0
+    },
+    {
+     "id": "gu075",
+     "book": "gu",
+     "unit": 75,
+     "title": "the (3): children / the children",
+     "en": "the (3)",
+     "file": "10_articles_nouns/gu075_the_3_general.json",
+     "count": 0
+    },
+    {
+     "id": "gu076",
+     "book": "gu",
+     "unit": 76,
+     "title": "the (4): the giraffe, the + прилагательное",
+     "en": "the (4)",
+     "file": "10_articles_nouns/gu076_the_4.json",
+     "count": 0
+    },
+    {
+     "id": "gu077",
+     "book": "gu",
+     "unit": 77,
+     "title": "Имена и названия с the и без (1)",
+     "en": "names with the (1)",
+     "file": "10_articles_nouns/gu077_names_the_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu078",
+     "book": "gu",
+     "unit": 78,
+     "title": "Имена и названия с the и без (2)",
+     "en": "names with the (2)",
+     "file": "10_articles_nouns/gu078_names_the_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu079",
+     "book": "gu",
+     "unit": 79,
+     "title": "Единственное и множественное число",
+     "en": "singular / plural",
+     "file": "10_articles_nouns/gu079_singular_plural.json",
+     "count": 0
+    },
+    {
+     "id": "gu080",
+     "book": "gu",
+     "unit": 80,
+     "title": "Существительное + существительное",
+     "en": "noun + noun",
+     "file": "10_articles_nouns/gu080_noun_noun.json",
+     "count": 0
+    },
+    {
+     "id": "gu081",
+     "book": "gu",
+     "unit": 81,
+     "title": "'s и of",
+     "en": "'s / of",
+     "file": "10_articles_nouns/gu081_possessive_s_of.json",
+     "count": 0
+    },
+    {
+     "id": "adv040",
+     "book": "adv",
+     "unit": 40,
+     "title": "Углубление (Advanced, урок 40)",
+     "en": "",
+     "file": "10_articles_nouns/adv040_040.json",
+     "count": 0
+    },
+    {
+     "id": "adv041",
+     "book": "adv",
+     "unit": 41,
+     "title": "Углубление (Advanced, урок 41)",
+     "en": "",
+     "file": "10_articles_nouns/adv041_041.json",
+     "count": 0
+    },
+    {
+     "id": "adv042",
+     "book": "adv",
+     "unit": 42,
+     "title": "Углубление (Advanced, урок 42)",
+     "en": "",
+     "file": "10_articles_nouns/adv042_042.json",
+     "count": 0
+    },
+    {
+     "id": "adv043",
+     "book": "adv",
+     "unit": 43,
+     "title": "Углубление (Advanced, урок 43)",
+     "en": "",
+     "file": "10_articles_nouns/adv043_043.json",
+     "count": 0
+    },
+    {
+     "id": "adv044",
+     "book": "adv",
+     "unit": 44,
+     "title": "Углубление (Advanced, урок 44)",
+     "en": "",
+     "file": "10_articles_nouns/adv044_044.json",
+     "count": 0
+    },
+    {
+     "id": "adv045",
+     "book": "adv",
+     "unit": 45,
+     "title": "Углубление (Advanced, урок 45)",
+     "en": "",
+     "file": "10_articles_nouns/adv045_045.json",
+     "count": 0
+    },
+    {
+     "id": "adv046",
+     "book": "adv",
+     "unit": 46,
+     "title": "Углубление (Advanced, урок 46)",
+     "en": "",
+     "file": "10_articles_nouns/adv046_046.json",
+     "count": 0
+    },
+    {
+     "id": "adv047",
+     "book": "adv",
+     "unit": 47,
+     "title": "Углубление (Advanced, урок 47)",
+     "en": "",
+     "file": "10_articles_nouns/adv047_047.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "determiners",
+   "folder": "11_pronouns_determiners",
+   "title": "Местоимения и определители",
+   "en": "Pronouns and determiners",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu082",
+     "book": "gu",
+     "unit": 82,
+     "title": "myself, by myself",
+     "en": "myself / by myself",
+     "file": "11_pronouns_determiners/gu082_myself.json",
+     "count": 0
+    },
+    {
+     "id": "gu083",
+     "book": "gu",
+     "unit": 83,
+     "title": "a friend of mine, my own",
+     "en": "a friend of mine / my own",
+     "file": "11_pronouns_determiners/gu083_friend_of_mine_own.json",
+     "count": 0
+    },
+    {
+     "id": "gu084",
+     "book": "gu",
+     "unit": 84,
+     "title": "there и it",
+     "en": "there / it",
+     "file": "11_pronouns_determiners/gu084_there_it.json",
+     "count": 0
+    },
+    {
+     "id": "gu085",
+     "book": "gu",
+     "unit": 85,
+     "title": "some и any",
+     "en": "some / any",
+     "file": "11_pronouns_determiners/gu085_some_any.json",
+     "count": 0
+    },
+    {
+     "id": "gu086",
+     "book": "gu",
+     "unit": 86,
+     "title": "no, none, any; nothing, nobody",
+     "en": "no / none / any",
+     "file": "11_pronouns_determiners/gu086_no_none_any.json",
+     "count": 0
+    },
+    {
+     "id": "gu087",
+     "book": "gu",
+     "unit": 87,
+     "title": "much, many, little, few, a lot",
+     "en": "much / many / few / little",
+     "file": "11_pronouns_determiners/gu087_much_many_few_little.json",
+     "count": 0
+    },
+    {
+     "id": "gu088",
+     "book": "gu",
+     "unit": 88,
+     "title": "all, most, no, none (of)",
+     "en": "all / most / none",
+     "file": "11_pronouns_determiners/gu088_all_most_none.json",
+     "count": 0
+    },
+    {
+     "id": "gu089",
+     "book": "gu",
+     "unit": 89,
+     "title": "both, neither, either",
+     "en": "both / neither / either",
+     "file": "11_pronouns_determiners/gu089_both_neither_either.json",
+     "count": 0
+    },
+    {
+     "id": "gu090",
+     "book": "gu",
+     "unit": 90,
+     "title": "all, every, whole",
+     "en": "all / every / whole",
+     "file": "11_pronouns_determiners/gu090_all_every_whole.json",
+     "count": 0
+    },
+    {
+     "id": "gu091",
+     "book": "gu",
+     "unit": 91,
+     "title": "each и every",
+     "en": "each / every",
+     "file": "11_pronouns_determiners/gu091_each_every.json",
+     "count": 0
+    },
+    {
+     "id": "adv048",
+     "book": "adv",
+     "unit": 48,
+     "title": "Углубление (Advanced, урок 48)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv048_048.json",
+     "count": 0
+    },
+    {
+     "id": "adv049",
+     "book": "adv",
+     "unit": 49,
+     "title": "Углубление (Advanced, урок 49)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv049_049.json",
+     "count": 0
+    },
+    {
+     "id": "adv050",
+     "book": "adv",
+     "unit": 50,
+     "title": "Углубление (Advanced, урок 50)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv050_050.json",
+     "count": 0
+    },
+    {
+     "id": "adv051",
+     "book": "adv",
+     "unit": 51,
+     "title": "Углубление (Advanced, урок 51)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv051_051.json",
+     "count": 0
+    },
+    {
+     "id": "adv052",
+     "book": "adv",
+     "unit": 52,
+     "title": "Углубление (Advanced, урок 52)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv052_052.json",
+     "count": 0
+    },
+    {
+     "id": "adv060",
+     "book": "adv",
+     "unit": 60,
+     "title": "Углубление (Advanced, урок 60)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv060_060.json",
+     "count": 0
+    },
+    {
+     "id": "adv061",
+     "book": "adv",
+     "unit": 61,
+     "title": "Углубление (Advanced, урок 61)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv061_061.json",
+     "count": 0
+    },
+    {
+     "id": "adv062",
+     "book": "adv",
+     "unit": 62,
+     "title": "Углубление (Advanced, урок 62)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv062_062.json",
+     "count": 0
+    },
+    {
+     "id": "adv063",
+     "book": "adv",
+     "unit": 63,
+     "title": "Углубление (Advanced, урок 63)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv063_063.json",
+     "count": 0
+    },
+    {
+     "id": "adv064",
+     "book": "adv",
+     "unit": 64,
+     "title": "Углубление (Advanced, урок 64)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv064_064.json",
+     "count": 0
+    },
+    {
+     "id": "adv065",
+     "book": "adv",
+     "unit": 65,
+     "title": "Углубление (Advanced, урок 65)",
+     "en": "",
+     "file": "11_pronouns_determiners/adv065_065.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "folder": "12_relative",
+   "title": "Придаточные: who / which / that",
+   "en": "Relative clauses",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu092",
+     "book": "gu",
+     "unit": 92,
+     "title": "who / that / which (1)",
+     "en": "relative clauses (1)",
+     "file": "12_relative/gu092_relative_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu093",
+     "book": "gu",
+     "unit": 93,
+     "title": "Можно ли опустить who / that / which",
+     "en": "relative clauses (2)",
+     "file": "12_relative/gu093_relative_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu094",
+     "book": "gu",
+     "unit": 94,
+     "title": "whose, whom, where",
+     "en": "relative clauses (3)",
+     "file": "12_relative/gu094_relative_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu095",
+     "book": "gu",
+     "unit": 95,
+     "title": "Придаточные с запятыми (1)",
+     "en": "relative clauses (4)",
+     "file": "12_relative/gu095_relative_4.json",
+     "count": 0
+    },
+    {
+     "id": "gu096",
+     "book": "gu",
+     "unit": 96,
+     "title": "Придаточные с запятыми (2)",
+     "en": "relative clauses (5)",
+     "file": "12_relative/gu096_relative_5.json",
+     "count": 0
+    },
+    {
+     "id": "gu097",
+     "book": "gu",
+     "unit": 97,
+     "title": "-ing и -ed обороты после существительного",
+     "en": "-ing / -ed clauses",
+     "file": "12_relative/gu097_ing_ed_clauses.json",
+     "count": 0
+    },
+    {
+     "id": "adv053",
+     "book": "adv",
+     "unit": 53,
+     "title": "Углубление (Advanced, урок 53)",
+     "en": "",
+     "file": "12_relative/adv053_053.json",
+     "count": 0
+    },
+    {
+     "id": "adv054",
+     "book": "adv",
+     "unit": 54,
+     "title": "Углубление (Advanced, урок 54)",
+     "en": "",
+     "file": "12_relative/adv054_054.json",
+     "count": 0
+    },
+    {
+     "id": "adv055",
+     "book": "adv",
+     "unit": 55,
+     "title": "Углубление (Advanced, урок 55)",
+     "en": "",
+     "file": "12_relative/adv055_055.json",
+     "count": 0
+    },
+    {
+     "id": "adv056",
+     "book": "adv",
+     "unit": 56,
+     "title": "Углубление (Advanced, урок 56)",
+     "en": "",
+     "file": "12_relative/adv056_056.json",
+     "count": 0
+    },
+    {
+     "id": "adv057",
+     "book": "adv",
+     "unit": 57,
+     "title": "Углубление (Advanced, урок 57)",
+     "en": "",
+     "file": "12_relative/adv057_057.json",
+     "count": 0
+    },
+    {
+     "id": "adv058",
+     "book": "adv",
+     "unit": 58,
+     "title": "Углубление (Advanced, урок 58)",
+     "en": "",
+     "file": "12_relative/adv058_058.json",
+     "count": 0
+    },
+    {
+     "id": "adv059",
+     "book": "adv",
+     "unit": 59,
+     "title": "Углубление (Advanced, урок 59)",
+     "en": "",
+     "file": "12_relative/adv059_059.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "adjadv",
+   "folder": "13_adjectives_adverbs",
+   "title": "Прилагательные и наречия",
+   "en": "Adjectives and adverbs",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu098",
+     "book": "gu",
+     "unit": 98,
+     "title": "Прилагательные на -ing и -ed",
+     "en": "boring / bored",
+     "file": "13_adjectives_adverbs/gu098_adj_ing_ed.json",
+     "count": 0
+    },
+    {
+     "id": "gu099",
+     "book": "gu",
+     "unit": 99,
+     "title": "Порядок прилагательных",
+     "en": "a nice new house",
+     "file": "13_adjectives_adverbs/gu099_adj_order.json",
+     "count": 0
+    },
+    {
+     "id": "gu100",
+     "book": "gu",
+     "unit": 100,
+     "title": "Прилагательное или наречие (1)",
+     "en": "quick / quickly",
+     "file": "13_adjectives_adverbs/gu100_adj_adv_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu101",
+     "book": "gu",
+     "unit": 101,
+     "title": "Прилагательное или наречие (2): well, fast, hard",
+     "en": "well / fast / hard",
+     "file": "13_adjectives_adverbs/gu101_adj_adv_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu102",
+     "book": "gu",
+     "unit": 102,
+     "title": "so и such",
+     "en": "so / such",
+     "file": "13_adjectives_adverbs/gu102_so_such.json",
+     "count": 0
+    },
+    {
+     "id": "gu103",
+     "book": "gu",
+     "unit": 103,
+     "title": "enough и too",
+     "en": "enough / too",
+     "file": "13_adjectives_adverbs/gu103_enough_too.json",
+     "count": 0
+    },
+    {
+     "id": "gu104",
+     "book": "gu",
+     "unit": 104,
+     "title": "quite, pretty, rather, fairly",
+     "en": "quite / rather",
+     "file": "13_adjectives_adverbs/gu104_quite_rather.json",
+     "count": 0
+    },
+    {
+     "id": "gu105",
+     "book": "gu",
+     "unit": 105,
+     "title": "Сравнительная степень (1)",
+     "en": "comparison (1)",
+     "file": "13_adjectives_adverbs/gu105_comparison_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu106",
+     "book": "gu",
+     "unit": 106,
+     "title": "Сравнение (2): much better, the sooner the better",
+     "en": "comparison (2)",
+     "file": "13_adjectives_adverbs/gu106_comparison_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu107",
+     "book": "gu",
+     "unit": 107,
+     "title": "Сравнение (3): as … as, than",
+     "en": "comparison (3)",
+     "file": "13_adjectives_adverbs/gu107_comparison_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu108",
+     "book": "gu",
+     "unit": 108,
+     "title": "Превосходная степень",
+     "en": "superlatives",
+     "file": "13_adjectives_adverbs/gu108_superlatives.json",
+     "count": 0
+    },
+    {
+     "id": "gu109",
+     "book": "gu",
+     "unit": 109,
+     "title": "Порядок слов (1): дополнение, место, время",
+     "en": "word order (1)",
+     "file": "13_adjectives_adverbs/gu109_word_order_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu110",
+     "book": "gu",
+     "unit": 110,
+     "title": "Порядок слов (2): наречия при глаголе",
+     "en": "word order (2)",
+     "file": "13_adjectives_adverbs/gu110_word_order_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu111",
+     "book": "gu",
+     "unit": 111,
+     "title": "still, yet, already; any more, no longer",
+     "en": "still / yet / already",
+     "file": "13_adjectives_adverbs/gu111_still_yet_already.json",
+     "count": 0
+    },
+    {
+     "id": "gu112",
+     "book": "gu",
+     "unit": 112,
+     "title": "even",
+     "en": "even",
+     "file": "13_adjectives_adverbs/gu112_even.json",
+     "count": 0
+    },
+    {
+     "id": "adv066",
+     "book": "adv",
+     "unit": 66,
+     "title": "Углубление (Advanced, урок 66)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv066_066.json",
+     "count": 0
+    },
+    {
+     "id": "adv067",
+     "book": "adv",
+     "unit": 67,
+     "title": "Углубление (Advanced, урок 67)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv067_067.json",
+     "count": 0
+    },
+    {
+     "id": "adv068",
+     "book": "adv",
+     "unit": 68,
+     "title": "Углубление (Advanced, урок 68)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv068_068.json",
+     "count": 0
+    },
+    {
+     "id": "adv069",
+     "book": "adv",
+     "unit": 69,
+     "title": "Углубление (Advanced, урок 69)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv069_069.json",
+     "count": 0
+    },
+    {
+     "id": "adv070",
+     "book": "adv",
+     "unit": 70,
+     "title": "Углубление (Advanced, урок 70)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv070_070.json",
+     "count": 0
+    },
+    {
+     "id": "adv071",
+     "book": "adv",
+     "unit": 71,
+     "title": "Углубление (Advanced, урок 71)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv071_071.json",
+     "count": 0
+    },
+    {
+     "id": "adv072",
+     "book": "adv",
+     "unit": 72,
+     "title": "Углубление (Advanced, урок 72)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv072_072.json",
+     "count": 0
+    },
+    {
+     "id": "adv073",
+     "book": "adv",
+     "unit": 73,
+     "title": "Углубление (Advanced, урок 73)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv073_073.json",
+     "count": 0
+    },
+    {
+     "id": "adv074",
+     "book": "adv",
+     "unit": 74,
+     "title": "Углубление (Advanced, урок 74)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv074_074.json",
+     "count": 0
+    },
+    {
+     "id": "adv075",
+     "book": "adv",
+     "unit": 75,
+     "title": "Углубление (Advanced, урок 75)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv075_075.json",
+     "count": 0
+    },
+    {
+     "id": "adv076",
+     "book": "adv",
+     "unit": 76,
+     "title": "Углубление (Advanced, урок 76)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv076_076.json",
+     "count": 0
+    },
+    {
+     "id": "adv077",
+     "book": "adv",
+     "unit": 77,
+     "title": "Углубление (Advanced, урок 77)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv077_077.json",
+     "count": 0
+    },
+    {
+     "id": "adv078",
+     "book": "adv",
+     "unit": 78,
+     "title": "Углубление (Advanced, урок 78)",
+     "en": "",
+     "file": "13_adjectives_adverbs/adv078_078.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "conj",
+   "folder": "14_conjunctions",
+   "title": "Союзы и придаточные",
+   "en": "Conjunctions",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu113",
+     "book": "gu",
+     "unit": 113,
+     "title": "although, though, in spite of, despite",
+     "en": "although / despite",
+     "file": "14_conjunctions/gu113_although_despite.json",
+     "count": 0
+    },
+    {
+     "id": "gu114",
+     "book": "gu",
+     "unit": 114,
+     "title": "in case",
+     "en": "in case",
+     "file": "14_conjunctions/gu114_in_case.json",
+     "count": 0
+    },
+    {
+     "id": "gu115",
+     "book": "gu",
+     "unit": 115,
+     "title": "unless, as long as, provided",
+     "en": "unless / as long as",
+     "file": "14_conjunctions/gu115_unless_as_long_as.json",
+     "count": 0
+    },
+    {
+     "id": "gu116",
+     "book": "gu",
+     "unit": 116,
+     "title": "as: время и причина",
+     "en": "as",
+     "file": "14_conjunctions/gu116_as_time_reason.json",
+     "count": 0
+    },
+    {
+     "id": "gu117",
+     "book": "gu",
+     "unit": 117,
+     "title": "like и as",
+     "en": "like / as",
+     "file": "14_conjunctions/gu117_like_as.json",
+     "count": 0
+    },
+    {
+     "id": "gu118",
+     "book": "gu",
+     "unit": 118,
+     "title": "like, as if, as though",
+     "en": "as if",
+     "file": "14_conjunctions/gu118_as_if.json",
+     "count": 0
+    },
+    {
+     "id": "gu119",
+     "book": "gu",
+     "unit": 119,
+     "title": "for, during, while",
+     "en": "for / during / while",
+     "file": "14_conjunctions/gu119_for_during_while.json",
+     "count": 0
+    },
+    {
+     "id": "gu120",
+     "book": "gu",
+     "unit": 120,
+     "title": "by и until; by the time",
+     "en": "by / until",
+     "file": "14_conjunctions/gu120_by_until.json",
+     "count": 0
+    },
+    {
+     "id": "adv079",
+     "book": "adv",
+     "unit": 79,
+     "title": "Углубление (Advanced, урок 79)",
+     "en": "",
+     "file": "14_conjunctions/adv079_079.json",
+     "count": 0
+    },
+    {
+     "id": "adv080",
+     "book": "adv",
+     "unit": 80,
+     "title": "Углубление (Advanced, урок 80)",
+     "en": "",
+     "file": "14_conjunctions/adv080_080.json",
+     "count": 0
+    },
+    {
+     "id": "adv081",
+     "book": "adv",
+     "unit": 81,
+     "title": "Углубление (Advanced, урок 81)",
+     "en": "",
+     "file": "14_conjunctions/adv081_081.json",
+     "count": 0
+    },
+    {
+     "id": "adv082",
+     "book": "adv",
+     "unit": 82,
+     "title": "Углубление (Advanced, урок 82)",
+     "en": "",
+     "file": "14_conjunctions/adv082_082.json",
+     "count": 0
+    },
+    {
+     "id": "adv087",
+     "book": "adv",
+     "unit": 87,
+     "title": "Углубление (Advanced, урок 87)",
+     "en": "",
+     "file": "14_conjunctions/adv087_087.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "preps",
+   "folder": "15_prepositions",
+   "title": "Предлоги",
+   "en": "Prepositions",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu121",
+     "book": "gu",
+     "unit": 121,
+     "title": "at / on / in: время",
+     "en": "at / on / in (time)",
+     "file": "15_prepositions/gu121_at_on_in_time.json",
+     "count": 0
+    },
+    {
+     "id": "gu122",
+     "book": "gu",
+     "unit": 122,
+     "title": "on time и in time; at the end и in the end",
+     "en": "on time / in time",
+     "file": "15_prepositions/gu122_on_time_in_time.json",
+     "count": 0
+    },
+    {
+     "id": "gu123",
+     "book": "gu",
+     "unit": 123,
+     "title": "in / at / on: место (1)",
+     "en": "in / at / on (1)",
+     "file": "15_prepositions/gu123_in_at_on_place_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu124",
+     "book": "gu",
+     "unit": 124,
+     "title": "in / at / on: место (2)",
+     "en": "in / at / on (2)",
+     "file": "15_prepositions/gu124_in_at_on_place_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu125",
+     "book": "gu",
+     "unit": 125,
+     "title": "in / at / on: место (3)",
+     "en": "in / at / on (3)",
+     "file": "15_prepositions/gu125_in_at_on_place_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu126",
+     "book": "gu",
+     "unit": 126,
+     "title": "to, at, in, into",
+     "en": "to / at / in / into",
+     "file": "15_prepositions/gu126_to_at_in_into.json",
+     "count": 0
+    },
+    {
+     "id": "gu127",
+     "book": "gu",
+     "unit": 127,
+     "title": "in / on / at: другие случаи",
+     "en": "in / on / at (other)",
+     "file": "15_prepositions/gu127_in_on_at_other.json",
+     "count": 0
+    },
+    {
+     "id": "gu128",
+     "book": "gu",
+     "unit": 128,
+     "title": "by",
+     "en": "by",
+     "file": "15_prepositions/gu128_by.json",
+     "count": 0
+    },
+    {
+     "id": "gu129",
+     "book": "gu",
+     "unit": 129,
+     "title": "Существительное + предлог",
+     "en": "noun + preposition",
+     "file": "15_prepositions/gu129_noun_prep.json",
+     "count": 0
+    },
+    {
+     "id": "gu130",
+     "book": "gu",
+     "unit": 130,
+     "title": "Прилагательное + предлог (1)",
+     "en": "adjective + preposition (1)",
+     "file": "15_prepositions/gu130_adj_prep_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu131",
+     "book": "gu",
+     "unit": 131,
+     "title": "Прилагательное + предлог (2)",
+     "en": "adjective + preposition (2)",
+     "file": "15_prepositions/gu131_adj_prep_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu132",
+     "book": "gu",
+     "unit": 132,
+     "title": "Глагол + предлог (1): to и at",
+     "en": "verb + preposition (1)",
+     "file": "15_prepositions/gu132_verb_prep_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu133",
+     "book": "gu",
+     "unit": 133,
+     "title": "Глагол + предлог (2): about, for, of, after",
+     "en": "verb + preposition (2)",
+     "file": "15_prepositions/gu133_verb_prep_2.json",
+     "count": 0
+    },
+    {
+     "id": "gu134",
+     "book": "gu",
+     "unit": 134,
+     "title": "Глагол + предлог (3): about и of",
+     "en": "verb + preposition (3)",
+     "file": "15_prepositions/gu134_verb_prep_3.json",
+     "count": 0
+    },
+    {
+     "id": "gu135",
+     "book": "gu",
+     "unit": 135,
+     "title": "Глагол + предлог (4): of, for, from, on",
+     "en": "verb + preposition (4)",
+     "file": "15_prepositions/gu135_verb_prep_4.json",
+     "count": 0
+    },
+    {
+     "id": "gu136",
+     "book": "gu",
+     "unit": 136,
+     "title": "Глагол + предлог (5): in, into, with, to, on",
+     "en": "verb + preposition (5)",
+     "file": "15_prepositions/gu136_verb_prep_5.json",
+     "count": 0
+    },
+    {
+     "id": "adv088",
+     "book": "adv",
+     "unit": 88,
+     "title": "Углубление (Advanced, урок 88)",
+     "en": "",
+     "file": "15_prepositions/adv088_088.json",
+     "count": 0
+    },
+    {
+     "id": "adv089",
+     "book": "adv",
+     "unit": 89,
+     "title": "Углубление (Advanced, урок 89)",
+     "en": "",
+     "file": "15_prepositions/adv089_089.json",
+     "count": 0
+    },
+    {
+     "id": "adv090",
+     "book": "adv",
+     "unit": 90,
+     "title": "Углубление (Advanced, урок 90)",
+     "en": "",
+     "file": "15_prepositions/adv090_090.json",
+     "count": 0
+    },
+    {
+     "id": "adv091",
+     "book": "adv",
+     "unit": 91,
+     "title": "Углубление (Advanced, урок 91)",
+     "en": "",
+     "file": "15_prepositions/adv091_091.json",
+     "count": 0
+    },
+    {
+     "id": "adv092",
+     "book": "adv",
+     "unit": 92,
+     "title": "Углубление (Advanced, урок 92)",
+     "en": "",
+     "file": "15_prepositions/adv092_092.json",
+     "count": 0
+    },
+    {
+     "id": "adv093",
+     "book": "adv",
+     "unit": 93,
+     "title": "Углубление (Advanced, урок 93)",
+     "en": "",
+     "file": "15_prepositions/adv093_093.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "phrasal",
+   "folder": "16_phrasal_verbs",
+   "title": "Фразовые глаголы",
+   "en": "Phrasal verbs",
+   "count": 0,
+   "topics": [
+    {
+     "id": "gu137",
+     "book": "gu",
+     "unit": 137,
+     "title": "Фразовые глаголы: как устроены",
+     "en": "phrasal verbs (1)",
+     "file": "16_phrasal_verbs/gu137_phrasal_1.json",
+     "count": 0
+    },
+    {
+     "id": "gu138",
+     "book": "gu",
+     "unit": 138,
+     "title": "Фразовые: in / out",
+     "en": "phrasal verbs (2)",
+     "file": "16_phrasal_verbs/gu138_phrasal_2_in_out.json",
+     "count": 0
+    },
+    {
+     "id": "gu139",
+     "book": "gu",
+     "unit": 139,
+     "title": "Фразовые: out",
+     "en": "phrasal verbs (3)",
+     "file": "16_phrasal_verbs/gu139_phrasal_3_out.json",
+     "count": 0
+    },
+    {
+     "id": "gu140",
+     "book": "gu",
+     "unit": 140,
+     "title": "Фразовые: on / off (1)",
+     "en": "phrasal verbs (4)",
+     "file": "16_phrasal_verbs/gu140_phrasal_4_on_off.json",
+     "count": 0
+    },
+    {
+     "id": "gu141",
+     "book": "gu",
+     "unit": 141,
+     "title": "Фразовые: on / off (2)",
+     "en": "phrasal verbs (5)",
+     "file": "16_phrasal_verbs/gu141_phrasal_5_on_off.json",
+     "count": 0
+    },
+    {
+     "id": "gu142",
+     "book": "gu",
+     "unit": 142,
+     "title": "Фразовые: up / down",
+     "en": "phrasal verbs (6)",
+     "file": "16_phrasal_verbs/gu142_phrasal_6_up_down.json",
+     "count": 0
+    },
+    {
+     "id": "gu143",
+     "book": "gu",
+     "unit": 143,
+     "title": "Фразовые: up (1)",
+     "en": "phrasal verbs (7)",
+     "file": "16_phrasal_verbs/gu143_phrasal_7_up.json",
+     "count": 0
+    },
+    {
+     "id": "gu144",
+     "book": "gu",
+     "unit": 144,
+     "title": "Фразовые: up (2)",
+     "en": "phrasal verbs (8)",
+     "file": "16_phrasal_verbs/gu144_phrasal_8_up.json",
+     "count": 0
+    },
+    {
+     "id": "gu145",
+     "book": "gu",
+     "unit": 145,
+     "title": "Фразовые: away / back",
+     "en": "phrasal verbs (9)",
+     "file": "16_phrasal_verbs/gu145_phrasal_9_away_back.json",
+     "count": 0
+    },
+    {
+     "id": "adv094",
+     "book": "adv",
+     "unit": 94,
+     "title": "Углубление (Advanced, урок 94)",
+     "en": "",
+     "file": "16_phrasal_verbs/adv094_094.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "focus",
+   "folder": "17_word_order_focus",
+   "title": "Порядок слов и акцент",
+   "en": "Organising information",
+   "count": 0,
+   "topics": [
+    {
+     "id": "adv095",
+     "book": "adv",
+     "unit": 95,
+     "title": "Углубление (Advanced, урок 95)",
+     "en": "",
+     "file": "17_word_order_focus/adv095_095.json",
+     "count": 0
+    },
+    {
+     "id": "adv096",
+     "book": "adv",
+     "unit": 96,
+     "title": "Углубление (Advanced, урок 96)",
+     "en": "",
+     "file": "17_word_order_focus/adv096_096.json",
+     "count": 0
+    },
+    {
+     "id": "adv097",
+     "book": "adv",
+     "unit": 97,
+     "title": "Углубление (Advanced, урок 97)",
+     "en": "",
+     "file": "17_word_order_focus/adv097_097.json",
+     "count": 0
+    },
+    {
+     "id": "adv098",
+     "book": "adv",
+     "unit": 98,
+     "title": "Углубление (Advanced, урок 98)",
+     "en": "",
+     "file": "17_word_order_focus/adv098_098.json",
+     "count": 0
+    },
+    {
+     "id": "adv099",
+     "book": "adv",
+     "unit": 99,
+     "title": "Углубление (Advanced, урок 99)",
+     "en": "",
+     "file": "17_word_order_focus/adv099_099.json",
+     "count": 0
+    },
+    {
+     "id": "adv100",
+     "book": "adv",
+     "unit": 100,
+     "title": "Углубление (Advanced, урок 100)",
+     "en": "",
+     "file": "17_word_order_focus/adv100_100.json",
+     "count": 0
+    }
+   ]
+  }
+ ]
+}

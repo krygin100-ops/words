@@ -1,0 +1,83 @@
+{
+ "id": "gu010",
+ "book": "gu",
+ "unit": 10,
+ "title": "have been doing или have done",
+ "en": "I have been doing / I have done",
+ "section": "perfect",
+ "file": "02_perfect/gu010_pp_continuous_vs_simple.json",
+ "cards": [
+  {
+   "id": "gu010a",
+   "letter": "A",
+   "title": "Процесс или результат",
+   "level": "B1",
+   "form": "have been V-ing — процесс · have V3 — результат, готово",
+   "rule": "Continuous — важно, что занимались делом (может, не закончили). Simple — важен готовый результат.",
+   "examples": [
+    {
+     "en": "I've been painting the kitchen. (руки в краске)",
+     "ru": "Я красил кухню."
+    },
+    {
+     "en": "I've painted the kitchen. (кухня готова)",
+     "ru": "Я покрасил кухню."
+    },
+    {
+     "en": "She's been reading the report. / She's read the report.",
+     "ru": "Она читала отчёт. / Она прочитала отчёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu010b",
+   "letter": "B",
+   "title": "Как долго или сколько",
+   "level": "B1",
+   "form": "how long → been V-ing · how much / how many → V3",
+   "rule": "Длительность — Continuous. Количество сделанного — Simple.",
+   "examples": [
+    {
+     "en": "I've been writing emails all morning.",
+     "ru": "Я всё утро пишу письма."
+    },
+    {
+     "en": "I've written ten emails this morning.",
+     "ru": "Сегодня утром я написал десять писем."
+    },
+    {
+     "en": "How many pages have you read?",
+     "ru": "Сколько страниц ты прочитал?"
+    }
+   ],
+   "note": "Нельзя: I've been writing ten emails.",
+   "image": null
+  },
+  {
+   "id": "gu010c",
+   "letter": "C",
+   "title": "Временно или навсегда",
+   "level": "B1",
+   "form": "I've been living (временно) · I've lived (давно, постоянно)",
+   "rule": "С live, work, stay Continuous подчёркивает временность, Simple — давность и постоянство.",
+   "examples": [
+    {
+     "en": "I've been living with a friend since March.",
+     "ru": "С марта я живу у друга."
+    },
+    {
+     "en": "My parents have lived in this house all their lives.",
+     "ru": "Родители всю жизнь живут в этом доме."
+    },
+    {
+     "en": "He's been working in sales for a few months.",
+     "ru": "Он пару месяцев работает в продажах."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

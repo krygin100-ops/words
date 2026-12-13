@@ -1,0 +1,107 @@
+{
+ "id": "adv014",
+ "book": "adv",
+ "unit": 14,
+ "title": "Будущее в прошедшем",
+ "en": "future in the past",
+ "section": "future",
+ "file": "03_future/adv014_future_in_past.json",
+ "cards": [
+  {
+   "id": "adv014a",
+   "letter": "A",
+   "title": "would: будущее с точки зрения прошлого",
+   "level": "B2",
+   "form": "said / thought / knew + would + V",
+   "rule": "То, что тогда было будущим. В русском — «будет», в английском will превращается в would.",
+   "examples": [
+    {
+     "en": "She said she would call.",
+     "ru": "Она сказала, что позвонит."
+    },
+    {
+     "en": "I knew you would like it.",
+     "ru": "Я знал, что тебе понравится."
+    },
+    {
+     "en": "We thought it would be easy.",
+     "ru": "Мы думали, что будет легко."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv014a.png"
+  },
+  {
+   "id": "adv014b",
+   "letter": "B",
+   "title": "was going to: тогда собирались",
+   "level": "B2",
+   "form": "was / were going to + V (план в прошлом)",
+   "rule": "План или ожидание в прошлом — сбылось или нет, из формы не ясно, обычно из контекста.",
+   "examples": [
+    {
+     "en": "I knew it was going to be a long day.",
+     "ru": "Я знал, что день будет долгим."
+    },
+    {
+     "en": "They were going to get married in June.",
+     "ru": "Они собирались пожениться в июне."
+    },
+    {
+     "en": "It looked like it was going to rain.",
+     "ru": "Было похоже, что пойдёт дождь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv014c",
+   "letter": "C",
+   "title": "was about to: тогда вот-вот",
+   "level": "B2",
+   "form": "was about to + V … when…",
+   "rule": "В прошлом что-то должно было вот-вот случиться, но что-то вмешалось.",
+   "examples": [
+    {
+     "en": "I was about to leave when the phone rang.",
+     "ru": "Я уже собирался уходить, когда зазвонил телефон."
+    },
+    {
+     "en": "She was about to say something, but stopped.",
+     "ru": "Она хотела что-то сказать, но замолчала."
+    },
+    {
+     "en": "We were about to give up when we found it.",
+     "ru": "Мы уже были готовы сдаться, когда нашли это."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv014d",
+   "letter": "D",
+   "title": "was V-ing: договорённость в прошлом",
+   "level": "B2",
+   "form": "was / were + V-ing (тогда было назначено)",
+   "rule": "Договорённость на будущее, если смотреть из прошлого.",
+   "examples": [
+    {
+     "en": "She was leaving the next morning, so she went to bed early.",
+     "ru": "Она уезжала на следующее утро, поэтому легла рано."
+    },
+    {
+     "en": "I couldn't come — I was working that evening.",
+     "ru": "Я не смог прийти — в тот вечер я работал."
+    },
+    {
+     "en": "They were meeting at six, but he was late.",
+     "ru": "Они договорились встретиться в шесть, но он опоздал."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

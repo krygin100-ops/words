@@ -1,0 +1,83 @@
+{
+ "id": "adv008",
+ "book": "adv",
+ "unit": 8,
+ "title": "Углубление: Past Perfect Continuous",
+ "en": "past perfect continuous",
+ "section": "perfect",
+ "file": "02_perfect/adv008_past_perfect_cont.json",
+ "cards": [
+  {
+   "id": "adv008a",
+   "letter": "A",
+   "title": "Причина в прошлом",
+   "level": "B2",
+   "form": "… because … had been V-ing",
+   "rule": "Объясняем состояние в прошлом тем, что длилось до него.",
+   "examples": [
+    {
+     "en": "He was exhausted because he'd been working all week.",
+     "ru": "Он был вымотан, потому что работал всю неделю."
+    },
+    {
+     "en": "The kids were dirty — they'd been playing in the mud.",
+     "ru": "Дети были грязные — играли в грязи."
+    },
+    {
+     "en": "I was hungry. I hadn't been eating properly.",
+     "ru": "Я был голоден. Я плохо питался."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv008b",
+   "letter": "B",
+   "title": "Процесс или результат в прошлом",
+   "level": "B2",
+   "form": "had been V-ing (не закончил) · had V3 (закончил)",
+   "rule": "Так же, как в настоящем: Continuous — занимался, Simple — сделал.",
+   "examples": [
+    {
+     "en": "I'd been reading the book. (не дочитал)",
+     "ru": "Я читал эту книгу."
+    },
+    {
+     "en": "I'd read the book, so I knew the ending.",
+     "ru": "Я прочитал эту книгу, поэтому знал концовку."
+    },
+    {
+     "en": "She'd been painting. / She'd painted three pictures.",
+     "ru": "Она рисовала. / Она нарисовала три картины."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv008c",
+   "letter": "C",
+   "title": "Повторы до момента в прошлом",
+   "level": "B2",
+   "form": "had been + V-ing (много раз)",
+   "rule": "Многократное действие на отрезке до момента в прошлом.",
+   "examples": [
+    {
+     "en": "She'd been calling him all day before he answered.",
+     "ru": "Она весь день звонила ему, пока он не ответил."
+    },
+    {
+     "en": "They'd been arguing for weeks.",
+     "ru": "Они ругались неделями."
+    },
+    {
+     "en": "I'd been going to that café for years.",
+     "ru": "Я ходил в то кафе годами."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

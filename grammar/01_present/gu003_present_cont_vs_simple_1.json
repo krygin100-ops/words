@@ -1,0 +1,107 @@
+{
+ "id": "gu003",
+ "book": "gu",
+ "unit": 3,
+ "title": "Continuous или Simple: сейчас или вообще",
+ "en": "I am doing / I do (1)",
+ "section": "present",
+ "file": "01_present/gu003_present_cont_vs_simple_1.json",
+ "cards": [
+  {
+   "id": "gu003a",
+   "letter": "A",
+   "title": "Сейчас или вообще",
+   "level": "A2",
+   "form": "is / are + V-ing — сейчас · V / V-s — вообще, всегда",
+   "rule": "Continuous — то, что идёт в данный момент. Simple — то, что бывает вообще или постоянно.",
+   "examples": [
+    {
+     "en": "The kettle is boiling — let's have tea.",
+     "ru": "Чайник кипит — давай пить чай."
+    },
+    {
+     "en": "Water boils at 100 degrees.",
+     "ru": "Вода кипит при 100 градусах."
+    },
+    {
+     "en": "She's speaking Spanish on the phone. She speaks four languages.",
+     "ru": "Она говорит по телефону по-испански. Она говорит на четырёх языках."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003a.png"
+  },
+  {
+   "id": "gu003b",
+   "letter": "B",
+   "title": "Временно или постоянно",
+   "level": "A2",
+   "form": "I'm living (пока) · I live (постоянно)",
+   "rule": "Одна и та же ситуация: если она временная — Continuous, если постоянная — Simple.",
+   "examples": [
+    {
+     "en": "I'm living with my parents until I find a flat.",
+     "ru": "Пока не найду квартиру, живу у родителей."
+    },
+    {
+     "en": "My parents live in Samara.",
+     "ru": "Мои родители живут в Самаре."
+    },
+    {
+     "en": "He's working nights this month. He usually works days.",
+     "ru": "В этом месяце он работает по ночам. Обычно днём."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003b.png"
+  },
+  {
+   "id": "gu003c",
+   "letter": "C",
+   "title": "always + Continuous: «вечно он…»",
+   "level": "B1",
+   "form": "be + always + V-ing",
+   "rule": "Действие повторяется слишком часто, и это раздражает или удивляет. Обычная привычка — Simple: He always calls on Sundays.",
+   "examples": [
+    {
+     "en": "He's always losing his keys!",
+     "ru": "Он вечно теряет ключи!"
+    },
+    {
+     "en": "You're always complaining.",
+     "ru": "Ты вечно жалуешься."
+    },
+    {
+     "en": "She's always buying me presents.",
+     "ru": "Она постоянно дарит мне подарки."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003c.png"
+  },
+  {
+   "id": "gu003d",
+   "letter": "D",
+   "title": "Описание ситуации вокруг сейчас",
+   "level": "B1",
+   "form": "It's raining (сейчас) · It rains a lot here (вообще)",
+   "rule": "Погода, работа, учёба: что происходит в этот период — Continuous; как обычно бывает — Simple.",
+   "examples": [
+    {
+     "en": "It's raining again.",
+     "ru": "Опять идёт дождь."
+    },
+    {
+     "en": "It rains a lot in autumn here.",
+     "ru": "Осенью здесь часто идут дожди."
+    },
+    {
+     "en": "What do you do? — I'm a teacher. What are you doing? — Checking tests.",
+     "ru": "Кем работаешь? — Учитель. Что делаешь? — Проверяю контрольные."
+    }
+   ],
+   "note": "What do you do? — вопрос о профессии, а не о том, чем занят сейчас.",
+   "image": null
+  }
+ ]
+}

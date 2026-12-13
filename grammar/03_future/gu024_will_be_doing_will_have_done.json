@@ -1,0 +1,107 @@
+{
+ "id": "gu024",
+ "book": "gu",
+ "unit": 24,
+ "title": "will be doing и will have done",
+ "en": "will be doing / will have done",
+ "section": "future",
+ "file": "03_future/gu024_will_be_doing_will_have_done.json",
+ "cards": [
+  {
+   "id": "gu024a",
+   "letter": "A",
+   "title": "will be V-ing: будет в процессе",
+   "level": "B1",
+   "form": "will be + V-ing",
+   "rule": "В определённый момент в будущем действие будет идти.",
+   "examples": [
+    {
+     "en": "This time tomorrow I'll be lying on the beach.",
+     "ru": "Завтра в это время я буду лежать на пляже."
+    },
+    {
+     "en": "Don't call at eight — we'll be having dinner.",
+     "ru": "Не звони в восемь — мы будем ужинать."
+    },
+    {
+     "en": "At 10 a.m. I'll be flying over the Atlantic.",
+     "ru": "В 10 утра я буду лететь над Атлантикой."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024a.png"
+  },
+  {
+   "id": "gu024b",
+   "letter": "B",
+   "title": "will be V-ing: и так будет по ходу дела",
+   "level": "B2",
+   "form": "Will you be + V-ing? (вежливый вопрос о планах)",
+   "rule": "Спрашиваем о планах, не навязывая просьбу; или говорим о том, что и так случится.",
+   "examples": [
+    {
+     "en": "Will you be using the car tonight?",
+     "ru": "Ты будешь сегодня пользоваться машиной?"
+    },
+    {
+     "en": "I'll be passing the post office — I can post it.",
+     "ru": "Я буду проходить мимо почты — могу отправить."
+    },
+    {
+     "en": "Will you be staying for dinner?",
+     "ru": "Ты останешься на ужин?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu024c",
+   "letter": "C",
+   "title": "will have V3: к моменту уже сделано",
+   "level": "B1",
+   "form": "will have + V3 + by…",
+   "rule": "К определённому моменту в будущем действие уже завершится.",
+   "examples": [
+    {
+     "en": "I'll have finished the report by six.",
+     "ru": "К шести я уже закончу отчёт."
+    },
+    {
+     "en": "By next year they'll have built the bridge.",
+     "ru": "К следующему году мост уже построят."
+    },
+    {
+     "en": "Call me at 9 — the kids will have gone to bed.",
+     "ru": "Позвони в девять — дети уже лягут."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024c.png"
+  },
+  {
+   "id": "gu024d",
+   "letter": "D",
+   "title": "will have been V-ing: к моменту будет длиться",
+   "level": "B2",
+   "form": "will have been + V-ing + for…",
+   "rule": "К моменту в будущем действие будет продолжаться уже столько-то времени.",
+   "examples": [
+    {
+     "en": "In June I'll have been working here for ten years.",
+     "ru": "В июне будет десять лет, как я здесь работаю."
+    },
+    {
+     "en": "By the time he arrives, I'll have been waiting for two hours.",
+     "ru": "Когда он приедет, я буду ждать уже два часа."
+    },
+    {
+     "en": "Next month we'll have been living here for a year.",
+     "ru": "В следующем месяце будет год, как мы здесь живём."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024d.png"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv011",
+ "book": "adv",
+ "unit": 11,
+ "title": "Углубление: Future Continuous и Future Perfect",
+ "en": "future continuous / perfect",
+ "section": "future",
+ "file": "03_future/adv011_future_cont_perf.json",
+ "cards": [
+  {
+   "id": "adv011a",
+   "letter": "A",
+   "title": "will be V-ing о будущей рутине",
+   "level": "B2",
+   "form": "I'll be seeing him anyway.",
+   "rule": "Действие произойдёт само собой, как часть обычного хода вещей.",
+   "examples": [
+    {
+     "en": "I'll be seeing her at work tomorrow — I'll tell her.",
+     "ru": "Я завтра и так увижу её на работе — скажу ей."
+    },
+    {
+     "en": "We'll be driving past your house.",
+     "ru": "Мы будем проезжать мимо твоего дома."
+    },
+    {
+     "en": "I'll be working late all week.",
+     "ru": "Всю неделю я буду задерживаться на работе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv011b",
+   "letter": "B",
+   "title": "will be V-ing: догадка о сейчас",
+   "level": "C1",
+   "form": "He'll be sleeping now. (= наверняка спит)",
+   "rule": "Уверенное предположение о том, что происходит в данный момент.",
+   "examples": [
+    {
+     "en": "Don't call — she'll be putting the kids to bed.",
+     "ru": "Не звони — она наверняка укладывает детей."
+    },
+    {
+     "en": "They'll be landing about now.",
+     "ru": "Они, наверное, как раз садятся."
+    },
+    {
+     "en": "He'll be watching the game.",
+     "ru": "Он наверняка смотрит матч."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv011c",
+   "letter": "C",
+   "title": "will have V3: догадка о прошлом",
+   "level": "C1",
+   "form": "You'll have heard the news. (= ты наверняка слышал)",
+   "rule": "Уверенное предположение о том, что уже произошло.",
+   "examples": [
+    {
+     "en": "You'll have heard that Ben is leaving.",
+     "ru": "Ты, наверное, уже слышал, что Бен уходит."
+    },
+    {
+     "en": "They'll have arrived by now.",
+     "ru": "Они уже, наверное, приехали."
+    },
+    {
+     "en": "She'll have forgotten all about it.",
+     "ru": "Она наверняка уже обо всём забыла."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

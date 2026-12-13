@@ -1,0 +1,155 @@
+{
+ "id": "gu015",
+ "book": "gu",
+ "unit": 15,
+ "title": "Past Perfect: раньше другого прошлого",
+ "en": "I had done",
+ "section": "perfect",
+ "file": "02_perfect/gu015_past_perfect.json",
+ "cards": [
+  {
+   "id": "gu015a",
+   "letter": "A",
+   "title": "Раньше другого события в прошлом",
+   "level": "B1",
+   "form": "had + V3",
+   "rule": "Из двух прошлых событий то, что случилось раньше, ставим в Past Perfect.",
+   "examples": [
+    {
+     "en": "When I got to the station, the train had left.",
+     "ru": "Когда я пришёл на вокзал, поезд уже ушёл."
+    },
+    {
+     "en": "She told me she had seen the film.",
+     "ru": "Она сказала, что видела этот фильм."
+    },
+    {
+     "en": "I didn't recognise him — he had changed a lot.",
+     "ru": "Я его не узнал — он сильно изменился."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015a.png"
+  },
+  {
+   "id": "gu015b",
+   "letter": "B",
+   "title": "Образование",
+   "level": "B1",
+   "form": "had + V3 для всех лиц · I'd · hadn't · Had you…?",
+   "rule": "had одинаковый для всех лиц. I'd может значить I had или I would.",
+   "examples": [
+    {
+     "en": "They'd already eaten.",
+     "ru": "Они уже поели."
+    },
+    {
+     "en": "I hadn't met her before.",
+     "ru": "Я раньше с ней не встречался."
+    },
+    {
+     "en": "Had you ever seen anything like that?",
+     "ru": "Ты когда-нибудь видел что-то подобное?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu015c",
+   "letter": "C",
+   "title": "when + Past Simple или Past Perfect",
+   "level": "B1",
+   "form": "when I arrived, she left (после) · when I arrived, she had left (до)",
+   "rule": "Время глагола показывает порядок: Past Simple — одно за другим, Past Perfect — уже раньше.",
+   "examples": [
+    {
+     "en": "When I arrived, the party started.",
+     "ru": "Когда я пришёл, началась вечеринка."
+    },
+    {
+     "en": "When I arrived, the party had started.",
+     "ru": "Когда я пришёл, вечеринка уже началась."
+    },
+    {
+     "en": "When we got home, someone had broken the window.",
+     "ru": "Когда мы пришли домой, кто-то уже разбил окно."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015c.png"
+  },
+  {
+   "id": "gu015d",
+   "letter": "D",
+   "title": "Present Perfect, сдвинутый в прошлое",
+   "level": "B1",
+   "form": "have V3 (до сейчас) → had V3 (до тогда)",
+   "rule": "Тот же смысл, что у Present Perfect, но точка отсчёта не сейчас, а момент в прошлом.",
+   "examples": [
+    {
+     "en": "I've never flown before. I'm nervous.",
+     "ru": "Я никогда раньше не летал. Нервничаю."
+    },
+    {
+     "en": "I'd never flown before, so I was nervous.",
+     "ru": "Я никогда раньше не летал, поэтому нервничал."
+    },
+    {
+     "en": "It was the first time I'd driven at night.",
+     "ru": "Я впервые ехал ночью."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu015e",
+   "letter": "E",
+   "title": "Когда Past Perfect не нужен",
+   "level": "B1",
+   "form": "after / before + Past Simple",
+   "rule": "Если порядок понятен из after, before или из самой цепочки, достаточно Past Simple.",
+   "examples": [
+    {
+     "en": "After she finished work, she went home.",
+     "ru": "Закончив работу, она пошла домой."
+    },
+    {
+     "en": "I called him before I left.",
+     "ru": "Я позвонил ему перед уходом."
+    },
+    {
+     "en": "He opened the letter and read it.",
+     "ru": "Он открыл письмо и прочитал его."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu015f",
+   "letter": "F",
+   "title": "by the time + Past Perfect",
+   "level": "B1",
+   "form": "by the time + V2, … had V3",
+   "rule": "«К тому времени, как» — главное действие уже успело завершиться.",
+   "examples": [
+    {
+     "en": "By the time we arrived, the shop had closed.",
+     "ru": "Когда мы приехали, магазин уже закрылся."
+    },
+    {
+     "en": "By the time I found my keys, everyone had gone.",
+     "ru": "Пока я нашёл ключи, все уже ушли."
+    },
+    {
+     "en": "By the time she was 20, she had lived in five countries.",
+     "ru": "К двадцати годам она пожила в пяти странах."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

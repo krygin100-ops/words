@@ -1,0 +1,155 @@
+{
+ "id": "gu008",
+ "book": "gu",
+ "unit": 8,
+ "title": "Present Perfect: опыт и «до сих пор»",
+ "en": "I have done (2)",
+ "section": "perfect",
+ "file": "02_perfect/gu008_present_perfect_2.json",
+ "cards": [
+  {
+   "id": "gu008a",
+   "letter": "A",
+   "title": "Опыт за всю жизнь",
+   "level": "A2",
+   "form": "Have you ever + V3? · I've + V3",
+   "rule": "Спрашиваем или рассказываем, было ли такое когда-либо в жизни. Когда именно — не уточняем.",
+   "examples": [
+    {
+     "en": "Have you ever been to Japan?",
+     "ru": "Ты когда-нибудь был в Японии?"
+    },
+    {
+     "en": "I've tried sushi, but I didn't like it.",
+     "ru": "Я пробовал суши, но мне не понравилось."
+    },
+    {
+     "en": "She's met a lot of famous people.",
+     "ru": "Она встречала много знаменитостей."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008a.png"
+  },
+  {
+   "id": "gu008b",
+   "letter": "B",
+   "title": "never и ever",
+   "level": "A2",
+   "form": "I've never + V3 · Have you ever + V3?",
+   "rule": "never — «никогда (за всю жизнь)», ever — «когда-нибудь» в вопросах.",
+   "examples": [
+    {
+     "en": "I've never seen snow.",
+     "ru": "Я никогда не видел снег."
+    },
+    {
+     "en": "Has she ever told you about it?",
+     "ru": "Она тебе когда-нибудь об этом рассказывала?"
+    },
+    {
+     "en": "We've never been abroad.",
+     "ru": "Мы никогда не были за границей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu008c",
+   "letter": "C",
+   "title": "Период ещё не кончился: today, this week",
+   "level": "A2",
+   "form": "today · this morning · this week · this year · so far",
+   "rule": "Если период продолжается, о том, что в нём уже произошло, говорим в Present Perfect.",
+   "examples": [
+    {
+     "en": "I've drunk three coffees today.",
+     "ru": "Сегодня я уже выпил три кофе."
+    },
+    {
+     "en": "It's rained every day this week.",
+     "ru": "На этой неделе дождь шёл каждый день."
+    },
+    {
+     "en": "We've sold 200 tickets so far.",
+     "ru": "Пока мы продали 200 билетов."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008c.png"
+  },
+  {
+   "id": "gu008d",
+   "letter": "D",
+   "title": "The best … I've ever …",
+   "level": "B1",
+   "form": "the + превосходная степень + I've ever + V3",
+   "rule": "После превосходной степени о жизненном опыте — Present Perfect с ever.",
+   "examples": [
+    {
+     "en": "It's the best film I've ever seen.",
+     "ru": "Это лучший фильм, который я когда-либо видел."
+    },
+    {
+     "en": "She's the kindest person I've ever met.",
+     "ru": "Она самый добрый человек, которого я встречал."
+    },
+    {
+     "en": "That's the worst coffee I've ever had.",
+     "ru": "Хуже кофе я не пил."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu008e",
+   "letter": "E",
+   "title": "It's the first time I've …",
+   "level": "B1",
+   "form": "It's the first / second time + I've + V3",
+   "rule": "«Впервые» в настоящем — Present Perfect, не Present Simple.",
+   "examples": [
+    {
+     "en": "It's the first time I've driven a car.",
+     "ru": "Я впервые веду машину."
+    },
+    {
+     "en": "This is the second time you've been late this week.",
+     "ru": "Ты опаздываешь уже второй раз за неделю."
+    },
+    {
+     "en": "Is this the first time you've been here?",
+     "ru": "Ты здесь впервые?"
+    }
+   ],
+   "note": "Ошибка: It's the first time I drive. Правильно: It's the first time I've driven.",
+   "image": null
+  },
+  {
+   "id": "gu008f",
+   "letter": "F",
+   "title": "recently, lately, in the last few days",
+   "level": "B1",
+   "form": "have / has + V3 + recently / lately / in the last…",
+   "rule": "О недавнем периоде, который тянется до сейчас.",
+   "examples": [
+    {
+     "en": "Have you seen Tom recently?",
+     "ru": "Ты видел Тома в последнее время?"
+    },
+    {
+     "en": "I haven't been sleeping well lately.",
+     "ru": "Последнее время я плохо сплю."
+    },
+    {
+     "en": "Prices have gone up in the last few months.",
+     "ru": "За последние несколько месяцев цены выросли."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

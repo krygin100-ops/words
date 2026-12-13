@@ -1,0 +1,131 @@
+{
+ "id": "gu012",
+ "book": "gu",
+ "unit": 12,
+ "title": "for и since, when и how long",
+ "en": "for / since",
+ "section": "perfect",
+ "file": "02_perfect/gu012_for_since.json",
+ "cards": [
+  {
+   "id": "gu012a",
+   "letter": "A",
+   "title": "for: период · since: начальная точка",
+   "level": "A2",
+   "form": "for + сколько: for two days · since + с какого момента: since Monday",
+   "rule": "for отвечает на «сколько времени», since — на «с каких пор».",
+   "examples": [
+    {
+     "en": "I've lived here for ten years.",
+     "ru": "Я живу здесь десять лет."
+    },
+    {
+     "en": "I've lived here since 2015.",
+     "ru": "Я живу здесь с 2015 года."
+    },
+    {
+     "en": "She's been ill since last week.",
+     "ru": "Она болеет с прошлой недели."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu012a.png"
+  },
+  {
+   "id": "gu012b",
+   "letter": "B",
+   "title": "since + Past Simple",
+   "level": "B1",
+   "form": "Present Perfect + since + I was / we met…",
+   "rule": "После since может стоять целое предложение в Past Simple — момент, с которого начался период.",
+   "examples": [
+    {
+     "en": "I've known him since we were kids.",
+     "ru": "Я знаю его с детства."
+    },
+    {
+     "en": "She's changed a lot since she moved to London.",
+     "ru": "Она сильно изменилась после переезда в Лондон."
+    },
+    {
+     "en": "What have you been doing since I last saw you?",
+     "ru": "Чем ты занимался с нашей последней встречи?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu012c",
+   "letter": "C",
+   "title": "When…? и How long…?",
+   "level": "A2",
+   "form": "When did…? (Past Simple) · How long have…? (Present Perfect)",
+   "rule": "«Когда началось» — Past Simple. «Сколько длится» — Present Perfect.",
+   "examples": [
+    {
+     "en": "When did you start working here?",
+     "ru": "Когда ты начал здесь работать?"
+    },
+    {
+     "en": "How long have you worked here?",
+     "ru": "Сколько ты здесь работаешь?"
+    },
+    {
+     "en": "When did they get married? — Ten years ago.",
+     "ru": "Когда они поженились? — Десять лет назад."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu012d",
+   "letter": "D",
+   "title": "It's (been) two years since…",
+   "level": "B1",
+   "form": "It's / It's been + время + since + Past Simple",
+   "rule": "Ещё один способ сказать, сколько прошло времени с какого-то события.",
+   "examples": [
+    {
+     "en": "It's two years since I last saw her.",
+     "ru": "Прошло два года с тех пор, как я видел её в последний раз."
+    },
+    {
+     "en": "It's been ages since we went out.",
+     "ru": "Мы сто лет никуда не выбирались."
+    },
+    {
+     "en": "How long has it been since you quit?",
+     "ru": "Сколько прошло с тех пор, как ты бросил?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu012e",
+   "letter": "E",
+   "title": "for без for: all day, all my life",
+   "level": "B1",
+   "form": "all day · all week · all my life (без for)",
+   "rule": "Перед all, every, the whole обычно не ставим for. В разговоре for иногда опускают и перед сроком.",
+   "examples": [
+    {
+     "en": "I've been working all day.",
+     "ru": "Я работаю весь день."
+    },
+    {
+     "en": "She's lived here all her life.",
+     "ru": "Она живёт здесь всю жизнь."
+    },
+    {
+     "en": "We've been here (for) an hour.",
+     "ru": "Мы здесь уже час."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

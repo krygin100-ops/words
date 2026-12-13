@@ -1,0 +1,107 @@
+{
+ "id": "adv001",
+ "book": "adv",
+ "unit": 1,
+ "title": "Углубление: Present Simple и Continuous (1)",
+ "en": "present simple / continuous (1)",
+ "section": "present",
+ "file": "01_present/adv001_present_1.json",
+ "cards": [
+  {
+   "id": "adv001a",
+   "letter": "A",
+   "title": "Present Simple в репортаже и инструкциях",
+   "level": "B2",
+   "form": "V / V-s — шаг за шагом",
+   "rule": "В спортивном комментарии, демонстрации и пошаговых инструкциях действия идут одно за другим в Present Simple, даже если происходят прямо сейчас.",
+   "examples": [
+    {
+     "en": "He passes to Silva, Silva shoots — and scores!",
+     "ru": "Он пасует Силве, Силва бьёт — гол!"
+    },
+    {
+     "en": "First you cut the onion, then you fry it for two minutes.",
+     "ru": "Сначала режешь лук, потом жаришь две минуты."
+    },
+    {
+     "en": "You go straight on and take the second left.",
+     "ru": "Идёшь прямо и поворачиваешь на второй налево."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv001b",
+   "letter": "B",
+   "title": "Present Simple в живом рассказе",
+   "level": "B2",
+   "form": "So I go in, and this guy says…",
+   "rule": "Рассказывая анекдот или историю, американцы часто переходят на настоящее время, чтобы было живее.",
+   "examples": [
+    {
+     "en": "So I walk into the bar and this guy looks at me and says…",
+     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…"
+    },
+    {
+     "en": "She opens the box and there's nothing inside!",
+     "ru": "Она открывает коробку, а там ничего!"
+    },
+    {
+     "en": "A man goes to the doctor and says…",
+     "ru": "Приходит мужик к врачу и говорит…"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv001c",
+   "letter": "C",
+   "title": "Заголовки и подписи",
+   "level": "B2",
+   "form": "Present Simple вместо прошедшего",
+   "rule": "В заголовках новостей и подписях к фото прошедшие события подают в Present Simple — коротко и свежо.",
+   "examples": [
+    {
+     "en": "Storm hits coast, thousands lose power.",
+     "ru": "Шторм обрушился на побережье, тысячи остались без света."
+    },
+    {
+     "en": "President visits flood zone.",
+     "ru": "Президент посетил зону наводнения."
+    },
+    {
+     "en": "Local girl wins national prize.",
+     "ru": "Местная девочка выиграла национальную премию."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv001d",
+   "letter": "D",
+   "title": "Тенденции вокруг сейчас",
+   "level": "B2",
+   "form": "more and more people are V-ing",
+   "rule": "Present Continuous описывает тренд, который развивается в наше время.",
+   "examples": [
+    {
+     "en": "More and more people are working from home.",
+     "ru": "Всё больше людей работают из дома."
+    },
+    {
+     "en": "Young people are reading less.",
+     "ru": "Молодёжь читает меньше."
+    },
+    {
+     "en": "Cities are becoming more expensive.",
+     "ru": "Города становятся дороже."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv001d.png"
+  }
+ ]
+}
