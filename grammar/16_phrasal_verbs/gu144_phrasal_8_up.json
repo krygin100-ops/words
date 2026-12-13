@@ -6,5 +6,102 @@
  "en": "phrasal verbs (8)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu144_phrasal_8_up.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu144a",
+   "letter": "A",
+   "title": "give up: бросить, сдаться",
+   "level": "B1",
+   "form": "give up (+ V-ing)",
+   "rule": "Перестать делать или пытаться.",
+   "examples": [
+    {
+     "en": "Don't give up!",
+     "ru": "Не сдавайся!"
+    },
+    {
+     "en": "He gave up smoking.",
+     "ru": "Он бросил курить."
+    },
+    {
+     "en": "I give up — what's the answer?",
+     "ru": "Сдаюсь — какой ответ?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu144b",
+   "letter": "B",
+   "title": "make up: выдумать, помириться, восполнить",
+   "level": "B1",
+   "form": "make up a story · make up (with) · make up for",
+   "rule": "Многозначный глагол.",
+   "examples": [
+    {
+     "en": "He made up an excuse.",
+     "ru": "Он выдумал отговорку."
+    },
+    {
+     "en": "They had a fight but made up.",
+     "ru": "Они поссорились, но помирились."
+    },
+    {
+     "en": "How can I make up for it?",
+     "ru": "Как мне это загладить?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu144c",
+   "letter": "C",
+   "title": "end up / grow up / mix up",
+   "level": "B1",
+   "form": "end up (в итоге оказаться) · grow up (вырасти) · mix up (перепутать)",
+   "rule": "Частые глаголы с up.",
+   "examples": [
+    {
+     "en": "We ended up staying home.",
+     "ru": "В итоге мы остались дома."
+    },
+    {
+     "en": "Where did you grow up?",
+     "ru": "Где ты вырос?"
+    },
+    {
+     "en": "I always mix up their names.",
+     "ru": "Я вечно путаю их имена."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu144d",
+   "letter": "D",
+   "title": "look up / put up / keep up",
+   "level": "B1",
+   "form": "look up (найти в справочнике) · put up with (терпеть) · keep up (не отставать)",
+   "rule": "Ещё набор.",
+   "examples": [
+    {
+     "en": "Look it up online.",
+     "ru": "Посмотри в интернете."
+    },
+    {
+     "en": "I can't put up with him.",
+     "ru": "Я его не выношу."
+    },
+    {
+     "en": "Slow down, I can't keep up!",
+     "ru": "Помедленнее, я не успеваю!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

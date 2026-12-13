@@ -1,0 +1,83 @@
+{
+ "id": "adv095",
+ "book": "adv",
+ "unit": 95,
+ "title": "there is: тонкости",
+ "en": "there",
+ "section": "focus",
+ "file": "17_word_order_focus/adv095_there.json",
+ "cards": [
+  {
+   "id": "adv095a",
+   "letter": "A",
+   "title": "there is / there are: тонкости",
+   "level": "B2",
+   "form": "there + is / are по первому существительному",
+   "rule": "В речи часто there's даже перед мн. ч., но правильно — по смыслу.",
+   "examples": [
+    {
+     "en": "There are two problems.",
+     "ru": "Есть две проблемы."
+    },
+    {
+     "en": "There's a pen and two pencils.",
+     "ru": "Там ручка и два карандаша."
+    },
+    {
+     "en": "There's lots of people here. (разговорно)",
+     "ru": "Тут куча народу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv095b",
+   "letter": "B",
+   "title": "there + модальный / seem",
+   "level": "B2",
+   "form": "there must be · there seems to be · there's bound to be",
+   "rule": "there с разными глаголами.",
+   "examples": [
+    {
+     "en": "There must be a mistake.",
+     "ru": "Тут, должно быть, ошибка."
+    },
+    {
+     "en": "There seems to be a problem.",
+     "ru": "Похоже, есть проблема."
+    },
+    {
+     "en": "There's bound to be traffic.",
+     "ru": "Пробки будут наверняка."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv095c",
+   "letter": "C",
+   "title": "There's no + -ing: никак нельзя",
+   "level": "C1",
+   "form": "There's no + V-ing (= невозможно)",
+   "rule": "Устойчивая конструкция.",
+   "examples": [
+    {
+     "en": "There's no telling what he'll do.",
+     "ru": "Невозможно предсказать, что он сделает."
+    },
+    {
+     "en": "There's no denying it.",
+     "ru": "Этого нельзя отрицать."
+    },
+    {
+     "en": "There's no stopping her now.",
+     "ru": "Её теперь не остановить."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

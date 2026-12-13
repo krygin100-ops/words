@@ -305,3 +305,13 @@ ADV.update({
     92: ('adv_complex_prep', 'Сложные предлоги; предлог в конце', 'complex prepositions'),
     93: ('adv_prep_meaning', 'Один глагол — разные предлоги; без предлога', 'prepositions and meaning'),
 })
+
+ADV.update({
+    94: ('adv_phrasal_style', 'Фразовые глаголы: стиль, значения, образование слов', 'phrasal verbs'),
+    95: ('adv_there', 'there is: тонкости', 'there'),
+    96: ('adv_it', 'it как предварительное подлежащее и дополнение', 'it'),
+    97: ('adv_cleft', 'Выделение: It was … who, What I need is', 'cleft sentences'),
+    98: ('adv_inversion_negative', 'Инверсия: Never have I…, Only then…', 'inversion (1)'),
+    99: ('adv_inversion_place', 'Инверсия после места: Here comes…', 'inversion (2)'),
+    100: ('adv_emphasis', 'Акцент: ударение, do, порядок информации', 'emphasis'),
+})

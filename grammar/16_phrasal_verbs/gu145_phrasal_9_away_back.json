@@ -6,5 +6,126 @@
  "en": "phrasal verbs (9)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu145_phrasal_9_away_back.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu145a",
+   "letter": "A",
+   "title": "away: прочь",
+   "level": "A2",
+   "form": "go away · run away · walk away · throw away · put away",
+   "rule": "Удалиться, убрать.",
+   "examples": [
+    {
+     "en": "Go away!",
+     "ru": "Уходи!"
+    },
+    {
+     "en": "Don't throw that away.",
+     "ru": "Не выбрасывай это."
+    },
+    {
+     "en": "Put your toys away.",
+     "ru": "Убери свои игрушки."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu145b",
+   "letter": "B",
+   "title": "away: продолжать (не останавливаясь)",
+   "level": "B2",
+   "form": "work away · chat away · talk away",
+   "rule": "away — продолжительно, увлечённо.",
+   "examples": [
+    {
+     "en": "She was typing away all night.",
+     "ru": "Она всю ночь стучала по клавиатуре."
+    },
+    {
+     "en": "They were chatting away.",
+     "ru": "Они болтали без умолку."
+    },
+    {
+     "en": "He's working away in the garage.",
+     "ru": "Он вовсю работает в гараже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu145c",
+   "letter": "C",
+   "title": "back: обратно",
+   "level": "A2",
+   "form": "come back · go back · call back · pay back · give back",
+   "rule": "Возврат.",
+   "examples": [
+    {
+     "en": "I'll be back in five minutes.",
+     "ru": "Вернусь через пять минут."
+    },
+    {
+     "en": "Can you call me back?",
+     "ru": "Перезвонишь мне?"
+    },
+    {
+     "en": "I'll pay you back tomorrow.",
+     "ru": "Верну тебе завтра."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu145d",
+   "letter": "D",
+   "title": "back: ответить тем же, отступить",
+   "level": "B2",
+   "form": "hit back · fight back · back down · back up",
+   "rule": "back up — поддержать или сделать резервную копию.",
+   "examples": [
+    {
+     "en": "Don't let him push you — fight back.",
+     "ru": "Не давай себя толкать — дай отпор."
+    },
+    {
+     "en": "She refused to back down.",
+     "ru": "Она отказалась отступать."
+    },
+    {
+     "en": "Back up your files.",
+     "ru": "Сделай резервную копию файлов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu145e",
+   "letter": "E",
+   "title": "give away / get away / put back",
+   "level": "B1",
+   "form": "give away (отдать даром; выдать секрет) · get away (сбежать) · put back (положить на место)",
+   "rule": "Ещё пары.",
+   "examples": [
+    {
+     "en": "They're giving away free samples.",
+     "ru": "Раздают бесплатные пробники."
+    },
+    {
+     "en": "The thief got away.",
+     "ru": "Вор сбежал."
+    },
+    {
+     "en": "Put it back where you found it.",
+     "ru": "Положи туда, где взял."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

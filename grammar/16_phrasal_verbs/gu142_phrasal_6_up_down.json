@@ -6,5 +6,102 @@
  "en": "phrasal verbs (6)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu142_phrasal_6_up_down.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu142a",
+   "letter": "A",
+   "title": "up / down: вверх и вниз",
+   "level": "A2",
+   "form": "stand up · sit down · pick up · put down · look up · look down",
+   "rule": "Буквальное направление.",
+   "examples": [
+    {
+     "en": "Please sit down.",
+     "ru": "Садитесь, пожалуйста."
+    },
+    {
+     "en": "Pick up your toys.",
+     "ru": "Подними игрушки."
+    },
+    {
+     "en": "Put the box down.",
+     "ru": "Поставь коробку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu142b",
+   "letter": "B",
+   "title": "down: уменьшить, ослабить",
+   "level": "B1",
+   "form": "turn down · slow down · calm down · cut down (on)",
+   "rule": "Меньше, тише, медленнее.",
+   "examples": [
+    {
+     "en": "Turn the music down.",
+     "ru": "Сделай музыку тише."
+    },
+    {
+     "en": "Slow down!",
+     "ru": "Помедленнее!"
+    },
+    {
+     "en": "I'm trying to cut down on sugar.",
+     "ru": "Я стараюсь есть меньше сахара."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu142c",
+   "letter": "C",
+   "title": "down: записать, сломаться, отказать",
+   "level": "B1",
+   "form": "write down · break down · turn down (отклонить) · let down",
+   "rule": "Ещё смыслы down.",
+   "examples": [
+    {
+     "en": "Write it down.",
+     "ru": "Запиши."
+    },
+    {
+     "en": "The car broke down.",
+     "ru": "Машина сломалась."
+    },
+    {
+     "en": "She turned down the job offer.",
+     "ru": "Она отклонила предложение о работе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu142d",
+   "letter": "D",
+   "title": "up / down: громкость",
+   "level": "A2",
+   "form": "turn up (громче) · turn down (тише)",
+   "rule": "Пара по громкости.",
+   "examples": [
+    {
+     "en": "Can you turn it up?",
+     "ru": "Можешь сделать погромче?"
+    },
+    {
+     "en": "Turn the TV down.",
+     "ru": "Сделай телевизор потише."
+    },
+    {
+     "en": "Turn up the heat.",
+     "ru": "Сделай потеплее."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

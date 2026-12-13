@@ -1,0 +1,107 @@
+{
+ "id": "adv094",
+ "book": "adv",
+ "unit": 94,
+ "title": "Фразовые глаголы: стиль, значения, образование слов",
+ "en": "phrasal verbs",
+ "section": "phrasal",
+ "file": "16_phrasal_verbs/adv094_phrasal_style.json",
+ "cards": [
+  {
+   "id": "adv094a",
+   "letter": "A",
+   "title": "Фразовый или обычный глагол: стиль",
+   "level": "B2",
+   "form": "разговор: put off, find out · официально: postpone, discover",
+   "rule": "Фразовые глаголы звучат разговорно, однословные синонимы — официально.",
+   "examples": [
+    {
+     "en": "We put off the meeting. / We postponed the meeting.",
+     "ru": "Мы перенесли встречу."
+    },
+    {
+     "en": "I found out the truth. / I discovered the truth.",
+     "ru": "Я узнал правду."
+    },
+    {
+     "en": "Turn down the offer. / Reject the offer.",
+     "ru": "Отклонить предложение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094b",
+   "letter": "B",
+   "title": "Буквальное и переносное значение",
+   "level": "B2",
+   "form": "pick up a box (поднять) · pick up a language (нахвататься)",
+   "rule": "Один фразовый глагол может иметь прямое и переносное значение.",
+   "examples": [
+    {
+     "en": "Pick up that box.",
+     "ru": "Подними ту коробку."
+    },
+    {
+     "en": "I picked up some Spanish in Mexico.",
+     "ru": "Я нахватался испанского в Мексике."
+    },
+    {
+     "en": "I'll pick you up at the airport.",
+     "ru": "Встречу тебя в аэропорту."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094c",
+   "letter": "C",
+   "title": "Существительные от фразовых глаголов",
+   "level": "B2",
+   "form": "breakdown · takeoff · setup · workout · comeback · checkout",
+   "rule": "Из фразового глагола часто получается существительное.",
+   "examples": [
+    {
+     "en": "The breakdown cost us a day.",
+     "ru": "Поломка стоила нам дня."
+    },
+    {
+     "en": "That was a great workout.",
+     "ru": "Отличная была тренировка."
+    },
+    {
+     "en": "The checkout is over there.",
+     "ru": "Касса вон там."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094d",
+   "letter": "D",
+   "title": "Прилагательные от фразовых глаголов",
+   "level": "B2",
+   "form": "broken-down · worn-out · grown-up · laid-back · run-down",
+   "rule": "Причастие + частица как прилагательное.",
+   "examples": [
+    {
+     "en": "I'm totally worn out.",
+     "ru": "Я совершенно вымотан."
+    },
+    {
+     "en": "He's very laid-back.",
+     "ru": "Он очень спокойный."
+    },
+    {
+     "en": "It's a run-down old hotel.",
+     "ru": "Это обшарпанная старая гостиница."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

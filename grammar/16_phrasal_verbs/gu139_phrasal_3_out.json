@@ -6,5 +6,126 @@
  "en": "phrasal verbs (3)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu139_phrasal_3_out.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu139a",
+   "letter": "A",
+   "title": "out: исчезнуть, закончиться",
+   "level": "B1",
+   "form": "run out · go out (свет, огонь) · die out · wear out",
+   "rule": "out — до конца, до исчезновения.",
+   "examples": [
+    {
+     "en": "We've run out of coffee.",
+     "ru": "У нас кончился кофе."
+    },
+    {
+     "en": "The lights went out.",
+     "ru": "Погас свет."
+    },
+    {
+     "en": "My shoes have worn out.",
+     "ru": "Мои туфли износились."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu139b",
+   "letter": "B",
+   "title": "out: громко, вслух, всем",
+   "level": "B1",
+   "form": "read out · call out · shout out · speak out",
+   "rule": "Звук наружу.",
+   "examples": [
+    {
+     "en": "Read the answers out.",
+     "ru": "Зачитай ответы вслух."
+    },
+    {
+     "en": "He called out my name.",
+     "ru": "Он выкрикнул моё имя."
+    },
+    {
+     "en": "She spoke out against the plan.",
+     "ru": "Она открыто выступила против плана."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu139c",
+   "letter": "C",
+   "title": "out: найти, разобраться",
+   "level": "B1",
+   "form": "find out · work out · figure out · sort out",
+   "rule": "Получить результат, понять.",
+   "examples": [
+    {
+     "en": "I found out the truth.",
+     "ru": "Я узнал правду."
+    },
+    {
+     "en": "We'll figure it out.",
+     "ru": "Разберёмся."
+    },
+    {
+     "en": "Can you sort out this mess?",
+     "ru": "Можешь разобраться с этим бардаком?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu139d",
+   "letter": "D",
+   "title": "out: выделиться, отобрать",
+   "level": "B2",
+   "form": "stand out · pick out · leave out · point out",
+   "rule": "Отличаться, выбрать, пропустить, указать.",
+   "examples": [
+    {
+     "en": "Her red dress stood out.",
+     "ru": "Её красное платье выделялось."
+    },
+    {
+     "en": "Don't leave anyone out.",
+     "ru": "Никого не пропусти."
+    },
+    {
+     "en": "He pointed out my mistake.",
+     "ru": "Он указал на мою ошибку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu139e",
+   "letter": "E",
+   "title": "work out: тренироваться, получиться",
+   "level": "B1",
+   "form": "work out (тренироваться / сложиться)",
+   "rule": "Два частых значения.",
+   "examples": [
+    {
+     "en": "I work out every morning.",
+     "ru": "Я тренируюсь каждое утро."
+    },
+    {
+     "en": "I hope everything works out.",
+     "ru": "Надеюсь, всё сложится."
+    },
+    {
+     "en": "It didn't work out between them.",
+     "ru": "У них не сложилось."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

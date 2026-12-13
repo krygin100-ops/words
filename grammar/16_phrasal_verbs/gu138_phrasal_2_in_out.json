@@ -6,5 +6,126 @@
  "en": "phrasal verbs (2)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu138_phrasal_2_in_out.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu138a",
+   "letter": "A",
+   "title": "in / out: внутрь и наружу",
+   "level": "A2",
+   "form": "come in · go out · get in · get out · move in · move out",
+   "rule": "Буквальное движение.",
+   "examples": [
+    {
+     "en": "Come in, please.",
+     "ru": "Входите, пожалуйста."
+    },
+    {
+     "en": "She moved out last month.",
+     "ru": "Она съехала в прошлом месяце."
+    },
+    {
+     "en": "Let's eat out tonight.",
+     "ru": "Давай поужинаем в ресторане."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu138b",
+   "letter": "B",
+   "title": "drop in / call in: зайти",
+   "level": "B1",
+   "form": "drop in · drop by · stop by (= ненадолго зайти)",
+   "rule": "Неожиданный короткий визит.",
+   "examples": [
+    {
+     "en": "Drop in any time.",
+     "ru": "Заходи в любое время."
+    },
+    {
+     "en": "I'll stop by after work.",
+     "ru": "Загляну после работы."
+    },
+    {
+     "en": "She dropped by to say hi.",
+     "ru": "Она заглянула поздороваться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu138c",
+   "letter": "C",
+   "title": "fill in / fill out: заполнить",
+   "level": "B1",
+   "form": "fill in / fill out a form",
+   "rule": "В США чаще fill out.",
+   "examples": [
+    {
+     "en": "Please fill out this form.",
+     "ru": "Пожалуйста, заполните эту форму."
+    },
+    {
+     "en": "Fill in your name here.",
+     "ru": "Впишите сюда своё имя."
+    },
+    {
+     "en": "I filled out the application.",
+     "ru": "Я заполнил заявку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu138d",
+   "letter": "D",
+   "title": "check in / check out",
+   "level": "A2",
+   "form": "check in (заселиться, зарегистрироваться) · check out (выселиться; посмотреть)",
+   "rule": "check out ещё значит «зацени».",
+   "examples": [
+    {
+     "en": "We checked in at 3 p.m.",
+     "ru": "Мы заселились в 15:00."
+    },
+    {
+     "en": "Checkout is at 11.",
+     "ru": "Выезд в 11."
+    },
+    {
+     "en": "Check out this video!",
+     "ru": "Зацени это видео!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu138e",
+   "letter": "E",
+   "title": "give in, hand in: сдаться, сдать",
+   "level": "B1",
+   "form": "give in (уступить) · hand in (сдать работу)",
+   "rule": "in — «внутрь, отдать».",
+   "examples": [
+    {
+     "en": "She finally gave in and said yes.",
+     "ru": "Она наконец уступила и согласилась."
+    },
+    {
+     "en": "Hand in your homework on Monday.",
+     "ru": "Сдайте домашку в понедельник."
+    },
+    {
+     "en": "Don't give in to pressure.",
+     "ru": "Не поддавайся давлению."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

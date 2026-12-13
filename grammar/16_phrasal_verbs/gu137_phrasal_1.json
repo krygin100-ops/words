@@ -6,5 +6,126 @@
  "en": "phrasal verbs (1)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu137_phrasal_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu137a",
+   "letter": "A",
+   "title": "Глагол + частица = новый смысл",
+   "level": "B1",
+   "form": "verb + up / out / off / on / away / back / down / in…",
+   "rule": "Частица меняет значение глагола, иногда до неузнаваемости.",
+   "examples": [
+    {
+     "en": "Give up.",
+     "ru": "Сдаваться."
+    },
+    {
+     "en": "Look out!",
+     "ru": "Осторожно!"
+    },
+    {
+     "en": "The plane took off.",
+     "ru": "Самолёт взлетел."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu137b",
+   "letter": "B",
+   "title": "Без дополнения",
+   "level": "B1",
+   "form": "subject + verb + particle",
+   "rule": "Многие фразовые глаголы не требуют дополнения.",
+   "examples": [
+    {
+     "en": "The car broke down.",
+     "ru": "Машина сломалась."
+    },
+    {
+     "en": "Hurry up!",
+     "ru": "Поторопись!"
+    },
+    {
+     "en": "What time did you get up?",
+     "ru": "Во сколько ты встал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu137c",
+   "letter": "C",
+   "title": "С дополнением: частица до или после",
+   "level": "B1",
+   "form": "put on your coat = put your coat on",
+   "rule": "Если дополнение — существительное, частица может стоять до или после него.",
+   "examples": [
+    {
+     "en": "Turn off the light. = Turn the light off.",
+     "ru": "Выключи свет."
+    },
+    {
+     "en": "Take off your shoes. = Take your shoes off.",
+     "ru": "Сними обувь."
+    },
+    {
+     "en": "I picked up the kids. = I picked the kids up.",
+     "ru": "Я забрал детей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu137d",
+   "letter": "D",
+   "title": "Местоимение — только в середине",
+   "level": "B1",
+   "form": "verb + it / them / him + particle",
+   "rule": "Если дополнение — местоимение, оно всегда между глаголом и частицей.",
+   "examples": [
+    {
+     "en": "Put it on.",
+     "ru": "Надень это."
+    },
+    {
+     "en": "Turn it off.",
+     "ru": "Выключи это."
+    },
+    {
+     "en": "I'll pick you up at six.",
+     "ru": "Заеду за тобой в шесть."
+    }
+   ],
+   "note": "Ошибка: Put on it. Turn off it.",
+   "image": null
+  },
+  {
+   "id": "gu137e",
+   "letter": "E",
+   "title": "Фразовый + предлог",
+   "level": "B2",
+   "form": "verb + particle + preposition: look forward to, get on with, run out of",
+   "rule": "Трёхчастные глаголы: дополнение после предлога.",
+   "examples": [
+    {
+     "en": "I'm looking forward to the trip.",
+     "ru": "Я с нетерпением жду поездки."
+    },
+    {
+     "en": "We ran out of milk.",
+     "ru": "У нас кончилось молоко."
+    },
+    {
+     "en": "I can't put up with this noise.",
+     "ru": "Я не могу терпеть этот шум."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

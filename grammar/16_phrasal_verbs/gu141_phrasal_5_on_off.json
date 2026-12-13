@@ -6,5 +6,126 @@
  "en": "phrasal verbs (5)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu141_phrasal_5_on_off.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu141a",
+   "letter": "A",
+   "title": "go on / carry on: продолжать",
+   "level": "B1",
+   "form": "go on / carry on / keep on + (V-ing)",
+   "rule": "on — продолжение.",
+   "examples": [
+    {
+     "en": "Go on, I'm listening.",
+     "ru": "Продолжай, я слушаю."
+    },
+    {
+     "en": "Carry on working.",
+     "ru": "Продолжайте работать."
+    },
+    {
+     "en": "She kept on talking.",
+     "ru": "Она всё говорила и говорила."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu141b",
+   "letter": "B",
+   "title": "go on: происходить",
+   "level": "B1",
+   "form": "What's going on?",
+   "rule": "«Что происходит?»",
+   "examples": [
+    {
+     "en": "What's going on here?",
+     "ru": "Что здесь происходит?"
+    },
+    {
+     "en": "Something strange is going on.",
+     "ru": "Происходит что-то странное."
+    },
+    {
+     "en": "There's a lot going on at work.",
+     "ru": "На работе много всего."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu141c",
+   "letter": "C",
+   "title": "call off / put off: отменить, отложить",
+   "level": "B1",
+   "form": "call off (отменить) · put off (отложить)",
+   "rule": "off — отодвинуть, убрать.",
+   "examples": [
+    {
+     "en": "The game was called off.",
+     "ru": "Игру отменили."
+    },
+    {
+     "en": "Don't put it off until tomorrow.",
+     "ru": "Не откладывай на завтра."
+    },
+    {
+     "en": "They put off the wedding.",
+     "ru": "Они перенесли свадьбу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu141d",
+   "letter": "D",
+   "title": "show off, tell off, set off",
+   "level": "B1",
+   "form": "show off (хвастаться) · tell off (отругать) · set off (отправиться)",
+   "rule": "Разные значения off.",
+   "examples": [
+    {
+     "en": "Stop showing off!",
+     "ru": "Хватит выпендриваться!"
+    },
+    {
+     "en": "My mom told me off.",
+     "ru": "Мама меня отругала."
+    },
+    {
+     "en": "We set off early.",
+     "ru": "Мы выехали рано."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu141e",
+   "letter": "E",
+   "title": "get on with: ладить, продолжать",
+   "level": "B1",
+   "form": "get on with somebody (ладить) · get on with something (продолжить)",
+   "rule": "Два смысла.",
+   "examples": [
+    {
+     "en": "I get on well with my boss.",
+     "ru": "Я хорошо лажу с начальником."
+    },
+    {
+     "en": "Let's get on with the meeting.",
+     "ru": "Давайте продолжим совещание."
+    },
+    {
+     "en": "How are you getting on?",
+     "ru": "Как успехи?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

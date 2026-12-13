@@ -6,5 +6,102 @@
  "en": "phrasal verbs (4)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu140_phrasal_4_on_off.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu140a",
+   "letter": "A",
+   "title": "on / off: включить, выключить",
+   "level": "A2",
+   "form": "turn / switch on · turn / switch off",
+   "rule": "Приборы и свет.",
+   "examples": [
+    {
+     "en": "Turn on the TV.",
+     "ru": "Включи телевизор."
+    },
+    {
+     "en": "Don't forget to switch off the lights.",
+     "ru": "Не забудь выключить свет."
+    },
+    {
+     "en": "Is the oven on?",
+     "ru": "Духовка включена?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu140b",
+   "letter": "B",
+   "title": "put on / take off: надеть, снять",
+   "level": "A2",
+   "form": "put on (надеть) · take off (снять)",
+   "rule": "Одежда и обувь.",
+   "examples": [
+    {
+     "en": "Put on your jacket.",
+     "ru": "Надень куртку."
+    },
+    {
+     "en": "Take off your shoes, please.",
+     "ru": "Разуйтесь, пожалуйста."
+    },
+    {
+     "en": "She took off her glasses.",
+     "ru": "Она сняла очки."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu140c",
+   "letter": "C",
+   "title": "take off: взлететь, пойти в гору",
+   "level": "B1",
+   "form": "take off (самолёт взлетает; дела идут вверх)",
+   "rule": "Ещё два смысла.",
+   "examples": [
+    {
+     "en": "The plane took off on time.",
+     "ru": "Самолёт взлетел вовремя."
+    },
+    {
+     "en": "Her career really took off.",
+     "ru": "Её карьера пошла в гору."
+    },
+    {
+     "en": "I'm taking a day off.",
+     "ru": "Я беру выходной."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu140d",
+   "letter": "D",
+   "title": "get on / get off: транспорт",
+   "level": "A2",
+   "form": "get on / off a bus, train, plane",
+   "rule": "Сесть и выйти.",
+   "examples": [
+    {
+     "en": "Get on the bus.",
+     "ru": "Садись в автобус."
+    },
+    {
+     "en": "I get off at the next stop.",
+     "ru": "Я выхожу на следующей остановке."
+    },
+    {
+     "en": "We got off the plane.",
+     "ru": "Мы вышли из самолёта."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

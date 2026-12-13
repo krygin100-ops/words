@@ -6,5 +6,102 @@
  "en": "phrasal verbs (7)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu143_phrasal_7_up.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu143a",
+   "letter": "A",
+   "title": "up: до конца, полностью",
+   "level": "B1",
+   "form": "eat up · drink up · use up · clean up · fill up",
+   "rule": "up — завершить полностью.",
+   "examples": [
+    {
+     "en": "Eat up your dinner.",
+     "ru": "Доешь ужин."
+    },
+    {
+     "en": "We've used up all the milk.",
+     "ru": "Мы израсходовали всё молоко."
+    },
+    {
+     "en": "Let's clean up.",
+     "ru": "Давай уберёмся."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu143b",
+   "letter": "B",
+   "title": "up: появиться, возникнуть",
+   "level": "B1",
+   "form": "come up · show up · turn up · pop up",
+   "rule": "Появиться, прийти.",
+   "examples": [
+    {
+     "en": "Something came up.",
+     "ru": "Кое-что случилось (появилось дело)."
+    },
+    {
+     "en": "He didn't show up.",
+     "ru": "Он не пришёл."
+    },
+    {
+     "en": "An ad popped up.",
+     "ru": "Выскочила реклама."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu143c",
+   "letter": "C",
+   "title": "up: подойти, приблизиться",
+   "level": "B1",
+   "form": "come up to · walk up to · catch up (with)",
+   "rule": "Подойти к кому-то.",
+   "examples": [
+    {
+     "en": "A man came up to me.",
+     "ru": "Ко мне подошёл мужчина."
+    },
+    {
+     "en": "Go ahead, I'll catch up.",
+     "ru": "Иди, я догоню."
+    },
+    {
+     "en": "I need to catch up on work.",
+     "ru": "Мне надо наверстать работу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu143d",
+   "letter": "D",
+   "title": "up: начать, заняться",
+   "level": "B1",
+   "form": "take up (начать хобби) · set up (основать) · bring up (поднять тему; вырастить)",
+   "rule": "Начало чего-то.",
+   "examples": [
+    {
+     "en": "I've taken up yoga.",
+     "ru": "Я начал заниматься йогой."
+    },
+    {
+     "en": "She set up her own company.",
+     "ru": "Она основала свою компанию."
+    },
+    {
+     "en": "Don't bring up politics.",
+     "ru": "Не поднимай тему политики."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
