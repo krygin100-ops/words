@@ -29,8 +29,7 @@ def parse(path):
             m = re.fullmatch(r'@(gu|adv)(\d+)', line)
             assert m, where
             cur = (m.group(1), int(m.group(2)))
-            assert cur not in units, f'duplicate unit {cur} {where}'
-            units[cur] = []
+            units.setdefault(cur, [])
             card = None
         elif line.startswith('#'):
             p = [x.strip() for x in line[1:].split('|')]
@@ -68,8 +67,11 @@ def main():
     for fn in sorted(os.listdir(srcdir)):
         if fn.endswith('.txt'):
             for k, v in parse(os.path.join(srcdir, fn)).items():
-                assert k not in units, k
-                units[k] = v
+                units.setdefault(k, []).extend(v)
+    for k, v in units.items():
+        letters = [c['n'] for c in v]
+        assert len(letters) == len(set(letters)), (k, letters)
+        v.sort(key=lambda c: c['n'])
     os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
     index, rows, total = [], [], 0
     for sid, folder, ru, en, gu, adv in SECTIONS:
