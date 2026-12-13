@@ -6,5 +6,102 @@
  "en": "relative clauses (4)",
  "section": "relative",
  "file": "12_relative/gu095_relative_4.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu095a",
+   "letter": "A",
+   "title": "Придаточное с запятыми: доп. информация",
+   "level": "B1",
+   "form": "сущ., who / which …, …",
+   "rule": "Придаточное в запятых не уточняет, о ком речь, а добавляет сведения. Без него смысл сохраняется.",
+   "examples": [
+    {
+     "en": "My brother, who lives in Ohio, is a nurse.",
+     "ru": "Мой брат, который живёт в Огайо, медбрат."
+    },
+    {
+     "en": "We visited Boston, which is a great city.",
+     "ru": "Мы побывали в Бостоне — это замечательный город."
+    },
+    {
+     "en": "Ms. Lee, who teaches maths, is retiring.",
+     "ru": "Мисс Ли, которая преподаёт математику, уходит на пенсию."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu095b",
+   "letter": "B",
+   "title": "С запятыми — нельзя that",
+   "level": "B1",
+   "form": ", who / which … (не , that …)",
+   "rule": "В придаточном с запятыми that не используется.",
+   "examples": [
+    {
+     "en": "Paris, which is the capital of France, is beautiful.",
+     "ru": "Париж, столица Франции, прекрасен."
+    },
+    {
+     "en": "My mom, who is 70, still works.",
+     "ru": "Моя мама, которой 70, всё ещё работает."
+    },
+    {
+     "en": "Tom, who you met yesterday, is my boss.",
+     "ru": "Том, с которым ты вчера познакомился, мой начальник."
+    }
+   ],
+   "note": "Ошибка: My mom, that is 70, …",
+   "image": null
+  },
+  {
+   "id": "gu095c",
+   "letter": "C",
+   "title": "С запятыми — нельзя опустить связку",
+   "level": "B1",
+   "form": ", who / which … (обязательно)",
+   "rule": "В придаточном с запятыми who / which всегда остаются.",
+   "examples": [
+    {
+     "en": "This car, which I bought last year, is great.",
+     "ru": "Эта машина, которую я купил в прошлом году, отличная."
+    },
+    {
+     "en": "Our teacher, who everyone loves, is leaving.",
+     "ru": "Наш учитель, которого все любят, уходит."
+    },
+    {
+     "en": "Rome, which we visited in May, was hot.",
+     "ru": "В Риме, куда мы ездили в мае, было жарко."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu095d",
+   "letter": "D",
+   "title": "С запятыми или без: разный смысл",
+   "level": "B2",
+   "form": "без запятых — какой именно · с запятыми — дополнительно",
+   "rule": "Запятые меняют смысл.",
+   "examples": [
+    {
+     "en": "My sister who lives in LA is a doctor.",
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (у меня несколько сестёр)."
+    },
+    {
+     "en": "My sister, who lives in LA, is a doctor.",
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (сестра одна)."
+    },
+    {
+     "en": "The students who passed got a prize. / The students, who passed, got a prize.",
+     "ru": "Студенты, которые сдали, получили приз (не все). / Студенты (все сдали) получили приз."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

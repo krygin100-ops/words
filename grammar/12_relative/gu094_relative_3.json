@@ -6,5 +6,102 @@
  "en": "relative clauses (3)",
  "section": "relative",
  "file": "12_relative/gu094_relative_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu094a",
+   "letter": "A",
+   "title": "whose — чей",
+   "level": "B1",
+   "form": "сущ. + whose + сущ.",
+   "rule": "whose — «чей, у которого».",
+   "examples": [
+    {
+     "en": "I have a friend whose dad is a pilot.",
+     "ru": "У меня есть друг, чей папа — пилот."
+    },
+    {
+     "en": "The woman whose car was stolen called the police.",
+     "ru": "Женщина, у которой угнали машину, позвонила в полицию."
+    },
+    {
+     "en": "That's the guy whose wife is a singer.",
+     "ru": "Это парень, у которого жена певица."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu094b",
+   "letter": "B",
+   "title": "whom — официальный вариант who",
+   "level": "B2",
+   "form": "предлог + whom · whom (дополнение)",
+   "rule": "whom — дополнение, официально. В речи — who или ничего.",
+   "examples": [
+    {
+     "en": "The man to whom I spoke was polite.",
+     "ru": "Мужчина, с которым я говорил, был вежлив."
+    },
+    {
+     "en": "The person (who) I spoke to was polite.",
+     "ru": "Человек, с которым я говорил, был вежлив."
+    },
+    {
+     "en": "To whom it may concern",
+     "ru": "Для предъявления по месту требования"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu094c",
+   "letter": "C",
+   "title": "where — где",
+   "level": "B1",
+   "form": "место + where + предложение",
+   "rule": "where — «где, в котором».",
+   "examples": [
+    {
+     "en": "This is the hotel where we stayed.",
+     "ru": "Это отель, в котором мы останавливались."
+    },
+    {
+     "en": "I know a place where we can eat.",
+     "ru": "Я знаю место, где можно поесть."
+    },
+    {
+     "en": "The town where I was born is small.",
+     "ru": "Город, где я родился, маленький."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu094d",
+   "letter": "D",
+   "title": "when и why",
+   "level": "B1",
+   "form": "время + (when) · the reason + (why)",
+   "rule": "when — для времени, why — после reason. Их часто опускают.",
+   "examples": [
+    {
+     "en": "I remember the day (when) we met.",
+     "ru": "Я помню день, когда мы познакомились."
+    },
+    {
+     "en": "That's the reason (why) I left.",
+     "ru": "Вот почему я ушёл."
+    },
+    {
+     "en": "Summer is the time (when) everyone travels.",
+     "ru": "Лето — время, когда все путешествуют."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

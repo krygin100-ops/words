@@ -262,3 +262,13 @@ ADV.update({
     64: ('adv_ellipsis', 'Пропуск слов в предложении', 'leaving out words'),
     65: ('adv_leaving_out_to', 'to вместо глагола', 'leaving out to-infinitives'),
 })
+
+ADV.update({
+    53: ('adv_that_which_who', 'Углубление: that, which, who', 'relative pronouns'),
+    54: ('adv_whose_of_which', 'whose и of which о предметах', 'whose / of which'),
+    55: ('adv_where_when_why', 'where, when, why и их замена', 'where / when / why'),
+    56: ('adv_which_what_ever', 'which и what; whatever, whoever', 'which / what / -ever'),
+    57: ('adv_reduced_clauses', 'Сокращённые придаточные: having, to', 'reduced clauses'),
+    58: ('adv_adj_after_noun', 'Прилагательное после существительного', 'adjective after noun'),
+    59: ('adv_long_relative', 'Придаточные в длинных предложениях', 'relative clauses in long sentences'),
+})

@@ -6,5 +6,102 @@
  "en": "-ing / -ed clauses",
  "section": "relative",
  "file": "12_relative/gu097_ing_ed_clauses.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu097a",
+   "letter": "A",
+   "title": "-ing после существительного",
+   "level": "B1",
+   "form": "сущ. + V-ing (= который делает / делал)",
+   "rule": "Сокращённое придаточное в активе.",
+   "examples": [
+    {
+     "en": "The woman talking to Tom is his sister.",
+     "ru": "Женщина, которая разговаривает с Томом, — его сестра."
+    },
+    {
+     "en": "Anyone wanting tickets should hurry.",
+     "ru": "Все, кто хочет билеты, поторопитесь."
+    },
+    {
+     "en": "I saw a boy crying in the street.",
+     "ru": "Я видел мальчика, плакавшего на улице."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu097b",
+   "letter": "B",
+   "title": "-ed / V3 после существительного",
+   "level": "B1",
+   "form": "сущ. + V3 (= который был сделан)",
+   "rule": "Сокращённое придаточное в пассиве.",
+   "examples": [
+    {
+     "en": "The car stolen last night was found.",
+     "ru": "Машину, угнанную вчера ночью, нашли."
+    },
+    {
+     "en": "Most of the people invited didn't come.",
+     "ru": "Большинство приглашённых не пришли."
+    },
+    {
+     "en": "The books written by him are popular.",
+     "ru": "Книги, написанные им, популярны."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu097c",
+   "letter": "C",
+   "title": "there is … + -ing / V3",
+   "level": "B2",
+   "form": "there is / was + сущ. + V-ing / V3",
+   "rule": "После there is часто стоит сокращённое придаточное.",
+   "examples": [
+    {
+     "en": "There's a man waiting for you.",
+     "ru": "Тебя ждёт какой-то мужчина."
+    },
+    {
+     "en": "There were two people injured.",
+     "ru": "Пострадали два человека."
+    },
+    {
+     "en": "There's a car parked outside.",
+     "ru": "У дома стоит машина."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu097d",
+   "letter": "D",
+   "title": "left: оставшийся",
+   "level": "B1",
+   "form": "сущ. + left (= оставшийся)",
+   "rule": "left после существительного — «осталось».",
+   "examples": [
+    {
+     "en": "Is there any coffee left?",
+     "ru": "Кофе остался?"
+    },
+    {
+     "en": "We have five minutes left.",
+     "ru": "У нас осталось пять минут."
+    },
+    {
+     "en": "There's no money left.",
+     "ru": "Денег не осталось."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

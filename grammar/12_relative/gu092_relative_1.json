@@ -6,5 +6,126 @@
  "en": "relative clauses (1)",
  "section": "relative",
  "file": "12_relative/gu092_relative_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu092a",
+   "letter": "A",
+   "title": "who — о людях",
+   "level": "A2",
+   "form": "человек + who + глагол",
+   "rule": "who вводит описание человека: «который».",
+   "examples": [
+    {
+     "en": "The man who lives next door is a pilot.",
+     "ru": "Мужчина, который живёт по соседству, — пилот."
+    },
+    {
+     "en": "I have a friend who speaks Chinese.",
+     "ru": "У меня есть друг, который говорит по-китайски."
+    },
+    {
+     "en": "The woman who called you left a message.",
+     "ru": "Женщина, которая тебе звонила, оставила сообщение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu092b",
+   "letter": "B",
+   "title": "which — о предметах и животных",
+   "level": "A2",
+   "form": "предмет + which + глагол",
+   "rule": "which — «который» о вещах.",
+   "examples": [
+    {
+     "en": "The car which hit me was red.",
+     "ru": "Машина, которая меня сбила, была красной."
+    },
+    {
+     "en": "I lost the bag which you gave me.",
+     "ru": "Я потерял сумку, которую ты мне подарил."
+    },
+    {
+     "en": "This is the book which changed my life.",
+     "ru": "Это книга, которая изменила мою жизнь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu092c",
+   "letter": "C",
+   "title": "that — и о людях, и о вещах",
+   "level": "A2",
+   "form": "сущ. + that + глагол",
+   "rule": "that подходит и вместо who, и вместо which. В речи американцев that очень частое.",
+   "examples": [
+    {
+     "en": "The people that work here are friendly.",
+     "ru": "Люди, которые здесь работают, дружелюбные."
+    },
+    {
+     "en": "Where's the money that was on the table?",
+     "ru": "Где деньги, которые лежали на столе?"
+    },
+    {
+     "en": "It's a film that everyone loves.",
+     "ru": "Это фильм, который все любят."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu092d",
+   "letter": "D",
+   "title": "what = то, что",
+   "level": "B1",
+   "form": "what = the thing(s) that",
+   "rule": "what не ставится после существительного; оно само значит «то, что».",
+   "examples": [
+    {
+     "en": "What she said was true.",
+     "ru": "То, что она сказала, было правдой."
+    },
+    {
+     "en": "I don't understand what you mean.",
+     "ru": "Не понимаю, что ты имеешь в виду."
+    },
+    {
+     "en": "Is this what you wanted?",
+     "ru": "Это то, что ты хотел?"
+    }
+   ],
+   "note": "Ошибка: Everything what he said. Правильно: Everything (that) he said.",
+   "image": null
+  },
+  {
+   "id": "gu092e",
+   "letter": "E",
+   "title": "Не повторяем подлежащее",
+   "level": "B1",
+   "form": "the man who lives (не who he lives)",
+   "rule": "who / which / that уже заменяют «он / она / оно».",
+   "examples": [
+    {
+     "en": "The girl who sits next to me is new.",
+     "ru": "Девочка, которая сидит рядом со мной, новенькая."
+    },
+    {
+     "en": "The phone that I bought is broken.",
+     "ru": "Телефон, который я купил, сломался."
+    },
+    {
+     "en": "I know a guy who can fix it.",
+     "ru": "Я знаю парня, который может это починить."
+    }
+   ],
+   "note": "Ошибка: The girl who she sits… The phone that I bought it…",
+   "image": null
+  }
+ ]
 }

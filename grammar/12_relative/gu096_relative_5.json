@@ -6,5 +6,78 @@
  "en": "relative clauses (5)",
  "section": "relative",
  "file": "12_relative/gu096_relative_5.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu096a",
+   "letter": "A",
+   "title": "which о всём предложении",
+   "level": "B2",
+   "form": "…, which (= и это)",
+   "rule": "which может относиться ко всей предыдущей мысли.",
+   "examples": [
+    {
+     "en": "She didn't call, which was strange.",
+     "ru": "Она не позвонила, что было странно."
+    },
+    {
+     "en": "He passed the test, which surprised everyone.",
+     "ru": "Он сдал тест, что всех удивило."
+    },
+    {
+     "en": "It rained all day, which ruined our plans.",
+     "ru": "Весь день шёл дождь, что испортило наши планы."
+    }
+   ],
+   "note": "Нельзя what: …, what was strange — ошибка.",
+   "image": null
+  },
+  {
+   "id": "gu096b",
+   "letter": "B",
+   "title": "most of which / some of whom",
+   "level": "B2",
+   "form": "число / all / most / some / none + of + which / whom",
+   "rule": "Часть группы в придаточном с запятыми.",
+   "examples": [
+    {
+     "en": "I have ten cousins, most of whom live in Texas.",
+     "ru": "У меня десять двоюродных братьев, большинство живёт в Техасе."
+    },
+    {
+     "en": "She bought three dresses, none of which fit.",
+     "ru": "Она купила три платья, и ни одно не подошло."
+    },
+    {
+     "en": "We met some people, two of whom were from Peru.",
+     "ru": "Мы познакомились с людьми, двое из них были из Перу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu096c",
+   "letter": "C",
+   "title": "Предлог + which / whom в официальной речи",
+   "level": "B2",
+   "form": "предлог + which / whom (официально) · … + предлог (разговорно)",
+   "rule": "В официальном тексте предлог можно поставить перед which / whom.",
+   "examples": [
+    {
+     "en": "The hotel at which we stayed was excellent.",
+     "ru": "Отель, в котором мы останавливались, был превосходен."
+    },
+    {
+     "en": "The hotel (that) we stayed at was excellent.",
+     "ru": "То же разговорно."
+    },
+    {
+     "en": "The man with whom she works is French.",
+     "ru": "Мужчина, с которым она работает, француз."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

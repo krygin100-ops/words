@@ -6,5 +6,102 @@
  "en": "relative clauses (2)",
  "section": "relative",
  "file": "12_relative/gu093_relative_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu093a",
+   "letter": "A",
+   "title": "Можно опустить, если это дополнение",
+   "level": "B1",
+   "form": "сущ. + (who / that / which) + подлежащее + глагол",
+   "rule": "Если после who / which идёт другое подлежащее, слово-связку можно убрать.",
+   "examples": [
+    {
+     "en": "The film (that) we saw was great.",
+     "ru": "Фильм, который мы смотрели, был отличный."
+    },
+    {
+     "en": "The man (who) I met is a lawyer.",
+     "ru": "Мужчина, с которым я познакомился, — юрист."
+    },
+    {
+     "en": "Is this the book (that) you wanted?",
+     "ru": "Это книга, которую ты хотел?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu093b",
+   "letter": "B",
+   "title": "Нельзя опустить, если это подлежащее",
+   "level": "B1",
+   "form": "сущ. + who / that + глагол (обязательно)",
+   "rule": "Если who / that само является подлежащим, убирать нельзя.",
+   "examples": [
+    {
+     "en": "The man who called you is here.",
+     "ru": "Мужчина, который тебе звонил, здесь."
+    },
+    {
+     "en": "I need a car that doesn't use much gas.",
+     "ru": "Мне нужна машина, которая мало ест бензина."
+    },
+    {
+     "en": "The woman who helped me was kind.",
+     "ru": "Женщина, которая мне помогла, была добра."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu093c",
+   "letter": "C",
+   "title": "Предлог в конце",
+   "level": "B1",
+   "form": "сущ. + (who / that) + … + предлог",
+   "rule": "В разговорном английском предлог уходит в конец придаточного.",
+   "examples": [
+    {
+     "en": "The girl (who) I was talking to is my cousin.",
+     "ru": "Девушка, с которой я разговаривал, — моя кузина."
+    },
+    {
+     "en": "This is the house (that) I grew up in.",
+     "ru": "Это дом, в котором я вырос."
+    },
+    {
+     "en": "The job (that) I applied for is gone.",
+     "ru": "Вакансию, на которую я подавал, закрыли."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu093d",
+   "letter": "D",
+   "title": "that после all, everything, the only",
+   "level": "B1",
+   "form": "all / everything / nothing / the only / the best + (that)",
+   "rule": "После этих слов — that или ничего, но не which.",
+   "examples": [
+    {
+     "en": "Everything (that) she said was a lie.",
+     "ru": "Всё, что она сказала, было ложью."
+    },
+    {
+     "en": "It's the best film (that) I've ever seen.",
+     "ru": "Это лучший фильм, который я когда-либо видел."
+    },
+    {
+     "en": "All (that) I need is a holiday.",
+     "ru": "Всё, что мне нужно, — это отпуск."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

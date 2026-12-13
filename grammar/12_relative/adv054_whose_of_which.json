@@ -1,0 +1,59 @@
+{
+ "id": "adv054",
+ "book": "adv",
+ "unit": 54,
+ "title": "whose и of which о предметах",
+ "en": "whose / of which",
+ "section": "relative",
+ "file": "12_relative/adv054_whose_of_which.json",
+ "cards": [
+  {
+   "id": "adv054a",
+   "letter": "A",
+   "title": "whose о предметах",
+   "level": "C1",
+   "form": "предмет + whose (= у которого)",
+   "rule": "whose можно и о вещах, хотя звучит официально.",
+   "examples": [
+    {
+     "en": "It's a company whose products are sold worldwide.",
+     "ru": "Это компания, чья продукция продаётся по всему миру."
+    },
+    {
+     "en": "The house whose roof was damaged is for sale.",
+     "ru": "Дом с повреждённой крышей продаётся."
+    },
+    {
+     "en": "A tree whose leaves turn red.",
+     "ru": "Дерево, листья которого краснеют."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv054b",
+   "letter": "B",
+   "title": "of which вместо whose",
+   "level": "C1",
+   "form": "the … of which (о предметах, официально)",
+   "rule": "Альтернатива whose для вещей.",
+   "examples": [
+    {
+     "en": "The house, the roof of which was damaged, is for sale.",
+     "ru": "Дом, крыша которого повреждена, продаётся."
+    },
+    {
+     "en": "A book, the title of which I forget, …",
+     "ru": "Книга, название которой я забыл…"
+    },
+    {
+     "en": "The project, the aim of which is clear, …",
+     "ru": "Проект, цель которого ясна…"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

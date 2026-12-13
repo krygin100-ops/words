@@ -1,0 +1,59 @@
+{
+ "id": "adv059",
+ "book": "adv",
+ "unit": 59,
+ "title": "Придаточные в длинных предложениях",
+ "en": "relative clauses in long sentences",
+ "section": "relative",
+ "file": "12_relative/adv059_long_relative.json",
+ "cards": [
+  {
+   "id": "adv059a",
+   "letter": "A",
+   "title": "Придаточные в длинных предложениях",
+   "level": "C1",
+   "form": "сущ. + who…, + основной глагол",
+   "rule": "Не теряем главный глагол после длинного придаточного.",
+   "examples": [
+    {
+     "en": "The man who sold us the car last year has moved.",
+     "ru": "Мужчина, который продал нам машину в прошлом году, переехал."
+    },
+    {
+     "en": "The idea that she came up with at the meeting was brilliant.",
+     "ru": "Идея, которую она придумала на совещании, была блестящей."
+    },
+    {
+     "en": "Everyone who signed up before Friday gets a discount.",
+     "ru": "Все, кто записался до пятницы, получают скидку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv059b",
+   "letter": "B",
+   "title": "Два придаточных подряд",
+   "level": "C1",
+   "form": "сущ. + that … + that …",
+   "rule": "Возможно, но лучше разбить на два предложения.",
+   "examples": [
+    {
+     "en": "The book that I read that you recommended was great.",
+     "ru": "Книга, которую ты посоветовал и которую я прочитал, отличная."
+    },
+    {
+     "en": "I read the book you recommended. It was great.",
+     "ru": "Я прочитал книгу, которую ты посоветовал. Отличная."
+    },
+    {
+     "en": "The man who owns the shop that sells bikes is my uncle.",
+     "ru": "Владелец веломагазина — мой дядя."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

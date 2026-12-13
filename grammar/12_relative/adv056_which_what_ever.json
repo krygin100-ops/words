@@ -1,0 +1,83 @@
+{
+ "id": "adv056",
+ "book": "adv",
+ "unit": 56,
+ "title": "which и what; whatever, whoever",
+ "en": "which / what / -ever",
+ "section": "relative",
+ "file": "12_relative/adv056_which_what_ever.json",
+ "cards": [
+  {
+   "id": "adv056a",
+   "letter": "A",
+   "title": "which или what",
+   "level": "B2",
+   "form": "…, which (о предыдущем) · what (= то, что, само по себе)",
+   "rule": "which всегда относится к чему-то сказанному раньше, what — нет.",
+   "examples": [
+    {
+     "en": "He was late, which annoyed me.",
+     "ru": "Он опоздал, что меня разозлило."
+    },
+    {
+     "en": "What annoyed me was his attitude.",
+     "ru": "Меня разозлило его отношение."
+    },
+    {
+     "en": "Tell me what happened.",
+     "ru": "Расскажи, что случилось."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv056b",
+   "letter": "B",
+   "title": "whatever, whoever, wherever",
+   "level": "B2",
+   "form": "whatever / whoever / wherever / whenever (= что / кто / где угодно)",
+   "rule": "-ever — «любой, неважно какой».",
+   "examples": [
+    {
+     "en": "Take whatever you want.",
+     "ru": "Бери всё, что хочешь."
+    },
+    {
+     "en": "Whoever gets there first wins.",
+     "ru": "Кто доберётся первым, тот и выиграл."
+    },
+    {
+     "en": "Sit wherever you like.",
+     "ru": "Садись куда хочешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv056c",
+   "letter": "C",
+   "title": "Whatever / no matter what",
+   "level": "B2",
+   "form": "whatever happens = no matter what happens",
+   "rule": "«Что бы ни».",
+   "examples": [
+    {
+     "en": "Whatever happens, call me.",
+     "ru": "Что бы ни случилось, звони."
+    },
+    {
+     "en": "No matter what you do, don't panic.",
+     "ru": "Что бы ты ни делал, не паникуй."
+    },
+    {
+     "en": "Whoever calls, I'm not here.",
+     "ru": "Кто бы ни звонил, меня нет."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}
