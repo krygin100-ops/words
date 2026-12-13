@@ -1,13 +1,13 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 1075,
+ "total": 1133,
  "sections": [
   {
    "id": "present",
    "folder": "01_present",
    "title": "Настоящее и прошедшее",
    "en": "Present and past",
-   "count": 53,
+   "count": 57,
    "topics": [
     {
      "id": "gu001",
@@ -70,7 +70,7 @@
      "title": "Present Continuous и Simple (1): state-глаголы, перформативы",
      "en": "present continuous / simple (1)",
      "file": "01_present/adv001_present_1.json",
-     "count": 4
+     "count": 7
     },
     {
      "id": "adv002",
@@ -88,7 +88,7 @@
      "title": "Past Continuous и Past Simple",
      "en": "past continuous / past simple",
      "file": "01_present/adv004_past_cont.json",
-     "count": 4
+     "count": 5
     }
    ]
   },
@@ -268,7 +268,7 @@
    "folder": "03_future",
    "title": "Будущее",
    "en": "Future",
-   "count": 57,
+   "count": 62,
    "topics": [
     {
      "id": "gu019",
@@ -340,7 +340,7 @@
      "title": "Углубление: will и going to",
      "en": "will / going to",
      "file": "03_future/adv009_will_going_to.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv010",
@@ -358,7 +358,7 @@
      "title": "Углубление: Future Continuous и Future Perfect",
      "en": "future continuous / perfect",
      "file": "03_future/adv011_future_cont_perf.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv012",
@@ -367,7 +367,7 @@
      "title": "be to и be about to",
      "en": "be to / be about to",
      "file": "03_future/adv012_be_to.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "adv013",
@@ -376,7 +376,7 @@
      "title": "Другие способы говорить о будущем",
      "en": "other future forms",
      "file": "03_future/adv013_other_future.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv014",
@@ -385,7 +385,7 @@
      "title": "Будущее в прошедшем",
      "en": "future in the past",
      "file": "03_future/adv014_future_in_past.json",
-     "count": 4
+     "count": 5
     }
    ]
   },
@@ -394,7 +394,7 @@
    "folder": "04_modals",
    "title": "Модальные глаголы",
    "en": "Modals",
-   "count": 77,
+   "count": 81,
    "topics": [
     {
      "id": "gu026",
@@ -511,7 +511,7 @@
      "title": "can, could, be able to, be allowed to",
      "en": "can / could / be able to",
      "file": "04_modals/adv015_can_could_allowed.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv017",
@@ -520,7 +520,7 @@
      "title": "may и might",
      "en": "may / might",
      "file": "04_modals/adv017_may_might.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "adv018",
@@ -547,7 +547,7 @@
      "title": "should, ought to, had better",
      "en": "should / ought to",
      "file": "04_modals/adv020_should_ought.json",
-     "count": 3
+     "count": 4
     }
    ]
   },
@@ -556,7 +556,7 @@
    "folder": "05_if_wish",
    "title": "Условные и wish",
    "en": "If and wish",
-   "count": 39,
+   "count": 41,
    "topics": [
     {
      "id": "gu038",
@@ -601,7 +601,7 @@
      "title": "if (1)",
      "en": "if (1)",
      "file": "05_if_wish/adv083_if_1.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv084",
@@ -628,7 +628,7 @@
      "title": "if … not и unless; if и whether",
      "en": "unless / whether",
      "file": "05_if_wish/adv086_unless_whether.json",
-     "count": 5
+     "count": 6
     }
    ]
   },
@@ -637,7 +637,7 @@
    "folder": "06_passive",
    "title": "Пассив",
    "en": "Passive",
-   "count": 40,
+   "count": 45,
    "topics": [
     {
      "id": "gu042",
@@ -691,7 +691,7 @@
      "title": "Глаголы-связки: seem, appear, become, get",
      "en": "linking verbs",
      "file": "06_passive/adv021_linking_verbs.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "adv022",
@@ -700,7 +700,7 @@
      "title": "Как строится пассив (1)",
      "en": "forming passives (1)",
      "file": "06_passive/adv022_passive_forming_1.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv023",
@@ -718,7 +718,7 @@
      "title": "Зачем и где нужен пассив",
      "en": "using passives",
      "file": "06_passive/adv024_passive_using.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv025",
@@ -727,7 +727,7 @@
      "title": "Пассив в пересказе: It is said that…",
      "en": "reporting with passives",
      "file": "06_passive/adv025_passive_reporting.json",
-     "count": 3
+     "count": 4
     }
    ]
   },
@@ -736,7 +736,7 @@
    "folder": "07_reported",
    "title": "Косвенная речь",
    "en": "Reported speech",
-   "count": 39,
+   "count": 43,
    "topics": [
     {
      "id": "gu047",
@@ -763,7 +763,7 @@
      "title": "Пересказ слов и мыслей",
      "en": "reporting words and thoughts",
      "file": "07_reported/adv032_reporting_words.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "adv033",
@@ -781,7 +781,7 @@
      "title": "Глагол + wh-придаточное: if, whether",
      "en": "verb + wh-clause",
      "file": "07_reported/adv034_verb_wh.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv035",
@@ -799,7 +799,7 @@
      "title": "Пересказ предложений, приказов, намерений",
      "en": "reporting offers, orders",
      "file": "07_reported/adv036_reporting_offers.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv037",
@@ -835,7 +835,7 @@
    "folder": "08_questions",
    "title": "Вопросы и вспомогательные глаголы",
    "en": "Questions and auxiliary verbs",
-   "count": 27,
+   "count": 30,
    "topics": [
     {
      "id": "gu049",
@@ -880,7 +880,7 @@
      "title": "Вопросы с who, whom, which, how, whose",
      "en": "wh-questions",
      "file": "08_questions/adv026_wh_questions.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "adv027",
@@ -889,7 +889,7 @@
      "title": "Отрицательные и эхо-вопросы",
      "en": "negative / echo questions",
      "file": "08_questions/adv027_negative_echo_q.json",
-     "count": 4
+     "count": 5
     }
    ]
   },
@@ -898,7 +898,7 @@
    "folder": "09_ing_to",
    "title": "-ing и инфинитив",
    "en": "-ing and to-infinitive",
-   "count": 98,
+   "count": 100,
    "topics": [
     {
      "id": "gu053",
@@ -1060,7 +1060,7 @@
      "title": "Глагол + два дополнения",
      "en": "verb + two objects",
      "file": "09_ing_to/adv029_two_objects.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv030",
@@ -1078,7 +1078,7 @@
      "title": "Глагол + -ing или инфинитив (2)",
      "en": "-ing / infinitive (2)",
      "file": "09_ing_to/adv031_ing_inf_2.json",
-     "count": 6
+     "count": 7
     }
    ]
   },
@@ -1087,7 +1087,7 @@
    "folder": "10_articles_nouns",
    "title": "Артикли и существительные",
    "en": "Articles and nouns",
-   "count": 84,
+   "count": 92,
    "topics": [
     {
      "id": "gu069",
@@ -1213,7 +1213,7 @@
      "title": "Согласование подлежащего и глагола (1)",
      "en": "agreement (1)",
      "file": "10_articles_nouns/adv040_agreement_1.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "adv041",
@@ -1222,7 +1222,7 @@
      "title": "Согласование (2)",
      "en": "agreement (2)",
      "file": "10_articles_nouns/adv041_agreement_2.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "adv042",
@@ -1240,7 +1240,7 @@
      "title": "Составные существительные",
      "en": "compound nouns",
      "file": "10_articles_nouns/adv043_compound_nouns.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv044",
@@ -1267,7 +1267,7 @@
      "title": "a / an, the и без артикля (2)",
      "en": "articles (2)",
      "file": "10_articles_nouns/adv046_articles_2.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "adv047",
@@ -1276,7 +1276,7 @@
      "title": "a / an, the и без артикля (3)",
      "en": "articles (3)",
      "file": "10_articles_nouns/adv047_articles_3.json",
-     "count": 6
+     "count": 7
     }
    ]
   },
@@ -1285,7 +1285,7 @@
    "folder": "11_pronouns_determiners",
    "title": "Местоимения и определители",
    "en": "Pronouns and determiners",
-   "count": 87,
+   "count": 93,
    "topics": [
     {
      "id": "gu082",
@@ -1384,7 +1384,7 @@
      "title": "some и any",
      "en": "some / any",
      "file": "11_pronouns_determiners/adv048_some_any.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv049",
@@ -1393,7 +1393,7 @@
      "title": "no, none (of), not any",
      "en": "no / none",
      "file": "11_pronouns_determiners/adv049_no_none.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv050",
@@ -1402,7 +1402,7 @@
      "title": "much, many, a lot of, lots of",
      "en": "much / many",
      "file": "11_pronouns_determiners/adv050_much_many.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "adv051",
@@ -1411,7 +1411,7 @@
      "title": "all, whole, every, each",
      "en": "all / whole / every / each",
      "file": "11_pronouns_determiners/adv051_all_whole_every_each.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "adv052",
@@ -1438,7 +1438,7 @@
      "title": "one и ones",
      "en": "one / ones",
      "file": "11_pronouns_determiners/adv061_one_ones.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv062",
@@ -1483,7 +1483,7 @@
    "folder": "12_relative",
    "title": "Придаточные: who / which / that",
    "en": "Relative clauses",
-   "count": 55,
+   "count": 56,
    "topics": [
     {
      "id": "gu092",
@@ -1582,7 +1582,7 @@
      "title": "Дополнительная информация к существительному (2)",
      "en": "adding information (2)",
      "file": "12_relative/adv057_noun_phrases_2.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "adv058",
@@ -1609,7 +1609,7 @@
    "folder": "13_adjectives_adverbs",
    "title": "Прилагательные и наречия",
    "en": "Adjectives and adverbs",
-   "count": 113,
+   "count": 119,
    "topics": [
     {
      "id": "gu098",
@@ -1789,7 +1789,7 @@
      "title": "Прилагательное + to, -ing, that, wh-",
      "en": "adjective patterns",
      "file": "13_adjectives_adverbs/adv070_adj_patterns.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv071",
@@ -1798,7 +1798,7 @@
      "title": "Прилагательные и наречия",
      "en": "adjectives and adverbs",
      "file": "13_adjectives_adverbs/adv071_adj_adv.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv072",
@@ -1807,7 +1807,7 @@
      "title": "Сравнительная и превосходная: формы",
      "en": "comparative / superlative forms",
      "file": "13_adjectives_adverbs/adv072_comparative_forms.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "adv073",
@@ -1816,7 +1816,7 @@
      "title": "Сравнительные обороты",
      "en": "comparative phrases",
      "file": "13_adjectives_adverbs/adv073_comparative_phrases.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "adv074",
@@ -1852,7 +1852,7 @@
      "title": "Наречия степени и фокусирующие",
      "en": "degree and focus adverbs",
      "file": "13_adjectives_adverbs/adv077_degree_focus.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "adv078",
@@ -1870,7 +1870,7 @@
    "folder": "14_conjunctions",
    "title": "Союзы и придаточные",
    "en": "Conjunctions",
-   "count": 51,
+   "count": 56,
    "topics": [
     {
      "id": "gu113",
@@ -1951,7 +1951,7 @@
      "title": "Придаточные времени",
      "en": "time clauses",
      "file": "14_conjunctions/adv079_time_clauses.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv080",
@@ -1960,7 +1960,7 @@
      "title": "Причина: as, because, for, with",
      "en": "reasons",
      "file": "14_conjunctions/adv080_reasons.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv081",
@@ -1969,7 +1969,7 @@
      "title": "Цель и результат: in order to, so as to",
      "en": "purpose and result",
      "file": "14_conjunctions/adv081_purpose_result.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv082",
@@ -1978,7 +1978,7 @@
      "title": "Контраст: although, even though, whereas",
      "en": "contrast",
      "file": "14_conjunctions/adv082_contrast.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "adv087",
@@ -1996,7 +1996,7 @@
    "folder": "15_prepositions",
    "title": "Предлоги",
    "en": "Prepositions",
-   "count": 98,
+   "count": 101,
    "topics": [
     {
      "id": "gu121",
@@ -2149,7 +2149,7 @@
      "title": "Предлоги места и движения",
      "en": "prepositions of position and movement",
      "file": "15_prepositions/adv088_prep_position_movement.json",
-     "count": 9
+     "count": 10
     },
     {
      "id": "adv089",
@@ -2158,7 +2158,7 @@
      "title": "between и among",
      "en": "between / among",
      "file": "15_prepositions/adv089_between_among.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv090",
@@ -2167,7 +2167,7 @@
      "title": "Предлоги времени",
      "en": "prepositions of time",
      "file": "15_prepositions/adv090_prep_time.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv091",
@@ -2347,7 +2347,7 @@
      "title": "Инверсия (1)",
      "en": "inversion (1)",
      "file": "17_word_order_focus/adv099_inversion_1.json",
-     "count": 4
+     "count": 3
     },
     {
      "id": "adv100",
@@ -2356,7 +2356,7 @@
      "title": "Инверсия (2)",
      "en": "inversion (2)",
      "file": "17_word_order_focus/adv100_inversion_2.json",
-     "count": 3
+     "count": 4
     }
    ]
   }

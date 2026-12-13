@@ -10,22 +10,22 @@
   {
    "id": "adv001a",
    "letter": "A",
-   "title": "Present Simple в репортаже и инструкциях",
+   "title": "State-глаголы в Continuous: постепенно",
    "level": "B2",
-   "form": "V / V-s — шаг за шагом",
-   "rule": "В спортивном комментарии, демонстрации и пошаговых инструкциях действия идут одно за другим в Present Simple, даже если происходят прямо сейчас.",
+   "form": "I'm understanding / I'm realising more and more",
+   "rule": "Если состояние меняется или нарастает, глагол состояния можно поставить в Continuous.",
    "examples": [
     {
-     "en": "He passes to Silva, Silva shoots — and scores!",
-     "ru": "Он пасует Силве, Силва бьёт — гол!"
+     "en": "I'm understanding the rules better now.",
+     "ru": "Теперь я лучше понимаю правила."
     },
     {
-     "en": "First you cut the onion, then you fry it for two minutes.",
-     "ru": "Сначала режешь лук, потом жаришь две минуты."
+     "en": "I'm realising how lucky I am.",
+     "ru": "Я начинаю понимать, как мне повезло."
     },
     {
-     "en": "You go straight on and take the second left.",
-     "ru": "Идёшь прямо и поворачиваешь на второй налево."
+     "en": "She's resembling her mother more every year.",
+     "ru": "С каждым годом она всё больше похожа на мать."
     }
    ],
    "note": null,
@@ -34,22 +34,22 @@
   {
    "id": "adv001b",
    "letter": "B",
-   "title": "Present Simple в живом рассказе",
+   "title": "Continuous для вежливости",
    "level": "B2",
-   "form": "So I go in, and this guy says…",
-   "rule": "Рассказывая анекдот или историю, американцы часто переходят на настоящее время, чтобы было живее.",
+   "form": "I'm hoping… · I'm wondering… · Are you wanting…?",
+   "rule": "Continuous звучит мягче и менее напористо, чем Simple. Удобно для просьб.",
    "examples": [
     {
-     "en": "So I walk into the bar and this guy looks at me and says…",
-     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…"
+     "en": "I'm hoping you can help me.",
+     "ru": "Надеюсь, вы сможете мне помочь."
     },
     {
-     "en": "She opens the box and there's nothing inside!",
-     "ru": "Она открывает коробку, а там ничего!"
+     "en": "I'm wondering if you have a minute.",
+     "ru": "Не найдётся ли у вас минутки?"
     },
     {
-     "en": "A man goes to the doctor and says…",
-     "ru": "Приходит мужик к врачу и говорит…"
+     "en": "Are you wanting a table for two?",
+     "ru": "Вам столик на двоих?"
     }
    ],
    "note": null,
@@ -58,22 +58,22 @@
   {
    "id": "adv001c",
    "letter": "C",
-   "title": "Заголовки и подписи",
+   "title": "I hear / I'm told: я слышал",
    "level": "B2",
-   "form": "Present Simple вместо прошедшего",
-   "rule": "В заголовках новостей и подписях к фото прошедшие события подают в Present Simple — коротко и свежо.",
+   "form": "I hear (that)… · I'm told… · I see (that)…",
+   "rule": "Present Simple с hear, see, gather, understand — сообщаем новость, которую узнали недавно.",
    "examples": [
     {
-     "en": "Storm hits coast, thousands lose power.",
-     "ru": "Шторм обрушился на побережье, тысячи остались без света."
+     "en": "I hear you're moving to Boston.",
+     "ru": "Слышал, ты переезжаешь в Бостон."
     },
     {
-     "en": "President visits flood zone.",
-     "ru": "Президент посетил зону наводнения."
+     "en": "I see the price has gone up again.",
+     "ru": "Смотрю, цена опять выросла."
     },
     {
-     "en": "Local girl wins national prize.",
-     "ru": "Местная девочка выиграла национальную премию."
+     "en": "I understand you're the new manager.",
+     "ru": "Насколько я понимаю, вы новый менеджер."
     }
    ],
    "note": null,
@@ -82,26 +82,98 @@
   {
    "id": "adv001d",
    "letter": "D",
-   "title": "Тенденции вокруг сейчас",
+   "title": "It says / she tells me",
    "level": "B2",
-   "form": "more and more people are V-ing",
-   "rule": "Present Continuous описывает тренд, который развивается в наше время.",
+   "form": "the sign / letter / article says… · she tells me…",
+   "rule": "О том, что написано в тексте или что нам передали, говорим в Present Simple.",
    "examples": [
     {
-     "en": "More and more people are working from home.",
-     "ru": "Всё больше людей работают из дома."
+     "en": "The sign says \"No parking\".",
+     "ru": "На знаке написано «Парковка запрещена»."
     },
     {
-     "en": "Young people are reading less.",
-     "ru": "Молодёжь читает меньше."
+     "en": "The article says prices will fall.",
+     "ru": "В статье сказано, что цены упадут."
     },
     {
-     "en": "Cities are becoming more expensive.",
-     "ru": "Города становятся дороже."
+     "en": "My doctor tells me I need more sleep.",
+     "ru": "Мой врач говорит, что мне нужно больше спать."
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv001d.png"
+   "image": null
+  },
+  {
+   "id": "adv001e",
+   "letter": "E",
+   "title": "Continuous о повторении в отрезке",
+   "level": "B2",
+   "form": "I'm getting up early this week",
+   "rule": "Повторяющееся действие в ограниченный период — Continuous, потому что период временный.",
+   "examples": [
+    {
+     "en": "I'm getting up at six this week.",
+     "ru": "На этой неделе я встаю в шесть."
+    },
+    {
+     "en": "He's taking the bus while his car is in the shop.",
+     "ru": "Пока машина в ремонте, он ездит на автобусе."
+    },
+    {
+     "en": "She's visiting her grandma every day this month.",
+     "ru": "В этом месяце она навещает бабушку каждый день."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv001e.png"
+  },
+  {
+   "id": "adv001f",
+   "letter": "F",
+   "title": "consider: обдумывать — только Continuous",
+   "level": "B2",
+   "form": "I'm considering (= обдумываю) · I consider (= считаю)",
+   "rule": "Глаголы мысли меняют смысл: процесс — Continuous, мнение — Simple.",
+   "examples": [
+    {
+     "en": "I'm considering moving abroad.",
+     "ru": "Я подумываю о переезде за границу."
+    },
+    {
+     "en": "I consider him a friend.",
+     "ru": "Я считаю его другом."
+    },
+    {
+     "en": "We're considering your offer.",
+     "ru": "Мы рассматриваем ваше предложение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv001g",
+   "letter": "G",
+   "title": "Перформативы с модальными — мягче",
+   "level": "B2",
+   "form": "I must admit · I'd suggest · I'm afraid I have to say",
+   "rule": "Модальный глагол делает «я признаю / предлагаю» мягче и вежливее.",
+   "examples": [
+    {
+     "en": "I must admit I was wrong.",
+     "ru": "Должен признать, я был неправ."
+    },
+    {
+     "en": "I'd suggest waiting a bit.",
+     "ru": "Я бы предложил немного подождать."
+    },
+    {
+     "en": "I have to say, it's not great.",
+     "ru": "Должен сказать, это не очень."
+    }
+   ],
+   "note": null,
+   "image": null
   }
  ]
 }

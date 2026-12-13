@@ -10,22 +10,22 @@
   {
    "id": "adv002a",
    "letter": "A",
-   "title": "State-глаголы в Continuous: постепенно",
+   "title": "Present Simple в репортаже и инструкциях",
    "level": "B2",
-   "form": "I'm understanding / I'm realising more and more",
-   "rule": "Если состояние меняется или нарастает, глагол состояния можно поставить в Continuous.",
+   "form": "V / V-s — шаг за шагом",
+   "rule": "В спортивном комментарии, демонстрации и пошаговых инструкциях действия идут одно за другим в Present Simple, даже если происходят прямо сейчас.",
    "examples": [
     {
-     "en": "I'm understanding the rules better now.",
-     "ru": "Теперь я лучше понимаю правила."
+     "en": "He passes to Silva, Silva shoots — and scores!",
+     "ru": "Он пасует Силве, Силва бьёт — гол!"
     },
     {
-     "en": "I'm realising how lucky I am.",
-     "ru": "Я начинаю понимать, как мне повезло."
+     "en": "First you cut the onion, then you fry it for two minutes.",
+     "ru": "Сначала режешь лук, потом жаришь две минуты."
     },
     {
-     "en": "She's resembling her mother more every year.",
-     "ru": "С каждым годом она всё больше похожа на мать."
+     "en": "You go straight on and take the second left.",
+     "ru": "Идёшь прямо и поворачиваешь на второй налево."
     }
    ],
    "note": null,
@@ -34,22 +34,22 @@
   {
    "id": "adv002b",
    "letter": "B",
-   "title": "Continuous для вежливости",
+   "title": "Present Simple в живом рассказе",
    "level": "B2",
-   "form": "I'm hoping… · I'm wondering… · Are you wanting…?",
-   "rule": "Continuous звучит мягче и менее напористо, чем Simple. Удобно для просьб.",
+   "form": "So I go in, and this guy says…",
+   "rule": "Рассказывая анекдот или историю, американцы часто переходят на настоящее время, чтобы было живее.",
    "examples": [
     {
-     "en": "I'm hoping you can help me.",
-     "ru": "Надеюсь, вы сможете мне помочь."
+     "en": "So I walk into the bar and this guy looks at me and says…",
+     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…"
     },
     {
-     "en": "I'm wondering if you have a minute.",
-     "ru": "Не найдётся ли у вас минутки?"
+     "en": "She opens the box and there's nothing inside!",
+     "ru": "Она открывает коробку, а там ничего!"
     },
     {
-     "en": "Are you wanting a table for two?",
-     "ru": "Вам столик на двоих?"
+     "en": "A man goes to the doctor and says…",
+     "ru": "Приходит мужик к врачу и говорит…"
     }
    ],
    "note": null,
@@ -58,22 +58,22 @@
   {
    "id": "adv002c",
    "letter": "C",
-   "title": "I hear / I'm told: я слышал",
+   "title": "Заголовки и подписи",
    "level": "B2",
-   "form": "I hear (that)… · I'm told… · I see (that)…",
-   "rule": "Present Simple с hear, see, gather, understand — сообщаем новость, которую узнали недавно.",
+   "form": "Present Simple вместо прошедшего",
+   "rule": "В заголовках новостей и подписях к фото прошедшие события подают в Present Simple — коротко и свежо.",
    "examples": [
     {
-     "en": "I hear you're moving to Boston.",
-     "ru": "Слышал, ты переезжаешь в Бостон."
+     "en": "Storm hits coast, thousands lose power.",
+     "ru": "Шторм обрушился на побережье, тысячи остались без света."
     },
     {
-     "en": "I see the price has gone up again.",
-     "ru": "Смотрю, цена опять выросла."
+     "en": "President visits flood zone.",
+     "ru": "Президент посетил зону наводнения."
     },
     {
-     "en": "I understand you're the new manager.",
-     "ru": "Насколько я понимаю, вы новый менеджер."
+     "en": "Local girl wins national prize.",
+     "ru": "Местная девочка выиграла национальную премию."
     }
    ],
    "note": null,
@@ -82,50 +82,50 @@
   {
    "id": "adv002d",
    "letter": "D",
-   "title": "It says / she tells me",
+   "title": "Тенденции вокруг сейчас",
    "level": "B2",
-   "form": "the sign / letter / article says… · she tells me…",
-   "rule": "О том, что написано в тексте или что нам передали, говорим в Present Simple.",
+   "form": "more and more people are V-ing",
+   "rule": "Present Continuous описывает тренд, который развивается в наше время.",
    "examples": [
     {
-     "en": "The sign says \"No parking\".",
-     "ru": "На знаке написано «Парковка запрещена»."
+     "en": "More and more people are working from home.",
+     "ru": "Всё больше людей работают из дома."
     },
     {
-     "en": "The article says prices will fall.",
-     "ru": "В статье сказано, что цены упадут."
+     "en": "Young people are reading less.",
+     "ru": "Молодёжь читает меньше."
     },
     {
-     "en": "My doctor tells me I need more sleep.",
-     "ru": "Мой врач говорит, что мне нужно больше спать."
+     "en": "Cities are becoming more expensive.",
+     "ru": "Города становятся дороже."
     }
    ],
    "note": null,
-   "image": null
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv002d.png"
   },
   {
    "id": "adv002e",
    "letter": "E",
-   "title": "Continuous о повторении в отрезке",
+   "title": "Continuous о том, что обычно делаем в это время",
    "level": "B2",
-   "form": "I'm getting up early this week",
-   "rule": "Повторяющееся действие в ограниченный период — Continuous, потому что период временный.",
+   "form": "At 7 I'm usually having breakfast.",
+   "rule": "В определённое время мы обычно находимся в процессе какого-то дела.",
    "examples": [
     {
-     "en": "I'm getting up at six this week.",
-     "ru": "На этой неделе я встаю в шесть."
+     "en": "At eight I'm usually driving to work.",
+     "ru": "В восемь я обычно еду на работу."
     },
     {
-     "en": "He's taking the bus while his car is in the shop.",
-     "ru": "Пока машина в ремонте, он ездит на автобусе."
+     "en": "Don't call at noon — I'm always having lunch then.",
+     "ru": "Не звони в полдень — я в это время всегда обедаю."
     },
     {
-     "en": "She's visiting her grandma every day this month.",
-     "ru": "В этом месяце она навещает бабушку каждый день."
+     "en": "On Sundays we're usually sleeping till ten.",
+     "ru": "По воскресеньям мы обычно спим до десяти."
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv002e.png"
+   "image": null
   }
  ]
 }
