@@ -288,3 +288,11 @@ ADV.update({
     77: ('adv_enough_too_more', 'Углубление: enough, far too', 'enough / too'),
     78: ('adv_focus_adverbs', 'only, just, also, too', 'focus adverbs'),
 })
+
+ADV.update({
+    79: ('adv_time_conjunctions', 'Союзы времени: once, while, hardly … when', 'time conjunctions'),
+    80: ('adv_reason_result', 'Причина и следствие: because of, due to, therefore', 'reason / result'),
+    81: ('adv_contrast', 'Контраст: however, whereas, nevertheless', 'contrast'),
+    82: ('adv_purpose', 'Цель: so that, in order that, for fear of', 'purpose'),
+    87: ('adv_linking', 'Связки между предложениями', 'linking words'),
+})

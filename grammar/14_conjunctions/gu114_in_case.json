@@ -6,5 +6,102 @@
  "en": "in case",
  "section": "conj",
  "file": "14_conjunctions/gu114_in_case.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu114a",
+   "letter": "A",
+   "title": "in case: на случай если",
+   "level": "B1",
+   "form": "… in case + Present (о будущем)",
+   "rule": "Делаем что-то заранее, потому что это может случиться.",
+   "examples": [
+    {
+     "en": "Take an umbrella in case it rains.",
+     "ru": "Возьми зонт на случай дождя."
+    },
+    {
+     "en": "I'll leave my number in case you need me.",
+     "ru": "Оставлю номер, вдруг понадоблюсь."
+    },
+    {
+     "en": "Write it down in case you forget.",
+     "ru": "Запиши, а то забудешь."
+    }
+   ],
+   "note": "После in case не ставим will: in case it rains.",
+   "image": null
+  },
+  {
+   "id": "gu114b",
+   "letter": "B",
+   "title": "in case ≠ if",
+   "level": "B1",
+   "form": "in case — делаем сейчас · if — сделаем только если",
+   "rule": "Разный смысл.",
+   "examples": [
+    {
+     "en": "I'll buy food in case Tom comes.",
+     "ru": "Куплю еды, вдруг Том придёт (покупаю в любом случае)."
+    },
+    {
+     "en": "I'll buy food if Tom comes.",
+     "ru": "Куплю еды, если Том придёт (только тогда)."
+    },
+    {
+     "en": "Take a jacket in case it gets cold.",
+     "ru": "Возьми куртку на случай похолодания."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu114c",
+   "letter": "C",
+   "title": "in case в прошлом",
+   "level": "B2",
+   "form": "… in case + Past",
+   "rule": "Объясняем, зачем сделали заранее.",
+   "examples": [
+    {
+     "en": "I took my keys in case nobody was home.",
+     "ru": "Я взял ключи на случай, если никого не будет дома."
+    },
+    {
+     "en": "She brought snacks in case we got hungry.",
+     "ru": "Она взяла перекус на случай, если мы проголодаемся."
+    },
+    {
+     "en": "I called in case you hadn't heard.",
+     "ru": "Я позвонил на случай, если ты не слышал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu114d",
+   "letter": "D",
+   "title": "just in case и in case of",
+   "level": "B1",
+   "form": "just in case (на всякий случай) · in case of + сущ.",
+   "rule": "in case of — официально, на табличках.",
+   "examples": [
+    {
+     "en": "Take some cash, just in case.",
+     "ru": "Возьми наличных на всякий случай."
+    },
+    {
+     "en": "In case of fire, use the stairs.",
+     "ru": "В случае пожара пользуйтесь лестницей."
+    },
+    {
+     "en": "In case of emergency, call 911.",
+     "ru": "В экстренной ситуации звоните 911."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

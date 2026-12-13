@@ -1,0 +1,107 @@
+{
+ "id": "adv087",
+ "book": "adv",
+ "unit": 87,
+ "title": "Связки между предложениями",
+ "en": "linking words",
+ "section": "conj",
+ "file": "14_conjunctions/adv087_linking.json",
+ "cards": [
+  {
+   "id": "adv087a",
+   "letter": "A",
+   "title": "Связки добавления",
+   "level": "B2",
+   "form": "also · in addition · moreover · besides · what's more",
+   "rule": "Добавляем довод.",
+   "examples": [
+    {
+     "en": "The hotel was cheap. In addition, it was close.",
+     "ru": "Отель был дешёвым. К тому же близко."
+    },
+    {
+     "en": "I don't like it. Besides, it's too expensive.",
+     "ru": "Мне не нравится. Кроме того, слишком дорого."
+    },
+    {
+     "en": "What's more, it's free.",
+     "ru": "Более того, это бесплатно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv087b",
+   "letter": "B",
+   "title": "Связки последовательности",
+   "level": "B1",
+   "form": "first · then · after that · finally · in the end",
+   "rule": "Порядок действий или доводов.",
+   "examples": [
+    {
+     "en": "First, mix the flour and eggs. Then add milk.",
+     "ru": "Сначала смешай муку и яйца. Потом добавь молоко."
+    },
+    {
+     "en": "After that, we went home.",
+     "ru": "После этого мы пошли домой."
+    },
+    {
+     "en": "Finally, the bus came.",
+     "ru": "Наконец пришёл автобус."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv087c",
+   "letter": "C",
+   "title": "Связки вывода и пояснения",
+   "level": "B2",
+   "form": "in other words · that is · for example · in short · to sum up",
+   "rule": "Переформулируем, приводим пример, подводим итог.",
+   "examples": [
+    {
+     "en": "He's not coming. In other words, we're on our own.",
+     "ru": "Он не придёт. Иначе говоря, мы сами по себе."
+    },
+    {
+     "en": "Some fruit, for example apples, keep well.",
+     "ru": "Некоторые фрукты, например яблоки, хорошо хранятся."
+    },
+    {
+     "en": "In short, it was a disaster.",
+     "ru": "Короче, это была катастрофа."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv087d",
+   "letter": "D",
+   "title": "Пунктуация связок",
+   "level": "B2",
+   "form": "Предложение. However, … · Предложение; however, …",
+   "rule": "however, therefore, moreover не соединяют предложения запятой — нужна точка или точка с запятой.",
+   "examples": [
+    {
+     "en": "It rained. However, we went out.",
+     "ru": "Шёл дождь. Однако мы вышли."
+    },
+    {
+     "en": "It rained; however, we went out.",
+     "ru": "То же."
+    },
+    {
+     "en": "✗ It rained, however we went out.",
+     "ru": "ошибка пунктуации"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

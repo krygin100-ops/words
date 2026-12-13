@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 778,
+ "total": 829,
  "sections": [
   {
    "id": "present",
@@ -1870,7 +1870,7 @@
    "folder": "14_conjunctions",
    "title": "Союзы и придаточные",
    "en": "Conjunctions",
-   "count": 0,
+   "count": 51,
    "topics": [
     {
      "id": "gu113",
@@ -1879,7 +1879,7 @@
      "title": "although, though, in spite of, despite",
      "en": "although / despite",
      "file": "14_conjunctions/gu113_although_despite.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu114",
@@ -1888,7 +1888,7 @@
      "title": "in case",
      "en": "in case",
      "file": "14_conjunctions/gu114_in_case.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu115",
@@ -1897,7 +1897,7 @@
      "title": "unless, as long as, provided",
      "en": "unless / as long as",
      "file": "14_conjunctions/gu115_unless_as_long_as.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu116",
@@ -1906,7 +1906,7 @@
      "title": "as: время и причина",
      "en": "as",
      "file": "14_conjunctions/gu116_as_time_reason.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu117",
@@ -1915,7 +1915,7 @@
      "title": "like и as",
      "en": "like / as",
      "file": "14_conjunctions/gu117_like_as.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu118",
@@ -1924,7 +1924,7 @@
      "title": "like, as if, as though",
      "en": "as if",
      "file": "14_conjunctions/gu118_as_if.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu119",
@@ -1933,7 +1933,7 @@
      "title": "for, during, while",
      "en": "for / during / while",
      "file": "14_conjunctions/gu119_for_during_while.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu120",
@@ -1942,52 +1942,52 @@
      "title": "by и until; by the time",
      "en": "by / until",
      "file": "14_conjunctions/gu120_by_until.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "adv079",
      "book": "adv",
      "unit": 79,
-     "title": "Углубление (Advanced, урок 79)",
-     "en": "",
-     "file": "14_conjunctions/adv079_079.json",
-     "count": 0
+     "title": "Союзы времени: once, while, hardly … when",
+     "en": "time conjunctions",
+     "file": "14_conjunctions/adv079_time_conjunctions.json",
+     "count": 3
     },
     {
      "id": "adv080",
      "book": "adv",
      "unit": 80,
-     "title": "Углубление (Advanced, урок 80)",
-     "en": "",
-     "file": "14_conjunctions/adv080_080.json",
-     "count": 0
+     "title": "Причина и следствие: because of, due to, therefore",
+     "en": "reason / result",
+     "file": "14_conjunctions/adv080_reason_result.json",
+     "count": 4
     },
     {
      "id": "adv081",
      "book": "adv",
      "unit": 81,
-     "title": "Углубление (Advanced, урок 81)",
-     "en": "",
-     "file": "14_conjunctions/adv081_081.json",
-     "count": 0
+     "title": "Контраст: however, whereas, nevertheless",
+     "en": "contrast",
+     "file": "14_conjunctions/adv081_contrast.json",
+     "count": 3
     },
     {
      "id": "adv082",
      "book": "adv",
      "unit": 82,
-     "title": "Углубление (Advanced, урок 82)",
-     "en": "",
-     "file": "14_conjunctions/adv082_082.json",
-     "count": 0
+     "title": "Цель: so that, in order that, for fear of",
+     "en": "purpose",
+     "file": "14_conjunctions/adv082_purpose.json",
+     "count": 3
     },
     {
      "id": "adv087",
      "book": "adv",
      "unit": 87,
-     "title": "Углубление (Advanced, урок 87)",
-     "en": "",
-     "file": "14_conjunctions/adv087_087.json",
-     "count": 0
+     "title": "Связки между предложениями",
+     "en": "linking words",
+     "file": "14_conjunctions/adv087_linking.json",
+     "count": 4
     }
    ]
   },

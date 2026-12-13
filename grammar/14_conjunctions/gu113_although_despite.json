@@ -6,5 +6,102 @@
  "en": "although / despite",
  "section": "conj",
  "file": "14_conjunctions/gu113_although_despite.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu113a",
+   "letter": "A",
+   "title": "although / though / even though + предложение",
+   "level": "B1",
+   "form": "although / though / even though + subject + verb",
+   "rule": "«Хотя» — дальше целое предложение. even though — сильнее.",
+   "examples": [
+    {
+     "en": "Although it was raining, we went out.",
+     "ru": "Хотя шёл дождь, мы вышли."
+    },
+    {
+     "en": "I enjoyed it, though it was long.",
+     "ru": "Мне понравилось, хотя было долго."
+    },
+    {
+     "en": "Even though she was tired, she kept working.",
+     "ru": "Хотя она устала, она продолжала работать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu113b",
+   "letter": "B",
+   "title": "in spite of / despite + сущ. или -ing",
+   "level": "B1",
+   "form": "in spite of / despite + сущ. / V-ing",
+   "rule": "«Несмотря на» — дальше существительное или -ing, не предложение.",
+   "examples": [
+    {
+     "en": "In spite of the rain, we went out.",
+     "ru": "Несмотря на дождь, мы вышли."
+    },
+    {
+     "en": "Despite being tired, she kept working.",
+     "ru": "Несмотря на усталость, она продолжала работать."
+    },
+    {
+     "en": "We had fun despite the weather.",
+     "ru": "Мы повеселились, несмотря на погоду."
+    }
+   ],
+   "note": "Ошибка: despite of. Despite it was raining.",
+   "image": null
+  },
+  {
+   "id": "gu113c",
+   "letter": "C",
+   "title": "despite the fact that",
+   "level": "B2",
+   "form": "despite / in spite of + the fact that + предложение",
+   "rule": "Если после despite нужно целое предложение.",
+   "examples": [
+    {
+     "en": "Despite the fact that he's rich, he's unhappy.",
+     "ru": "Несмотря на то что он богат, он несчастлив."
+    },
+    {
+     "en": "In spite of the fact that I was late, they waited.",
+     "ru": "Несмотря на то что я опоздал, они подождали."
+    },
+    {
+     "en": "She went, despite the fact that she was ill.",
+     "ru": "Она пошла, несмотря на то что была больна."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu113d",
+   "letter": "D",
+   "title": "though в конце: впрочем",
+   "level": "B1",
+   "form": "…, though. (= впрочем, однако)",
+   "rule": "В разговоре though в конце фразы значит «правда, однако».",
+   "examples": [
+    {
+     "en": "The food was great. It was expensive, though.",
+     "ru": "Еда была отличной. Правда, дорогой."
+    },
+    {
+     "en": "I like him. He's a bit strange, though.",
+     "ru": "Он мне нравится. Хотя немного странный."
+    },
+    {
+     "en": "Nice car. A bit old, though.",
+     "ru": "Классная машина. Правда, старая."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

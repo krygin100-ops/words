@@ -6,5 +6,102 @@
  "en": "unless / as long as",
  "section": "conj",
  "file": "14_conjunctions/gu115_unless_as_long_as.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu115a",
+   "letter": "A",
+   "title": "unless: если не",
+   "level": "B1",
+   "form": "unless + положительный глагол = if … not",
+   "rule": "После unless — без not.",
+   "examples": [
+    {
+     "en": "I won't come unless you invite me.",
+     "ru": "Я не приду, если ты меня не пригласишь."
+    },
+    {
+     "en": "Unless you hurry, you'll be late.",
+     "ru": "Если не поторопишься, опоздаешь."
+    },
+    {
+     "en": "Don't call unless it's important.",
+     "ru": "Не звони, если не важно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu115b",
+   "letter": "B",
+   "title": "as long as / so long as",
+   "level": "B1",
+   "form": "as long as + Present (= при условии, что)",
+   "rule": "«Если только, при условии что».",
+   "examples": [
+    {
+     "en": "You can borrow my car as long as you're careful.",
+     "ru": "Можешь взять машину, если будешь осторожен."
+    },
+    {
+     "en": "I don't mind as long as you're happy.",
+     "ru": "Я не против, лишь бы ты был счастлив."
+    },
+    {
+     "en": "We'll go as long as it doesn't rain.",
+     "ru": "Мы пойдём, если не будет дождя."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu115c",
+   "letter": "C",
+   "title": "provided / providing (that)",
+   "level": "B2",
+   "form": "provided / providing (that) + Present",
+   "rule": "То же, что as long as, чуть официальнее.",
+   "examples": [
+    {
+     "en": "Provided that you pay on time, there's no fee.",
+     "ru": "Если вы заплатите вовремя, комиссии нет."
+    },
+    {
+     "en": "I'll do it, providing you help me.",
+     "ru": "Я сделаю, если ты мне поможешь."
+    },
+    {
+     "en": "You can go, provided you're back by ten.",
+     "ru": "Можешь идти, при условии что вернёшься к десяти."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu115d",
+   "letter": "D",
+   "title": "Будущее после этих союзов — настоящим",
+   "level": "B1",
+   "form": "unless / as long as / provided + Present (не will)",
+   "rule": "Как и после if.",
+   "examples": [
+    {
+     "en": "I'll help as long as you ask nicely.",
+     "ru": "Помогу, если попросишь вежливо."
+    },
+    {
+     "en": "We'll be late unless we leave now.",
+     "ru": "Опоздаем, если не выйдем сейчас."
+    },
+    {
+     "en": "You'll pass provided you study.",
+     "ru": "Сдашь, если будешь заниматься."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

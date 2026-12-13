@@ -6,5 +6,102 @@
  "en": "as if",
  "section": "conj",
  "file": "14_conjunctions/gu118_as_if.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu118a",
+   "letter": "A",
+   "title": "as if / as though: как будто",
+   "level": "B1",
+   "form": "look / sound / feel + as if + предложение",
+   "rule": "Впечатление: выглядит, звучит так, будто.",
+   "examples": [
+    {
+     "en": "You look as if you haven't slept.",
+     "ru": "Ты выглядишь так, будто не спал."
+    },
+    {
+     "en": "It sounds as if they're arguing.",
+     "ru": "Похоже, они ругаются."
+    },
+    {
+     "en": "I feel as though I'm getting sick.",
+     "ru": "Такое чувство, что я заболеваю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu118b",
+   "letter": "B",
+   "title": "like вместо as if в речи",
+   "level": "B1",
+   "form": "look / sound + like + предложение",
+   "rule": "В разговорном американском like = as if.",
+   "examples": [
+    {
+     "en": "It looks like it's going to rain.",
+     "ru": "Похоже, будет дождь."
+    },
+    {
+     "en": "You sound like you have a cold.",
+     "ru": "По голосу похоже, что ты простыл."
+    },
+    {
+     "en": "It seems like nobody cares.",
+     "ru": "Такое ощущение, что всем всё равно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu118c",
+   "letter": "C",
+   "title": "as if + прошедшее: не так на самом деле",
+   "level": "B2",
+   "form": "as if + V2 / were / had V3",
+   "rule": "Если сравнение нереально, ставим время на шаг назад.",
+   "examples": [
+    {
+     "en": "He talks as if he were the boss.",
+     "ru": "Он говорит так, будто он начальник."
+    },
+    {
+     "en": "She acted as if nothing had happened.",
+     "ru": "Она вела себя так, будто ничего не случилось."
+    },
+    {
+     "en": "Don't treat me as if I were a child.",
+     "ru": "Не обращайся со мной как с ребёнком."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu118d",
+   "letter": "D",
+   "title": "As if! — ещё чего",
+   "level": "B2",
+   "form": "As if! (разговорное восклицание)",
+   "rule": "Насмешливое «ага, конечно».",
+   "examples": [
+    {
+     "en": "He thinks I'll say yes. As if!",
+     "ru": "Он думает, я соглашусь. Ещё чего!"
+    },
+    {
+     "en": "As if I'd ever do that!",
+     "ru": "Будто я бы такое сделал!"
+    },
+    {
+     "en": "Me, jealous? As if!",
+     "ru": "Я — ревную? Ага, сейчас!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

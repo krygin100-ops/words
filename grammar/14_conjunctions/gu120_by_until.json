@@ -6,5 +6,126 @@
  "en": "by / until",
  "section": "conj",
  "file": "14_conjunctions/gu120_by_until.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu120a",
+   "letter": "A",
+   "title": "by: не позже, к",
+   "level": "B1",
+   "form": "by + время (= не позже)",
+   "rule": "Действие должно произойти до этого момента или в этот момент.",
+   "examples": [
+    {
+     "en": "Please reply by Friday.",
+     "ru": "Пожалуйста, ответьте до пятницы."
+    },
+    {
+     "en": "I'll be home by six.",
+     "ru": "Я буду дома к шести."
+    },
+    {
+     "en": "The work must be done by tomorrow.",
+     "ru": "Работа должна быть сделана к завтрашнему дню."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120a.png"
+  },
+  {
+   "id": "gu120b",
+   "letter": "B",
+   "title": "until: до (всё время до)",
+   "level": "B1",
+   "form": "until / till + время (= продолжается до)",
+   "rule": "Ситуация длится до момента и прекращается.",
+   "examples": [
+    {
+     "en": "I'll wait until six.",
+     "ru": "Я подожду до шести."
+    },
+    {
+     "en": "The shop is open until 9 p.m.",
+     "ru": "Магазин работает до 9 вечера."
+    },
+    {
+     "en": "Let's stay until the end.",
+     "ru": "Давай останемся до конца."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120b.png"
+  },
+  {
+   "id": "gu120c",
+   "letter": "C",
+   "title": "by или until",
+   "level": "B1",
+   "form": "by — разовое действие к сроку · until — длится до срока",
+   "rule": "Проверка: «сделать к» — by; «продолжать до» — until.",
+   "examples": [
+    {
+     "en": "I'll finish by five.",
+     "ru": "Я закончу к пяти."
+    },
+    {
+     "en": "I'll work until five.",
+     "ru": "Я буду работать до пяти."
+    },
+    {
+     "en": "Can you stay until Monday? / Can you pay by Monday?",
+     "ru": "Можешь остаться до понедельника? / Можешь заплатить до понедельника?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu120d",
+   "letter": "D",
+   "title": "not … until: только когда",
+   "level": "B1",
+   "form": "not + V + until (= только после)",
+   "rule": "«Не раньше, чем».",
+   "examples": [
+    {
+     "en": "I didn't go to bed until midnight.",
+     "ru": "Я лёг спать только в полночь."
+    },
+    {
+     "en": "She won't leave until you come.",
+     "ru": "Она не уйдёт, пока ты не придёшь."
+    },
+    {
+     "en": "We didn't know until later.",
+     "ru": "Мы узнали только позже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu120e",
+   "letter": "E",
+   "title": "by the time: к тому времени как",
+   "level": "B1",
+   "form": "by the time + предложение",
+   "rule": "Пока одно произошло, другое уже успело.",
+   "examples": [
+    {
+     "en": "By the time we arrived, the film had started.",
+     "ru": "Когда мы пришли, фильм уже начался."
+    },
+    {
+     "en": "By the time you get this, I'll be gone.",
+     "ru": "Когда ты это получишь, меня уже не будет."
+    },
+    {
+     "en": "By the time I found it, it was too late.",
+     "ru": "Когда я нашёл это, было уже поздно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -1,0 +1,83 @@
+{
+ "id": "adv082",
+ "book": "adv",
+ "unit": 82,
+ "title": "Цель: so that, in order that, for fear of",
+ "en": "purpose",
+ "section": "conj",
+ "file": "14_conjunctions/adv082_purpose.json",
+ "cards": [
+  {
+   "id": "adv082a",
+   "letter": "A",
+   "title": "so that: цель с модальным",
+   "level": "B2",
+   "form": "so that + can / could / will / would",
+   "rule": "Цель, где появляется другой субъект или модальный глагол.",
+   "examples": [
+    {
+     "en": "I'll leave the door open so that you can come in.",
+     "ru": "Оставлю дверь открытой, чтобы ты мог войти."
+    },
+    {
+     "en": "She spoke slowly so that we would understand.",
+     "ru": "Она говорила медленно, чтобы мы поняли."
+    },
+    {
+     "en": "Save money so that you can travel.",
+     "ru": "Копи деньги, чтобы путешествовать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv082b",
+   "letter": "B",
+   "title": "in order that (официально)",
+   "level": "C1",
+   "form": "in order that + subject + may / might / can",
+   "rule": "Книжный вариант so that.",
+   "examples": [
+    {
+     "en": "We left early in order that we might avoid traffic.",
+     "ru": "Мы выехали рано, чтобы избежать пробок."
+    },
+    {
+     "en": "Rules exist in order that everyone is safe.",
+     "ru": "Правила существуют для безопасности всех."
+    },
+    {
+     "en": "Speak clearly in order that all can hear.",
+     "ru": "Говорите чётко, чтобы все слышали."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv082c",
+   "letter": "C",
+   "title": "for fear of / for fear that: чтобы не",
+   "level": "C1",
+   "form": "for fear of + V-ing · for fear (that) + would / might",
+   "rule": "«Из страха, чтобы не».",
+   "examples": [
+    {
+     "en": "She didn't speak for fear of saying something wrong.",
+     "ru": "Она молчала, боясь сказать что-то не то."
+    },
+    {
+     "en": "He hid the letter for fear that she might read it.",
+     "ru": "Он спрятал письмо, боясь, что она прочтёт."
+    },
+    {
+     "en": "I didn't move for fear of waking him.",
+     "ru": "Я не шевелился, чтобы не разбудить его."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

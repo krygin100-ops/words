@@ -6,5 +6,102 @@
  "en": "for / during / while",
  "section": "conj",
  "file": "14_conjunctions/gu119_for_during_while.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu119a",
+   "letter": "A",
+   "title": "for + период: как долго",
+   "level": "A2",
+   "form": "for + количество времени",
+   "rule": "Сколько длилось.",
+   "examples": [
+    {
+     "en": "I lived there for five years.",
+     "ru": "Я жил там пять лет."
+    },
+    {
+     "en": "We waited for an hour.",
+     "ru": "Мы ждали час."
+    },
+    {
+     "en": "She's been here for two weeks.",
+     "ru": "Она здесь уже две недели."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu119a.png"
+  },
+  {
+   "id": "gu119b",
+   "letter": "B",
+   "title": "during + сущ.: во время",
+   "level": "B1",
+   "form": "during + событие / период (когда)",
+   "rule": "Когда что-то произошло — в течение какого события.",
+   "examples": [
+    {
+     "en": "I fell asleep during the film.",
+     "ru": "Я уснул во время фильма."
+    },
+    {
+     "en": "Nobody spoke during the meal.",
+     "ru": "Во время еды никто не говорил."
+    },
+    {
+     "en": "It rained during the night.",
+     "ru": "Ночью шёл дождь."
+    }
+   ],
+   "note": "Ошибка: during two hours → for two hours.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu119b.png"
+  },
+  {
+   "id": "gu119c",
+   "letter": "C",
+   "title": "while + предложение: пока",
+   "level": "B1",
+   "form": "while + subject + verb",
+   "rule": "То же, что during, но с целым предложением.",
+   "examples": [
+    {
+     "en": "I fell asleep while I was watching the film.",
+     "ru": "Я уснул, пока смотрел фильм."
+    },
+    {
+     "en": "While you were out, Tom called.",
+     "ru": "Пока тебя не было, звонил Том."
+    },
+    {
+     "en": "Don't text while you're driving.",
+     "ru": "Не пиши сообщения за рулём."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu119d",
+   "letter": "D",
+   "title": "during или while",
+   "level": "B1",
+   "form": "during + сущ. · while + предложение",
+   "rule": "Одно значение, разная грамматика.",
+   "examples": [
+    {
+     "en": "during the meeting / while we were meeting",
+     "ru": "во время встречи / пока мы встречались"
+    },
+    {
+     "en": "during my holiday / while I was on holiday",
+     "ru": "во время отпуска / пока я был в отпуске"
+    },
+    {
+     "en": "during the night / while everyone was sleeping",
+     "ru": "ночью / пока все спали"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

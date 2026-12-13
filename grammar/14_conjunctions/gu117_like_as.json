@@ -6,5 +6,126 @@
  "en": "like / as",
  "section": "conj",
  "file": "14_conjunctions/gu117_like_as.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu117a",
+   "letter": "A",
+   "title": "like + сущ.: как, похожий на",
+   "level": "B1",
+   "form": "like + сущ. / местоимение",
+   "rule": "like — «как, подобно» перед существительным.",
+   "examples": [
+    {
+     "en": "She sings like an angel.",
+     "ru": "Она поёт как ангел."
+    },
+    {
+     "en": "He looks like his dad.",
+     "ru": "Он похож на отца."
+    },
+    {
+     "en": "Don't talk to me like that.",
+     "ru": "Не разговаривай со мной так."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu117b",
+   "letter": "B",
+   "title": "as + сущ.: в качестве",
+   "level": "B1",
+   "form": "as + сущ. (= в роли, будучи)",
+   "rule": "as — реальная роль или функция.",
+   "examples": [
+    {
+     "en": "She works as a nurse.",
+     "ru": "Она работает медсестрой."
+    },
+    {
+     "en": "I used the box as a table.",
+     "ru": "Я использовал коробку как стол."
+    },
+    {
+     "en": "As a teacher, I see this every day.",
+     "ru": "Как учитель я вижу это каждый день."
+    }
+   ],
+   "note": "like a teacher — похоже на учителя, но не учитель.",
+   "image": null
+  },
+  {
+   "id": "gu117c",
+   "letter": "C",
+   "title": "as + предложение: как",
+   "level": "B2",
+   "form": "as + subject + verb (= так, как)",
+   "rule": "Перед целым предложением формально — as.",
+   "examples": [
+    {
+     "en": "Do as I say.",
+     "ru": "Делай, как я говорю."
+    },
+    {
+     "en": "As I said, it's not a problem.",
+     "ru": "Как я и говорил, это не проблема."
+    },
+    {
+     "en": "Leave everything as it is.",
+     "ru": "Оставь всё как есть."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu117d",
+   "letter": "D",
+   "title": "like + предложение в речи",
+   "level": "B2",
+   "form": "like + subject + verb (разговорно, США)",
+   "rule": "В американской речи вместо as часто like.",
+   "examples": [
+    {
+     "en": "Like I said, I'm busy.",
+     "ru": "Как я уже говорил, я занят."
+    },
+    {
+     "en": "Nobody loves you like I do.",
+     "ru": "Никто не любит тебя так, как я."
+    },
+    {
+     "en": "It's not like it used to be.",
+     "ru": "Это уже не то, что раньше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu117e",
+   "letter": "E",
+   "title": "as usual, as always, such as",
+   "level": "B1",
+   "form": "as usual · as always · as you know · such as",
+   "rule": "Устойчивые выражения с as.",
+   "examples": [
+    {
+     "en": "He was late, as usual.",
+     "ru": "Он опоздал, как обычно."
+    },
+    {
+     "en": "As you know, we're moving.",
+     "ru": "Как вы знаете, мы переезжаем."
+    },
+    {
+     "en": "I like sports such as tennis.",
+     "ru": "Я люблю такие виды спорта, как теннис."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

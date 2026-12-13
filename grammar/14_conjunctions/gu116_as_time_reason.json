@@ -6,5 +6,102 @@
  "en": "as",
  "section": "conj",
  "file": "14_conjunctions/gu116_as_time_reason.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu116a",
+   "letter": "A",
+   "title": "as: когда, в то время как",
+   "level": "B1",
+   "form": "as + subject + V (= когда, пока)",
+   "rule": "Два действия одновременно.",
+   "examples": [
+    {
+     "en": "As I was leaving, the phone rang.",
+     "ru": "Когда я выходил, зазвонил телефон."
+    },
+    {
+     "en": "She smiled as she opened the gift.",
+     "ru": "Открывая подарок, она улыбалась."
+    },
+    {
+     "en": "As we walked, we talked.",
+     "ru": "Пока мы шли, мы разговаривали."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu116b",
+   "letter": "B",
+   "title": "as: по мере того как",
+   "level": "B2",
+   "form": "as + изменение (= по мере того как)",
+   "rule": "Одно меняется вместе с другим.",
+   "examples": [
+    {
+     "en": "As you get older, you get wiser.",
+     "ru": "С возрастом становишься мудрее."
+    },
+    {
+     "en": "As time went by, she forgot him.",
+     "ru": "Со временем она его забыла."
+    },
+    {
+     "en": "As the day went on, it got hotter.",
+     "ru": "С каждым часом становилось жарче."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu116c",
+   "letter": "C",
+   "title": "as: так как",
+   "level": "B1",
+   "form": "as + причина (= так как)",
+   "rule": "as в начале часто значит «поскольку».",
+   "examples": [
+    {
+     "en": "As I was hungry, I made a sandwich.",
+     "ru": "Так как я был голоден, я сделал бутерброд."
+    },
+    {
+     "en": "As it's late, let's go home.",
+     "ru": "Раз уже поздно, пойдём домой."
+    },
+    {
+     "en": "We took a taxi, as it was raining.",
+     "ru": "Мы взяли такси, так как шёл дождь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu116d",
+   "letter": "D",
+   "title": "since: так как",
+   "level": "B1",
+   "form": "since + причина (= поскольку)",
+   "rule": "since тоже значит причину, не только «с тех пор».",
+   "examples": [
+    {
+     "en": "Since you're here, can you help me?",
+     "ru": "Раз уж ты здесь, поможешь?"
+    },
+    {
+     "en": "Since it's free, why not go?",
+     "ru": "Раз бесплатно, почему бы не сходить?"
+    },
+    {
+     "en": "We stayed in since it was cold.",
+     "ru": "Мы остались дома, так как было холодно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
