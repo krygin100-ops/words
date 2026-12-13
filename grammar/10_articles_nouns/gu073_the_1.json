@@ -6,5 +6,102 @@
  "en": "the (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu073_the_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu073a",
+   "letter": "A",
+   "title": "the в устойчивых сочетаниях с местом",
+   "level": "A2",
+   "form": "the cinema, the theatre, the bank, the post office, the doctor, the dentist",
+   "rule": "Обычные места, куда ходят, часто с the, даже если конкретное не важно.",
+   "examples": [
+    {
+     "en": "Let's go to the cinema.",
+     "ru": "Пойдём в кино."
+    },
+    {
+     "en": "I need to go to the bank.",
+     "ru": "Мне нужно в банк."
+    },
+    {
+     "en": "She's at the doctor's.",
+     "ru": "Она у врача."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu073b",
+   "letter": "B",
+   "title": "the radio / TV — без the",
+   "level": "A2",
+   "form": "listen to the radio · watch TV · on TV",
+   "rule": "the radio, но TV без the.",
+   "examples": [
+    {
+     "en": "I heard it on the radio.",
+     "ru": "Я слышал это по радио."
+    },
+    {
+     "en": "What's on TV tonight?",
+     "ru": "Что сегодня по телевизору?"
+    },
+    {
+     "en": "We watched TV all evening.",
+     "ru": "Мы весь вечер смотрели телевизор."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu073c",
+   "letter": "C",
+   "title": "Приёмы пищи — без артикля",
+   "level": "A2",
+   "form": "breakfast, lunch, dinner (без a / the)",
+   "rule": "Обычно без артикля; с прилагательным — a.",
+   "examples": [
+    {
+     "en": "What's for dinner?",
+     "ru": "Что на ужин?"
+    },
+    {
+     "en": "We had lunch at noon.",
+     "ru": "Мы пообедали в полдень."
+    },
+    {
+     "en": "We had a great dinner.",
+     "ru": "У нас был прекрасный ужин."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu073d",
+   "letter": "D",
+   "title": "the same, the first, the only",
+   "level": "A2",
+   "form": "the same · the first / last / next · the only · the best",
+   "rule": "С этими словами всегда the.",
+   "examples": [
+    {
+     "en": "We go to the same school.",
+     "ru": "Мы ходим в одну школу."
+    },
+    {
+     "en": "She was the first to arrive.",
+     "ru": "Она пришла первой."
+    },
+    {
+     "en": "It's the only way.",
+     "ru": "Это единственный способ."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

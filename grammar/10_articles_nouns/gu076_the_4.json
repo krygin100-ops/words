@@ -6,5 +6,78 @@
  "en": "the (4)",
  "section": "articles",
  "file": "10_articles_nouns/gu076_the_4.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu076a",
+   "letter": "A",
+   "title": "the + единственное = весь вид",
+   "level": "B2",
+   "form": "the + ед. ч. (животное, изобретение, инструмент)",
+   "rule": "Говорим о виде или изобретении в целом.",
+   "examples": [
+    {
+     "en": "The tiger is in danger.",
+     "ru": "Тигр под угрозой исчезновения."
+    },
+    {
+     "en": "Who invented the telephone?",
+     "ru": "Кто изобрёл телефон?"
+    },
+    {
+     "en": "She plays the piano.",
+     "ru": "Она играет на пианино."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu076b",
+   "letter": "B",
+   "title": "the + прилагательное = группа людей",
+   "level": "B2",
+   "form": "the rich, the poor, the young, the elderly, the unemployed",
+   "rule": "Прилагательное с the значит людей этой группы. Глагол — мн. ч.",
+   "examples": [
+    {
+     "en": "The rich are getting richer.",
+     "ru": "Богатые становятся богаче."
+    },
+    {
+     "en": "We must help the homeless.",
+     "ru": "Мы должны помогать бездомным."
+    },
+    {
+     "en": "The young don't watch TV.",
+     "ru": "Молодёжь не смотрит телевизор."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu076c",
+   "letter": "C",
+   "title": "the + национальность = народ",
+   "level": "B2",
+   "form": "the French, the Chinese, the British (на -sh, -ch, -ese)",
+   "rule": "Для таких национальностей «народ» = the + прилагательное. Для других — просто мн. ч.: Americans, Russians.",
+   "examples": [
+    {
+     "en": "The French love good food.",
+     "ru": "Французы любят хорошую еду."
+    },
+    {
+     "en": "The Japanese are very polite.",
+     "ru": "Японцы очень вежливые."
+    },
+    {
+     "en": "Americans like big cars.",
+     "ru": "Американцы любят большие машины."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

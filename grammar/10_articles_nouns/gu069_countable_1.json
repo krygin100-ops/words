@@ -6,5 +6,102 @@
  "en": "countable / uncountable (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu069_countable_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu069a",
+   "letter": "A",
+   "title": "Исчисляемые: можно посчитать",
+   "level": "A1",
+   "form": "a / an + ед. ч. · числа + мн. ч.",
+   "rule": "Предметы, которые можно пересчитать: a car, two cars. В единственном числе им нужен артикль или другое слово.",
+   "examples": [
+    {
+     "en": "I have a car.",
+     "ru": "У меня есть машина."
+    },
+    {
+     "en": "She bought three apples.",
+     "ru": "Она купила три яблока."
+    },
+    {
+     "en": "Is there a bank near here?",
+     "ru": "Здесь есть поблизости банк?"
+    }
+   ],
+   "note": "Ошибка: I have car. Нельзя ед. ч. исчисляемого без a / the / my…",
+   "image": null
+  },
+  {
+   "id": "gu069b",
+   "letter": "B",
+   "title": "Неисчисляемые: нельзя посчитать",
+   "level": "A1",
+   "form": "water, rice, money, music, advice, information — без a, без -s",
+   "rule": "Вещества и абстрактные понятия. Не ставим a / an и не делаем множественное число.",
+   "examples": [
+    {
+     "en": "I need some water.",
+     "ru": "Мне нужно немного воды."
+    },
+    {
+     "en": "Money isn't everything.",
+     "ru": "Деньги — не главное."
+    },
+    {
+     "en": "Can you give me some advice?",
+     "ru": "Можешь дать мне совет?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu069c",
+   "letter": "C",
+   "title": "Как посчитать неисчисляемое",
+   "level": "A2",
+   "form": "a piece of · a glass of · a bottle of · a slice of · a cup of",
+   "rule": "Чтобы посчитать, добавляем слово-меру.",
+   "examples": [
+    {
+     "en": "Can I have a glass of water?",
+     "ru": "Можно стакан воды?"
+    },
+    {
+     "en": "She gave me a piece of advice.",
+     "ru": "Она дала мне один совет."
+    },
+    {
+     "en": "I bought two loaves of bread.",
+     "ru": "Я купил две буханки хлеба."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu069d",
+   "letter": "D",
+   "title": "Глагол с неисчисляемым — в ед. ч.",
+   "level": "A2",
+   "form": "неисчисляемое + is / was / has",
+   "rule": "Неисчисляемые существительные согласуются как единственное число.",
+   "examples": [
+    {
+     "en": "The information is wrong.",
+     "ru": "Информация неверна."
+    },
+    {
+     "en": "Your hair looks great.",
+     "ru": "Твои волосы отлично выглядят."
+    },
+    {
+     "en": "The news was shocking.",
+     "ru": "Новость была шокирующей."
+    }
+   ],
+   "note": "news, hair, money — ед. ч., хотя в русском «деньги», «волосы» — мн.",
+   "image": null
+  }
+ ]
 }

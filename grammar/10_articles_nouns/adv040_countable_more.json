@@ -1,0 +1,83 @@
+{
+ "id": "adv040",
+ "book": "adv",
+ "unit": 40,
+ "title": "Углубление: исчисляемые, болезни, еда",
+ "en": "countable / uncountable",
+ "section": "articles",
+ "file": "10_articles_nouns/adv040_countable_more.json",
+ "cards": [
+  {
+   "id": "adv040a",
+   "letter": "A",
+   "title": "Неисчисляемые с a: a good education",
+   "level": "B2",
+   "form": "a + прилагательное + абстрактное неисч.",
+   "rule": "Некоторые абстрактные слова с прилагательным получают a.",
+   "examples": [
+    {
+     "en": "She had a good education.",
+     "ru": "Она получила хорошее образование."
+    },
+    {
+     "en": "He has a deep knowledge of history.",
+     "ru": "У него глубокие знания истории."
+    },
+    {
+     "en": "We need a better understanding of the problem.",
+     "ru": "Нам нужно лучше понять проблему."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv040b",
+   "letter": "B",
+   "title": "Названия болезней",
+   "level": "B2",
+   "form": "flu, measles — без a · a cold, a headache — с a",
+   "rule": "Тяжёлые болезни — неисчисляемые; лёгкие недомогания — с a.",
+   "examples": [
+    {
+     "en": "I've got a cold.",
+     "ru": "Я простудился."
+    },
+    {
+     "en": "She has flu. / the flu",
+     "ru": "У неё грипп."
+    },
+    {
+     "en": "I have a headache.",
+     "ru": "У меня болит голова."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv040c",
+   "letter": "C",
+   "title": "Еда: some chicken / a chicken",
+   "level": "B2",
+   "form": "chicken (мясо) · a chicken (птица) · some cake / a cake",
+   "rule": "Как еда — неисчисляемое, целиком — исчисляемое.",
+   "examples": [
+    {
+     "en": "Would you like some chicken?",
+     "ru": "Хочешь курицы?"
+    },
+    {
+     "en": "We bought a whole chicken.",
+     "ru": "Мы купили целую курицу."
+    },
+    {
+     "en": "She baked a cake. Have some cake!",
+     "ru": "Она испекла торт. Возьми кусочек!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

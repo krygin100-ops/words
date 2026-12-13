@@ -6,5 +6,102 @@
  "en": "a / the",
  "section": "articles",
  "file": "10_articles_nouns/gu072_a_the.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu072a",
+   "letter": "A",
+   "title": "a — впервые, the — уже знаем",
+   "level": "A1",
+   "form": "a … → the …",
+   "rule": "Сначала упоминаем с a, дальше — the, потому что уже понятно, о чём речь.",
+   "examples": [
+    {
+     "en": "I saw a man and a woman. The man was laughing.",
+     "ru": "Я видел мужчину и женщину. Мужчина смеялся."
+    },
+    {
+     "en": "We stayed in a hotel. The hotel was nice.",
+     "ru": "Мы остановились в отеле. Отель был хороший."
+    },
+    {
+     "en": "I bought a shirt, but the shirt was too small.",
+     "ru": "Я купил рубашку, но она оказалась мала."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu072b",
+   "letter": "B",
+   "title": "the — понятно из ситуации",
+   "level": "A2",
+   "form": "the + то, что обоим ясно",
+   "rule": "Слушатель понимает, какой именно предмет.",
+   "examples": [
+    {
+     "en": "Can you close the door?",
+     "ru": "Закрой дверь."
+    },
+    {
+     "en": "Where's the bathroom?",
+     "ru": "Где ванная?"
+    },
+    {
+     "en": "The kids are asleep.",
+     "ru": "Дети спят."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu072c",
+   "letter": "C",
+   "title": "the — единственный в своём роде",
+   "level": "A2",
+   "form": "the sun, the moon, the world, the sky, the internet",
+   "rule": "Предмет один, поэтому всегда the.",
+   "examples": [
+    {
+     "en": "The sun is shining.",
+     "ru": "Светит солнце."
+    },
+    {
+     "en": "She's travelled all over the world.",
+     "ru": "Она объездила весь мир."
+    },
+    {
+     "en": "I found it on the internet.",
+     "ru": "Я нашёл это в интернете."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu072d",
+   "letter": "D",
+   "title": "the + уточнение",
+   "level": "A2",
+   "form": "the + сущ. + of / который…",
+   "rule": "Если дальше уточняем, какой именно, обычно the.",
+   "examples": [
+    {
+     "en": "The man in the red jacket is my boss.",
+     "ru": "Мужчина в красной куртке — мой начальник."
+    },
+    {
+     "en": "The book you gave me is great.",
+     "ru": "Книга, которую ты мне дал, отличная."
+    },
+    {
+     "en": "What's the name of this street?",
+     "ru": "Как называется эта улица?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

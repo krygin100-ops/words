@@ -6,5 +6,102 @@
  "en": "names with the (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu078_names_the_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu078a",
+   "letter": "A",
+   "title": "Улицы, площади, аэропорты — без the",
+   "level": "B1",
+   "form": "Fifth Avenue, Times Square, JFK Airport, Central Park",
+   "rule": "Улицы, парки, площади, вокзалы и аэропорты, названные по имени, — без the.",
+   "examples": [
+    {
+     "en": "The shop is on Main Street.",
+     "ru": "Магазин на Мейн-стрит."
+    },
+    {
+     "en": "Let's meet in Central Park.",
+     "ru": "Встретимся в Центральном парке."
+    },
+    {
+     "en": "We landed at Heathrow.",
+     "ru": "Мы приземлились в Хитроу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu078b",
+   "letter": "B",
+   "title": "Отели, музеи, театры — с the",
+   "level": "B1",
+   "form": "the Hilton, the Louvre, the White House, the Golden Gate Bridge",
+   "rule": "Гостиницы, музеи, кинотеатры, известные здания и мосты обычно с the.",
+   "examples": [
+    {
+     "en": "We stayed at the Ritz.",
+     "ru": "Мы остановились в «Рице»."
+    },
+    {
+     "en": "Have you been to the Met?",
+     "ru": "Ты был в Метрополитен-музее?"
+    },
+    {
+     "en": "The Eiffel Tower is huge.",
+     "ru": "Эйфелева башня огромная."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu078c",
+   "letter": "C",
+   "title": "the … of — с the",
+   "level": "B1",
+   "form": "the Bank of England, the Museum of Modern Art, the University of Texas",
+   "rule": "Названия с of обычно с the.",
+   "examples": [
+    {
+     "en": "She studied at the University of Michigan.",
+     "ru": "Она училась в Мичиганском университете."
+    },
+    {
+     "en": "The Tower of London is old.",
+     "ru": "Лондонский Тауэр очень старый."
+    },
+    {
+     "en": "We visited the Statue of Liberty.",
+     "ru": "Мы посетили статую Свободы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu078d",
+   "letter": "D",
+   "title": "Компании и магазины — без the",
+   "level": "B1",
+   "form": "Apple, Google, Walmart, McDonald's",
+   "rule": "Названия компаний и магазинов, особенно с 's, — без артикля.",
+   "examples": [
+    {
+     "en": "She works for Google.",
+     "ru": "Она работает в Google."
+    },
+    {
+     "en": "Let's grab lunch at McDonald's.",
+     "ru": "Пообедаем в «Макдоналдсе»."
+    },
+    {
+     "en": "I bought it at Target.",
+     "ru": "Я купил это в «Таргете»."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

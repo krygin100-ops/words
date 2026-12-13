@@ -6,5 +6,126 @@
  "en": "singular / plural",
  "section": "articles",
  "file": "10_articles_nouns/gu079_singular_plural.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu079a",
+   "letter": "A",
+   "title": "Слова только во мн. ч.",
+   "level": "B1",
+   "form": "jeans, trousers, glasses, scissors, pyjamas",
+   "rule": "Парные предметы — всегда мн. ч. «Одна штука» — a pair of.",
+   "examples": [
+    {
+     "en": "My jeans are too tight.",
+     "ru": "Мои джинсы слишком тесные."
+    },
+    {
+     "en": "I need a new pair of glasses.",
+     "ru": "Мне нужны новые очки."
+    },
+    {
+     "en": "Where are the scissors?",
+     "ru": "Где ножницы?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu079b",
+   "letter": "B",
+   "title": "Слова на -s, но ед. ч.",
+   "level": "B1",
+   "form": "news, maths, physics, economics, athletics",
+   "rule": "Выглядят как мн. ч., но глагол — в ед. ч.",
+   "examples": [
+    {
+     "en": "The news is good.",
+     "ru": "Новости хорошие."
+    },
+    {
+     "en": "Physics is my favourite subject.",
+     "ru": "Физика — мой любимый предмет."
+    },
+    {
+     "en": "Economics is hard.",
+     "ru": "Экономика — сложный предмет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu079c",
+   "letter": "C",
+   "title": "police, people — всегда мн. ч.",
+   "level": "B1",
+   "form": "the police are · people are",
+   "rule": "Без -s, но глагол — во мн. ч.",
+   "examples": [
+    {
+     "en": "The police are looking for him.",
+     "ru": "Полиция его ищет."
+    },
+    {
+     "en": "People are friendly here.",
+     "ru": "Люди здесь дружелюбные."
+    },
+    {
+     "en": "Cattle are grazing.",
+     "ru": "Пасётся скот."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu079d",
+   "letter": "D",
+   "title": "Сумма как одно целое",
+   "level": "B2",
+   "form": "ten dollars is · three hours is · five miles is",
+   "rule": "Деньги, время, расстояние как одно количество — ед. ч.",
+   "examples": [
+    {
+     "en": "Twenty dollars is too much.",
+     "ru": "Двадцать долларов — это слишком."
+    },
+    {
+     "en": "Three hours is a long time.",
+     "ru": "Три часа — это долго."
+    },
+    {
+     "en": "Ten miles is a long way to walk.",
+     "ru": "Десять миль — далеко для пешей прогулки."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu079e",
+   "letter": "E",
+   "title": "team, family: и так, и так",
+   "level": "B2",
+   "form": "the team is (одно целое) · the team are (люди)",
+   "rule": "Собирательные: в США почти всегда ед. ч.",
+   "examples": [
+    {
+     "en": "The team is playing well.",
+     "ru": "Команда хорошо играет."
+    },
+    {
+     "en": "My family is huge.",
+     "ru": "У меня огромная семья."
+    },
+    {
+     "en": "The government has decided…",
+     "ru": "Правительство решило…"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

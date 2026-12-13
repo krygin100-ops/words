@@ -6,5 +6,102 @@
  "en": "countable / uncountable (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu070_countable_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu070a",
+   "letter": "A",
+   "title": "Слова, которые бывают и теми, и другими",
+   "level": "B1",
+   "form": "a coffee (порция) / coffee (вещество) · a paper (газета) / paper (бумага)",
+   "rule": "Многие слова меняют смысл: как вещество — неисчисляемое, как отдельная вещь — исчисляемое.",
+   "examples": [
+    {
+     "en": "I'd like a coffee, please.",
+     "ru": "Мне кофе, пожалуйста (одну чашку)."
+    },
+    {
+     "en": "I don't drink coffee.",
+     "ru": "Я не пью кофе."
+    },
+    {
+     "en": "I need some paper. / I bought a paper.",
+     "ru": "Мне нужна бумага. / Я купил газету."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu070b",
+   "letter": "B",
+   "title": "room, time, experience",
+   "level": "B1",
+   "form": "room (место) / a room (комната) · time (время) / a time (раз) · experience (опыт) / an experience (случай)",
+   "rule": "Разный смысл в зависимости от исчисляемости.",
+   "examples": [
+    {
+     "en": "Is there room for me?",
+     "ru": "Есть место для меня?"
+    },
+    {
+     "en": "I've been there three times.",
+     "ru": "Я был там три раза."
+    },
+    {
+     "en": "It was an amazing experience.",
+     "ru": "Это было потрясающее событие."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu070c",
+   "letter": "C",
+   "title": "Неисчисляемые, которые в русском исчисляемые",
+   "level": "B1",
+   "form": "advice · information · news · furniture · luggage · work · homework · progress · equipment",
+   "rule": "Нельзя an advice, informations, furnitures.",
+   "examples": [
+    {
+     "en": "I have some news for you.",
+     "ru": "У меня для тебя новость."
+    },
+    {
+     "en": "How much luggage do you have?",
+     "ru": "Сколько у тебя багажа?"
+    },
+    {
+     "en": "We bought new furniture.",
+     "ru": "Мы купили новую мебель."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu070d",
+   "letter": "D",
+   "title": "work и job, travel и trip",
+   "level": "B1",
+   "form": "work (неисч.) / a job · travel (неисч.) / a trip, a journey",
+   "rule": "Чтобы сказать «одна работа» или «одна поездка», нужно другое слово.",
+   "examples": [
+    {
+     "en": "I have a lot of work today.",
+     "ru": "У меня сегодня много работы."
+    },
+    {
+     "en": "She got a new job.",
+     "ru": "Она нашла новую работу."
+    },
+    {
+     "en": "How was your trip?",
+     "ru": "Как съездил?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

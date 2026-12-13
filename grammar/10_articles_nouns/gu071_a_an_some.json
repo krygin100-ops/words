@@ -6,5 +6,126 @@
  "en": "a / an / some",
  "section": "articles",
  "file": "10_articles_nouns/gu071_a_an_some.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu071a",
+   "letter": "A",
+   "title": "a / an: один из многих, впервые",
+   "level": "A1",
+   "form": "a + согласный звук · an + гласный звук",
+   "rule": "a / an — «какой-то, один». an — перед гласным звуком, а не буквой.",
+   "examples": [
+    {
+     "en": "I saw a dog.",
+     "ru": "Я видел собаку."
+    },
+    {
+     "en": "She's an engineer.",
+     "ru": "Она инженер."
+    },
+    {
+     "en": "It's an hour away. / a university",
+     "ru": "Это в часе езды. / университет"
+    }
+   ],
+   "note": "an hour (h не читается), a university (звук «ю»).",
+   "image": null
+  },
+  {
+   "id": "gu071b",
+   "letter": "B",
+   "title": "a / an с профессией",
+   "level": "A1",
+   "form": "be + a / an + профессия",
+   "rule": "В английском перед профессией нужен артикль.",
+   "examples": [
+    {
+     "en": "My dad is a doctor.",
+     "ru": "Мой папа врач."
+    },
+    {
+     "en": "I want to be an actor.",
+     "ru": "Я хочу быть актёром."
+    },
+    {
+     "en": "She works as a teacher.",
+     "ru": "Она работает учителем."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu071c",
+   "letter": "C",
+   "title": "a / an: что это такое",
+   "level": "A2",
+   "form": "It's a… · This is a…",
+   "rule": "Называем, что за предмет или какой это вид.",
+   "examples": [
+    {
+     "en": "What's that? — It's a fridge.",
+     "ru": "Что это? — Холодильник."
+    },
+    {
+     "en": "A dolphin is a mammal.",
+     "ru": "Дельфин — млекопитающее."
+    },
+    {
+     "en": "That's a great idea.",
+     "ru": "Отличная идея."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu071d",
+   "letter": "D",
+   "title": "some с мн. ч. и неисчисляемыми",
+   "level": "A1",
+   "form": "some + мн. ч. / неисч. (вместо a)",
+   "rule": "some — «несколько, немного», когда a поставить нельзя.",
+   "examples": [
+    {
+     "en": "I bought some apples.",
+     "ru": "Я купил яблок."
+    },
+    {
+     "en": "We need some bread.",
+     "ru": "Нам нужен хлеб."
+    },
+    {
+     "en": "There are some people outside.",
+     "ru": "На улице какие-то люди."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu071e",
+   "letter": "E",
+   "title": "Без some: в общем смысле",
+   "level": "A2",
+   "form": "мн. ч. / неисч. без артикля (вообще)",
+   "rule": "Если говорим о чём-то вообще, some не ставим.",
+   "examples": [
+    {
+     "en": "I like apples.",
+     "ru": "Я люблю яблоки."
+    },
+    {
+     "en": "Bread is cheap here.",
+     "ru": "Хлеб здесь дешёвый."
+    },
+    {
+     "en": "Dogs are loyal.",
+     "ru": "Собаки преданные."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

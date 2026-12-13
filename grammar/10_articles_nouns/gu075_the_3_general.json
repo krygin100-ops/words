@@ -6,5 +6,78 @@
  "en": "the (3)",
  "section": "articles",
  "file": "10_articles_nouns/gu075_the_3_general.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu075a",
+   "letter": "A",
+   "title": "Вообще — без the",
+   "level": "A2",
+   "form": "мн. ч. / неисч. без артикля = в целом",
+   "rule": "Говоря о вещах вообще, артикль не ставим.",
+   "examples": [
+    {
+     "en": "I love music.",
+     "ru": "Я люблю музыку."
+    },
+    {
+     "en": "Children need sleep.",
+     "ru": "Детям нужен сон."
+    },
+    {
+     "en": "Life is short.",
+     "ru": "Жизнь коротка."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu075b",
+   "letter": "B",
+   "title": "Конкретные — с the",
+   "level": "A2",
+   "form": "the + мн. ч. / неисч. = эти, конкретные",
+   "rule": "Если речь о конкретной группе или части.",
+   "examples": [
+    {
+     "en": "The children are playing outside.",
+     "ru": "Дети играют на улице (наши)."
+    },
+    {
+     "en": "The music was too loud.",
+     "ru": "Музыка была слишком громкой (на той вечеринке)."
+    },
+    {
+     "en": "I liked the people I met there.",
+     "ru": "Мне понравились люди, с которыми я там познакомился."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu075c",
+   "letter": "C",
+   "title": "Ловушка: в русском артиклей нет",
+   "level": "B1",
+   "form": "people (вообще) / the people (эти)",
+   "rule": "Проверка: «люди вообще» — без the; «те люди» — с the.",
+   "examples": [
+    {
+     "en": "People are strange.",
+     "ru": "Люди странные."
+    },
+    {
+     "en": "The people next door are noisy.",
+     "ru": "Соседи шумные."
+    },
+    {
+     "en": "I hate traffic. / The traffic was terrible today.",
+     "ru": "Ненавижу пробки. / Сегодня были ужасные пробки."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

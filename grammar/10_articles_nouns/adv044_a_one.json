@@ -1,0 +1,83 @@
+{
+ "id": "adv044",
+ "book": "adv",
+ "unit": 44,
+ "title": "a или one; a в значении «в»",
+ "en": "a / one",
+ "section": "articles",
+ "file": "10_articles_nouns/adv044_a_one.json",
+ "cards": [
+  {
+   "id": "adv044a",
+   "letter": "A",
+   "title": "a или one",
+   "level": "B2",
+   "form": "a = какой-то · one = именно один, не два",
+   "rule": "one подчёркивает количество.",
+   "examples": [
+    {
+     "en": "I have a brother.",
+     "ru": "У меня есть брат."
+    },
+    {
+     "en": "I have one brother and two sisters.",
+     "ru": "У меня один брат и две сестры."
+    },
+    {
+     "en": "Just one coffee, please.",
+     "ru": "Только один кофе, пожалуйста."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv044b",
+   "letter": "B",
+   "title": "one в выражениях времени",
+   "level": "B2",
+   "form": "one day · one morning · one of these days",
+   "rule": "one — «однажды, как-то».",
+   "examples": [
+    {
+     "en": "One day I'll be rich.",
+     "ru": "Однажды я разбогатею."
+    },
+    {
+     "en": "One night we heard a noise.",
+     "ru": "Однажды ночью мы услышали шум."
+    },
+    {
+     "en": "Let's meet one of these days.",
+     "ru": "Давай как-нибудь встретимся."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv044c",
+   "letter": "C",
+   "title": "a в значении «в, за»",
+   "level": "B2",
+   "form": "three times a day · $10 an hour · 60 miles an hour",
+   "rule": "a / an — «в», «за» при частоте и цене.",
+   "examples": [
+    {
+     "en": "I go to the gym twice a week.",
+     "ru": "Я хожу в зал два раза в неделю."
+    },
+    {
+     "en": "She earns $30 an hour.",
+     "ru": "Она зарабатывает 30 долларов в час."
+    },
+    {
+     "en": "The speed limit is 65 miles an hour.",
+     "ru": "Ограничение скорости — 65 миль в час."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

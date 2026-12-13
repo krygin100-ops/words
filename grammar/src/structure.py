@@ -237,3 +237,14 @@ ADV.update({
     30: ('adv_bare_infinitive', 'Инфинитив без to; to вместо глагола', 'bare infinitive'),
     31: ('adv_ing_subject', '-ing как подлежащее; my opening', '-ing forms'),
 })
+
+ADV.update({
+    40: ('adv_countable_more', 'Углубление: исчисляемые, болезни, еда', 'countable / uncountable'),
+    41: ('adv_agreement_1', 'Согласование подлежащего и глагола (1)', 'agreement (1)'),
+    42: ('adv_agreement_2', 'Согласование (2): a number of, neither … nor', 'agreement (2)'),
+    43: ('adv_compound_nouns', 'Составные существительные', 'compound nouns'),
+    44: ('adv_a_one', 'a или one; a в значении «в»', 'a / one'),
+    45: ('adv_zero_article', 'Без артикля: пары, транспорт, должности', 'zero article'),
+    46: ('adv_the_special', 'the: превосходная, the more…, части тела', 'the'),
+    47: ('adv_article_phrases', 'Артикли в устойчивых выражениях', 'articles in phrases'),
+})

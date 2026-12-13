@@ -6,5 +6,78 @@
  "en": "the (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu074_the_2_school.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu074a",
+   "letter": "A",
+   "title": "school / the school: зачем идём",
+   "level": "B1",
+   "form": "go to school (учиться) · go to the school (в здание)",
+   "rule": "Без the — по назначению: учиться, лечиться, сидеть. С the — просто в здание.",
+   "examples": [
+    {
+     "en": "My son goes to school.",
+     "ru": "Мой сын ходит в школу (учится)."
+    },
+    {
+     "en": "I went to the school to see the teacher.",
+     "ru": "Я ходил в школу поговорить с учителем."
+    },
+    {
+     "en": "She's in hospital. / I visited her in the hospital.",
+     "ru": "Она в больнице. / Я навестил её в больнице."
+    }
+   ],
+   "note": "В США обычно in the hospital даже о пациенте.",
+   "image": null
+  },
+  {
+   "id": "gu074b",
+   "letter": "B",
+   "title": "prison, church, college, university",
+   "level": "B1",
+   "form": "go to college / church · be in prison",
+   "rule": "Тот же принцип: по назначению — без the.",
+   "examples": [
+    {
+     "en": "He's in prison.",
+     "ru": "Он в тюрьме."
+    },
+    {
+     "en": "They go to church on Sundays.",
+     "ru": "По воскресеньям они ходят в церковь."
+    },
+    {
+     "en": "She's at college.",
+     "ru": "Она учится в колледже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu074c",
+   "letter": "C",
+   "title": "home, work, bed — без the",
+   "level": "A2",
+   "form": "go home · at home · go to work · at work · go to bed · in bed",
+   "rule": "Особые слова: без артикля, а home и без to.",
+   "examples": [
+    {
+     "en": "I'm going home.",
+     "ru": "Я иду домой."
+    },
+    {
+     "en": "She's at work.",
+     "ru": "Она на работе."
+    },
+    {
+     "en": "It's time for bed.",
+     "ru": "Пора спать."
+    }
+   ],
+   "note": "Ошибка: go to home.",
+   "image": null
+  }
+ ]
 }

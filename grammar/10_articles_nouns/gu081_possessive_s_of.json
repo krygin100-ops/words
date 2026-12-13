@@ -6,5 +6,102 @@
  "en": "'s / of",
  "section": "articles",
  "file": "10_articles_nouns/gu081_possessive_s_of.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu081a",
+   "letter": "A",
+   "title": "'s — принадлежность людям",
+   "level": "A2",
+   "form": "person's + thing · persons' (мн. ч. на -s)",
+   "rule": "'s — чьё-то, обычно у людей и животных.",
+   "examples": [
+    {
+     "en": "This is my sister's car.",
+     "ru": "Это машина моей сестры."
+    },
+    {
+     "en": "The kids' room is upstairs.",
+     "ru": "Детская наверху."
+    },
+    {
+     "en": "Where's the dog's bowl?",
+     "ru": "Где миска собаки?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu081b",
+   "letter": "B",
+   "title": "of — у предметов",
+   "level": "A2",
+   "form": "the … of + предмет",
+   "rule": "О вещах и местах обычно of.",
+   "examples": [
+    {
+     "en": "the end of the film",
+     "ru": "конец фильма"
+    },
+    {
+     "en": "the name of the street",
+     "ru": "название улицы"
+    },
+    {
+     "en": "the top of the page",
+     "ru": "верх страницы"
+    }
+   ],
+   "note": "Ошибка: the film's end — возможно, но the end of the film естественнее.",
+   "image": null
+  },
+  {
+   "id": "gu081c",
+   "letter": "C",
+   "title": "'s со временем и организациями",
+   "level": "B1",
+   "form": "today's news · last week's meeting · the company's profits",
+   "rule": "'s также с временем, странами и организациями.",
+   "examples": [
+    {
+     "en": "Did you read today's paper?",
+     "ru": "Ты читал сегодняшнюю газету?"
+    },
+    {
+     "en": "The country's economy is growing.",
+     "ru": "Экономика страны растёт."
+    },
+    {
+     "en": "I'll take a week's holiday.",
+     "ru": "Возьму недельный отпуск."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu081d",
+   "letter": "D",
+   "title": "'s без существительного: у кого-то дома",
+   "level": "B1",
+   "form": "at my mum's · at the doctor's · at Tom's",
+   "rule": "'s может значить дом или заведение.",
+   "examples": [
+    {
+     "en": "I stayed at my aunt's.",
+     "ru": "Я остановился у тёти."
+    },
+    {
+     "en": "She's at the hairdresser's.",
+     "ru": "Она в парикмахерской."
+    },
+    {
+     "en": "Let's meet at Jack's.",
+     "ru": "Встретимся у Джека."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

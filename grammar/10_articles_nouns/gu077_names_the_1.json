@@ -6,5 +6,102 @@
  "en": "names with the (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu077_names_the_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu077a",
+   "letter": "A",
+   "title": "Имена и города — без the",
+   "level": "A2",
+   "form": "John, Paris, Texas, Europe, Mount Everest, Lake Michigan",
+   "rule": "Люди, города, штаты, континенты, отдельные горы и озёра — без артикля.",
+   "examples": [
+    {
+     "en": "I live in Chicago.",
+     "ru": "Я живу в Чикаго."
+    },
+    {
+     "en": "She's from California.",
+     "ru": "Она из Калифорнии."
+    },
+    {
+     "en": "We climbed Mount Fuji.",
+     "ru": "Мы поднялись на Фудзи."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu077b",
+   "letter": "B",
+   "title": "Страны с the",
+   "level": "B1",
+   "form": "the USA, the UK, the Netherlands, the Philippines, the Czech Republic",
+   "rule": "the — если в названии есть States, Kingdom, Republic или оно во мн. ч.",
+   "examples": [
+    {
+     "en": "I've never been to the USA.",
+     "ru": "Я никогда не был в США."
+    },
+    {
+     "en": "She lives in the Netherlands.",
+     "ru": "Она живёт в Нидерландах."
+    },
+    {
+     "en": "He's from the Philippines.",
+     "ru": "Он с Филиппин."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu077c",
+   "letter": "C",
+   "title": "Реки, моря, океаны — с the",
+   "level": "B1",
+   "form": "the Mississippi, the Black Sea, the Pacific, the Alps, the Bahamas",
+   "rule": "Реки, моря, океаны, горные цепи и группы островов — с the.",
+   "examples": [
+    {
+     "en": "The Nile is very long.",
+     "ru": "Нил очень длинный."
+    },
+    {
+     "en": "We sailed across the Atlantic.",
+     "ru": "Мы переплыли Атлантику."
+    },
+    {
+     "en": "They went skiing in the Rockies.",
+     "ru": "Они катались на лыжах в Скалистых горах."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu077d",
+   "letter": "D",
+   "title": "the north, но northern Italy",
+   "level": "B2",
+   "form": "the north / south of… · northern / southern + страна (без the)",
+   "rule": "Часть света с the, а прилагательное + страна — без.",
+   "examples": [
+    {
+     "en": "I live in the north of England.",
+     "ru": "Я живу на севере Англии."
+    },
+    {
+     "en": "They travelled around southern Spain.",
+     "ru": "Они путешествовали по югу Испании."
+    },
+    {
+     "en": "The Middle East / South America",
+     "ru": "Ближний Восток / Южная Америка"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

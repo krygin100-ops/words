@@ -1,0 +1,83 @@
+{
+ "id": "adv043",
+ "book": "adv",
+ "unit": 43,
+ "title": "Составные существительные",
+ "en": "compound nouns",
+ "section": "articles",
+ "file": "10_articles_nouns/adv043_compound_nouns.json",
+ "cards": [
+  {
+   "id": "adv043a",
+   "letter": "A",
+   "title": "Длинные цепочки существительных",
+   "level": "C1",
+   "form": "a city car parking problem",
+   "rule": "В английском можно ставить несколько существительных подряд. Читаем с конца.",
+   "examples": [
+    {
+     "en": "a hotel room key",
+     "ru": "ключ от гостиничного номера"
+    },
+    {
+     "en": "a computer repair shop",
+     "ru": "мастерская по ремонту компьютеров"
+    },
+    {
+     "en": "a car insurance policy",
+     "ru": "полис автострахования"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv043b",
+   "letter": "B",
+   "title": "Составные из глагола и частицы",
+   "level": "B2",
+   "form": "a breakdown · a check-in · a takeaway · a workout",
+   "rule": "От фразовых глаголов образуются существительные.",
+   "examples": [
+    {
+     "en": "We had a breakdown on the highway.",
+     "ru": "У нас сломалась машина на шоссе."
+    },
+    {
+     "en": "Check-in starts at 2 p.m.",
+     "ru": "Заселение начинается в 14:00."
+    },
+    {
+     "en": "That was a great workout.",
+     "ru": "Отличная была тренировка."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv043c",
+   "letter": "C",
+   "title": "Множественное составных слов",
+   "level": "B2",
+   "form": "passers-by · mothers-in-law · grown-ups",
+   "rule": "-s добавляем к главному слову.",
+   "examples": [
+    {
+     "en": "Two passers-by helped me.",
+     "ru": "Мне помогли два прохожих."
+    },
+    {
+     "en": "Both my sisters-in-law are nurses.",
+     "ru": "Обе мои невестки — медсёстры."
+    },
+    {
+     "en": "The grown-ups are talking.",
+     "ru": "Взрослые разговаривают."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -6,5 +6,78 @@
  "en": "noun + noun",
  "section": "articles",
  "file": "10_articles_nouns/gu080_noun_noun.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu080a",
+   "letter": "A",
+   "title": "Существительное + существительное",
+   "level": "B1",
+   "form": "первое — какой, второе — что: a tennis ball, a bus stop",
+   "rule": "Первое слово работает как прилагательное и стоит в ед. ч.",
+   "examples": [
+    {
+     "en": "Meet me at the bus stop.",
+     "ru": "Встретимся на автобусной остановке."
+    },
+    {
+     "en": "I need a phone charger.",
+     "ru": "Мне нужна зарядка для телефона."
+    },
+    {
+     "en": "She's a history teacher.",
+     "ru": "Она учитель истории."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu080b",
+   "letter": "B",
+   "title": "Первое слово — в ед. ч.",
+   "level": "B1",
+   "form": "a shoe shop (не shoes shop) · a ten-dollar bill",
+   "rule": "Даже если смысл множественный, первое слово без -s. С числами — через дефис и без -s.",
+   "examples": [
+    {
+     "en": "a toothbrush, a car park, a book store",
+     "ru": "зубная щётка, парковка, книжный магазин"
+    },
+    {
+     "en": "a five-minute walk",
+     "ru": "пятиминутная прогулка"
+    },
+    {
+     "en": "a two-hour meeting",
+     "ru": "двухчасовое совещание"
+    }
+   ],
+   "note": "Ошибка: a five-minutes walk.",
+   "image": null
+  },
+  {
+   "id": "gu080c",
+   "letter": "C",
+   "title": "Порядок: главное слово в конце",
+   "level": "B1",
+   "form": "a coffee cup (чашка для кофе) ≠ a cup of coffee (чашка с кофе)",
+   "rule": "Меняя порядок, меняем смысл.",
+   "examples": [
+    {
+     "en": "a garden chair / a chair in the garden",
+     "ru": "садовый стул / стул в саду"
+    },
+    {
+     "en": "a wine glass / a glass of wine",
+     "ru": "бокал для вина / бокал вина"
+    },
+    {
+     "en": "a race horse / a horse race",
+     "ru": "скаковая лошадь / скачки"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
