@@ -6,5 +6,102 @@
  "en": "questions (2)",
  "section": "questions",
  "file": "08_questions/gu050_questions_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu050a",
+   "letter": "A",
+   "title": "Do you know where…? прямой порядок",
+   "level": "B1",
+   "form": "Do you know / Can you tell me + wh- + subject + V?",
+   "rule": "Вопрос внутри вопроса строится как утверждение, без do.",
+   "examples": [
+    {
+     "en": "Do you know where the station is?",
+     "ru": "Вы не знаете, где вокзал?"
+    },
+    {
+     "en": "Can you tell me what time it opens?",
+     "ru": "Не подскажете, во сколько открывается?"
+    },
+    {
+     "en": "Do you know how much it costs?",
+     "ru": "Вы не знаете, сколько это стоит?"
+    }
+   ],
+   "note": "Ошибка: Do you know where is the station?",
+   "image": null
+  },
+  {
+   "id": "gu050b",
+   "letter": "B",
+   "title": "Вежливость через косвенный вопрос",
+   "level": "B1",
+   "form": "Could you tell me…? · I was wondering…",
+   "rule": "Косвенный вопрос звучит вежливее прямого.",
+   "examples": [
+    {
+     "en": "Could you tell me where the toilets are?",
+     "ru": "Не подскажете, где туалет?"
+    },
+    {
+     "en": "I was wondering if you could help me.",
+     "ru": "Не могли бы вы мне помочь?"
+    },
+    {
+     "en": "Do you happen to know his number?",
+     "ru": "Вы случайно не знаете его номер?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu050c",
+   "letter": "C",
+   "title": "if / whether в косвенном вопросе",
+   "level": "B1",
+   "form": "Do you know if / whether + subject + V?",
+   "rule": "Вопрос да / нет внутри другого вопроса — через if / whether.",
+   "examples": [
+    {
+     "en": "Do you know if the shop is open?",
+     "ru": "Вы не знаете, открыт ли магазин?"
+    },
+    {
+     "en": "I'm not sure whether he's coming.",
+     "ru": "Не уверен, придёт ли он."
+    },
+    {
+     "en": "Can you check if there's any milk?",
+     "ru": "Можешь проверить, есть ли молоко?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu050d",
+   "letter": "D",
+   "title": "Вопросительное слово + to V",
+   "level": "B1",
+   "form": "know / decide / show + how / what / where + to V",
+   "rule": "Короткий вариант без подлежащего.",
+   "examples": [
+    {
+     "en": "I don't know what to say.",
+     "ru": "Не знаю, что сказать."
+    },
+    {
+     "en": "Can you show me how to do it?",
+     "ru": "Покажешь, как это делается?"
+    },
+    {
+     "en": "We can't decide where to go.",
+     "ru": "Не можем решить, куда поехать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

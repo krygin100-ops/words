@@ -6,5 +6,126 @@
  "en": "question tags",
  "section": "questions",
  "file": "08_questions/gu052_question_tags.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu052a",
+   "letter": "A",
+   "title": "Хвостик: утверждение + отрицательный вопрос",
+   "level": "B1",
+   "form": "положительное, + aux + n't + местоимение?",
+   "rule": "Хвостик просит подтверждения: «да?», «правда?».",
+   "examples": [
+    {
+     "en": "It's cold today, isn't it?",
+     "ru": "Сегодня холодно, да?"
+    },
+    {
+     "en": "You live here, don't you?",
+     "ru": "Ты ведь здесь живёшь?"
+    },
+    {
+     "en": "She's finished, hasn't she?",
+     "ru": "Она закончила, да?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu052b",
+   "letter": "B",
+   "title": "Отрицание + положительный хвостик",
+   "level": "B1",
+   "form": "отрицательное, + aux + местоимение?",
+   "rule": "Если фраза отрицательная, хвостик положительный.",
+   "examples": [
+    {
+     "en": "You don't smoke, do you?",
+     "ru": "Ты ведь не куришь?"
+    },
+    {
+     "en": "It isn't far, is it?",
+     "ru": "Это недалеко, да?"
+    },
+    {
+     "en": "They haven't arrived, have they?",
+     "ru": "Они ещё не приехали, да?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu052c",
+   "letter": "C",
+   "title": "Интонация хвостика",
+   "level": "B1",
+   "form": "↘ — уверен, жду согласия · ↗ — правда спрашиваю",
+   "rule": "Падающий тон — «я и так знаю»; восходящий — настоящий вопрос.",
+   "examples": [
+    {
+     "en": "Nice day, isn't it? ↘",
+     "ru": "Хороший денёк, правда?"
+    },
+    {
+     "en": "You're not leaving, are you? ↗",
+     "ru": "Ты же не уходишь?"
+    },
+    {
+     "en": "You've met Tom, haven't you? ↗",
+     "ru": "Ты ведь знаком с Томом?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu052d",
+   "letter": "D",
+   "title": "Особые хвостики",
+   "level": "B2",
+   "form": "I'm…, aren't I? · Let's…, shall we? · Open…, will you? · Nobody…, did they?",
+   "rule": "Несколько исключений, которые надо запомнить.",
+   "examples": [
+    {
+     "en": "I'm late, aren't I?",
+     "ru": "Я опоздал, да?"
+    },
+    {
+     "en": "Let's go, shall we?",
+     "ru": "Пойдём, а?"
+    },
+    {
+     "en": "Nobody called, did they?",
+     "ru": "Никто не звонил?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu052e",
+   "letter": "E",
+   "title": "Просьба с хвостиком",
+   "level": "B2",
+   "form": "You couldn't…, could you? · You haven't got…, have you?",
+   "rule": "Отрицание + хвостик — вежливая, немного неуверенная просьба.",
+   "examples": [
+    {
+     "en": "You couldn't lend me $10, could you?",
+     "ru": "Ты не одолжишь мне 10 долларов?"
+    },
+    {
+     "en": "You haven't seen my keys, have you?",
+     "ru": "Ты не видел мои ключи?"
+    },
+    {
+     "en": "You don't know where she is, do you?",
+     "ru": "Ты не знаешь, где она?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -6,5 +6,126 @@
  "en": "auxiliary verbs",
  "section": "questions",
  "file": "08_questions/gu051_auxiliary_so_neither.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu051a",
+   "letter": "A",
+   "title": "Вспомогательный вместо повтора",
+   "level": "A2",
+   "form": "aux вместо всего глагола: I have / she can't / he does",
+   "rule": "Чтобы не повторять, оставляем только вспомогательный.",
+   "examples": [
+    {
+     "en": "Are you tired? — I am.",
+     "ru": "Устал? — Да."
+    },
+    {
+     "en": "She can't swim, but I can.",
+     "ru": "Она не умеет плавать, а я умею."
+    },
+    {
+     "en": "I don't like it, but he does.",
+     "ru": "Мне не нравится, а ему нравится."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu051b",
+   "letter": "B",
+   "title": "So do I / Neither do I",
+   "level": "B1",
+   "form": "So + aux + I (я тоже) · Neither / Nor + aux + I (я тоже нет)",
+   "rule": "Соглашаемся: «я тоже» или «я тоже нет». Вспомогательный — по времени первой фразы.",
+   "examples": [
+    {
+     "en": "I'm hungry. — So am I.",
+     "ru": "Я голоден. — Я тоже."
+    },
+    {
+     "en": "I don't like coffee. — Neither do I.",
+     "ru": "Я не люблю кофе. — Я тоже."
+    },
+    {
+     "en": "She's been to Peru. — So have I.",
+     "ru": "Она была в Перу. — Я тоже."
+    }
+   ],
+   "note": "В речи часто проще: Me too. / Me neither.",
+   "image": null
+  },
+  {
+   "id": "gu051c",
+   "letter": "C",
+   "title": "I think so / I hope not",
+   "level": "B1",
+   "form": "I think / hope / guess / expect + so · I hope not · I don't think so",
+   "rule": "so заменяет целое предложение.",
+   "examples": [
+    {
+     "en": "Will it rain? — I hope not.",
+     "ru": "Пойдёт дождь? — Надеюсь, нет."
+    },
+    {
+     "en": "Is he coming? — I think so.",
+     "ru": "Он придёт? — Думаю, да."
+    },
+    {
+     "en": "Is she married? — I don't think so.",
+     "ru": "Она замужем? — Не думаю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu051d",
+   "letter": "D",
+   "title": "Удивлённая реакция: Do you? Is it?",
+   "level": "B1",
+   "form": "aux + subject? (реакция на сказанное)",
+   "rule": "Короткий вопрос-реакция показывает интерес или удивление.",
+   "examples": [
+    {
+     "en": "I live in Alaska. — Do you?",
+     "ru": "Я живу на Аляске. — Да ты что?"
+    },
+    {
+     "en": "It's my birthday. — Is it? Happy birthday!",
+     "ru": "У меня день рождения. — Правда? С днём рождения!"
+    },
+    {
+     "en": "I've never been abroad. — Haven't you?",
+     "ru": "Я никогда не был за границей. — Правда?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu051e",
+   "letter": "E",
+   "title": "Ударное do: I do like it",
+   "level": "B2",
+   "form": "do / does / did + V (с ударением)",
+   "rule": "do в утверждении усиливает: «правда, действительно».",
+   "examples": [
+    {
+     "en": "I do like your new haircut.",
+     "ru": "Мне правда нравится твоя новая стрижка."
+    },
+    {
+     "en": "She did call — you were out.",
+     "ru": "Она же звонила — тебя не было."
+    },
+    {
+     "en": "Do sit down.",
+     "ru": "Садитесь, пожалуйста."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

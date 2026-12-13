@@ -1,0 +1,83 @@
+{
+ "id": "adv039",
+ "book": "adv",
+ "unit": 39,
+ "title": "По словам, apparently, мысли и чувства",
+ "en": "other reporting",
+ "section": "reported",
+ "file": "07_reported/adv039_reporting_other.json",
+ "cards": [
+  {
+   "id": "adv039a",
+   "letter": "A",
+   "title": "Пересказ без кавычек: по словам",
+   "level": "B2",
+   "form": "according to · apparently · supposedly · I heard that",
+   "rule": "Способы передать чужие слова, не называя точно глагол сообщения.",
+   "examples": [
+    {
+     "en": "According to the forecast, it'll snow.",
+     "ru": "Согласно прогнозу, пойдёт снег."
+    },
+    {
+     "en": "Apparently, the boss is leaving.",
+     "ru": "Говорят, начальник уходит."
+    },
+    {
+     "en": "I heard they broke up.",
+     "ru": "Я слышал, они расстались."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv039b",
+   "letter": "B",
+   "title": "Пересказ мыслей и чувств",
+   "level": "B2",
+   "form": "thought / hoped / wondered / felt + сдвиг времени",
+   "rule": "С глаголами мысли в прошлом тоже сдвигаем время.",
+   "examples": [
+    {
+     "en": "I thought you were joking.",
+     "ru": "Я думал, ты шутишь."
+    },
+    {
+     "en": "She hoped he would call.",
+     "ru": "Она надеялась, что он позвонит."
+    },
+    {
+     "en": "I wondered if I'd made a mistake.",
+     "ru": "Я думал, не ошибся ли я."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv039c",
+   "letter": "C",
+   "title": "Пересказ короткими фразами: I think so",
+   "level": "B2",
+   "form": "He said so · She told me so · I was told not",
+   "rule": "Вместо повтора всего сказанного — so / not.",
+   "examples": [
+    {
+     "en": "Is he coming? — He said so.",
+     "ru": "Он придёт? — Он так сказал."
+    },
+    {
+     "en": "Who told you? — Nobody. I just think so.",
+     "ru": "Кто тебе сказал? — Никто. Мне так кажется."
+    },
+    {
+     "en": "Can we park here? — I was told not.",
+     "ru": "Здесь можно парковаться? — Мне сказали, что нет."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -6,5 +6,126 @@
  "en": "reported speech (1)",
  "section": "reported",
  "file": "07_reported/gu047_reported_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu047a",
+   "letter": "A",
+   "title": "Пересказ: время на шаг назад",
+   "level": "B1",
+   "form": "said (that) + время на шаг назад",
+   "rule": "Если глагол сообщения в прошедшем (said, told), слова пересказываем со сдвигом назад: Present → Past.",
+   "examples": [
+    {
+     "en": "\"I'm tired.\" → She said she was tired.",
+     "ru": "«Я устала». → Она сказала, что устала."
+    },
+    {
+     "en": "\"I live in Miami.\" → He said he lived in Miami.",
+     "ru": "«Я живу в Майами». → Он сказал, что живёт в Майами."
+    },
+    {
+     "en": "\"I don't know.\" → She said she didn't know.",
+     "ru": "«Я не знаю». → Она сказала, что не знает."
+    }
+   ],
+   "note": "В русском время не меняем, в английском меняем.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu047a.png"
+  },
+  {
+   "id": "gu047b",
+   "letter": "B",
+   "title": "Таблица сдвига",
+   "level": "B1",
+   "form": "am / is → was · do → did · did → had done · have done → had done · will → would · can → could",
+   "rule": "Каждое время отступает на ступень назад. Past Perfect дальше не сдвигается.",
+   "examples": [
+    {
+     "en": "\"I'll help you.\" → He said he would help me.",
+     "ru": "«Я тебе помогу». → Он сказал, что поможет мне."
+    },
+    {
+     "en": "\"I've lost my keys.\" → She said she had lost her keys.",
+     "ru": "«Я потеряла ключи». → Она сказала, что потеряла ключи."
+    },
+    {
+     "en": "\"I can swim.\" → He said he could swim.",
+     "ru": "«Я умею плавать». → Он сказал, что умеет плавать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu047c",
+   "letter": "C",
+   "title": "that можно опустить",
+   "level": "A2",
+   "form": "He said (that) …",
+   "rule": "В разговоре that после said, told, thought почти всегда опускают.",
+   "examples": [
+    {
+     "en": "She said she'd be late.",
+     "ru": "Она сказала, что опоздает."
+    },
+    {
+     "en": "I told him I was busy.",
+     "ru": "Я сказал ему, что занят."
+    },
+    {
+     "en": "I thought you knew.",
+     "ru": "Я думал, ты знаешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu047d",
+   "letter": "D",
+   "title": "Местоимения меняются по смыслу",
+   "level": "A2",
+   "form": "I → he / she · my → his / her · you → me / him…",
+   "rule": "Как и в русском, местоимения меняем с точки зрения рассказчика.",
+   "examples": [
+    {
+     "en": "\"I love your dress.\" → She said she loved my dress.",
+     "ru": "«Мне нравится твоё платье». → Она сказала, что ей нравится моё платье."
+    },
+    {
+     "en": "\"We'll call you.\" → They said they'd call me.",
+     "ru": "«Мы вам позвоним». → Они сказали, что позвонят мне."
+    },
+    {
+     "en": "\"Is this your bag?\" → He asked if it was my bag.",
+     "ru": "«Это твоя сумка?» → Он спросил, моя ли это сумка."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu047e",
+   "letter": "E",
+   "title": "Слова времени и места",
+   "level": "B1",
+   "form": "today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that",
+   "rule": "Если пересказываем спустя время или в другом месте, меняем указатели.",
+   "examples": [
+    {
+     "en": "\"I'll do it tomorrow.\" → He said he'd do it the next day.",
+     "ru": "«Сделаю завтра». → Он сказал, что сделает на следующий день."
+    },
+    {
+     "en": "\"I saw her yesterday.\" → She said she had seen her the day before.",
+     "ru": "«Я видела её вчера». → Она сказала, что видела её накануне."
+    },
+    {
+     "en": "\"I like it here.\" → He said he liked it there.",
+     "ru": "«Мне здесь нравится». → Он сказал, что ему там нравится."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

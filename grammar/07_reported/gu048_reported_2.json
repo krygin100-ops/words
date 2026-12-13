@@ -6,5 +6,126 @@
  "en": "reported speech (2)",
  "section": "reported",
  "file": "07_reported/gu048_reported_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu048a",
+   "letter": "A",
+   "title": "Когда сдвиг не нужен",
+   "level": "B1",
+   "form": "says / has said (настоящее) → без сдвига",
+   "rule": "Если глагол сообщения в настоящем, времена не меняем.",
+   "examples": [
+    {
+     "en": "\"I'm hungry.\" → He says he's hungry.",
+     "ru": "Он говорит, что голоден."
+    },
+    {
+     "en": "She's just told me she's leaving.",
+     "ru": "Она только что сказала, что уходит."
+    },
+    {
+     "en": "Tom says he'll be late.",
+     "ru": "Том говорит, что опоздает."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu048b",
+   "letter": "B",
+   "title": "Если сказанное до сих пор правда",
+   "level": "B1",
+   "form": "said + Present (по-прежнему верно)",
+   "rule": "Если факт актуален и сейчас, сдвигать не обязательно.",
+   "examples": [
+    {
+     "en": "She said she lives in Boston. (живёт и сейчас)",
+     "ru": "Она сказала, что живёт в Бостоне."
+    },
+    {
+     "en": "He told me he has two kids.",
+     "ru": "Он сказал, что у него двое детей."
+    },
+    {
+     "en": "The teacher said the Earth goes round the Sun.",
+     "ru": "Учитель сказал, что Земля вращается вокруг Солнца."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu048c",
+   "letter": "C",
+   "title": "Если оказалось неправдой — сдвиг",
+   "level": "B1",
+   "form": "said + Past (а на самом деле не так)",
+   "rule": "Когда сказанное противоречит реальности, сдвиг подчёркивает это.",
+   "examples": [
+    {
+     "en": "You said you were coming! Why aren't you here?",
+     "ru": "Ты же сказал, что придёшь! Почему тебя нет?"
+    },
+    {
+     "en": "She said she didn't smoke, but she does.",
+     "ru": "Она сказала, что не курит, а сама курит."
+    },
+    {
+     "en": "I thought you were in London!",
+     "ru": "Я думал, ты в Лондоне!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu048d",
+   "letter": "D",
+   "title": "say и tell",
+   "level": "A2",
+   "form": "say (something) · tell + кому (something)",
+   "rule": "tell требует того, кому сказали. После say — без человека или say to someone.",
+   "examples": [
+    {
+     "en": "She told me the news.",
+     "ru": "Она рассказала мне новость."
+    },
+    {
+     "en": "She said she was busy.",
+     "ru": "Она сказала, что занята."
+    },
+    {
+     "en": "What did he say to you?",
+     "ru": "Что он тебе сказал?"
+    }
+   ],
+   "note": "Ошибка: She said me… / She told that…",
+   "image": null
+  },
+  {
+   "id": "gu048e",
+   "letter": "E",
+   "title": "tell / ask somebody to: просьбы и указания",
+   "level": "B1",
+   "form": "tell / ask + somebody + (not) to + V",
+   "rule": "Просьбы и приказы пересказываем инфинитивом.",
+   "examples": [
+    {
+     "en": "\"Please wait.\" → She asked me to wait.",
+     "ru": "«Подожди, пожалуйста». → Она попросила меня подождать."
+    },
+    {
+     "en": "\"Don't be late.\" → He told us not to be late.",
+     "ru": "«Не опаздывайте». → Он сказал нам не опаздывать."
+    },
+    {
+     "en": "\"Call me.\" → She told me to call her.",
+     "ru": "«Позвони мне». → Она велела мне позвонить ей."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -1,0 +1,242 @@
+// Раздел 7. Косвенная речь (синяя 47–48, зелёная 32–39)
+
+@gu47
+#a | Пересказ: время на шаг назад | B1
+= said (that) + время на шаг назад
+- Если глагол сообщения в прошедшем (said, told), слова пересказываем со сдвигом назад: Present → Past.
+> "I'm tired." → She said she was tired. ~ «Я устала». → Она сказала, что устала.
+> "I live in Miami." → He said he lived in Miami. ~ «Я живу в Майами». → Он сказал, что живёт в Майами.
+> "I don't know." → She said she didn't know. ~ «Я не знаю». → Она сказала, что не знает.
+tl: dot -0.6 said;arrow -0.6 0 she was tired
+! В русском время не меняем, в английском меняем.
+#b | Таблица сдвига | B1
+= am / is → was · do → did · did → had done · have done → had done · will → would · can → could
+- Каждое время отступает на ступень назад. Past Perfect дальше не сдвигается.
+> "I'll help you." → He said he would help me. ~ «Я тебе помогу». → Он сказал, что поможет мне.
+> "I've lost my keys." → She said she had lost her keys. ~ «Я потеряла ключи». → Она сказала, что потеряла ключи.
+> "I can swim." → He said he could swim. ~ «Я умею плавать». → Он сказал, что умеет плавать.
+#c | that можно опустить | A2
+= He said (that) …
+- В разговоре that после said, told, thought почти всегда опускают.
+> She said she'd be late. ~ Она сказала, что опоздает.
+> I told him I was busy. ~ Я сказал ему, что занят.
+> I thought you knew. ~ Я думал, ты знаешь.
+#d | Местоимения меняются по смыслу | A2
+= I → he / she · my → his / her · you → me / him…
+- Как и в русском, местоимения меняем с точки зрения рассказчика.
+> "I love your dress." → She said she loved my dress. ~ «Мне нравится твоё платье». → Она сказала, что ей нравится моё платье.
+> "We'll call you." → They said they'd call me. ~ «Мы вам позвоним». → Они сказали, что позвонят мне.
+> "Is this your bag?" → He asked if it was my bag. ~ «Это твоя сумка?» → Он спросил, моя ли это сумка.
+#e | Слова времени и места | B1
+= today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that
+- Если пересказываем спустя время или в другом месте, меняем указатели.
+> "I'll do it tomorrow." → He said he'd do it the next day. ~ «Сделаю завтра». → Он сказал, что сделает на следующий день.
+> "I saw her yesterday." → She said she had seen her the day before. ~ «Я видела её вчера». → Она сказала, что видела её накануне.
+> "I like it here." → He said he liked it there. ~ «Мне здесь нравится». → Он сказал, что ему там нравится.
+
+@gu48
+#a | Когда сдвиг не нужен | B1
+= says / has said (настоящее) → без сдвига
+- Если глагол сообщения в настоящем, времена не меняем.
+> "I'm hungry." → He says he's hungry. ~ Он говорит, что голоден.
+> She's just told me she's leaving. ~ Она только что сказала, что уходит.
+> Tom says he'll be late. ~ Том говорит, что опоздает.
+#b | Если сказанное до сих пор правда | B1
+= said + Present (по-прежнему верно)
+- Если факт актуален и сейчас, сдвигать не обязательно.
+> She said she lives in Boston. (живёт и сейчас) ~ Она сказала, что живёт в Бостоне.
+> He told me he has two kids. ~ Он сказал, что у него двое детей.
+> The teacher said the Earth goes round the Sun. ~ Учитель сказал, что Земля вращается вокруг Солнца.
+#c | Если оказалось неправдой — сдвиг | B1
+= said + Past (а на самом деле не так)
+- Когда сказанное противоречит реальности, сдвиг подчёркивает это.
+> You said you were coming! Why aren't you here? ~ Ты же сказал, что придёшь! Почему тебя нет?
+> She said she didn't smoke, but she does. ~ Она сказала, что не курит, а сама курит.
+> I thought you were in London! ~ Я думал, ты в Лондоне!
+#d | say и tell | A2
+= say (something) · tell + кому (something)
+- tell требует того, кому сказали. После say — без человека или say to someone.
+> She told me the news. ~ Она рассказала мне новость.
+> She said she was busy. ~ Она сказала, что занята.
+> What did he say to you? ~ Что он тебе сказал?
+! Ошибка: She said me… / She told that…
+#e | tell / ask somebody to: просьбы и указания | B1
+= tell / ask + somebody + (not) to + V
+- Просьбы и приказы пересказываем инфинитивом.
+> "Please wait." → She asked me to wait. ~ «Подожди, пожалуйста». → Она попросила меня подождать.
+> "Don't be late." → He told us not to be late. ~ «Не опаздывайте». → Он сказал нам не опаздывать.
+> "Call me." → She told me to call her. ~ «Позвони мне». → Она велела мне позвонить ей.
+
+@adv32
+#a | Сдвиг обязателен, если всё уже в прошлом | B2
+= said + Past (ситуация закончилась)
+- Если сказанное относится к прошлому и уже не актуально, сдвигаем.
+> At the time, he said he was happy. ~ Тогда он сказал, что счастлив.
+> She said she was working on a novel. ~ Она говорила, что работает над романом.
+> They told me the shop was closed. ~ Мне сказали, что магазин закрыт.
+#b | Past Simple можно не сдвигать | B2
+= "I did" → he said he did / had done
+- Past Simple часто остаётся без изменений, если порядок событий ясен.
+> "I met her in 2010." → He said he met her in 2010. ~ Он сказал, что познакомился с ней в 2010 году.
+> She said she grew up in Ohio. ~ Она сказала, что выросла в Огайо.
+> He said he had already eaten. ~ Он сказал, что уже поел.
+#c | Пересказ на ходу: what she said was… | B2
+= What she said was… · According to…
+- В разговоре пересказ часто идёт с выделением.
+> What he said was that he needed more time. ~ Он сказал, что ему нужно больше времени.
+> According to Anna, the party's off. ~ По словам Анны, вечеринка отменяется.
+> Apparently, they're getting divorced. ~ Говорят, они разводятся.
+
+@adv33
+#a | Модальные в пересказе | B2
+= can → could · will → would · may → might · must → had to / must
+- Модальные с прошедшей формой сдвигаются. must можно оставить или заменить на had to.
+> "You must leave." → He said I must / had to leave. ~ Он сказал, что я должен уйти.
+> "It may rain." → She said it might rain. ~ Она сказала, что может пойти дождь.
+> "I can't come." → He said he couldn't come. ~ Он сказал, что не сможет прийти.
+#b | could, would, should, might не меняются | B2
+= could / would / should / might → без изменений
+- У этих глаголов нет более «прошлой» формы.
+> "You should rest." → She said I should rest. ~ Она сказала, что мне стоит отдохнуть.
+> "I might be late." → He said he might be late. ~ Он сказал, что может опоздать.
+> "It would be nice." → She said it would be nice. ~ Она сказала, что было бы здорово.
+#c | Shall I…? в пересказе | C1
+= Shall I…? → asked if he should… · offered to…
+- Вопрос-предложение пересказываем через should или offered.
+> "Shall I help?" → He asked if he should help. ~ Он спросил, не помочь ли.
+> "Shall I open the door?" → She offered to open the door. ~ Она предложила открыть дверь.
+> "What shall we do?" → They asked what they should do. ~ Они спросили, что им делать.
+
+@adv34
+#a | Глаголы сообщения + to V | B2
+= agree / refuse / promise / offer / threaten + to V
+- Вместо said используем точный глагол, который передаёт суть.
+> He promised to call. ~ Он пообещал позвонить.
+> She refused to answer. ~ Она отказалась отвечать.
+> They offered to drive us home. ~ Они предложили подвезти нас домой.
+#b | Глаголы + кому + to V | B2
+= advise / warn / remind / encourage / persuade + somebody + to V
+- Советовали, предупредили, напомнили, уговорили.
+> She reminded me to buy milk. ~ Она напомнила мне купить молоко.
+> He warned us not to go there. ~ Он предупредил нас не ходить туда.
+> They persuaded me to stay. ~ Они уговорили меня остаться.
+#c | Глаголы + -ing | B2
+= admit / deny / suggest / recommend + V-ing
+- После этих глаголов — -ing.
+> He admitted taking the money. ~ Он признался, что взял деньги.
+> She denied breaking the vase. ~ Она отрицала, что разбила вазу.
+> They recommended booking early. ~ Они посоветовали бронировать заранее.
+#d | Глаголы + предлог + -ing | B2
+= apologise for · accuse of · insist on · blame for + V-ing
+- Глагол с предлогом, дальше -ing.
+> He apologised for being late. ~ Он извинился за опоздание.
+> She accused me of lying. ~ Она обвинила меня во лжи.
+> They insisted on paying. ~ Они настояли на том, чтобы заплатить.
+
+@adv35
+#a | Глаголы + that | B2
+= explain / complain / admit / mention / point out + (that)…
+- Передают характер высказывания точнее, чем said.
+> She complained that the room was cold. ~ Она пожаловалась, что в номере холодно.
+> He explained that the train was late. ~ Он объяснил, что поезд опоздал.
+> I mentioned that I was free. ~ Я упомянул, что свободен.
+#b | Глаголы + кому + that | B2
+= tell / remind / warn / assure / inform + somebody + that…
+- У этих глаголов обязательно указываем, кому.
+> She assured me that everything was fine. ~ Она заверила меня, что всё в порядке.
+> He reminded us that the shop closes at six. ~ Он напомнил нам, что магазин закрывается в шесть.
+> They informed us that the flight was delayed. ~ Нам сообщили, что рейс задерживается.
+#c | Глаголы, где кому — только с to | B2
+= explain / say / mention / complain + to somebody + that…
+- С explain, say, mention человека ставим через to.
+> He explained to me that it was a mistake. ~ Он объяснил мне, что это ошибка.
+> She said to us that she was leaving. ~ Она сказала нам, что уходит.
+> I complained to the manager that it was dirty. ~ Я пожаловался менеджеру, что грязно.
+! Ошибка: He explained me…
+
+@adv36
+#a | Косвенный вопрос да / нет: if / whether | B1
+= asked + if / whether + прямой порядок слов
+- Вопрос без вопросительного слова пересказываем через if или whether. Порядок слов — как в утверждении.
+> "Are you tired?" → She asked if I was tired. ~ Она спросила, устал ли я.
+> "Do you like it?" → He asked whether I liked it. ~ Он спросил, нравится ли мне.
+> "Can you help?" → They asked if I could help. ~ Они спросили, смогу ли я помочь.
+#b | Косвенный wh-вопрос | B1
+= asked + wh- + подлежащее + глагол
+- Вопросительное слово остаётся, но порядок прямой и без do / did.
+> "Where do you live?" → He asked where I lived. ~ Он спросил, где я живу.
+> "What time is it?" → She asked what time it was. ~ Она спросила, который час.
+> "Why did you leave?" → They asked why I had left. ~ Они спросили, почему я ушёл.
+! Ошибка: He asked where did I live.
+#c | whether, а не if: когда обязательно | B2
+= whether or not · whether + to V · после предлога
+- whether обязательно перед to, после предлога и в начале предложения.
+> I can't decide whether to go. ~ Не могу решить, идти ли.
+> It depends on whether they agree. ~ Это зависит от того, согласятся ли они.
+> Whether he comes or not doesn't matter. ~ Придёт он или нет — неважно.
+#d | wonder, want to know, not sure | B2
+= I wonder / want to know / I'm not sure + if / wh-…
+- Косвенные вопросы бывают не только в пересказе.
+> I wonder if she's home. ~ Интересно, дома ли она.
+> I'd like to know why it's so expensive. ~ Хотелось бы знать, почему так дорого.
+> I'm not sure what he meant. ~ Не уверен, что он имел в виду.
+
+@adv37
+#a | that-придаточные с should | C1
+= recommend / propose / insist + that + should + V
+- Рекомендации и требования в официальной речи.
+> The doctor recommended that she should rest. ~ Врач рекомендовал ей отдохнуть.
+> They proposed that the meeting should be postponed. ~ Предложили перенести встречу.
+> He insisted that we should stay. ~ Он настоял, чтобы мы остались.
+#b | Американская норма: начальная форма | C1
+= demand / require / request + that + V (без -s)
+- В США в таких придаточных обычно глагол в начальной форме без should.
+> The rules require that every student wear a uniform. ~ Правила требуют, чтобы каждый ученик носил форму.
+> She requested that he be present. ~ Она попросила, чтобы он присутствовал.
+> We demand that he apologise. ~ Мы требуем, чтобы он извинился.
+#c | Отрицание: that he not… | C1
+= that + subject + not + V
+- В такой конструкции not ставим прямо перед глаголом, без don't.
+> They asked that we not smoke. ~ Нас попросили не курить.
+> It's important that he not be late. ~ Важно, чтобы он не опоздал.
+> I suggest that you not tell her. ~ Предлагаю тебе ей не говорить.
+
+@adv38
+#a | Пересказ с tell, ask, say — частые шаблоны | B1
+= told me to · asked me to · told me (that) · asked me if
+- Четыре основных шаблона закрывают почти весь пересказ.
+> He told me to sit down. ~ Он велел мне сесть.
+> She asked me to help her. ~ Она попросила меня помочь.
+> They asked me if I was OK. ~ Они спросили, всё ли со мной в порядке.
+#b | Пересказ в настоящем: она говорит | B1
+= she says / she's asking / he wants to know
+- Передаём слова того, кто рядом, — без сдвига.
+> She says dinner's ready. ~ Она говорит, что ужин готов.
+> He's asking if you want coffee. ~ Он спрашивает, хочешь ли ты кофе.
+> Mom wants to know when you'll be home. ~ Мама хочет знать, когда ты будешь дома.
+#c | Разговорное: be like / go | B2
+= and she was like… · and he goes…
+- В живой американской речи вместо said говорят was like и goes. Только в неформальной речи.
+> And I was like, "No way!" ~ А я такой: «Да ладно!»
+> Then he goes, "Where's my phone?" ~ А он: «Где мой телефон?»
+> She was like, "I'm not going." ~ А она: «Я не пойду».
+
+@adv39
+#a | Пересказ без кавычек: по словам | B2
+= according to · apparently · supposedly · I heard that
+- Способы передать чужие слова, не называя точно глагол сообщения.
+> According to the forecast, it'll snow. ~ Согласно прогнозу, пойдёт снег.
+> Apparently, the boss is leaving. ~ Говорят, начальник уходит.
+> I heard they broke up. ~ Я слышал, они расстались.
+#b | Пересказ мыслей и чувств | B2
+= thought / hoped / wondered / felt + сдвиг времени
+- С глаголами мысли в прошлом тоже сдвигаем время.
+> I thought you were joking. ~ Я думал, ты шутишь.
+> She hoped he would call. ~ Она надеялась, что он позвонит.
+> I wondered if I'd made a mistake. ~ Я думал, не ошибся ли я.
+#c | Пересказ короткими фразами: I think so | B2
+= He said so · She told me so · I was told not
+- Вместо повтора всего сказанного — so / not.
+> Is he coming? — He said so. ~ Он придёт? — Он так сказал.
+> Who told you? — Nobody. I just think so. ~ Кто тебе сказал? — Никто. Мне так кажется.
+> Can we park here? — I was told not. ~ Здесь можно парковаться? — Мне сказали, что нет.

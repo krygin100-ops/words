@@ -6,5 +6,126 @@
  "en": "questions (1)",
  "section": "questions",
  "file": "08_questions/gu049_questions_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu049a",
+   "letter": "A",
+   "title": "Вопрос: вспомогательный глагол перед подлежащим",
+   "level": "A1",
+   "form": "(Wh-) + aux + subject + V",
+   "rule": "В вопросе вспомогательный глагол (is, are, have, can, will…) встаёт перед подлежащим.",
+   "examples": [
+    {
+     "en": "Is she coming?",
+     "ru": "Она идёт?"
+    },
+    {
+     "en": "Have you finished?",
+     "ru": "Ты закончил?"
+    },
+    {
+     "en": "Where can I park?",
+     "ru": "Где я могу припарковаться?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu049b",
+   "letter": "B",
+   "title": "do / does / did, если вспомогательного нет",
+   "level": "A1",
+   "form": "(Wh-) + do / does / did + subject + V",
+   "rule": "В Present и Past Simple вопрос строим через do / does / did.",
+   "examples": [
+    {
+     "en": "Do you like jazz?",
+     "ru": "Ты любишь джаз?"
+    },
+    {
+     "en": "Where does she work?",
+     "ru": "Где она работает?"
+    },
+    {
+     "en": "What did you say?",
+     "ru": "Что ты сказал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu049c",
+   "letter": "C",
+   "title": "Вопрос к подлежащему: без do",
+   "level": "A2",
+   "form": "Who / What + V (как в утверждении)",
+   "rule": "Если who / what — это подлежащее, do не нужен и порядок прямой.",
+   "examples": [
+    {
+     "en": "Who called you?",
+     "ru": "Кто тебе звонил?"
+    },
+    {
+     "en": "What happened?",
+     "ru": "Что случилось?"
+    },
+    {
+     "en": "Who lives here?",
+     "ru": "Кто здесь живёт?"
+    }
+   ],
+   "note": "Who did you call? — «Кому ты звонил?» (вопрос к дополнению, с did).",
+   "image": null
+  },
+  {
+   "id": "gu049d",
+   "letter": "D",
+   "title": "Предлог в конце вопроса",
+   "level": "A2",
+   "form": "Who / What … + предлог?",
+   "rule": "В разговорном английском предлог остаётся в конце.",
+   "examples": [
+    {
+     "en": "Who are you talking to?",
+     "ru": "С кем ты разговариваешь?"
+    },
+    {
+     "en": "What are you looking at?",
+     "ru": "На что ты смотришь?"
+    },
+    {
+     "en": "Where are you from?",
+     "ru": "Ты откуда?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu049e",
+   "letter": "E",
+   "title": "Отрицательные вопросы: Don't you…?",
+   "level": "B1",
+   "form": "Don't / Isn't / Haven't + subject…?",
+   "rule": "Удивление или ожидание, что ответ «да».",
+   "examples": [
+    {
+     "en": "Don't you remember me?",
+     "ru": "Ты что, меня не помнишь?"
+    },
+    {
+     "en": "Isn't it beautiful?",
+     "ru": "Разве это не красиво?"
+    },
+    {
+     "en": "Haven't you eaten yet?",
+     "ru": "Ты ещё не ел?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -217,3 +217,16 @@ ADV.update({
     24: ('adv_passive_using', 'Зачем и где нужен пассив', 'using passives'),
     25: ('adv_passive_reporting', 'Углубление: is known to, there is said to be', 'reporting with passives'),
 })
+
+ADV.update({
+    26: ('adv_negative_echo_q', 'Отрицательные и эхо-вопросы', 'negative / echo questions'),
+    27: ('adv_questions_speech', 'Вопросы в живой речи', 'questions in speech'),
+    32: ('adv_reported_tenses', 'Углубление: когда сдвигать время', 'reporting: tenses'),
+    33: ('adv_reported_modals', 'Модальные в косвенной речи', 'reporting: modals'),
+    34: ('adv_reporting_verbs_to_ing', 'Глаголы сообщения: + to / + -ing', 'reporting verbs (1)'),
+    35: ('adv_reporting_verbs_that', 'Глаголы сообщения: + that', 'reporting verbs (2)'),
+    36: ('adv_reported_questions', 'Косвенные вопросы: if, whether', 'reported questions'),
+    37: ('adv_that_should', "that-придаточные: should и insist that he be", 'that-clauses with should'),
+    38: ('adv_reported_patterns', 'Шаблоны пересказа и разговорное was like', 'reporting patterns'),
+    39: ('adv_reporting_other', 'По словам, apparently, мысли и чувства', 'other reporting'),
+})

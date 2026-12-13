@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 337,
+ "total": 400,
  "sections": [
   {
    "id": "present",
@@ -736,7 +736,7 @@
    "folder": "07_reported",
    "title": "Косвенная речь",
    "en": "Reported speech",
-   "count": 0,
+   "count": 36,
    "topics": [
     {
      "id": "gu047",
@@ -745,7 +745,7 @@
      "title": "Косвенная речь: сдвиг времён",
      "en": "reported speech (1)",
      "file": "07_reported/gu047_reported_1.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu048",
@@ -754,79 +754,79 @@
      "title": "Косвенная речь: когда не сдвигаем, tell и say",
      "en": "reported speech (2)",
      "file": "07_reported/gu048_reported_2.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "adv032",
      "book": "adv",
      "unit": 32,
-     "title": "Углубление (Advanced, урок 32)",
-     "en": "",
-     "file": "07_reported/adv032_032.json",
-     "count": 0
+     "title": "Углубление: когда сдвигать время",
+     "en": "reporting: tenses",
+     "file": "07_reported/adv032_reported_tenses.json",
+     "count": 3
     },
     {
      "id": "adv033",
      "book": "adv",
      "unit": 33,
-     "title": "Углубление (Advanced, урок 33)",
-     "en": "",
-     "file": "07_reported/adv033_033.json",
-     "count": 0
+     "title": "Модальные в косвенной речи",
+     "en": "reporting: modals",
+     "file": "07_reported/adv033_reported_modals.json",
+     "count": 3
     },
     {
      "id": "adv034",
      "book": "adv",
      "unit": 34,
-     "title": "Углубление (Advanced, урок 34)",
-     "en": "",
-     "file": "07_reported/adv034_034.json",
-     "count": 0
+     "title": "Глаголы сообщения: + to / + -ing",
+     "en": "reporting verbs (1)",
+     "file": "07_reported/adv034_reporting_verbs_to_ing.json",
+     "count": 4
     },
     {
      "id": "adv035",
      "book": "adv",
      "unit": 35,
-     "title": "Углубление (Advanced, урок 35)",
-     "en": "",
-     "file": "07_reported/adv035_035.json",
-     "count": 0
+     "title": "Глаголы сообщения: + that",
+     "en": "reporting verbs (2)",
+     "file": "07_reported/adv035_reporting_verbs_that.json",
+     "count": 3
     },
     {
      "id": "adv036",
      "book": "adv",
      "unit": 36,
-     "title": "Углубление (Advanced, урок 36)",
-     "en": "",
-     "file": "07_reported/adv036_036.json",
-     "count": 0
+     "title": "Косвенные вопросы: if, whether",
+     "en": "reported questions",
+     "file": "07_reported/adv036_reported_questions.json",
+     "count": 4
     },
     {
      "id": "adv037",
      "book": "adv",
      "unit": 37,
-     "title": "Углубление (Advanced, урок 37)",
-     "en": "",
-     "file": "07_reported/adv037_037.json",
-     "count": 0
+     "title": "that-придаточные: should и insist that he be",
+     "en": "that-clauses with should",
+     "file": "07_reported/adv037_that_should.json",
+     "count": 3
     },
     {
      "id": "adv038",
      "book": "adv",
      "unit": 38,
-     "title": "Углубление (Advanced, урок 38)",
-     "en": "",
-     "file": "07_reported/adv038_038.json",
-     "count": 0
+     "title": "Шаблоны пересказа и разговорное was like",
+     "en": "reporting patterns",
+     "file": "07_reported/adv038_reported_patterns.json",
+     "count": 3
     },
     {
      "id": "adv039",
      "book": "adv",
      "unit": 39,
-     "title": "Углубление (Advanced, урок 39)",
-     "en": "",
-     "file": "07_reported/adv039_039.json",
-     "count": 0
+     "title": "По словам, apparently, мысли и чувства",
+     "en": "other reporting",
+     "file": "07_reported/adv039_reporting_other.json",
+     "count": 3
     }
    ]
   },
@@ -835,7 +835,7 @@
    "folder": "08_questions",
    "title": "Вопросы и вспомогательные глаголы",
    "en": "Questions and auxiliary verbs",
-   "count": 0,
+   "count": 27,
    "topics": [
     {
      "id": "gu049",
@@ -844,7 +844,7 @@
      "title": "Вопросы: порядок слов",
      "en": "questions (1)",
      "file": "08_questions/gu049_questions_1.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu050",
@@ -853,7 +853,7 @@
      "title": "Косвенные вопросы: Do you know where…?",
      "en": "questions (2)",
      "file": "08_questions/gu050_questions_2.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu051",
@@ -862,7 +862,7 @@
      "title": "Вспомогательные: I think so, so do I",
      "en": "auxiliary verbs",
      "file": "08_questions/gu051_auxiliary_so_neither.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu052",
@@ -871,25 +871,25 @@
      "title": "Разделительные вопросы",
      "en": "question tags",
      "file": "08_questions/gu052_question_tags.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "adv026",
      "book": "adv",
      "unit": 26,
-     "title": "Углубление (Advanced, урок 26)",
-     "en": "",
-     "file": "08_questions/adv026_026.json",
-     "count": 0
+     "title": "Отрицательные и эхо-вопросы",
+     "en": "negative / echo questions",
+     "file": "08_questions/adv026_negative_echo_q.json",
+     "count": 4
     },
     {
      "id": "adv027",
      "book": "adv",
      "unit": 27,
-     "title": "Углубление (Advanced, урок 27)",
-     "en": "",
-     "file": "08_questions/adv027_027.json",
-     "count": 0
+     "title": "Вопросы в живой речи",
+     "en": "questions in speech",
+     "file": "08_questions/adv027_questions_speech.json",
+     "count": 4
     }
    ]
   },
