@@ -67,7 +67,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > "Don't be late." → He told us not to be late. ~ «Не опаздывайте». → Он сказал нам не опаздывать.
 > "Call me." → She told me to call her. ~ «Позвони мне». → Она велела мне позвонить ей.
 
-@adv32
+@adv35
 #a | Сдвиг обязателен, если всё уже в прошлом | B2
 = said + Past (ситуация закончилась)
 - Если сказанное относится к прошлому и уже не актуально, сдвигаем.
@@ -87,7 +87,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > According to Anna, the party's off. ~ По словам Анны, вечеринка отменяется.
 > Apparently, they're getting divorced. ~ Говорят, они разводятся.
 
-@adv33
+@adv37
 #a | Модальные в пересказе | B2
 = can → could · will → would · may → might · must → had to / must
 - Модальные с прошедшей формой сдвигаются. must можно оставить или заменить на had to.
@@ -107,7 +107,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > "Shall I open the door?" → She offered to open the door. ~ Она предложила открыть дверь.
 > "What shall we do?" → They asked what they should do. ~ Они спросили, что им делать.
 
-@adv34
+@adv36
 #a | Глаголы сообщения + to V | B2
 = agree / refuse / promise / offer / threaten + to V
 - Вместо said используем точный глагол, который передаёт суть.
@@ -133,7 +133,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > She accused me of lying. ~ Она обвинила меня во лжи.
 > They insisted on paying. ~ Они настояли на том, чтобы заплатить.
 
-@adv35
+@adv33
 #a | Глаголы + that | B2
 = explain / complain / admit / mention / point out + (that)…
 - Передают характер высказывания точнее, чем said.
@@ -154,7 +154,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > I complained to the manager that it was dirty. ~ Я пожаловался менеджеру, что грязно.
 ! Ошибка: He explained me…
 
-@adv36
+@adv34
 #a | Косвенный вопрос да / нет: if / whether | B1
 = asked + if / whether + прямой порядок слов
 - Вопрос без вопросительного слова пересказываем через if или whether. Порядок слов — как в утверждении.
@@ -181,7 +181,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > I'd like to know why it's so expensive. ~ Хотелось бы знать, почему так дорого.
 > I'm not sure what he meant. ~ Не уверен, что он имел в виду.
 
-@adv37
+@adv39
 #a | that-придаточные с should | C1
 = recommend / propose / insist + that + should + V
 - Рекомендации и требования в официальной речи.
@@ -201,7 +201,7 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > It's important that he not be late. ~ Важно, чтобы он не опоздал.
 > I suggest that you not tell her. ~ Предлагаю тебе ей не говорить.
 
-@adv38
+@adv32
 #a | Пересказ с tell, ask, say — частые шаблоны | B1
 = told me to · asked me to · told me (that) · asked me if
 - Четыре основных шаблона закрывают почти весь пересказ.
@@ -221,20 +221,20 @@ tl: dot -0.6 said;arrow -0.6 0 she was tired
 > Then he goes, "Where's my phone?" ~ А он: «Где мой телефон?»
 > She was like, "I'm not going." ~ А она: «Я не пойду».
 
-@adv39
-#a | Пересказ без кавычек: по словам | B2
+@adv32
+#d | Пересказ без кавычек: по словам | B2
 = according to · apparently · supposedly · I heard that
 - Способы передать чужие слова, не называя точно глагол сообщения.
 > According to the forecast, it'll snow. ~ Согласно прогнозу, пойдёт снег.
 > Apparently, the boss is leaving. ~ Говорят, начальник уходит.
 > I heard they broke up. ~ Я слышал, они расстались.
-#b | Пересказ мыслей и чувств | B2
+#e | Пересказ мыслей и чувств | B2
 = thought / hoped / wondered / felt + сдвиг времени
 - С глаголами мысли в прошлом тоже сдвигаем время.
 > I thought you were joking. ~ Я думал, ты шутишь.
 > She hoped he would call. ~ Она надеялась, что он позвонит.
 > I wondered if I'd made a mistake. ~ Я думал, не ошибся ли я.
-#c | Пересказ короткими фразами: I think so | B2
+#f | Пересказ короткими фразами: I think so | B2
 = He said so · She told me so · I was told not
 - Вместо повтора всего сказанного — so / not.
 > Is he coming? — He said so. ~ Он придёт? — Он так сказал.

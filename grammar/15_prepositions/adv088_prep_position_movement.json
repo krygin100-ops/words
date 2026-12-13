@@ -1,0 +1,227 @@
+{
+ "id": "adv088",
+ "book": "adv",
+ "unit": 88,
+ "title": "Предлоги места и движения",
+ "en": "prepositions of position and movement",
+ "section": "preps",
+ "file": "15_prepositions/adv088_prep_position_movement.json",
+ "cards": [
+  {
+   "id": "adv088a",
+   "letter": "A",
+   "title": "above / below — выше / ниже уровня",
+   "level": "B2",
+   "form": "above / below (без касания, уровень)",
+   "rule": "Выше или ниже, не обязательно прямо над.",
+   "examples": [
+    {
+     "en": "The temperature is above zero.",
+     "ru": "Температура выше нуля."
+    },
+    {
+     "en": "Our flat is below theirs.",
+     "ru": "Наша квартира под их квартирой."
+    },
+    {
+     "en": "Sign your name below.",
+     "ru": "Подпишитесь ниже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088b",
+   "letter": "B",
+   "title": "over / under — прямо над / под",
+   "level": "B2",
+   "form": "over (над, накрывая) · under (под)",
+   "rule": "over — может касаться или пересекать.",
+   "examples": [
+    {
+     "en": "There's a bridge over the river.",
+     "ru": "Над рекой мост."
+    },
+    {
+     "en": "The cat is under the bed.",
+     "ru": "Кошка под кроватью."
+    },
+    {
+     "en": "Put a blanket over him.",
+     "ru": "Укрой его одеялом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088c",
+   "letter": "C",
+   "title": "over / under с числами",
+   "level": "B2",
+   "form": "over 18 · under $50",
+   "rule": "over / under = больше / меньше.",
+   "examples": [
+    {
+     "en": "You must be over 18.",
+     "ru": "Вам должно быть больше 18 лет."
+    },
+    {
+     "en": "It costs under $50.",
+     "ru": "Это стоит меньше 50 долларов."
+    },
+    {
+     "en": "Over 100 people came.",
+     "ru": "Пришло более 100 человек."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088d",
+   "letter": "D",
+   "title": "across / through / along",
+   "level": "B2",
+   "form": "across (поперёк, на другую сторону) · through (сквозь) · along (вдоль)",
+   "rule": "Разные типы движения.",
+   "examples": [
+    {
+     "en": "We walked across the street.",
+     "ru": "Мы перешли улицу."
+    },
+    {
+     "en": "The train went through a tunnel.",
+     "ru": "Поезд прошёл через туннель."
+    },
+    {
+     "en": "They walked along the beach.",
+     "ru": "Они шли вдоль пляжа."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088e",
+   "letter": "E",
+   "title": "past / over / round",
+   "level": "B2",
+   "form": "past (мимо) · over (через верх) · round / around (вокруг)",
+   "rule": "Ещё направления.",
+   "examples": [
+    {
+     "en": "We drove past your house.",
+     "ru": "Мы проехали мимо твоего дома."
+    },
+    {
+     "en": "He jumped over the fence.",
+     "ru": "Он перепрыгнул через забор."
+    },
+    {
+     "en": "We walked around the lake.",
+     "ru": "Мы обошли озеро."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088f",
+   "letter": "F",
+   "title": "towards / up / down",
+   "level": "B2",
+   "form": "towards (по направлению к) · up / down (вверх / вниз по)",
+   "rule": "Направление без цели или вдоль улицы.",
+   "examples": [
+    {
+     "en": "She ran towards me.",
+     "ru": "Она побежала ко мне."
+    },
+    {
+     "en": "Go up the stairs.",
+     "ru": "Поднимись по лестнице."
+    },
+    {
+     "en": "Walk down the street.",
+     "ru": "Иди вниз по улице."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088g",
+   "letter": "G",
+   "title": "Сложные предлоги",
+   "level": "B2",
+   "form": "because of · instead of · in front of · next to · according to · in spite of",
+   "rule": "Предлоги из нескольких слов.",
+   "examples": [
+    {
+     "en": "Park in front of the house.",
+     "ru": "Припаркуйся перед домом."
+    },
+    {
+     "en": "She sat next to me.",
+     "ru": "Она села рядом со мной."
+    },
+    {
+     "en": "I'll have tea instead of coffee.",
+     "ru": "Я буду чай вместо кофе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088h",
+   "letter": "H",
+   "title": "Предлог в конце вопроса и придаточного",
+   "level": "B2",
+   "form": "Where are you from? · the house I live in",
+   "rule": "В разговоре предлог отрывается от вопросительного слова.",
+   "examples": [
+    {
+     "en": "What are you waiting for?",
+     "ru": "Чего ты ждёшь?"
+    },
+    {
+     "en": "Who did you go with?",
+     "ru": "С кем ты ходил?"
+    },
+    {
+     "en": "That's the girl I told you about.",
+     "ru": "Это та девушка, о которой я тебе рассказывал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv088i",
+   "letter": "I",
+   "title": "Предлог после пассива и инфинитива",
+   "level": "B2",
+   "form": "be looked after · something to write with",
+   "rule": "Предлог остаётся после глагола.",
+   "examples": [
+    {
+     "en": "The kids are well looked after.",
+     "ru": "О детях хорошо заботятся."
+    },
+    {
+     "en": "I need something to write with.",
+     "ru": "Мне нужно чем-нибудь писать."
+    },
+    {
+     "en": "She has nobody to talk to.",
+     "ru": "Ей не с кем поговорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

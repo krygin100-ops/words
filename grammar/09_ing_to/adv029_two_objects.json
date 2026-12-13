@@ -1,0 +1,83 @@
+{
+ "id": "adv029",
+ "book": "adv",
+ "unit": 29,
+ "title": "Глагол + два дополнения",
+ "en": "verb + two objects",
+ "section": "verbforms",
+ "file": "09_ing_to/adv029_two_objects.json",
+ "cards": [
+  {
+   "id": "adv029a",
+   "letter": "A",
+   "title": "Глаголы с двумя дополнениями",
+   "level": "B2",
+   "form": "give / send / show / offer + кому + что · + что + to кому",
+   "rule": "Два порядка: человек сразу после глагола или через to в конце.",
+   "examples": [
+    {
+     "en": "She gave me a book. = She gave a book to me.",
+     "ru": "Она дала мне книгу."
+    },
+    {
+     "en": "Can you send me the link?",
+     "ru": "Скинешь мне ссылку?"
+    },
+    {
+     "en": "He showed the photos to everyone.",
+     "ru": "Он показал фото всем."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv029b",
+   "letter": "B",
+   "title": "for вместо to",
+   "level": "B2",
+   "form": "buy / make / get / cook + что + for кому",
+   "rule": "С глаголами «сделать для кого-то» — for.",
+   "examples": [
+    {
+     "en": "I bought a present for my mom. = I bought my mom a present.",
+     "ru": "Я купил маме подарок."
+    },
+    {
+     "en": "She made dinner for us.",
+     "ru": "Она приготовила для нас ужин."
+    },
+    {
+     "en": "Can you get some milk for me?",
+     "ru": "Купишь мне молока?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv029c",
+   "letter": "C",
+   "title": "explain / describe / suggest: только с to",
+   "level": "B2",
+   "form": "explain / describe / suggest / say + что + to кому",
+   "rule": "С этими глаголами человек без to не стоит сразу после глагола.",
+   "examples": [
+    {
+     "en": "Can you explain the rules to me?",
+     "ru": "Можешь объяснить мне правила?"
+    },
+    {
+     "en": "Describe the man to the police.",
+     "ru": "Опиши этого человека полиции."
+    },
+    {
+     "en": "She suggested a plan to us.",
+     "ru": "Она предложила нам план."
+    }
+   ],
+   "note": "Ошибка: Explain me the rules.",
+   "image": null
+  }
+ ]
+}

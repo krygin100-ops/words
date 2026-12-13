@@ -1,0 +1,203 @@
+{
+ "id": "adv053",
+ "book": "adv",
+ "unit": 53,
+ "title": "Относительные местоимения",
+ "en": "relative pronouns",
+ "section": "relative",
+ "file": "12_relative/adv053_relative_pronouns.json",
+ "cards": [
+  {
+   "id": "adv053a",
+   "letter": "A",
+   "title": "that или which без запятых",
+   "level": "B2",
+   "form": "США: that — без запятых · which — с запятыми",
+   "rule": "Американский стиль: в уточняющих придаточных — that, в дополнительных — which.",
+   "examples": [
+    {
+     "en": "The car that I want is too expensive.",
+     "ru": "Машина, которую я хочу, слишком дорогая."
+    },
+    {
+     "en": "My car, which is ten years old, still runs well.",
+     "ru": "Моя машина, которой десять лет, всё ещё отлично ездит."
+    },
+    {
+     "en": "Is this the key that opens the door?",
+     "ru": "Это ключ от двери?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053b",
+   "letter": "B",
+   "title": "who или that о людях",
+   "level": "B2",
+   "form": "who — чаще о людях · that — тоже нормально",
+   "rule": "О людях who звучит естественнее, но that не ошибка.",
+   "examples": [
+    {
+     "en": "She's the one who called.",
+     "ru": "Это она звонила."
+    },
+    {
+     "en": "He's a guy that knows everybody.",
+     "ru": "Он парень, который всех знает."
+    },
+    {
+     "en": "Anyone who wants to come is welcome.",
+     "ru": "Приходите все, кто хочет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053c",
+   "letter": "C",
+   "title": "who после местоимений",
+   "level": "B2",
+   "form": "anyone / someone / those + who",
+   "rule": "После этих слов почти всегда who.",
+   "examples": [
+    {
+     "en": "Those who arrived late missed it.",
+     "ru": "Те, кто опоздал, это пропустили."
+    },
+    {
+     "en": "Is there anyone who can help?",
+     "ru": "Кто-нибудь может помочь?"
+    },
+    {
+     "en": "Someone who knows the area should drive.",
+     "ru": "Пусть ведёт тот, кто знает район."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053d",
+   "letter": "D",
+   "title": "which или what",
+   "level": "B2",
+   "form": "…, which (о предыдущем) · what (= то, что, само по себе)",
+   "rule": "which всегда относится к чему-то сказанному раньше, what — нет.",
+   "examples": [
+    {
+     "en": "He was late, which annoyed me.",
+     "ru": "Он опоздал, что меня разозлило."
+    },
+    {
+     "en": "What annoyed me was his attitude.",
+     "ru": "Меня разозлило его отношение."
+    },
+    {
+     "en": "Tell me what happened.",
+     "ru": "Расскажи, что случилось."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053e",
+   "letter": "E",
+   "title": "whatever, whoever, wherever",
+   "level": "B2",
+   "form": "whatever / whoever / wherever / whenever (= что / кто / где угодно)",
+   "rule": "-ever — «любой, неважно какой».",
+   "examples": [
+    {
+     "en": "Take whatever you want.",
+     "ru": "Бери всё, что хочешь."
+    },
+    {
+     "en": "Whoever gets there first wins.",
+     "ru": "Кто доберётся первым, тот и выиграл."
+    },
+    {
+     "en": "Sit wherever you like.",
+     "ru": "Садись куда хочешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053f",
+   "letter": "F",
+   "title": "Whatever / no matter what",
+   "level": "B2",
+   "form": "whatever happens = no matter what happens",
+   "rule": "«Что бы ни».",
+   "examples": [
+    {
+     "en": "Whatever happens, call me.",
+     "ru": "Что бы ни случилось, звони."
+    },
+    {
+     "en": "No matter what you do, don't panic.",
+     "ru": "Что бы ты ни делал, не паникуй."
+    },
+    {
+     "en": "Whoever calls, I'm not here.",
+     "ru": "Кто бы ни звонил, меня нет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053g",
+   "letter": "G",
+   "title": "Придаточные в длинных предложениях",
+   "level": "C1",
+   "form": "сущ. + who…, + основной глагол",
+   "rule": "Не теряем главный глагол после длинного придаточного.",
+   "examples": [
+    {
+     "en": "The man who sold us the car last year has moved.",
+     "ru": "Мужчина, который продал нам машину в прошлом году, переехал."
+    },
+    {
+     "en": "The idea that she came up with at the meeting was brilliant.",
+     "ru": "Идея, которую она придумала на совещании, была блестящей."
+    },
+    {
+     "en": "Everyone who signed up before Friday gets a discount.",
+     "ru": "Все, кто записался до пятницы, получают скидку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv053h",
+   "letter": "H",
+   "title": "Два придаточных подряд",
+   "level": "C1",
+   "form": "сущ. + that … + that …",
+   "rule": "Возможно, но лучше разбить на два предложения.",
+   "examples": [
+    {
+     "en": "The book that I read that you recommended was great.",
+     "ru": "Книга, которую ты посоветовал и которую я прочитал, отличная."
+    },
+    {
+     "en": "I read the book you recommended. It was great.",
+     "ru": "Я прочитал книгу, которую ты посоветовал. Отличная."
+    },
+    {
+     "en": "The man who owns the shop that sells bikes is my uncle.",
+     "ru": "Владелец веломагазина — мой дядя."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

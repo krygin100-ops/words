@@ -1,0 +1,107 @@
+{
+ "id": "adv076",
+ "book": "adv",
+ "unit": 76,
+ "title": "Наречия места, направления, частоты и времени",
+ "en": "adverbs of place and time",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv076_place_time_adverbs.json",
+ "cards": [
+  {
+   "id": "adv076a",
+   "letter": "A",
+   "title": "Наречия места — в конце",
+   "level": "B2",
+   "form": "V + (object) + место",
+   "rule": "Где происходит действие — обычно в конце.",
+   "examples": [
+    {
+     "en": "We had lunch in the garden.",
+     "ru": "Мы пообедали в саду."
+    },
+    {
+     "en": "I left my keys upstairs.",
+     "ru": "Я оставил ключи наверху."
+    },
+    {
+     "en": "She works abroad.",
+     "ru": "Она работает за границей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv076b",
+   "letter": "B",
+   "title": "Место в начале + инверсия",
+   "level": "C1",
+   "form": "Место + be / V + подлежащее",
+   "rule": "В описаниях: «Вот здесь стоял…»",
+   "examples": [
+    {
+     "en": "In the corner stood an old piano.",
+     "ru": "В углу стояло старое пианино."
+    },
+    {
+     "en": "On the table was a note.",
+     "ru": "На столе лежала записка."
+    },
+    {
+     "en": "Here comes the bus.",
+     "ru": "Вот и автобус."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv076c",
+   "letter": "C",
+   "title": "Время: в конце или начале",
+   "level": "B2",
+   "form": "V + … + время · Время, + предложение",
+   "rule": "Точное время — обычно в конце, можно вынести вперёд.",
+   "examples": [
+    {
+     "en": "I'll see you tomorrow.",
+     "ru": "Увидимся завтра."
+    },
+    {
+     "en": "Tomorrow I'm flying to Denver.",
+     "ru": "Завтра я лечу в Денвер."
+    },
+    {
+     "en": "We moved here last year.",
+     "ru": "Мы переехали сюда в прошлом году."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv076d",
+   "letter": "D",
+   "title": "Направление перед местом и временем",
+   "level": "B2",
+   "form": "V + куда + где + когда",
+   "rule": "Порядок в конце: направление, место, время.",
+   "examples": [
+    {
+     "en": "She walked to the station in the rain yesterday.",
+     "ru": "Вчера она шла на вокзал под дождём."
+    },
+    {
+     "en": "We drove home after the party.",
+     "ru": "После вечеринки мы поехали домой."
+    },
+    {
+     "en": "He ran up the stairs.",
+     "ru": "Он взбежал по лестнице."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

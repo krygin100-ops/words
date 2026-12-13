@@ -1,0 +1,83 @@
+{
+ "id": "adv033",
+ "book": "adv",
+ "unit": 33,
+ "title": "Пересказ: that-придаточные",
+ "en": "reporting: that-clauses",
+ "section": "reported",
+ "file": "07_reported/adv033_reporting_that.json",
+ "cards": [
+  {
+   "id": "adv033a",
+   "letter": "A",
+   "title": "Глаголы + that",
+   "level": "B2",
+   "form": "explain / complain / admit / mention / point out + (that)…",
+   "rule": "Передают характер высказывания точнее, чем said.",
+   "examples": [
+    {
+     "en": "She complained that the room was cold.",
+     "ru": "Она пожаловалась, что в номере холодно."
+    },
+    {
+     "en": "He explained that the train was late.",
+     "ru": "Он объяснил, что поезд опоздал."
+    },
+    {
+     "en": "I mentioned that I was free.",
+     "ru": "Я упомянул, что свободен."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv033b",
+   "letter": "B",
+   "title": "Глаголы + кому + that",
+   "level": "B2",
+   "form": "tell / remind / warn / assure / inform + somebody + that…",
+   "rule": "У этих глаголов обязательно указываем, кому.",
+   "examples": [
+    {
+     "en": "She assured me that everything was fine.",
+     "ru": "Она заверила меня, что всё в порядке."
+    },
+    {
+     "en": "He reminded us that the shop closes at six.",
+     "ru": "Он напомнил нам, что магазин закрывается в шесть."
+    },
+    {
+     "en": "They informed us that the flight was delayed.",
+     "ru": "Нам сообщили, что рейс задерживается."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv033c",
+   "letter": "C",
+   "title": "Глаголы, где кому — только с to",
+   "level": "B2",
+   "form": "explain / say / mention / complain + to somebody + that…",
+   "rule": "С explain, say, mention человека ставим через to.",
+   "examples": [
+    {
+     "en": "He explained to me that it was a mistake.",
+     "ru": "Он объяснил мне, что это ошибка."
+    },
+    {
+     "en": "She said to us that she was leaving.",
+     "ru": "Она сказала нам, что уходит."
+    },
+    {
+     "en": "I complained to the manager that it was dirty.",
+     "ru": "Я пожаловался менеджеру, что грязно."
+    }
+   ],
+   "note": "Ошибка: He explained me…",
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv075",
+ "book": "adv",
+ "unit": 75,
+ "title": "Место наречий (2)",
+ "en": "adverb position (2)",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv075_adverb_position_2.json",
+ "cards": [
+  {
+   "id": "adv075a",
+   "letter": "A",
+   "title": "Наречия в начале для связи и акцента",
+   "level": "C1",
+   "form": "Then / Suddenly / Later / Fortunately + предложение",
+   "rule": "Многие наречия можно вынести в начало, чтобы связать с предыдущим или выделить.",
+   "examples": [
+    {
+     "en": "Suddenly, the lights went out.",
+     "ru": "Вдруг погас свет."
+    },
+    {
+     "en": "Later, we went for a walk.",
+     "ru": "Позже мы пошли гулять."
+    },
+    {
+     "en": "Fortunately, nobody was hurt.",
+     "ru": "К счастью, никто не пострадал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv075b",
+   "letter": "B",
+   "title": "Наречия частоты в начале — для акцента",
+   "level": "C1",
+   "form": "Sometimes / Usually / Often + предложение",
+   "rule": "Обычно они в середине, но в начале — с акцентом или для контраста.",
+   "examples": [
+    {
+     "en": "Sometimes I just want to be alone.",
+     "ru": "Иногда мне просто хочется побыть одному."
+    },
+    {
+     "en": "Usually, she's very calm.",
+     "ru": "Обычно она очень спокойная."
+    },
+    {
+     "en": "Often we don't realise it.",
+     "ru": "Часто мы этого не осознаём."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv075c",
+   "letter": "C",
+   "title": "Частотные фразы — в конце или начале",
+   "level": "C1",
+   "form": "as a rule / on many occasions / from time to time",
+   "rule": "Фразы из нескольких слов — не в середине.",
+   "examples": [
+    {
+     "en": "As a rule, I don't eat after eight.",
+     "ru": "Как правило, я не ем после восьми."
+    },
+    {
+     "en": "We meet from time to time.",
+     "ru": "Мы встречаемся время от времени."
+    },
+    {
+     "en": "On several occasions he was late.",
+     "ru": "Несколько раз он опаздывал."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

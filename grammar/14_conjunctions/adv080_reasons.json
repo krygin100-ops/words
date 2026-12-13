@@ -1,0 +1,107 @@
+{
+ "id": "adv080",
+ "book": "adv",
+ "unit": 80,
+ "title": "Причина: as, because, for, with",
+ "en": "reasons",
+ "section": "conj",
+ "file": "14_conjunctions/adv080_reasons.json",
+ "cards": [
+  {
+   "id": "adv080a",
+   "letter": "A",
+   "title": "because / because of",
+   "level": "A2",
+   "form": "because + предложение · because of + сущ.",
+   "rule": "Одно и то же, разная грамматика.",
+   "examples": [
+    {
+     "en": "I stayed home because I was sick.",
+     "ru": "Я остался дома, потому что заболел."
+    },
+    {
+     "en": "I stayed home because of the rain.",
+     "ru": "Я остался дома из-за дождя."
+    },
+    {
+     "en": "The flight was delayed because of fog.",
+     "ru": "Рейс задержали из-за тумана."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv080b",
+   "letter": "B",
+   "title": "so / so that: поэтому",
+   "level": "A2",
+   "form": "…, so … (результат) · so that (цель)",
+   "rule": "so — «поэтому», so that — «чтобы».",
+   "examples": [
+    {
+     "en": "It was late, so we went home.",
+     "ru": "Было поздно, поэтому мы пошли домой."
+    },
+    {
+     "en": "I left early so that I wouldn't be late.",
+     "ru": "Я вышел рано, чтобы не опоздать."
+    },
+    {
+     "en": "She was tired, so she went to bed.",
+     "ru": "Она устала, поэтому легла спать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv080c",
+   "letter": "C",
+   "title": "due to, owing to, thanks to",
+   "level": "B2",
+   "form": "due to / owing to + сущ. · thanks to (благодаря)",
+   "rule": "Официальнее, чем because of. thanks to — часто с хорошим результатом.",
+   "examples": [
+    {
+     "en": "The game was cancelled due to rain.",
+     "ru": "Игру отменили из-за дождя."
+    },
+    {
+     "en": "Thanks to you, we won.",
+     "ru": "Благодаря тебе мы победили."
+    },
+    {
+     "en": "Owing to illness, he missed school.",
+     "ru": "Из-за болезни он пропустил школу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv080d",
+   "letter": "D",
+   "title": "therefore, as a result, that's why",
+   "level": "B2",
+   "form": "Therefore · As a result · That's why",
+   "rule": "Связки следствия между предложениями.",
+   "examples": [
+    {
+     "en": "He was sick. Therefore, he didn't come.",
+     "ru": "Он болел. Поэтому не пришёл."
+    },
+    {
+     "en": "Prices rose. As a result, sales fell.",
+     "ru": "Цены выросли. В результате продажи упали."
+    },
+    {
+     "en": "I was tired. That's why I left early.",
+     "ru": "Я устал. Вот почему я ушёл рано."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "adv098",
+ "book": "adv",
+ "unit": 98,
+ "title": "Выделение: it- и what-придаточные",
+ "en": "focusing",
+ "section": "focus",
+ "file": "17_word_order_focus/adv098_focusing.json",
+ "cards": [
+  {
+   "id": "adv098a",
+   "letter": "A",
+   "title": "Выделение: It was … who / that",
+   "level": "C1",
+   "form": "It is / was + X + who / that + остальное",
+   "rule": "Выделяем одну часть предложения.",
+   "examples": [
+    {
+     "en": "It was Tom who broke the window.",
+     "ru": "Это Том разбил окно."
+    },
+    {
+     "en": "It's the price that worries me.",
+     "ru": "Меня беспокоит именно цена."
+    },
+    {
+     "en": "It was in Paris that we met.",
+     "ru": "Мы познакомились именно в Париже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098b",
+   "letter": "B",
+   "title": "Выделение: What I need is…",
+   "level": "C1",
+   "form": "What + subject + verb + is / was + X",
+   "rule": "Конструкция с what подчёркивает главное.",
+   "examples": [
+    {
+     "en": "What I need is a holiday.",
+     "ru": "Что мне нужно — так это отпуск."
+    },
+    {
+     "en": "What she said was true.",
+     "ru": "То, что она сказала, — правда."
+    },
+    {
+     "en": "What I love about it is the view.",
+     "ru": "Больше всего мне в нём нравится вид."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098c",
+   "letter": "C",
+   "title": "All I want is… · The thing is…",
+   "level": "B2",
+   "form": "All / The thing / The problem / The reason + is…",
+   "rule": "Похожие разговорные способы выделить мысль.",
+   "examples": [
+    {
+     "en": "All I want is some sleep.",
+     "ru": "Всё, чего я хочу, — поспать."
+    },
+    {
+     "en": "The problem is, we have no money.",
+     "ru": "Проблема в том, что у нас нет денег."
+    },
+    {
+     "en": "The reason I called is to say sorry.",
+     "ru": "Я позвонил, чтобы извиниться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098d",
+   "letter": "D",
+   "title": "Акцент голосом",
+   "level": "B2",
+   "form": "ударение на слове меняет смысл",
+   "rule": "В речи главное слово выделяют ударением.",
+   "examples": [
+    {
+     "en": "I didn't take your car. (это был кто-то другой)",
+     "ru": "Это не я взял твою машину."
+    },
+    {
+     "en": "I didn't take your car. (взял чужую)",
+     "ru": "Я взял не твою машину."
+    },
+    {
+     "en": "I didn't take your car. (а позаимствовал / сломал)",
+     "ru": "Я не брал твою машину."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098e",
+   "letter": "E",
+   "title": "do / did для усиления",
+   "level": "B2",
+   "form": "I do like it · She did call",
+   "rule": "Ударное do подчёркивает правду или контраст.",
+   "examples": [
+    {
+     "en": "I do love you.",
+     "ru": "Я правда тебя люблю."
+    },
+    {
+     "en": "He did say that!",
+     "ru": "Он действительно это сказал!"
+    },
+    {
+     "en": "Do come in.",
+     "ru": "Проходите, пожалуйста."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098f",
+   "letter": "F",
+   "title": "Порядок: старое в начало, новое в конец",
+   "level": "C1",
+   "form": "известное → новое",
+   "rule": "Предложение строится так, чтобы новая информация шла в конце.",
+   "examples": [
+    {
+     "en": "I bought a car. The car was cheap.",
+     "ru": "Я купил машину. Машина была дешёвой."
+    },
+    {
+     "en": "We stayed at a hotel. It was run by a family.",
+     "ru": "Мы жили в отеле. Его держала одна семья."
+    },
+    {
+     "en": "Our guide was Anna. She was born in Rome.",
+     "ru": "Нашим гидом была Анна. Она родилась в Риме."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv098g",
+   "letter": "G",
+   "title": "Выделение с myself и very",
+   "level": "B2",
+   "form": "the very + сущ. (= тот самый) · сущ. + itself",
+   "rule": "Ещё способы усилить слово.",
+   "examples": [
+    {
+     "en": "That's the very book I was looking for!",
+     "ru": "Это та самая книга, которую я искал!"
+    },
+    {
+     "en": "The town itself is small.",
+     "ru": "Сам город маленький."
+    },
+    {
+     "en": "She did it herself.",
+     "ru": "Она сделала это сама."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "adv072",
+ "book": "adv",
+ "unit": 72,
+ "title": "Сравнительная и превосходная: формы",
+ "en": "comparative / superlative forms",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv072_comparative_forms.json",
+ "cards": [
+  {
+   "id": "adv072a",
+   "letter": "A",
+   "title": "Сравнение: усилители",
+   "level": "B2",
+   "form": "much / far / way / a lot + сравн. · way — разговорное США",
+   "rule": "way перед сравнительной — очень разговорно: «гораздо».",
+   "examples": [
+    {
+     "en": "This one is way better.",
+     "ru": "Этот в разы лучше."
+    },
+    {
+     "en": "It's a lot cheaper.",
+     "ru": "Это намного дешевле."
+    },
+    {
+     "en": "She's far more experienced.",
+     "ru": "У неё гораздо больше опыта."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072b",
+   "letter": "B",
+   "title": "more / less + существительное",
+   "level": "B2",
+   "form": "more / less / fewer + сущ. + than",
+   "rule": "Сравнение количества.",
+   "examples": [
+    {
+     "en": "I have more time than you.",
+     "ru": "У меня больше времени, чем у тебя."
+    },
+    {
+     "en": "We use less water now.",
+     "ru": "Сейчас мы тратим меньше воды."
+    },
+    {
+     "en": "There are fewer cars on Sunday.",
+     "ru": "В воскресенье машин меньше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072c",
+   "letter": "C",
+   "title": "Сравнение наречий",
+   "level": "B2",
+   "form": "more carefully · faster · harder · better",
+   "rule": "Наречия на -ly — через more; короткие — -er.",
+   "examples": [
+    {
+     "en": "Drive more carefully.",
+     "ru": "Езжай осторожнее."
+    },
+    {
+     "en": "She works harder than anyone.",
+     "ru": "Она работает усерднее всех."
+    },
+    {
+     "en": "Can you come earlier?",
+     "ru": "Можешь прийти пораньше?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072d",
+   "letter": "D",
+   "title": "Превосходная: усилители",
+   "level": "B2",
+   "form": "by far / easily / much + the + превосх.",
+   "rule": "«Безусловно самый».",
+   "examples": [
+    {
+     "en": "She's by far the best player.",
+     "ru": "Она безусловно лучшая игрок."
+    },
+    {
+     "en": "It's easily the biggest mall in the city.",
+     "ru": "Это без сомнения самый большой торговый центр в городе."
+    },
+    {
+     "en": "That's much the best option.",
+     "ru": "Это гораздо лучший вариант."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072e",
+   "letter": "E",
+   "title": "the second / third + превосходная",
+   "level": "B2",
+   "form": "the second / third + adj-est",
+   "rule": "«Второй по…».",
+   "examples": [
+    {
+     "en": "It's the second largest city in the US.",
+     "ru": "Это второй по величине город США."
+    },
+    {
+     "en": "He's the third richest man in the world.",
+     "ru": "Он третий по богатству человек в мире."
+    },
+    {
+     "en": "It's the second most popular app.",
+     "ru": "Это второе по популярности приложение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072f",
+   "letter": "F",
+   "title": "most без the: очень",
+   "level": "C1",
+   "form": "a most + adj (= очень, официально)",
+   "rule": "most без the может значить «чрезвычайно».",
+   "examples": [
+    {
+     "en": "It was a most interesting talk.",
+     "ru": "Это был чрезвычайно интересный доклад."
+    },
+    {
+     "en": "You've been most helpful.",
+     "ru": "Вы очень помогли."
+    },
+    {
+     "en": "That's most kind of you.",
+     "ru": "Это очень любезно с вашей стороны."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

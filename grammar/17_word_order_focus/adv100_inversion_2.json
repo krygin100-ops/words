@@ -1,0 +1,83 @@
+{
+ "id": "adv100",
+ "book": "adv",
+ "unit": 100,
+ "title": "Инверсия (2)",
+ "en": "inversion (2)",
+ "section": "focus",
+ "file": "17_word_order_focus/adv100_inversion_2.json",
+ "cards": [
+  {
+   "id": "adv100a",
+   "letter": "A",
+   "title": "Инверсия после места",
+   "level": "C1",
+   "form": "Место + verb + subject (с глаголами движения)",
+   "rule": "В описаниях и рассказах: выносим место вперёд.",
+   "examples": [
+    {
+     "en": "Here comes the bus.",
+     "ru": "Вот и автобус."
+    },
+    {
+     "en": "On the hill stood an old castle.",
+     "ru": "На холме стоял старый замок."
+    },
+    {
+     "en": "In walked Tom.",
+     "ru": "И тут вошёл Том."
+    }
+   ],
+   "note": "С местоимением порядок прямой: Here it comes. There she is.",
+   "image": null
+  },
+  {
+   "id": "adv100b",
+   "letter": "B",
+   "title": "Here / There + be",
+   "level": "B1",
+   "form": "Here is / Here are · There goes…",
+   "rule": "Указываем на появление.",
+   "examples": [
+    {
+     "en": "Here's your coffee.",
+     "ru": "Вот твой кофе."
+    },
+    {
+     "en": "Here are the keys.",
+     "ru": "Вот ключи."
+    },
+    {
+     "en": "There goes my bus!",
+     "ru": "Вот и уехал мой автобус!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv100c",
+   "letter": "C",
+   "title": "Инверсия в сравнениях",
+   "level": "C1",
+   "form": "…, as did / as does + subject",
+   "rule": "После as и than иногда инверсия.",
+   "examples": [
+    {
+     "en": "She was nervous, as was everyone else.",
+     "ru": "Она нервничала, как и все."
+    },
+    {
+     "en": "He works harder than does his brother.",
+     "ru": "Он работает усерднее брата."
+    },
+    {
+     "en": "Prices rose, as did salaries.",
+     "ru": "Цены выросли, как и зарплаты."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

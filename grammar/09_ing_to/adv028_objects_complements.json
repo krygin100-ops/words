@@ -1,0 +1,83 @@
+{
+ "id": "adv028",
+ "book": "adv",
+ "unit": 28,
+ "title": "Глаголы, дополнения и описания",
+ "en": "verbs, objects, complements",
+ "section": "verbforms",
+ "file": "09_ing_to/adv028_objects_complements.json",
+ "cards": [
+  {
+   "id": "adv028a",
+   "letter": "A",
+   "title": "Глаголы с дополнением и без",
+   "level": "B2",
+   "form": "open the door (с дополнением) · The door opened (без)",
+   "rule": "Многие глаголы бывают и с дополнением, и без него, смысл меняется: кто-то делает / само происходит.",
+   "examples": [
+    {
+     "en": "She opened the door. / The door opened.",
+     "ru": "Она открыла дверь. / Дверь открылась."
+    },
+    {
+     "en": "I broke the glass. / The glass broke.",
+     "ru": "Я разбил стакан. / Стакан разбился."
+    },
+    {
+     "en": "They're selling the house. / The house sold quickly.",
+     "ru": "Они продают дом. / Дом быстро продался."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv028b",
+   "letter": "B",
+   "title": "Глаголы, которым нужно дополнение",
+   "level": "B2",
+   "form": "enjoy / like / need / want + дополнение (обязательно)",
+   "rule": "Некоторые глаголы без дополнения не употребляются.",
+   "examples": [
+    {
+     "en": "Did you enjoy the party?",
+     "ru": "Тебе понравилась вечеринка?"
+    },
+    {
+     "en": "I really enjoyed myself.",
+     "ru": "Я отлично провёл время."
+    },
+    {
+     "en": "She likes it here.",
+     "ru": "Ей здесь нравится."
+    }
+   ],
+   "note": "Ошибка: Did you enjoy? I like.",
+   "image": null
+  },
+  {
+   "id": "adv028c",
+   "letter": "C",
+   "title": "Дополнение + прилагательное или существительное",
+   "level": "C1",
+   "form": "make / find / consider / call / keep + object + adj / noun",
+   "rule": "После дополнения может стоять описание.",
+   "examples": [
+    {
+     "en": "The news made her happy.",
+     "ru": "Новость её обрадовала."
+    },
+    {
+     "en": "They elected him president.",
+     "ru": "Его избрали президентом."
+    },
+    {
+     "en": "Keep the door closed.",
+     "ru": "Держите дверь закрытой."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

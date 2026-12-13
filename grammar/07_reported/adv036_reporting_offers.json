@@ -1,0 +1,107 @@
+{
+ "id": "adv036",
+ "book": "adv",
+ "unit": 36,
+ "title": "Пересказ предложений, приказов, намерений",
+ "en": "reporting offers, orders",
+ "section": "reported",
+ "file": "07_reported/adv036_reporting_offers.json",
+ "cards": [
+  {
+   "id": "adv036a",
+   "letter": "A",
+   "title": "Глаголы сообщения + to V",
+   "level": "B2",
+   "form": "agree / refuse / promise / offer / threaten + to V",
+   "rule": "Вместо said используем точный глагол, который передаёт суть.",
+   "examples": [
+    {
+     "en": "He promised to call.",
+     "ru": "Он пообещал позвонить."
+    },
+    {
+     "en": "She refused to answer.",
+     "ru": "Она отказалась отвечать."
+    },
+    {
+     "en": "They offered to drive us home.",
+     "ru": "Они предложили подвезти нас домой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv036b",
+   "letter": "B",
+   "title": "Глаголы + кому + to V",
+   "level": "B2",
+   "form": "advise / warn / remind / encourage / persuade + somebody + to V",
+   "rule": "Советовали, предупредили, напомнили, уговорили.",
+   "examples": [
+    {
+     "en": "She reminded me to buy milk.",
+     "ru": "Она напомнила мне купить молоко."
+    },
+    {
+     "en": "He warned us not to go there.",
+     "ru": "Он предупредил нас не ходить туда."
+    },
+    {
+     "en": "They persuaded me to stay.",
+     "ru": "Они уговорили меня остаться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv036c",
+   "letter": "C",
+   "title": "Глаголы + -ing",
+   "level": "B2",
+   "form": "admit / deny / suggest / recommend + V-ing",
+   "rule": "После этих глаголов — -ing.",
+   "examples": [
+    {
+     "en": "He admitted taking the money.",
+     "ru": "Он признался, что взял деньги."
+    },
+    {
+     "en": "She denied breaking the vase.",
+     "ru": "Она отрицала, что разбила вазу."
+    },
+    {
+     "en": "They recommended booking early.",
+     "ru": "Они посоветовали бронировать заранее."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv036d",
+   "letter": "D",
+   "title": "Глаголы + предлог + -ing",
+   "level": "B2",
+   "form": "apologise for · accuse of · insist on · blame for + V-ing",
+   "rule": "Глагол с предлогом, дальше -ing.",
+   "examples": [
+    {
+     "en": "He apologised for being late.",
+     "ru": "Он извинился за опоздание."
+    },
+    {
+     "en": "She accused me of lying.",
+     "ru": "Она обвинила меня во лжи."
+    },
+    {
+     "en": "They insisted on paying.",
+     "ru": "Они настояли на том, чтобы заплатить."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv068",
+ "book": "adv",
+ "unit": 68,
+ "title": "Градуируемые и неградуируемые (2)",
+ "en": "gradable adjectives (2)",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv068_gradable_2.json",
+ "cards": [
+  {
+   "id": "adv068a",
+   "letter": "A",
+   "title": "Сравнительные через and: всё более",
+   "level": "B2",
+   "form": "сравн. + and + сравн. · more and more + adj",
+   "rule": "Нарастающая степень.",
+   "examples": [
+    {
+     "en": "It's getting colder and colder.",
+     "ru": "Становится всё холоднее."
+    },
+    {
+     "en": "The film became more and more boring.",
+     "ru": "Фильм становился всё скучнее."
+    },
+    {
+     "en": "Prices are getting higher and higher.",
+     "ru": "Цены всё растут."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv068b",
+   "letter": "B",
+   "title": "Неградуируемые: dead, unique, perfect",
+   "level": "B2",
+   "form": "dead · unique · perfect · impossible · married — без very",
+   "rule": "Их нельзя быть «немного» или «очень».",
+   "examples": [
+    {
+     "en": "The plan is impossible.",
+     "ru": "План невыполним."
+    },
+    {
+     "en": "This painting is unique.",
+     "ru": "Эта картина уникальна."
+    },
+    {
+     "en": "Everything was perfect.",
+     "ru": "Всё было идеально."
+    }
+   ],
+   "note": "Не very unique; можно almost / absolutely: almost impossible.",
+   "image": null
+  },
+  {
+   "id": "adv068c",
+   "letter": "C",
+   "title": "Наречия с неградуируемыми",
+   "level": "C1",
+   "form": "almost / nearly / completely / totally / utterly + неградуир.",
+   "rule": "Неградуируемые усиливают «абсолютными» наречиями.",
+   "examples": [
+    {
+     "en": "It's almost impossible.",
+     "ru": "Это почти невозможно."
+    },
+    {
+     "en": "She's totally exhausted.",
+     "ru": "Она совершенно вымотана."
+    },
+    {
+     "en": "The idea is completely ridiculous.",
+     "ru": "Идея совершенно нелепая."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

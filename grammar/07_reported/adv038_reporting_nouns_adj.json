@@ -1,0 +1,83 @@
+{
+ "id": "adv038",
+ "book": "adv",
+ "unit": 38,
+ "title": "Пересказ через существительные и прилагательные",
+ "en": "reporting with nouns / adjectives",
+ "section": "reported",
+ "file": "07_reported/adv038_reporting_nouns_adj.json",
+ "cards": [
+  {
+   "id": "adv038a",
+   "letter": "A",
+   "title": "Существительное + that: the idea that…",
+   "level": "C1",
+   "form": "the fact / news / idea / claim / belief + that …",
+   "rule": "Пересказ мысли через существительное. that обычно не опускают.",
+   "examples": [
+    {
+     "en": "The news that he'd resigned surprised everyone.",
+     "ru": "Новость о том, что он ушёл в отставку, всех удивила."
+    },
+    {
+     "en": "I like the idea that we could work from home.",
+     "ru": "Мне нравится идея, что можно работать из дома."
+    },
+    {
+     "en": "There's a rumour that the shop is closing.",
+     "ru": "Ходит слух, что магазин закрывается."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv038b",
+   "letter": "B",
+   "title": "Существительное + to V: a promise to…",
+   "level": "C1",
+   "form": "a decision / promise / offer / refusal / attempt + to V",
+   "rule": "Существительные от глаголов, которые требуют to.",
+   "examples": [
+    {
+     "en": "Her decision to quit shocked us.",
+     "ru": "Её решение уволиться нас потрясло."
+    },
+    {
+     "en": "He made a promise to call.",
+     "ru": "Он пообещал позвонить."
+    },
+    {
+     "en": "Thanks for the offer to help.",
+     "ru": "Спасибо за предложение помочь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv038c",
+   "letter": "C",
+   "title": "Прилагательное + that / wh-",
+   "level": "C1",
+   "form": "sure / aware / afraid + that · not sure / doubtful + whether / what",
+   "rule": "Уверенность — that, сомнение — wh-.",
+   "examples": [
+    {
+     "en": "I'm aware that it's late.",
+     "ru": "Я понимаю, что уже поздно."
+    },
+    {
+     "en": "I'm not sure whether she'll come.",
+     "ru": "Не уверен, придёт ли она."
+    },
+    {
+     "en": "He was doubtful whether it would work.",
+     "ru": "Он сомневался, сработает ли это."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

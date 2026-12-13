@@ -1,0 +1,83 @@
+{
+ "id": "adv046",
+ "book": "adv",
+ "unit": 46,
+ "title": "a / an, the и без артикля (2)",
+ "en": "articles (2)",
+ "section": "articles",
+ "file": "10_articles_nouns/adv046_articles_2.json",
+ "cards": [
+  {
+   "id": "adv046a",
+   "letter": "A",
+   "title": "Без артикля в парах",
+   "level": "B2",
+   "form": "day and night · husband and wife · from top to bottom",
+   "rule": "В устойчивых парах артикли опускают.",
+   "examples": [
+    {
+     "en": "They worked day and night.",
+     "ru": "Они работали день и ночь."
+    },
+    {
+     "en": "They're husband and wife.",
+     "ru": "Они муж и жена."
+    },
+    {
+     "en": "We searched the house from top to bottom.",
+     "ru": "Мы обыскали дом сверху донизу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv046b",
+   "letter": "B",
+   "title": "Транспорт с by — без артикля",
+   "level": "A2",
+   "form": "by car · by bus · by plane · on foot",
+   "rule": "После by артикль не ставим.",
+   "examples": [
+    {
+     "en": "I go to work by bus.",
+     "ru": "Я езжу на работу на автобусе."
+    },
+    {
+     "en": "We came by car.",
+     "ru": "Мы приехали на машине."
+    },
+    {
+     "en": "It's ten minutes on foot.",
+     "ru": "Это десять минут пешком."
+    }
+   ],
+   "note": "by car, но in my car / on the bus.",
+   "image": null
+  },
+  {
+   "id": "adv046c",
+   "letter": "C",
+   "title": "Должности без артикля",
+   "level": "B2",
+   "form": "be elected president · became captain",
+   "rule": "Уникальная должность после be, become, elect — без артикля.",
+   "examples": [
+    {
+     "en": "She was elected mayor.",
+     "ru": "Её избрали мэром."
+    },
+    {
+     "en": "He became captain of the team.",
+     "ru": "Он стал капитаном команды."
+    },
+    {
+     "en": "Biden was president then.",
+     "ru": "Тогда президентом был Байден."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

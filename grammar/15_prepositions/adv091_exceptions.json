@@ -1,0 +1,83 @@
+{
+ "id": "adv091",
+ "book": "adv",
+ "unit": 91,
+ "title": "Исключения: except, apart from, but for",
+ "en": "exceptions",
+ "section": "preps",
+ "file": "15_prepositions/adv091_exceptions.json",
+ "cards": [
+  {
+   "id": "adv091a",
+   "letter": "A",
+   "title": "except / except for",
+   "level": "B2",
+   "form": "except (for) + сущ. · except + предлог / to V / that",
+   "rule": "Перед существительным — except или except for; перед предлогом и предложением — только except.",
+   "examples": [
+    {
+     "en": "Everyone came except (for) Tom.",
+     "ru": "Пришли все, кроме Тома."
+    },
+    {
+     "en": "The shop is open every day except on Sunday.",
+     "ru": "Магазин работает каждый день, кроме воскресенья."
+    },
+    {
+     "en": "There's nothing to do except wait.",
+     "ru": "Остаётся только ждать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv091b",
+   "letter": "B",
+   "title": "apart from / besides",
+   "level": "B2",
+   "form": "apart from = except · apart from / besides = кроме того, ещё",
+   "rule": "apart from — и «кроме», и «помимо».",
+   "examples": [
+    {
+     "en": "Apart from Tom, everyone came.",
+     "ru": "Кроме Тома, пришли все."
+    },
+    {
+     "en": "Apart from tennis, she plays golf.",
+     "ru": "Помимо тенниса она играет в гольф."
+    },
+    {
+     "en": "Besides English, he speaks Spanish.",
+     "ru": "Кроме английского, он говорит по-испански."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv091c",
+   "letter": "C",
+   "title": "but for: если бы не",
+   "level": "C1",
+   "form": "but for + сущ. (= если бы не)",
+   "rule": "Не путаем с except for.",
+   "examples": [
+    {
+     "en": "But for your help, we'd have failed.",
+     "ru": "Если бы не твоя помощь, мы бы провалились."
+    },
+    {
+     "en": "But for the rain, the day was perfect.",
+     "ru": "Если бы не дождь, день был бы идеальным."
+    },
+    {
+     "en": "Except for one mistake, the test was good.",
+     "ru": "Если не считать одной ошибки, тест хороший."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

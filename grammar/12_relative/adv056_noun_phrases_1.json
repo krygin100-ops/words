@@ -1,0 +1,83 @@
+{
+ "id": "adv056",
+ "book": "adv",
+ "unit": 56,
+ "title": "Дополнительная информация к существительному (1)",
+ "en": "adding information (1)",
+ "section": "relative",
+ "file": "12_relative/adv056_noun_phrases_1.json",
+ "cards": [
+  {
+   "id": "adv056a",
+   "letter": "A",
+   "title": "Приложение: Tom, my neighbour, …",
+   "level": "B2",
+   "form": "сущ., + другое сущ. (пояснение), …",
+   "rule": "Второе существительное поясняет первое, обычно через запятые.",
+   "examples": [
+    {
+     "en": "Tom, my neighbour, fixed my car.",
+     "ru": "Том, мой сосед, починил мне машину."
+    },
+    {
+     "en": "Paris, the capital of France, is beautiful.",
+     "ru": "Париж, столица Франции, прекрасен."
+    },
+    {
+     "en": "My boss, a very kind man, gave me a day off.",
+     "ru": "Мой начальник, очень добрый человек, дал мне выходной."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv056b",
+   "letter": "B",
+   "title": "Без артикля перед известной должностью",
+   "level": "C1",
+   "form": "the singer Adele · Adele, the singer · the US president",
+   "rule": "Профессия перед именем — без запятых.",
+   "examples": [
+    {
+     "en": "We met the actor Tom Hanks.",
+     "ru": "Мы встретили актёра Тома Хэнкса."
+    },
+    {
+     "en": "The writer Stephen King lives in Maine.",
+     "ru": "Писатель Стивен Кинг живёт в Мэне."
+    },
+    {
+     "en": "My friend Jake is a pilot.",
+     "ru": "Мой друг Джейк — пилот."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv056c",
+   "letter": "C",
+   "title": "namely, that is, i.e.",
+   "level": "C1",
+   "form": "…, namely / that is (to say) / i.e. + уточнение",
+   "rule": "Уточняем, что именно имеем в виду.",
+   "examples": [
+    {
+     "en": "Only one person can help, namely you.",
+     "ru": "Помочь может только один человек, а именно ты."
+    },
+    {
+     "en": "Use the side door, that is, the one by the car park.",
+     "ru": "Пользуйтесь боковой дверью, то есть той, что у парковки."
+    },
+    {
+     "en": "Bring ID, i.e. a passport or driving licence.",
+     "ru": "Возьмите удостоверение, то есть паспорт или права."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

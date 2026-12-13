@@ -1,0 +1,83 @@
+{
+ "id": "adv059",
+ "book": "adv",
+ "unit": 59,
+ "title": "Причастные обороты (2): on -ing, by -ing, with",
+ "en": "participle clauses (2)",
+ "section": "relative",
+ "file": "12_relative/adv059_participle_adverbial_2.json",
+ "cards": [
+  {
+   "id": "adv059a",
+   "letter": "A",
+   "title": "on / after / before + -ing",
+   "level": "C1",
+   "form": "on + V-ing (= как только) · after / before + V-ing",
+   "rule": "on -ing — «по возвращении, сразу после».",
+   "examples": [
+    {
+     "en": "On arriving home, I made tea.",
+     "ru": "Придя домой, я сразу заварил чай."
+    },
+    {
+     "en": "After leaving school, she travelled.",
+     "ru": "После школы она путешествовала."
+    },
+    {
+     "en": "Before signing, read the contract.",
+     "ru": "Прежде чем подписать, прочитайте договор."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv059b",
+   "letter": "B",
+   "title": "by / in + -ing",
+   "level": "C1",
+   "form": "by + V-ing (каким способом) · in + V-ing (делая это)",
+   "rule": "by — способ; in — в процессе.",
+   "examples": [
+    {
+     "en": "You can save money by cooking at home.",
+     "ru": "Можно экономить, готовя дома."
+    },
+    {
+     "en": "In trying to help, he made it worse.",
+     "ru": "Пытаясь помочь, он сделал только хуже."
+    },
+    {
+     "en": "She got fit by running every day.",
+     "ru": "Она пришла в форму, бегая каждый день."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv059c",
+   "letter": "C",
+   "title": "with + кто-то + -ing: так как",
+   "level": "C1",
+   "form": "with + сущ. + V-ing (= поскольку)",
+   "rule": "Разговорно: причина через with.",
+   "examples": [
+    {
+     "en": "With Louise living abroad, we rarely see her.",
+     "ru": "Поскольку Луиза живёт за границей, мы редко её видим."
+    },
+    {
+     "en": "With prices rising, people spend less.",
+     "ru": "Раз цены растут, люди тратят меньше."
+    },
+    {
+     "en": "What with the rain and the traffic, we were late.",
+     "ru": "Из-за дождя и пробок мы опоздали."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

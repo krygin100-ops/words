@@ -1,0 +1,107 @@
+{
+ "id": "adv055",
+ "book": "adv",
+ "unit": 55,
+ "title": "Предлоги в придаточных",
+ "en": "prepositions in relative clauses",
+ "section": "relative",
+ "file": "12_relative/adv055_prep_relative.json",
+ "cards": [
+  {
+   "id": "adv055a",
+   "letter": "A",
+   "title": "Предлог перед which / whom — официально",
+   "level": "B2",
+   "form": "сущ. + предлог + which / whom",
+   "rule": "В официальной речи предлог ставят перед which / whom.",
+   "examples": [
+    {
+     "en": "The town in which I grew up is small.",
+     "ru": "Город, в котором я вырос, маленький."
+    },
+    {
+     "en": "The woman to whom I spoke was helpful.",
+     "ru": "Женщина, с которой я говорил, помогла мне."
+    },
+    {
+     "en": "This is the issue about which we disagree.",
+     "ru": "Это вопрос, по которому мы расходимся."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv055b",
+   "letter": "B",
+   "title": "Предлог в конце — разговорно",
+   "level": "B1",
+   "form": "сущ. + (that / who) + … + предлог",
+   "rule": "В обычной речи предлог в конце, связку можно опустить.",
+   "examples": [
+    {
+     "en": "The town I grew up in is small.",
+     "ru": "Город, где я вырос, маленький."
+    },
+    {
+     "en": "The woman I spoke to was helpful.",
+     "ru": "Женщина, с которой я говорил, помогла мне."
+    },
+    {
+     "en": "That's the issue we disagree about.",
+     "ru": "Это вопрос, по которому мы расходимся."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv055c",
+   "letter": "C",
+   "title": "После предлога — whom, не who; which, не that",
+   "level": "B2",
+   "form": "предлог + whom / which (не who / that)",
+   "rule": "Если предлог впереди, нельзя who и that.",
+   "examples": [
+    {
+     "en": "the man with whom she works (не with who)",
+     "ru": "мужчина, с которым она работает"
+    },
+    {
+     "en": "the house in which they live (не in that)",
+     "ru": "дом, в котором они живут"
+    },
+    {
+     "en": "the people to whom I wrote",
+     "ru": "люди, которым я написал"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv055d",
+   "letter": "D",
+   "title": "of which, of whom: часть группы",
+   "level": "C1",
+   "form": "number / some / all / both + of which / of whom",
+   "rule": "Часть или количество в придаточном.",
+   "examples": [
+    {
+     "en": "She has two sons, both of whom are doctors.",
+     "ru": "У неё два сына, оба врачи."
+    },
+    {
+     "en": "He wrote ten books, three of which became films.",
+     "ru": "Он написал десять книг, три из них экранизировали."
+    },
+    {
+     "en": "We tried several, none of which worked.",
+     "ru": "Мы попробовали несколько, ни одна не сработала."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

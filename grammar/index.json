@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 1026,
+ "total": 1075,
  "sections": [
   {
    "id": "present",
@@ -67,8 +67,8 @@
      "id": "adv001",
      "book": "adv",
      "unit": 1,
-     "title": "Углубление: Present Simple и Continuous (1)",
-     "en": "present simple / continuous (1)",
+     "title": "Present Continuous и Simple (1): state-глаголы, перформативы",
+     "en": "present continuous / simple (1)",
      "file": "01_present/adv001_present_1.json",
      "count": 4
     },
@@ -76,8 +76,8 @@
      "id": "adv002",
      "book": "adv",
      "unit": 2,
-     "title": "Углубление: Present Simple и Continuous (2)",
-     "en": "present simple / continuous (2)",
+     "title": "Present Continuous и Simple (2): рассказы, содержание книг",
+     "en": "present continuous / simple (2)",
      "file": "01_present/adv002_present_2.json",
      "count": 5
     },
@@ -85,9 +85,9 @@
      "id": "adv004",
      "book": "adv",
      "unit": 4,
-     "title": "Углубление: прошедшие в рассказе",
-     "en": "past tenses in narrative",
-     "file": "01_present/adv004_past_narrative.json",
+     "title": "Past Continuous и Past Simple",
+     "en": "past continuous / past simple",
+     "file": "01_present/adv004_past_cont.json",
      "count": 4
     }
    ]
@@ -97,7 +97,7 @@
    "folder": "02_perfect",
    "title": "Present Perfect и прошедшее",
    "en": "Present perfect and past",
-   "count": 82,
+   "count": 84,
    "topics": [
     {
      "id": "gu007",
@@ -211,54 +211,54 @@
      "id": "adv003",
      "book": "adv",
      "unit": 3,
-     "title": "Углубление: Present Perfect и Past Simple",
-     "en": "present perfect / past simple",
-     "file": "02_perfect/adv003_pp_past_1.json",
+     "title": "Past Simple и Present Perfect",
+     "en": "past simple / present perfect",
+     "file": "02_perfect/adv003_past_pp.json",
      "count": 4
     },
     {
      "id": "adv005",
      "book": "adv",
      "unit": 5,
-     "title": "Углубление: Present Perfect Continuous",
-     "en": "present perfect continuous",
-     "file": "02_perfect/adv005_ppc.json",
+     "title": "Past Perfect и Past Simple",
+     "en": "past perfect / past simple",
+     "file": "02_perfect/adv005_past_perfect.json",
      "count": 4
     },
     {
      "id": "adv006",
      "book": "adv",
      "unit": 6,
-     "title": "Углубление: Past Continuous и Past Simple",
-     "en": "past continuous / past simple",
-     "file": "02_perfect/adv006_past_cont.json",
+     "title": "Present Perfect Continuous и Present Perfect",
+     "en": "present perfect continuous",
+     "file": "02_perfect/adv006_ppc.json",
      "count": 4
     },
     {
      "id": "adv007",
      "book": "adv",
      "unit": 7,
-     "title": "Углубление: Past Perfect",
-     "en": "past perfect",
-     "file": "02_perfect/adv007_past_perfect.json",
-     "count": 4
+     "title": "Past Perfect Continuous, Past Perfect, Past Continuous",
+     "en": "past perfect continuous",
+     "file": "02_perfect/adv007_past_perfect_cont.json",
+     "count": 5
     },
     {
      "id": "adv008",
      "book": "adv",
      "unit": 8,
-     "title": "Углубление: Past Perfect Continuous",
-     "en": "past perfect continuous",
-     "file": "02_perfect/adv008_past_perfect_cont.json",
-     "count": 3
+     "title": "Настоящее и прошедшее: обзор и рассказ",
+     "en": "present and past: review",
+     "file": "02_perfect/adv008_tenses_review.json",
+     "count": 4
     },
     {
      "id": "adv016",
      "book": "adv",
      "unit": 16,
-     "title": "Углубление: will / would о привычках, used to",
-     "en": "would / used to",
-     "file": "02_perfect/adv016_would_used_to.json",
+     "title": "will, would и used to",
+     "en": "will / would / used to",
+     "file": "02_perfect/adv016_will_would_used_to.json",
      "count": 4
     }
    ]
@@ -508,8 +508,8 @@
      "id": "adv015",
      "book": "adv",
      "unit": 15,
-     "title": "Углубление: can, could, be allowed to",
-     "en": "can / could / be allowed to",
+     "title": "can, could, be able to, be allowed to",
+     "en": "can / could / be able to",
      "file": "04_modals/adv015_can_could_allowed.json",
      "count": 4
     },
@@ -517,16 +517,16 @@
      "id": "adv017",
      "book": "adv",
      "unit": 17,
-     "title": "Углубление: may, might, could — возможность",
-     "en": "may / might / could",
-     "file": "04_modals/adv017_may_might_could.json",
+     "title": "may и might",
+     "en": "may / might",
+     "file": "04_modals/adv017_may_might.json",
      "count": 4
     },
     {
      "id": "adv018",
      "book": "adv",
      "unit": 18,
-     "title": "Углубление: must и have to",
+     "title": "must и have (got) to",
      "en": "must / have to",
      "file": "04_modals/adv018_must_have_to.json",
      "count": 3
@@ -535,7 +535,7 @@
      "id": "adv019",
      "book": "adv",
      "unit": 19,
-     "title": "Углубление: need, needn't, don't need to",
+     "title": "need(n't), don't need to, don't have to",
      "en": "need",
      "file": "04_modals/adv019_need.json",
      "count": 3
@@ -544,7 +544,7 @@
      "id": "adv020",
      "book": "adv",
      "unit": 20,
-     "title": "Углубление: should и ought to",
+     "title": "should, ought to, had better",
      "en": "should / ought to",
      "file": "04_modals/adv020_should_ought.json",
      "count": 3
@@ -598,7 +598,7 @@
      "id": "adv083",
      "book": "adv",
      "unit": 83,
-     "title": "Углубление: если — реальные условия",
+     "title": "if (1)",
      "en": "if (1)",
      "file": "05_if_wish/adv083_if_1.json",
      "count": 4
@@ -607,7 +607,7 @@
      "id": "adv084",
      "book": "adv",
      "unit": 84,
-     "title": "Углубление: инверсия, if it weren't for",
+     "title": "if (2)",
      "en": "if (2)",
      "file": "05_if_wish/adv084_if_2.json",
      "count": 4
@@ -616,8 +616,8 @@
      "id": "adv085",
      "book": "adv",
      "unit": 85,
-     "title": "If I were you; were to; imagine",
-     "en": "if I were you / were to",
+     "title": "If I were you; imagine he were to win",
+     "en": "if I were you",
      "file": "05_if_wish/adv085_if_were.json",
      "count": 4
     },
@@ -625,7 +625,7 @@
      "id": "adv086",
      "book": "adv",
      "unit": 86,
-     "title": "unless, provided, even if, whether",
+     "title": "if … not и unless; if и whether",
      "en": "unless / whether",
      "file": "05_if_wish/adv086_unless_whether.json",
      "count": 5
@@ -697,7 +697,7 @@
      "id": "adv022",
      "book": "adv",
      "unit": 22,
-     "title": "Углубление: какие глаголы дают пассив",
+     "title": "Как строится пассив (1)",
      "en": "forming passives (1)",
      "file": "06_passive/adv022_passive_forming_1.json",
      "count": 4
@@ -706,7 +706,7 @@
      "id": "adv023",
      "book": "adv",
      "unit": 23,
-     "title": "Углубление: фразовые глаголы и need в пассиве",
+     "title": "Как строится пассив (2): -ing и to",
      "en": "forming passives (2)",
      "file": "06_passive/adv023_passive_forming_2.json",
      "count": 3
@@ -724,7 +724,7 @@
      "id": "adv025",
      "book": "adv",
      "unit": 25,
-     "title": "Углубление: is known to, there is said to be",
+     "title": "Пассив в пересказе: It is said that…",
      "en": "reporting with passives",
      "file": "06_passive/adv025_passive_reporting.json",
      "count": 3
@@ -736,7 +736,7 @@
    "folder": "07_reported",
    "title": "Косвенная речь",
    "en": "Reported speech",
-   "count": 36,
+   "count": 39,
    "topics": [
     {
      "id": "gu047",
@@ -760,72 +760,72 @@
      "id": "adv032",
      "book": "adv",
      "unit": 32,
-     "title": "Углубление: когда сдвигать время",
-     "en": "reporting: tenses",
-     "file": "07_reported/adv032_reported_tenses.json",
-     "count": 3
+     "title": "Пересказ слов и мыслей",
+     "en": "reporting words and thoughts",
+     "file": "07_reported/adv032_reporting_words.json",
+     "count": 6
     },
     {
      "id": "adv033",
      "book": "adv",
      "unit": 33,
-     "title": "Модальные в косвенной речи",
-     "en": "reporting: modals",
-     "file": "07_reported/adv033_reported_modals.json",
+     "title": "Пересказ: that-придаточные",
+     "en": "reporting: that-clauses",
+     "file": "07_reported/adv033_reporting_that.json",
      "count": 3
     },
     {
      "id": "adv034",
      "book": "adv",
      "unit": 34,
-     "title": "Глаголы сообщения: + to / + -ing",
-     "en": "reporting verbs (1)",
-     "file": "07_reported/adv034_reporting_verbs_to_ing.json",
+     "title": "Глагол + wh-придаточное: if, whether",
+     "en": "verb + wh-clause",
+     "file": "07_reported/adv034_verb_wh.json",
      "count": 4
     },
     {
      "id": "adv035",
      "book": "adv",
      "unit": 35,
-     "title": "Глаголы сообщения: + that",
-     "en": "reporting verbs (2)",
-     "file": "07_reported/adv035_reporting_verbs_that.json",
+     "title": "Выбор времени в пересказе",
+     "en": "tense choice in reporting",
+     "file": "07_reported/adv035_reporting_tenses.json",
      "count": 3
     },
     {
      "id": "adv036",
      "book": "adv",
      "unit": 36,
-     "title": "Косвенные вопросы: if, whether",
-     "en": "reported questions",
-     "file": "07_reported/adv036_reported_questions.json",
+     "title": "Пересказ предложений, приказов, намерений",
+     "en": "reporting offers, orders",
+     "file": "07_reported/adv036_reporting_offers.json",
      "count": 4
     },
     {
      "id": "adv037",
      "book": "adv",
      "unit": 37,
-     "title": "that-придаточные: should и insist that he be",
-     "en": "that-clauses with should",
-     "file": "07_reported/adv037_that_should.json",
+     "title": "Модальные в пересказе",
+     "en": "modals in reporting",
+     "file": "07_reported/adv037_reporting_modals.json",
      "count": 3
     },
     {
      "id": "adv038",
      "book": "adv",
      "unit": 38,
-     "title": "Шаблоны пересказа и разговорное was like",
-     "en": "reporting patterns",
-     "file": "07_reported/adv038_reported_patterns.json",
+     "title": "Пересказ через существительные и прилагательные",
+     "en": "reporting with nouns / adjectives",
+     "file": "07_reported/adv038_reporting_nouns_adj.json",
      "count": 3
     },
     {
      "id": "adv039",
      "book": "adv",
      "unit": 39,
-     "title": "По словам, apparently, мысли и чувства",
-     "en": "other reporting",
-     "file": "07_reported/adv039_reporting_other.json",
+     "title": "should в that-придаточных; сослагательное",
+     "en": "should / subjunctive",
+     "file": "07_reported/adv039_should_subjunctive.json",
      "count": 3
     }
    ]
@@ -877,18 +877,18 @@
      "id": "adv026",
      "book": "adv",
      "unit": 26,
-     "title": "Отрицательные и эхо-вопросы",
-     "en": "negative / echo questions",
-     "file": "08_questions/adv026_negative_echo_q.json",
+     "title": "Вопросы с who, whom, which, how, whose",
+     "en": "wh-questions",
+     "file": "08_questions/adv026_wh_questions.json",
      "count": 4
     },
     {
      "id": "adv027",
      "book": "adv",
      "unit": 27,
-     "title": "Вопросы в живой речи",
-     "en": "questions in speech",
-     "file": "08_questions/adv027_questions_speech.json",
+     "title": "Отрицательные и эхо-вопросы",
+     "en": "negative / echo questions",
+     "file": "08_questions/adv027_negative_echo_q.json",
      "count": 4
     }
    ]
@@ -898,7 +898,7 @@
    "folder": "09_ing_to",
    "title": "-ing и инфинитив",
    "en": "-ing and to-infinitive",
-   "count": 95,
+   "count": 98,
    "topics": [
     {
      "id": "gu053",
@@ -1048,37 +1048,37 @@
      "id": "adv028",
      "book": "adv",
      "unit": 28,
-     "title": "Глаголы с двумя дополнениями",
-     "en": "verbs with two objects",
-     "file": "09_ing_to/adv028_two_objects.json",
+     "title": "Глаголы, дополнения и описания",
+     "en": "verbs, objects, complements",
+     "file": "09_ing_to/adv028_objects_complements.json",
      "count": 3
     },
     {
      "id": "adv029",
      "book": "adv",
      "unit": 29,
-     "title": "mean to / meaning, be supposed to",
-     "en": "verb patterns and meaning",
-     "file": "09_ing_to/adv029_verb_patterns_meaning.json",
+     "title": "Глагол + два дополнения",
+     "en": "verb + two objects",
+     "file": "09_ing_to/adv029_two_objects.json",
      "count": 3
     },
     {
      "id": "adv030",
      "book": "adv",
      "unit": 30,
-     "title": "Инфинитив без to; to вместо глагола",
-     "en": "bare infinitive",
-     "file": "09_ing_to/adv030_bare_infinitive.json",
+     "title": "Глагол + -ing или инфинитив (1)",
+     "en": "-ing / infinitive (1)",
+     "file": "09_ing_to/adv030_ing_inf_1.json",
      "count": 3
     },
     {
      "id": "adv031",
      "book": "adv",
      "unit": 31,
-     "title": "-ing как подлежащее; my opening",
-     "en": "-ing forms",
-     "file": "09_ing_to/adv031_ing_subject.json",
-     "count": 3
+     "title": "Глагол + -ing или инфинитив (2)",
+     "en": "-ing / infinitive (2)",
+     "file": "09_ing_to/adv031_ing_inf_2.json",
+     "count": 6
     }
    ]
   },
@@ -1087,7 +1087,7 @@
    "folder": "10_articles_nouns",
    "title": "Артикли и существительные",
    "en": "Articles and nouns",
-   "count": 80,
+   "count": 84,
    "topics": [
     {
      "id": "gu069",
@@ -1210,28 +1210,28 @@
      "id": "adv040",
      "book": "adv",
      "unit": 40,
-     "title": "Углубление: исчисляемые, болезни, еда",
-     "en": "countable / uncountable",
-     "file": "10_articles_nouns/adv040_countable_more.json",
+     "title": "Согласование подлежащего и глагола (1)",
+     "en": "agreement (1)",
+     "file": "10_articles_nouns/adv040_agreement_1.json",
      "count": 3
     },
     {
      "id": "adv041",
      "book": "adv",
      "unit": 41,
-     "title": "Согласование подлежащего и глагола (1)",
-     "en": "agreement (1)",
-     "file": "10_articles_nouns/adv041_agreement_1.json",
+     "title": "Согласование (2)",
+     "en": "agreement (2)",
+     "file": "10_articles_nouns/adv041_agreement_2.json",
      "count": 3
     },
     {
      "id": "adv042",
      "book": "adv",
      "unit": 42,
-     "title": "Согласование (2): a number of, neither … nor",
-     "en": "agreement (2)",
-     "file": "10_articles_nouns/adv042_agreement_2.json",
-     "count": 3
+     "title": "Согласование (3): goods, series, проценты",
+     "en": "agreement (3)",
+     "file": "10_articles_nouns/adv042_agreement_3.json",
+     "count": 4
     },
     {
      "id": "adv043",
@@ -1255,28 +1255,28 @@
      "id": "adv045",
      "book": "adv",
      "unit": 45,
-     "title": "Без артикля: пары, транспорт, должности",
-     "en": "zero article",
-     "file": "10_articles_nouns/adv045_zero_article.json",
+     "title": "a / an, the и без артикля (1)",
+     "en": "articles (1)",
+     "file": "10_articles_nouns/adv045_articles_1.json",
      "count": 3
     },
     {
      "id": "adv046",
      "book": "adv",
      "unit": 46,
-     "title": "the: превосходная, the more…, части тела",
-     "en": "the",
-     "file": "10_articles_nouns/adv046_the_special.json",
+     "title": "a / an, the и без артикля (2)",
+     "en": "articles (2)",
+     "file": "10_articles_nouns/adv046_articles_2.json",
      "count": 3
     },
     {
      "id": "adv047",
      "book": "adv",
      "unit": 47,
-     "title": "Артикли в устойчивых выражениях",
-     "en": "articles in phrases",
-     "file": "10_articles_nouns/adv047_article_phrases.json",
-     "count": 3
+     "title": "a / an, the и без артикля (3)",
+     "en": "articles (3)",
+     "file": "10_articles_nouns/adv047_articles_3.json",
+     "count": 6
     }
    ]
   },
@@ -1285,7 +1285,7 @@
    "folder": "11_pronouns_determiners",
    "title": "Местоимения и определители",
    "en": "Pronouns and determiners",
-   "count": 84,
+   "count": 87,
    "topics": [
     {
      "id": "gu082",
@@ -1381,7 +1381,7 @@
      "id": "adv048",
      "book": "adv",
      "unit": 48,
-     "title": "Углубление: some — некоторые, какой-то, около",
+     "title": "some и any",
      "en": "some / any",
      "file": "11_pronouns_determiners/adv048_some_any.json",
      "count": 3
@@ -1390,7 +1390,7 @@
      "id": "adv049",
      "book": "adv",
      "unit": 49,
-     "title": "Углубление: no, none, not any",
+     "title": "no, none (of), not any",
      "en": "no / none",
      "file": "11_pronouns_determiners/adv049_no_none.json",
      "count": 3
@@ -1399,7 +1399,7 @@
      "id": "adv050",
      "book": "adv",
      "unit": 50,
-     "title": "Углубление: much, many, few, a few",
+     "title": "much, many, a lot of, lots of",
      "en": "much / many",
      "file": "11_pronouns_determiners/adv050_much_many.json",
      "count": 3
@@ -1408,25 +1408,25 @@
      "id": "adv051",
      "book": "adv",
      "unit": 51,
-     "title": "Углубление: all, everything, whole",
-     "en": "all / whole",
-     "file": "11_pronouns_determiners/adv051_all_whole.json",
-     "count": 3
+     "title": "all, whole, every, each",
+     "en": "all / whole / every / each",
+     "file": "11_pronouns_determiners/adv051_all_whole_every_each.json",
+     "count": 6
     },
     {
      "id": "adv052",
      "book": "adv",
      "unit": 52,
-     "title": "Углубление: each и every",
-     "en": "each / every",
-     "file": "11_pronouns_determiners/adv052_each_every.json",
+     "title": "few, little, less, fewer",
+     "en": "few / little",
+     "file": "11_pronouns_determiners/adv052_few_little.json",
      "count": 3
     },
     {
      "id": "adv060",
      "book": "adv",
      "unit": 60,
-     "title": "Углубление: возвратные местоимения",
+     "title": "Возвратные местоимения",
      "en": "reflexive pronouns",
      "file": "11_pronouns_determiners/adv060_reflexive.json",
      "count": 3
@@ -1483,7 +1483,7 @@
    "folder": "12_relative",
    "title": "Придаточные: who / which / that",
    "en": "Relative clauses",
-   "count": 42,
+   "count": 55,
    "topics": [
     {
      "id": "gu092",
@@ -1543,64 +1543,64 @@
      "id": "adv053",
      "book": "adv",
      "unit": 53,
-     "title": "Углубление: that, which, who",
+     "title": "Относительные местоимения",
      "en": "relative pronouns",
-     "file": "12_relative/adv053_that_which_who.json",
-     "count": 3
+     "file": "12_relative/adv053_relative_pronouns.json",
+     "count": 8
     },
     {
      "id": "adv054",
      "book": "adv",
      "unit": 54,
-     "title": "whose и of which о предметах",
-     "en": "whose / of which",
-     "file": "12_relative/adv054_whose_of_which.json",
-     "count": 2
+     "title": "whose, when, whereby и другие",
+     "en": "whose / when / whereby",
+     "file": "12_relative/adv054_whose_when_whereby.json",
+     "count": 5
     },
     {
      "id": "adv055",
      "book": "adv",
      "unit": 55,
-     "title": "where, when, why и их замена",
-     "en": "where / when / why",
-     "file": "12_relative/adv055_where_when_why.json",
-     "count": 3
+     "title": "Предлоги в придаточных",
+     "en": "prepositions in relative clauses",
+     "file": "12_relative/adv055_prep_relative.json",
+     "count": 4
     },
     {
      "id": "adv056",
      "book": "adv",
      "unit": 56,
-     "title": "which и what; whatever, whoever",
-     "en": "which / what / -ever",
-     "file": "12_relative/adv056_which_what_ever.json",
+     "title": "Дополнительная информация к существительному (1)",
+     "en": "adding information (1)",
+     "file": "12_relative/adv056_noun_phrases_1.json",
      "count": 3
     },
     {
      "id": "adv057",
      "book": "adv",
      "unit": 57,
-     "title": "Сокращённые придаточные: having, to",
-     "en": "reduced clauses",
-     "file": "12_relative/adv057_reduced_clauses.json",
-     "count": 3
+     "title": "Дополнительная информация к существительному (2)",
+     "en": "adding information (2)",
+     "file": "12_relative/adv057_noun_phrases_2.json",
+     "count": 5
     },
     {
      "id": "adv058",
      "book": "adv",
      "unit": 58,
-     "title": "Прилагательное после существительного",
-     "en": "adjective after noun",
-     "file": "12_relative/adv058_adj_after_noun.json",
-     "count": 2
+     "title": "Причастные обороты вместо придаточных (1)",
+     "en": "participle clauses (1)",
+     "file": "12_relative/adv058_participle_adverbial_1.json",
+     "count": 3
     },
     {
      "id": "adv059",
      "book": "adv",
      "unit": 59,
-     "title": "Придаточные в длинных предложениях",
-     "en": "relative clauses in long sentences",
-     "file": "12_relative/adv059_long_relative.json",
-     "count": 2
+     "title": "Причастные обороты (2): on -ing, by -ing, with",
+     "en": "participle clauses (2)",
+     "file": "12_relative/adv059_participle_adverbial_2.json",
+     "count": 3
     }
    ]
   },
@@ -1609,7 +1609,7 @@
    "folder": "13_adjectives_adverbs",
    "title": "Прилагательные и наречия",
    "en": "Adjectives and adverbs",
-   "count": 103,
+   "count": 113,
    "topics": [
     {
      "id": "gu098",
@@ -1750,8 +1750,8 @@
      "id": "adv066",
      "book": "adv",
      "unit": 66,
-     "title": "Где стоят прилагательные: asleep, main",
-     "en": "adjective position",
+     "title": "Место прилагательных",
+     "en": "position of adjectives",
      "file": "13_adjectives_adverbs/adv066_adj_position.json",
      "count": 3
     },
@@ -1759,26 +1759,26 @@
      "id": "adv067",
      "book": "adv",
      "unit": 67,
-     "title": "very или absolutely: крайние прилагательные",
-     "en": "gradable / ungradable",
-     "file": "13_adjectives_adverbs/adv067_gradable.json",
+     "title": "Градуируемые и крайние прилагательные (1)",
+     "en": "gradable adjectives (1)",
+     "file": "13_adjectives_adverbs/adv067_gradable_1.json",
      "count": 3
     },
     {
      "id": "adv068",
      "book": "adv",
      "unit": 68,
-     "title": "Прилагательное + that / to / -ing",
-     "en": "adjective + that / to",
-     "file": "13_adjectives_adverbs/adv068_adj_that_to.json",
+     "title": "Градуируемые и неградуируемые (2)",
+     "en": "gradable adjectives (2)",
+     "file": "13_adjectives_adverbs/adv068_gradable_2.json",
      "count": 3
     },
     {
      "id": "adv069",
      "book": "adv",
      "unit": 69,
-     "title": "Сложные прилагательные",
-     "en": "compound adjectives",
+     "title": "Причастные и сложные прилагательные",
+     "en": "participle / compound adjectives",
      "file": "13_adjectives_adverbs/adv069_compound_adj.json",
      "count": 3
     },
@@ -1786,81 +1786,81 @@
      "id": "adv070",
      "book": "adv",
      "unit": 70,
-     "title": "Наречия с двумя формами; разговорное real good",
-     "en": "adverb forms",
-     "file": "13_adjectives_adverbs/adv070_adverb_forms.json",
+     "title": "Прилагательное + to, -ing, that, wh-",
+     "en": "adjective patterns",
+     "file": "13_adjectives_adverbs/adv070_adj_patterns.json",
      "count": 3
     },
     {
      "id": "adv071",
      "book": "adv",
      "unit": 71,
-     "title": "Место наречий в предложении",
-     "en": "adverb position",
-     "file": "13_adjectives_adverbs/adv071_adverb_position.json",
+     "title": "Прилагательные и наречия",
+     "en": "adjectives and adverbs",
+     "file": "13_adjectives_adverbs/adv071_adj_adv.json",
      "count": 3
     },
     {
      "id": "adv072",
      "book": "adv",
      "unit": 72,
-     "title": "Наречия-комментарии: honestly, apparently",
-     "en": "comment adverbs",
-     "file": "13_adjectives_adverbs/adv072_comment_adverbs.json",
-     "count": 3
+     "title": "Сравнительная и превосходная: формы",
+     "en": "comparative / superlative forms",
+     "file": "13_adjectives_adverbs/adv072_comparative_forms.json",
+     "count": 6
     },
     {
      "id": "adv073",
      "book": "adv",
      "unit": 73,
-     "title": "Наречия степени: a bit … extremely",
-     "en": "degree adverbs",
-     "file": "13_adjectives_adverbs/adv073_degree_adverbs.json",
-     "count": 3
+     "title": "Сравнительные обороты",
+     "en": "comparative phrases",
+     "file": "13_adjectives_adverbs/adv073_comparative_phrases.json",
+     "count": 6
     },
     {
      "id": "adv074",
      "book": "adv",
      "unit": 74,
-     "title": "Углубление: сравнение, way better",
-     "en": "comparison",
-     "file": "13_adjectives_adverbs/adv074_comparison_more.json",
+     "title": "Место наречий (1)",
+     "en": "adverb position (1)",
+     "file": "13_adjectives_adverbs/adv074_adverb_position_1.json",
      "count": 3
     },
     {
      "id": "adv075",
      "book": "adv",
      "unit": 75,
-     "title": "Углубление: as … as possible, nowhere near as",
-     "en": "as … as",
-     "file": "13_adjectives_adverbs/adv075_as_as_more.json",
+     "title": "Место наречий (2)",
+     "en": "adverb position (2)",
+     "file": "13_adjectives_adverbs/adv075_adverb_position_2.json",
      "count": 3
     },
     {
      "id": "adv076",
      "book": "adv",
      "unit": 76,
-     "title": "Углубление: by far the best, the second largest",
-     "en": "superlatives",
-     "file": "13_adjectives_adverbs/adv076_superlative_more.json",
-     "count": 3
+     "title": "Наречия места, направления, частоты и времени",
+     "en": "adverbs of place and time",
+     "file": "13_adjectives_adverbs/adv076_place_time_adverbs.json",
+     "count": 4
     },
     {
      "id": "adv077",
      "book": "adv",
      "unit": 77,
-     "title": "Углубление: enough, far too",
-     "en": "enough / too",
-     "file": "13_adjectives_adverbs/adv077_enough_too_more.json",
-     "count": 3
+     "title": "Наречия степени и фокусирующие",
+     "en": "degree and focus adverbs",
+     "file": "13_adjectives_adverbs/adv077_degree_focus.json",
+     "count": 6
     },
     {
      "id": "adv078",
      "book": "adv",
      "unit": 78,
-     "title": "only, just, also, too",
-     "en": "focus adverbs",
-     "file": "13_adjectives_adverbs/adv078_focus_adverbs.json",
+     "title": "Наречия-комментарии и точки зрения",
+     "en": "comment and viewpoint adverbs",
+     "file": "13_adjectives_adverbs/adv078_comment_viewpoint.json",
      "count": 3
     }
    ]
@@ -1948,44 +1948,44 @@
      "id": "adv079",
      "book": "adv",
      "unit": 79,
-     "title": "Союзы времени: once, while, hardly … when",
-     "en": "time conjunctions",
-     "file": "14_conjunctions/adv079_time_conjunctions.json",
+     "title": "Придаточные времени",
+     "en": "time clauses",
+     "file": "14_conjunctions/adv079_time_clauses.json",
      "count": 3
     },
     {
      "id": "adv080",
      "book": "adv",
      "unit": 80,
-     "title": "Причина и следствие: because of, due to, therefore",
-     "en": "reason / result",
-     "file": "14_conjunctions/adv080_reason_result.json",
+     "title": "Причина: as, because, for, with",
+     "en": "reasons",
+     "file": "14_conjunctions/adv080_reasons.json",
      "count": 4
     },
     {
      "id": "adv081",
      "book": "adv",
      "unit": 81,
-     "title": "Контраст: however, whereas, nevertheless",
-     "en": "contrast",
-     "file": "14_conjunctions/adv081_contrast.json",
+     "title": "Цель и результат: in order to, so as to",
+     "en": "purpose and result",
+     "file": "14_conjunctions/adv081_purpose_result.json",
      "count": 3
     },
     {
      "id": "adv082",
      "book": "adv",
      "unit": 82,
-     "title": "Цель: so that, in order that, for fear of",
-     "en": "purpose",
-     "file": "14_conjunctions/adv082_purpose.json",
+     "title": "Контраст: although, even though, whereas",
+     "en": "contrast",
+     "file": "14_conjunctions/adv082_contrast.json",
      "count": 3
     },
     {
      "id": "adv087",
      "book": "adv",
      "unit": 87,
-     "title": "Связки между предложениями",
-     "en": "linking words",
+     "title": "Связь идей в предложении и между предложениями",
+     "en": "connecting ideas",
      "file": "14_conjunctions/adv087_linking.json",
      "count": 4
     }
@@ -1996,7 +1996,7 @@
    "folder": "15_prepositions",
    "title": "Предлоги",
    "en": "Prepositions",
-   "count": 92,
+   "count": 98,
    "topics": [
     {
      "id": "gu121",
@@ -2146,16 +2146,16 @@
      "id": "adv088",
      "book": "adv",
      "unit": 88,
-     "title": "Углубление: within, since, prior to",
-     "en": "prepositions of time",
-     "file": "15_prepositions/adv088_prep_time.json",
-     "count": 3
+     "title": "Предлоги места и движения",
+     "en": "prepositions of position and movement",
+     "file": "15_prepositions/adv088_prep_position_movement.json",
+     "count": 9
     },
     {
      "id": "adv089",
      "book": "adv",
      "unit": 89,
-     "title": "between / among, beside / besides, except",
+     "title": "between и among",
      "en": "between / among",
      "file": "15_prepositions/adv089_between_among.json",
      "count": 3
@@ -2164,36 +2164,36 @@
      "id": "adv090",
      "book": "adv",
      "unit": 90,
-     "title": "above, below, over, under",
-     "en": "above / over",
-     "file": "15_prepositions/adv090_above_over.json",
+     "title": "Предлоги времени",
+     "en": "prepositions of time",
+     "file": "15_prepositions/adv090_prep_time.json",
      "count": 3
     },
     {
      "id": "adv091",
      "book": "adv",
      "unit": 91,
-     "title": "across, through, along, past",
-     "en": "across / through",
-     "file": "15_prepositions/adv091_across_through.json",
+     "title": "Исключения: except, apart from, but for",
+     "en": "exceptions",
+     "file": "15_prepositions/adv091_exceptions.json",
      "count": 3
     },
     {
      "id": "adv092",
      "book": "adv",
      "unit": 92,
-     "title": "Сложные предлоги; предлог в конце",
-     "en": "complex prepositions",
-     "file": "15_prepositions/adv092_complex_prep.json",
+     "title": "Предлоги после глаголов",
+     "en": "prepositions after verbs",
+     "file": "15_prepositions/adv092_prep_after_verbs.json",
      "count": 3
     },
     {
      "id": "adv093",
      "book": "adv",
      "unit": 93,
-     "title": "Один глагол — разные предлоги; без предлога",
-     "en": "prepositions and meaning",
-     "file": "15_prepositions/adv093_prep_meaning.json",
+     "title": "Предлоги после существительных",
+     "en": "prepositions after nouns",
+     "file": "15_prepositions/adv093_prep_after_nouns.json",
      "count": 3
     }
    ]
@@ -2203,7 +2203,7 @@
    "folder": "16_phrasal_verbs",
    "title": "Фразовые глаголы",
    "en": "Phrasal verbs",
-   "count": 48,
+   "count": 50,
    "topics": [
     {
      "id": "gu137",
@@ -2290,10 +2290,10 @@
      "id": "adv094",
      "book": "adv",
      "unit": 94,
-     "title": "Фразовые глаголы: стиль, значения, образование слов",
-     "en": "phrasal verbs",
-     "file": "16_phrasal_verbs/adv094_phrasal_style.json",
-     "count": 4
+     "title": "Двух- и трёхсловные глаголы: порядок слов",
+     "en": "phrasal verbs: word order",
+     "file": "16_phrasal_verbs/adv094_phrasal_word_order.json",
+     "count": 6
     }
    ]
   },
@@ -2302,7 +2302,7 @@
    "folder": "17_word_order_focus",
    "title": "Порядок слов и акцент",
    "en": "Organising information",
-   "count": 20,
+   "count": 23,
    "topics": [
     {
      "id": "adv095",
@@ -2317,46 +2317,46 @@
      "id": "adv096",
      "book": "adv",
      "unit": 96,
-     "title": "it как предварительное подлежащее и дополнение",
-     "en": "it",
-     "file": "17_word_order_focus/adv096_it.json",
+     "title": "it (1): предварительное подлежащее",
+     "en": "it (1)",
+     "file": "17_word_order_focus/adv096_it_1.json",
      "count": 3
     },
     {
      "id": "adv097",
      "book": "adv",
      "unit": 97,
-     "title": "Выделение: It was … who, What I need is",
-     "en": "cleft sentences",
-     "file": "17_word_order_focus/adv097_cleft.json",
+     "title": "it (2): I hate it when…",
+     "en": "it (2)",
+     "file": "17_word_order_focus/adv097_it_2.json",
      "count": 3
     },
     {
      "id": "adv098",
      "book": "adv",
      "unit": 98,
-     "title": "Инверсия: Never have I…, Only then…",
-     "en": "inversion (1)",
-     "file": "17_word_order_focus/adv098_inversion_negative.json",
-     "count": 4
+     "title": "Выделение: it- и what-придаточные",
+     "en": "focusing",
+     "file": "17_word_order_focus/adv098_focusing.json",
+     "count": 7
     },
     {
      "id": "adv099",
      "book": "adv",
      "unit": 99,
-     "title": "Инверсия после места: Here comes…",
-     "en": "inversion (2)",
-     "file": "17_word_order_focus/adv099_inversion_place.json",
-     "count": 3
+     "title": "Инверсия (1)",
+     "en": "inversion (1)",
+     "file": "17_word_order_focus/adv099_inversion_1.json",
+     "count": 4
     },
     {
      "id": "adv100",
      "book": "adv",
      "unit": 100,
-     "title": "Акцент: ударение, do, порядок информации",
-     "en": "emphasis",
-     "file": "17_word_order_focus/adv100_emphasis.json",
-     "count": 4
+     "title": "Инверсия (2)",
+     "en": "inversion (2)",
+     "file": "17_word_order_focus/adv100_inversion_2.json",
+     "count": 3
     }
    ]
   }

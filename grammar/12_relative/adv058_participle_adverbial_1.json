@@ -1,0 +1,83 @@
+{
+ "id": "adv058",
+ "book": "adv",
+ "unit": 58,
+ "title": "Причастные обороты вместо придаточных (1)",
+ "en": "participle clauses (1)",
+ "section": "relative",
+ "file": "12_relative/adv058_participle_adverbial_1.json",
+ "cards": [
+  {
+   "id": "adv058a",
+   "letter": "A",
+   "title": "Причастный оборот вместо if / because",
+   "level": "C1",
+   "form": "V3 / V-ing …, главная часть (= если / так как)",
+   "rule": "Оборот может заменять условие или причину.",
+   "examples": [
+    {
+     "en": "Looked after well, the plant will live for years.",
+     "ru": "При хорошем уходе растение проживёт годы."
+    },
+    {
+     "en": "Knowing him, he'll be late.",
+     "ru": "Зная его, он опоздает."
+    },
+    {
+     "en": "Seen from above, the city looks tiny.",
+     "ru": "Сверху город выглядит крошечным."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv058b",
+   "letter": "B",
+   "title": "Подлежащее оборота = подлежащее предложения",
+   "level": "C1",
+   "form": "Walking home, I saw… (не it started raining)",
+   "rule": "В аккуратной речи у оборота и главной части одно подлежащее.",
+   "examples": [
+    {
+     "en": "Arriving late, we missed the start.",
+     "ru": "Опоздав, мы пропустили начало."
+    },
+    {
+     "en": "Driving to work, I heard the news.",
+     "ru": "Едучи на работу, я услышал новость."
+    },
+    {
+     "en": "✗ Driving to work, the news came on.",
+     "ru": "ошибка: новость не вела машину"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv058c",
+   "letter": "C",
+   "title": "-ing или having V3",
+   "level": "C1",
+   "form": "V-ing (одновременно) · Having V3 (сначала)",
+   "rule": "Having подчёркивает, что одно закончилось раньше.",
+   "examples": [
+    {
+     "en": "Feeling ill, she stayed home.",
+     "ru": "Чувствуя себя плохо, она осталась дома."
+    },
+    {
+     "en": "Having finished the report, she went home.",
+     "ru": "Закончив отчёт, она пошла домой."
+    },
+    {
+     "en": "Having seen the film, I didn't want to read the book.",
+     "ru": "Посмотрев фильм, я не захотел читать книгу."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv074",
+ "book": "adv",
+ "unit": 74,
+ "title": "Место наречий (1)",
+ "en": "adverb position (1)",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv074_adverb_position_1.json",
+ "cards": [
+  {
+   "id": "adv074a",
+   "letter": "A",
+   "title": "Наречия в начале, середине и конце",
+   "level": "B2",
+   "form": "начало: Luckily, … · середина: always · конец: well, quickly",
+   "rule": "Наречия образа действия — в конце, частоты — в середине, комментарии — в начале.",
+   "examples": [
+    {
+     "en": "Luckily, nobody was hurt.",
+     "ru": "К счастью, никто не пострадал."
+    },
+    {
+     "en": "She often works late.",
+     "ru": "Она часто работает допоздна."
+    },
+    {
+     "en": "He did it carefully.",
+     "ru": "Он сделал это аккуратно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv074b",
+   "letter": "B",
+   "title": "Наречие образа действия перед глаголом",
+   "level": "C1",
+   "form": "subject + adv-ly + V (для акцента)",
+   "rule": "Иногда -ly ставят перед глаголом.",
+   "examples": [
+    {
+     "en": "She quickly left the room.",
+     "ru": "Она быстро вышла из комнаты."
+    },
+    {
+     "en": "He slowly opened the door.",
+     "ru": "Он медленно открыл дверь."
+    },
+    {
+     "en": "I completely forgot.",
+     "ru": "Я совсем забыл."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv074c",
+   "letter": "C",
+   "title": "Порядок в конце: как, где, когда",
+   "level": "B2",
+   "form": "V + как + где + когда",
+   "rule": "Если несколько наречий в конце.",
+   "examples": [
+    {
+     "en": "She sang beautifully at the concert last night.",
+     "ru": "Вчера вечером на концерте она прекрасно пела."
+    },
+    {
+     "en": "We worked hard in the office all day.",
+     "ru": "Мы весь день усердно работали в офисе."
+    },
+    {
+     "en": "He waited patiently outside for an hour.",
+     "ru": "Он терпеливо ждал снаружи целый час."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

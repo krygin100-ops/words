@@ -1,0 +1,155 @@
+{
+ "id": "adv073",
+ "book": "adv",
+ "unit": 73,
+ "title": "Сравнительные обороты",
+ "en": "comparative phrases",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv073_comparative_phrases.json",
+ "cards": [
+  {
+   "id": "adv073a",
+   "letter": "A",
+   "title": "as … as possible / as … as I can",
+   "level": "B2",
+   "form": "as + adj / adv + as possible / as I can",
+   "rule": "«Как можно…».",
+   "examples": [
+    {
+     "en": "Come as soon as possible.",
+     "ru": "Приходи как можно скорее."
+    },
+    {
+     "en": "I ran as fast as I could.",
+     "ru": "Я бежал изо всех сил."
+    },
+    {
+     "en": "Keep it as short as possible.",
+     "ru": "Сделай как можно короче."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv073b",
+   "letter": "B",
+   "title": "not nearly as / nowhere near as",
+   "level": "C1",
+   "form": "not nearly / nowhere near + as … as",
+   "rule": "«Далеко не такой».",
+   "examples": [
+    {
+     "en": "It's not nearly as hard as it looks.",
+     "ru": "Это далеко не так сложно, как кажется."
+    },
+    {
+     "en": "He's nowhere near as good as his brother.",
+     "ru": "Ему далеко до брата."
+    },
+    {
+     "en": "The sequel isn't nearly as funny.",
+     "ru": "Продолжение и близко не такое смешное."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv073c",
+   "letter": "C",
+   "title": "just as / almost as",
+   "level": "B2",
+   "form": "just / almost / nearly + as … as",
+   "rule": "«Точно такой же», «почти такой же».",
+   "examples": [
+    {
+     "en": "She's just as smart as you.",
+     "ru": "Она ничуть не глупее тебя."
+    },
+    {
+     "en": "It's almost as big as a house.",
+     "ru": "Он почти размером с дом."
+    },
+    {
+     "en": "The new one is just as expensive.",
+     "ru": "Новый ничуть не дешевле."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv073d",
+   "letter": "D",
+   "title": "enough перед прилагательным — ошибка",
+   "level": "B2",
+   "form": "adj + enough (не enough + adj)",
+   "rule": "enough всегда после прилагательного и наречия.",
+   "examples": [
+    {
+     "en": "Is the room big enough?",
+     "ru": "Комната достаточно большая?"
+    },
+    {
+     "en": "You're not trying hard enough.",
+     "ru": "Ты недостаточно стараешься."
+    },
+    {
+     "en": "It's good enough.",
+     "ru": "Сойдёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv073e",
+   "letter": "E",
+   "title": "enough of / enough without noun",
+   "level": "B2",
+   "form": "enough of + the / my · That's enough.",
+   "rule": "enough может стоять без существительного.",
+   "examples": [
+    {
+     "en": "I've had enough.",
+     "ru": "С меня хватит."
+    },
+    {
+     "en": "That's enough, kids!",
+     "ru": "Хватит, дети!"
+    },
+    {
+     "en": "We've seen enough of this place.",
+     "ru": "Мы насмотрелись на это место."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv073f",
+   "letter": "F",
+   "title": "far too / much too",
+   "level": "B2",
+   "form": "far / much / way + too + adj",
+   "rule": "Усиление too.",
+   "examples": [
+    {
+     "en": "It's far too expensive.",
+     "ru": "Это слишком уж дорого."
+    },
+    {
+     "en": "You're driving way too fast.",
+     "ru": "Ты едешь чересчур быстро."
+    },
+    {
+     "en": "The music is much too loud.",
+     "ru": "Музыка слишком громкая."
+    }
+   ],
+   "note": "Не too much expensive.",
+   "image": null
+  }
+ ]
+}

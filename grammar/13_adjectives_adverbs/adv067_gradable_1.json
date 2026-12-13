@@ -1,0 +1,83 @@
+{
+ "id": "adv067",
+ "book": "adv",
+ "unit": 67,
+ "title": "Градуируемые и крайние прилагательные (1)",
+ "en": "gradable adjectives (1)",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv067_gradable_1.json",
+ "cards": [
+  {
+   "id": "adv067a",
+   "letter": "A",
+   "title": "very или absolutely",
+   "level": "B2",
+   "form": "very + обычное прил. (good) · absolutely + крайнее прил. (amazing)",
+   "rule": "Крайние прилагательные (amazing, terrible, freezing) усиливают absolutely, totally, really, но не very.",
+   "examples": [
+    {
+     "en": "It was very good.",
+     "ru": "Было очень хорошо."
+    },
+    {
+     "en": "It was absolutely amazing.",
+     "ru": "Было потрясающе."
+    },
+    {
+     "en": "I'm absolutely exhausted.",
+     "ru": "Я совершенно вымотан."
+    }
+   ],
+   "note": "Ошибка: very amazing, very exhausted.",
+   "image": null
+  },
+  {
+   "id": "adv067b",
+   "letter": "B",
+   "title": "Пары обычное — крайнее",
+   "level": "B2",
+   "form": "cold — freezing · tired — exhausted · big — huge · bad — terrible · good — fantastic",
+   "rule": "Полезно знать крайние слова для яркой речи.",
+   "examples": [
+    {
+     "en": "It's freezing outside!",
+     "ru": "На улице мороз!"
+    },
+    {
+     "en": "The house is huge.",
+     "ru": "Дом огромный."
+    },
+    {
+     "en": "The food was terrible.",
+     "ru": "Еда была ужасной."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv067c",
+   "letter": "C",
+   "title": "really — с любыми",
+   "level": "B1",
+   "form": "really + обычное или крайнее прил.",
+   "rule": "really подходит к обоим типам — самый универсальный усилитель.",
+   "examples": [
+    {
+     "en": "It's really good.",
+     "ru": "Это очень хорошо."
+    },
+    {
+     "en": "It's really amazing.",
+     "ru": "Это просто потрясающе."
+    },
+    {
+     "en": "I'm really tired.",
+     "ru": "Я очень устал."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

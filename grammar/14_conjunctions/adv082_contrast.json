@@ -1,0 +1,83 @@
+{
+ "id": "adv082",
+ "book": "adv",
+ "unit": 82,
+ "title": "Контраст: although, even though, whereas",
+ "en": "contrast",
+ "section": "conj",
+ "file": "14_conjunctions/adv082_contrast.json",
+ "cards": [
+  {
+   "id": "adv082a",
+   "letter": "A",
+   "title": "but, however: но, однако",
+   "level": "A2",
+   "form": "…, but … · … . However, …",
+   "rule": "but соединяет внутри предложения, however — между предложениями.",
+   "examples": [
+    {
+     "en": "It's cheap, but it's good.",
+     "ru": "Это дёшево, но хорошо."
+    },
+    {
+     "en": "It's cheap. However, it's not very good.",
+     "ru": "Это дёшево. Однако не очень хорошо."
+    },
+    {
+     "en": "I wanted to go. However, I was too tired.",
+     "ru": "Я хотел пойти. Однако слишком устал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv082b",
+   "letter": "B",
+   "title": "while / whereas: тогда как",
+   "level": "B2",
+   "form": "while / whereas + противопоставление",
+   "rule": "Сравниваем два факта.",
+   "examples": [
+    {
+     "en": "I like tea, whereas my wife prefers coffee.",
+     "ru": "Я люблю чай, а жена предпочитает кофе."
+    },
+    {
+     "en": "While some people love it, others hate it.",
+     "ru": "Одни это обожают, другие ненавидят."
+    },
+    {
+     "en": "He's tall, whereas his brother is short.",
+     "ru": "Он высокий, а брат низкий."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv082c",
+   "letter": "C",
+   "title": "on the other hand / nevertheless",
+   "level": "B2",
+   "form": "On the other hand · Nevertheless · Even so · Still",
+   "rule": "Связки контраста.",
+   "examples": [
+    {
+     "en": "It's expensive. On the other hand, it lasts.",
+     "ru": "Это дорого. Зато надолго."
+    },
+    {
+     "en": "It was risky. Nevertheless, we did it.",
+     "ru": "Это было рискованно. Тем не менее мы это сделали."
+    },
+    {
+     "en": "He's rude. Still, I like him.",
+     "ru": "Он грубый. И всё же он мне нравится."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

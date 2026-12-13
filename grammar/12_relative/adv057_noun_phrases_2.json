@@ -1,0 +1,131 @@
+{
+ "id": "adv057",
+ "book": "adv",
+ "unit": 57,
+ "title": "Дополнительная информация к существительному (2)",
+ "en": "adding information (2)",
+ "section": "relative",
+ "file": "12_relative/adv057_noun_phrases_2.json",
+ "cards": [
+  {
+   "id": "adv057a",
+   "letter": "A",
+   "title": "Придаточные-причастия с having",
+   "level": "C1",
+   "form": "сущ. + having + V3 (редко) · сущ. + who had + V3",
+   "rule": "Перфектное причастие после существительного звучит тяжело — лучше полное придаточное.",
+   "examples": [
+    {
+     "en": "Students who have completed the course get a certificate.",
+     "ru": "Студенты, окончившие курс, получают сертификат."
+    },
+    {
+     "en": "Anyone having seen the man should call.",
+     "ru": "Всех, кто видел этого человека, просим позвонить."
+    },
+    {
+     "en": "People who had lost their tickets were refunded.",
+     "ru": "Тем, кто потерял билеты, вернули деньги."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv057b",
+   "letter": "B",
+   "title": "to-инфинитив вместо придаточного",
+   "level": "B2",
+   "form": "the first / last / only + to V (= который)",
+   "rule": "После порядковых и only — инфинитив.",
+   "examples": [
+    {
+     "en": "She was the first to finish.",
+     "ru": "Она закончила первой."
+    },
+    {
+     "en": "He's the only one to know.",
+     "ru": "Он единственный, кто знает."
+    },
+    {
+     "en": "The next train to arrive is at 6.",
+     "ru": "Следующий поезд прибывает в шесть."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv057c",
+   "letter": "C",
+   "title": "to-инфинитив: что можно сделать",
+   "level": "B2",
+   "form": "сущ. + to V (= который можно / нужно)",
+   "rule": "Инфинитив после существительного показывает назначение.",
+   "examples": [
+    {
+     "en": "I have a lot of work to do.",
+     "ru": "У меня много дел."
+    },
+    {
+     "en": "She needs someone to talk to.",
+     "ru": "Ей нужно с кем-то поговорить."
+    },
+    {
+     "en": "Is there anything to eat?",
+     "ru": "Есть что-нибудь поесть?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv057d",
+   "letter": "D",
+   "title": "Сокращённое придаточное с прилагательным",
+   "level": "B2",
+   "form": "сущ. + прилагательное + фраза (= который…)",
+   "rule": "Прилагательное с продолжением может стоять после существительного.",
+   "examples": [
+    {
+     "en": "It's a job suitable for students.",
+     "ru": "Это работа, подходящая для студентов."
+    },
+    {
+     "en": "People interested in the course should apply.",
+     "ru": "Желающие пройти курс, подавайте заявку."
+    },
+    {
+     "en": "Only tickets available online.",
+     "ru": "Только билеты, доступные онлайн."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv057e",
+   "letter": "E",
+   "title": "available, possible после существительного",
+   "level": "C1",
+   "form": "the only room available · every effort possible",
+   "rule": "Некоторые прилагательные часто стоят после существительного.",
+   "examples": [
+    {
+     "en": "Is there a table available?",
+     "ru": "Есть свободный столик?"
+    },
+    {
+     "en": "We did everything possible.",
+     "ru": "Мы сделали всё возможное."
+    },
+    {
+     "en": "The people present agreed.",
+     "ru": "Присутствующие согласились."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

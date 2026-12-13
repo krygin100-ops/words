@@ -1,0 +1,155 @@
+{
+ "id": "adv077",
+ "book": "adv",
+ "unit": 77,
+ "title": "Наречия степени и фокусирующие",
+ "en": "degree and focus adverbs",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv077_degree_focus.json",
+ "cards": [
+  {
+   "id": "adv077a",
+   "letter": "A",
+   "title": "Наречия степени: шкала",
+   "level": "B2",
+   "form": "a bit < fairly < quite / pretty < rather < very < extremely",
+   "rule": "От слабого к сильному.",
+   "examples": [
+    {
+     "en": "It's a bit cold.",
+     "ru": "Немного холодно."
+    },
+    {
+     "en": "It's pretty cold.",
+     "ru": "Довольно холодно."
+    },
+    {
+     "en": "It's extremely cold.",
+     "ru": "Чрезвычайно холодно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077b",
+   "letter": "B",
+   "title": "a bit / a little — с негативом",
+   "level": "B2",
+   "form": "a bit / a little + adj (обычно неприятное)",
+   "rule": "Смягчение недостатка.",
+   "examples": [
+    {
+     "en": "It's a bit expensive.",
+     "ru": "Дороговато."
+    },
+    {
+     "en": "I'm a little tired.",
+     "ru": "Я немного устал."
+    },
+    {
+     "en": "The room is a bit small.",
+     "ru": "Комната маловата."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077c",
+   "letter": "C",
+   "title": "a bit + сравнительная",
+   "level": "B2",
+   "form": "a bit / a little + сравн.",
+   "rule": "С сравнительной степенью a bit нейтрально.",
+   "examples": [
+    {
+     "en": "Can you speak a bit slower?",
+     "ru": "Можете говорить чуть медленнее?"
+    },
+    {
+     "en": "I feel a little better.",
+     "ru": "Мне немного лучше."
+    },
+    {
+     "en": "It's a bit cheaper here.",
+     "ru": "Здесь чуть дешевле."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077d",
+   "letter": "D",
+   "title": "only: место меняет смысл",
+   "level": "B2",
+   "form": "only + то, что ограничиваем",
+   "rule": "В речи only обычно перед глаголом, а ударение показывает смысл. На письме ставим рядом с нужным словом.",
+   "examples": [
+    {
+     "en": "I only eat fish on Fridays.",
+     "ru": "Я ем рыбу только по пятницам."
+    },
+    {
+     "en": "Only Tom knows.",
+     "ru": "Знает только Том."
+    },
+    {
+     "en": "She only had $5.",
+     "ru": "У неё было всего 5 долларов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077e",
+   "letter": "E",
+   "title": "just: только что, просто, как раз",
+   "level": "B1",
+   "form": "just = только что / просто / как раз / всего лишь",
+   "rule": "Многозначное слово.",
+   "examples": [
+    {
+     "en": "I just got home.",
+     "ru": "Я только что пришёл домой."
+    },
+    {
+     "en": "Just relax.",
+     "ru": "Просто расслабься."
+    },
+    {
+     "en": "It's just what I needed.",
+     "ru": "Это как раз то, что мне было нужно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077f",
+   "letter": "F",
+   "title": "also, too, as well",
+   "level": "A2",
+   "form": "also (середина) · too / as well (конец)",
+   "rule": "Все значат «тоже, также».",
+   "examples": [
+    {
+     "en": "I also like jazz.",
+     "ru": "Я тоже люблю джаз."
+    },
+    {
+     "en": "I like jazz too.",
+     "ru": "Я тоже люблю джаз."
+    },
+    {
+     "en": "She speaks French as well.",
+     "ru": "Она ещё и по-французски говорит."
+    }
+   ],
+   "note": "В отрицании — either: I don't like it either.",
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv052",
+ "book": "adv",
+ "unit": 52,
+ "title": "few, little, less, fewer",
+ "en": "few / little",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv052_few_little.json",
+ "cards": [
+  {
+   "id": "adv052a",
+   "letter": "A",
+   "title": "few / little: мало",
+   "level": "B2",
+   "form": "few + мн. ч. · little + неисч. (= почти нет)",
+   "rule": "Без a — значение отрицательное.",
+   "examples": [
+    {
+     "en": "Few people know the answer.",
+     "ru": "Мало кто знает ответ."
+    },
+    {
+     "en": "There's little time left.",
+     "ru": "Времени почти не осталось."
+    },
+    {
+     "en": "She has few friends here.",
+     "ru": "У неё здесь мало друзей."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv052b",
+   "letter": "B",
+   "title": "the few / what few: те немногие",
+   "level": "C1",
+   "form": "the few / the little / what few / what little + сущ.",
+   "rule": "«Те немногие, что есть».",
+   "examples": [
+    {
+     "en": "We should use the little time we have.",
+     "ru": "Нам нужно использовать то малое время, что у нас есть."
+    },
+    {
+     "en": "What few visitors we get are always welcome.",
+     "ru": "Те немногие гости, что к нам заходят, всегда желанны."
+    },
+    {
+     "en": "She gave away what little money she had.",
+     "ru": "Она отдала те немногие деньги, что у неё были."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv052c",
+   "letter": "C",
+   "title": "less и fewer",
+   "level": "B2",
+   "form": "fewer + мн. ч. · less + неисч. (в речи less часто и с мн. ч.)",
+   "rule": "По правилам fewer — с исчисляемыми. В разговоре less people тоже слышно, но на письме лучше fewer.",
+   "examples": [
+    {
+     "en": "There are fewer cars on Sundays.",
+     "ru": "В воскресенье машин меньше."
+    },
+    {
+     "en": "I spend less money now.",
+     "ru": "Сейчас я трачу меньше денег."
+    },
+    {
+     "en": "No fewer than 50 people came.",
+     "ru": "Пришло не меньше 50 человек."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

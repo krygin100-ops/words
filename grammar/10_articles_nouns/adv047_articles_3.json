@@ -1,0 +1,155 @@
+{
+ "id": "adv047",
+ "book": "adv",
+ "unit": 47,
+ "title": "a / an, the и без артикля (3)",
+ "en": "articles (3)",
+ "section": "articles",
+ "file": "10_articles_nouns/adv047_articles_3.json",
+ "cards": [
+  {
+   "id": "adv047a",
+   "letter": "A",
+   "title": "the с превосходной и порядковыми",
+   "level": "B1",
+   "form": "the best · the tallest · the first · the third",
+   "rule": "Всегда the.",
+   "examples": [
+    {
+     "en": "It's the best pizza in town.",
+     "ru": "Это лучшая пицца в городе."
+    },
+    {
+     "en": "She lives on the third floor.",
+     "ru": "Она живёт на третьем этаже."
+    },
+    {
+     "en": "This is the most expensive one.",
+     "ru": "Этот самый дорогой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv047b",
+   "letter": "B",
+   "title": "the + сравнительная: the more… the better",
+   "level": "B2",
+   "form": "the + сравн., the + сравн.",
+   "rule": "Двойное сравнение: чем…, тем…",
+   "examples": [
+    {
+     "en": "The sooner, the better.",
+     "ru": "Чем раньше, тем лучше."
+    },
+    {
+     "en": "The more you practise, the better you get.",
+     "ru": "Чем больше практикуешься, тем лучше получается."
+    },
+    {
+     "en": "The older I get, the less I sleep.",
+     "ru": "Чем старше я становлюсь, тем меньше сплю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv047c",
+   "letter": "C",
+   "title": "the для частей тела в выражениях",
+   "level": "B2",
+   "form": "hit him on the head · took her by the arm",
+   "rule": "Говоря, куда ударили или за что взяли, используем the, а не his / her.",
+   "examples": [
+    {
+     "en": "He hit me on the arm.",
+     "ru": "Он ударил меня по руке."
+    },
+    {
+     "en": "She took him by the hand.",
+     "ru": "Она взяла его за руку."
+    },
+    {
+     "en": "I got stung on the leg.",
+     "ru": "Меня ужалили в ногу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv047d",
+   "letter": "D",
+   "title": "Артикль в устойчивых выражениях: с a",
+   "level": "B2",
+   "form": "in a hurry · have a good time · as a rule · a few · a lot of",
+   "rule": "Выражения, где a обязателен.",
+   "examples": [
+    {
+     "en": "Sorry, I'm in a hurry.",
+     "ru": "Извини, я тороплюсь."
+    },
+    {
+     "en": "As a rule, I don't drink coffee.",
+     "ru": "Как правило, я не пью кофе."
+    },
+    {
+     "en": "Have a good time!",
+     "ru": "Хорошо повеселиться!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv047e",
+   "letter": "E",
+   "title": "Устойчивые выражения: с the",
+   "level": "B2",
+   "form": "in the morning · on the other hand · at the moment · in the end · the other day",
+   "rule": "Выражения, где the обязателен.",
+   "examples": [
+    {
+     "en": "I'll call you in the morning.",
+     "ru": "Позвоню утром."
+    },
+    {
+     "en": "I'm busy at the moment.",
+     "ru": "Я сейчас занят."
+    },
+    {
+     "en": "I saw him the other day.",
+     "ru": "Я видел его на днях."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv047f",
+   "letter": "F",
+   "title": "Устойчивые выражения: без артикля",
+   "level": "B2",
+   "form": "at night · at home · by mistake · in fact · on time · at first sight",
+   "rule": "Выражения без артикля.",
+   "examples": [
+    {
+     "en": "I can't sleep at night.",
+     "ru": "Я не могу спать по ночам."
+    },
+    {
+     "en": "I took it by mistake.",
+     "ru": "Я взял это по ошибке."
+    },
+    {
+     "en": "It was love at first sight.",
+     "ru": "Это была любовь с первого взгляда."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

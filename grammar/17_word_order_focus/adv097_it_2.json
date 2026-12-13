@@ -1,0 +1,83 @@
+{
+ "id": "adv097",
+ "book": "adv",
+ "unit": 97,
+ "title": "it (2): I hate it when…",
+ "en": "it (2)",
+ "section": "focus",
+ "file": "17_word_order_focus/adv097_it_2.json",
+ "cards": [
+  {
+   "id": "adv097a",
+   "letter": "A",
+   "title": "it перед that-придаточным после глагола",
+   "level": "C1",
+   "form": "hate / love / like / appreciate + it + when / if / that…",
+   "rule": "После некоторых глаголов чувство относится к ситуации через it.",
+   "examples": [
+    {
+     "en": "I hate it when people are late.",
+     "ru": "Ненавижу, когда люди опаздывают."
+    },
+    {
+     "en": "I'd appreciate it if you called.",
+     "ru": "Буду благодарен, если позвонишь."
+    },
+    {
+     "en": "She loves it when we visit.",
+     "ru": "Она обожает, когда мы приезжаем."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv097b",
+   "letter": "B",
+   "title": "leave it / owe it to somebody",
+   "level": "C1",
+   "form": "leave it to somebody to V · owe it to somebody to V",
+   "rule": "«Оставь это мне», «я обязан ради кого-то».",
+   "examples": [
+    {
+     "en": "Leave it to me to fix it.",
+     "ru": "Предоставь это мне, я починю."
+    },
+    {
+     "en": "You owe it to yourself to rest.",
+     "ru": "Ты обязан себе отдохнуть."
+    },
+    {
+     "en": "We'll leave it to you to decide.",
+     "ru": "Решать оставим тебе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv097c",
+   "letter": "C",
+   "title": "It's no use / It's no good / There's no point",
+   "level": "B2",
+   "form": "It's no use + V-ing · There's no point in + V-ing",
+   "rule": "Оценка бессмысленности.",
+   "examples": [
+    {
+     "en": "It's no use arguing with him.",
+     "ru": "Спорить с ним бесполезно."
+    },
+    {
+     "en": "It's no good waiting.",
+     "ru": "Ждать бесполезно."
+    },
+    {
+     "en": "There's no point in calling now.",
+     "ru": "Сейчас звонить бессмысленно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

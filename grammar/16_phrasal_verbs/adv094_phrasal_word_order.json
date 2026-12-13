@@ -1,0 +1,155 @@
+{
+ "id": "adv094",
+ "book": "adv",
+ "unit": 94,
+ "title": "Двух- и трёхсловные глаголы: порядок слов",
+ "en": "phrasal verbs: word order",
+ "section": "phrasal",
+ "file": "16_phrasal_verbs/adv094_phrasal_word_order.json",
+ "cards": [
+  {
+   "id": "adv094a",
+   "letter": "A",
+   "title": "Фразовый или обычный глагол: стиль",
+   "level": "B2",
+   "form": "разговор: put off, find out · официально: postpone, discover",
+   "rule": "Фразовые глаголы звучат разговорно, однословные синонимы — официально.",
+   "examples": [
+    {
+     "en": "We put off the meeting. / We postponed the meeting.",
+     "ru": "Мы перенесли встречу."
+    },
+    {
+     "en": "I found out the truth. / I discovered the truth.",
+     "ru": "Я узнал правду."
+    },
+    {
+     "en": "Turn down the offer. / Reject the offer.",
+     "ru": "Отклонить предложение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094b",
+   "letter": "B",
+   "title": "Буквальное и переносное значение",
+   "level": "B2",
+   "form": "pick up a box (поднять) · pick up a language (нахвататься)",
+   "rule": "Один фразовый глагол может иметь прямое и переносное значение.",
+   "examples": [
+    {
+     "en": "Pick up that box.",
+     "ru": "Подними ту коробку."
+    },
+    {
+     "en": "I picked up some Spanish in Mexico.",
+     "ru": "Я нахватался испанского в Мексике."
+    },
+    {
+     "en": "I'll pick you up at the airport.",
+     "ru": "Встречу тебя в аэропорту."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094c",
+   "letter": "C",
+   "title": "Существительные от фразовых глаголов",
+   "level": "B2",
+   "form": "breakdown · takeoff · setup · workout · comeback · checkout",
+   "rule": "Из фразового глагола часто получается существительное.",
+   "examples": [
+    {
+     "en": "The breakdown cost us a day.",
+     "ru": "Поломка стоила нам дня."
+    },
+    {
+     "en": "That was a great workout.",
+     "ru": "Отличная была тренировка."
+    },
+    {
+     "en": "The checkout is over there.",
+     "ru": "Касса вон там."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094d",
+   "letter": "D",
+   "title": "Прилагательные от фразовых глаголов",
+   "level": "B2",
+   "form": "broken-down · worn-out · grown-up · laid-back · run-down",
+   "rule": "Причастие + частица как прилагательное.",
+   "examples": [
+    {
+     "en": "I'm totally worn out.",
+     "ru": "Я совершенно вымотан."
+    },
+    {
+     "en": "He's very laid-back.",
+     "ru": "Он очень спокойный."
+    },
+    {
+     "en": "It's a run-down old hotel.",
+     "ru": "Это обшарпанная старая гостиница."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094e",
+   "letter": "E",
+   "title": "Порядок слов: где дополнение",
+   "level": "B2",
+   "form": "частица — дополнение: turn off the light / turn the light off / turn it off",
+   "rule": "Существительное — до или после частицы, местоимение — только в середине. У глаголов с предлогом дополнение всегда после предлога.",
+   "examples": [
+    {
+     "en": "She looked after the kids. / She looked after them.",
+     "ru": "Она присматривала за детьми."
+    },
+    {
+     "en": "Turn the music down. / Turn it down.",
+     "ru": "Сделай музыку тише."
+    },
+    {
+     "en": "We're looking forward to it.",
+     "ru": "Мы ждём этого с нетерпением."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv094f",
+   "letter": "F",
+   "title": "Длинное дополнение — после частицы",
+   "level": "C1",
+   "form": "verb + particle + длинное дополнение",
+   "rule": "Если дополнение длинное, его ставят после частицы.",
+   "examples": [
+    {
+     "en": "She gave back all the books she had borrowed.",
+     "ru": "Она вернула все книги, которые брала."
+    },
+    {
+     "en": "Please fill out the form on the back of the page.",
+     "ru": "Пожалуйста, заполните форму на обороте страницы."
+    },
+    {
+     "en": "He put off the meeting with the new client.",
+     "ru": "Он перенёс встречу с новым клиентом."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

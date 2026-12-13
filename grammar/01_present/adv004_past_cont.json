@@ -1,0 +1,107 @@
+{
+ "id": "adv004",
+ "book": "adv",
+ "unit": 4,
+ "title": "Past Continuous и Past Simple",
+ "en": "past continuous / past simple",
+ "section": "present",
+ "file": "01_present/adv004_past_cont.json",
+ "cards": [
+  {
+   "id": "adv004a",
+   "letter": "A",
+   "title": "Past Continuous о периоде в прошлом",
+   "level": "B2",
+   "form": "I was working nights then",
+   "rule": "Временная ситуация в прошлом, которая длилась какое-то время.",
+   "examples": [
+    {
+     "en": "At that time I was living with my aunt.",
+     "ru": "Тогда я жил у тёти."
+    },
+    {
+     "en": "He was working nights that year.",
+     "ru": "В тот год он работал по ночам."
+    },
+    {
+     "en": "We were saving for a house back then.",
+     "ru": "Тогда мы копили на дом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv004b",
+   "letter": "B",
+   "title": "Постепенное изменение в прошлом",
+   "level": "B2",
+   "form": "was getting / becoming / growing…",
+   "rule": "Что-то менялось шаг за шагом.",
+   "examples": [
+    {
+     "en": "It was getting darker.",
+     "ru": "Становилось темнее."
+    },
+    {
+     "en": "The noise was getting louder and louder.",
+     "ru": "Шум становился всё громче."
+    },
+    {
+     "en": "Prices were rising every month.",
+     "ru": "Цены росли каждый месяц."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv004c",
+   "letter": "C",
+   "title": "as / while / when для фона",
+   "level": "B2",
+   "form": "as / while + was V-ing, V2",
+   "rule": "as и while вводят длительный фон; when чаще вводит короткое событие.",
+   "examples": [
+    {
+     "en": "As I was leaving, the phone rang.",
+     "ru": "Когда я уже выходил, зазвонил телефон."
+    },
+    {
+     "en": "While she was talking, I checked my email.",
+     "ru": "Пока она говорила, я проверил почту."
+    },
+    {
+     "en": "I was having a shower when the lights went out.",
+     "ru": "Я был в душе, когда погас свет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv004d",
+   "letter": "D",
+   "title": "Past Simple о повторах в законченном прошлом",
+   "level": "B2",
+   "form": "He called me every day (тогда)",
+   "rule": "Повторяющиеся действия в прошлом спокойно описываем Past Simple, если не хотим подчёркнуть фон.",
+   "examples": [
+    {
+     "en": "She visited her grandma every Sunday.",
+     "ru": "Она навещала бабушку каждое воскресенье."
+    },
+    {
+     "en": "We went swimming every morning.",
+     "ru": "Каждое утро мы ходили купаться."
+    },
+    {
+     "en": "He wrote to her every week.",
+     "ru": "Он писал ей каждую неделю."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

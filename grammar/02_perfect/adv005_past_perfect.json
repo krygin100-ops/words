@@ -1,0 +1,107 @@
+{
+ "id": "adv005",
+ "book": "adv",
+ "unit": 5,
+ "title": "Past Perfect и Past Simple",
+ "en": "past perfect / past simple",
+ "section": "perfect",
+ "file": "02_perfect/adv005_past_perfect.json",
+ "cards": [
+  {
+   "id": "adv005a",
+   "letter": "A",
+   "title": "Понял, что уже…",
+   "level": "B2",
+   "form": "realised / knew / found out + that + had V3",
+   "rule": "После глаголов мысли и восприятия в прошлом более раннее действие — Past Perfect.",
+   "examples": [
+    {
+     "en": "I realised I had left my phone at home.",
+     "ru": "Я понял, что оставил телефон дома."
+    },
+    {
+     "en": "She found out that he had lied.",
+     "ru": "Она узнала, что он солгал."
+    },
+    {
+     "en": "I knew I'd seen him somewhere.",
+     "ru": "Я знал, что где-то его видел."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv005b",
+   "letter": "B",
+   "title": "Несбывшиеся надежды",
+   "level": "B2",
+   "form": "had hoped / meant / intended / wanted + to V",
+   "rule": "Past Perfect с глаголами намерения — хотел, но не вышло.",
+   "examples": [
+    {
+     "en": "I had hoped to finish by Friday.",
+     "ru": "Я надеялся закончить к пятнице (но не успел)."
+    },
+    {
+     "en": "We had meant to call you.",
+     "ru": "Мы собирались тебе позвонить."
+    },
+    {
+     "en": "She had intended to stay longer.",
+     "ru": "Она планировала остаться подольше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv005c",
+   "letter": "C",
+   "title": "Past Perfect в рассказе для отступления",
+   "level": "B2",
+   "form": "… had V3 … (возврат назад) → V2 (снова сюжет)",
+   "rule": "В истории Past Perfect открывает воспоминание о более раннем. Потом обычно снова переходят на Past Simple.",
+   "examples": [
+    {
+     "en": "He looked at the house. He had grown up there. He had been happy there.",
+     "ru": "Он посмотрел на дом. Он вырос здесь. Здесь он был счастлив."
+    },
+    {
+     "en": "She opened the letter. Her father had written it years ago.",
+     "ru": "Она открыла письмо. Отец написал его много лет назад."
+    },
+    {
+     "en": "I met Tom. We'd been at school together.",
+     "ru": "Я встретил Тома. Мы вместе учились в школе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv005d",
+   "letter": "D",
+   "title": "Past Perfect можно не ставить, если ясно",
+   "level": "B2",
+   "form": "after / before / as soon as + V2 или had V3",
+   "rule": "С союзами времени Past Perfect необязателен, но подчёркивает завершённость.",
+   "examples": [
+    {
+     "en": "After he (had) left, I felt better.",
+     "ru": "После его ухода мне стало легче."
+    },
+    {
+     "en": "As soon as she (had) paid, she left.",
+     "ru": "Как только она заплатила, ушла."
+    },
+    {
+     "en": "Before I (had) finished, he interrupted.",
+     "ru": "Не успел я закончить, как он перебил."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "adv037",
+ "book": "adv",
+ "unit": 37,
+ "title": "Модальные в пересказе",
+ "en": "modals in reporting",
+ "section": "reported",
+ "file": "07_reported/adv037_reporting_modals.json",
+ "cards": [
+  {
+   "id": "adv037a",
+   "letter": "A",
+   "title": "Модальные в пересказе",
+   "level": "B2",
+   "form": "can → could · will → would · may → might · must → had to / must",
+   "rule": "Модальные с прошедшей формой сдвигаются. must можно оставить или заменить на had to.",
+   "examples": [
+    {
+     "en": "\"You must leave.\" → He said I must / had to leave.",
+     "ru": "Он сказал, что я должен уйти."
+    },
+    {
+     "en": "\"It may rain.\" → She said it might rain.",
+     "ru": "Она сказала, что может пойти дождь."
+    },
+    {
+     "en": "\"I can't come.\" → He said he couldn't come.",
+     "ru": "Он сказал, что не сможет прийти."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv037b",
+   "letter": "B",
+   "title": "could, would, should, might не меняются",
+   "level": "B2",
+   "form": "could / would / should / might → без изменений",
+   "rule": "У этих глаголов нет более «прошлой» формы.",
+   "examples": [
+    {
+     "en": "\"You should rest.\" → She said I should rest.",
+     "ru": "Она сказала, что мне стоит отдохнуть."
+    },
+    {
+     "en": "\"I might be late.\" → He said he might be late.",
+     "ru": "Он сказал, что может опоздать."
+    },
+    {
+     "en": "\"It would be nice.\" → She said it would be nice.",
+     "ru": "Она сказала, что было бы здорово."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv037c",
+   "letter": "C",
+   "title": "Shall I…? в пересказе",
+   "level": "C1",
+   "form": "Shall I…? → asked if he should… · offered to…",
+   "rule": "Вопрос-предложение пересказываем через should или offered.",
+   "examples": [
+    {
+     "en": "\"Shall I help?\" → He asked if he should help.",
+     "ru": "Он спросил, не помочь ли."
+    },
+    {
+     "en": "\"Shall I open the door?\" → She offered to open the door.",
+     "ru": "Она предложила открыть дверь."
+    },
+    {
+     "en": "\"What shall we do?\" → They asked what they should do.",
+     "ru": "Они спросили, что им делать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

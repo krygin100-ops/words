@@ -1,0 +1,83 @@
+{
+ "id": "adv093",
+ "book": "adv",
+ "unit": 93,
+ "title": "Предлоги после существительных",
+ "en": "prepositions after nouns",
+ "section": "preps",
+ "file": "15_prepositions/adv093_prep_after_nouns.json",
+ "cards": [
+  {
+   "id": "adv093a",
+   "letter": "A",
+   "title": "Существительное с предлогом, глагол — без",
+   "level": "B2",
+   "form": "discuss (без) → a discussion about · attack → an attack on",
+   "rule": "Существительное часто требует предлог, хотя глагол — нет.",
+   "examples": [
+    {
+     "en": "We discussed the plan. / We had a discussion about the plan.",
+     "ru": "Мы обсудили план."
+    },
+    {
+     "en": "They attacked the city. / There was an attack on the city.",
+     "ru": "Они атаковали город."
+    },
+    {
+     "en": "She answered the letter. / Her answer to the letter was short.",
+     "ru": "Она ответила на письмо."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv093b",
+   "letter": "B",
+   "title": "Существительное + to V",
+   "level": "B2",
+   "form": "chance / attempt / decision / ability / need + to V",
+   "rule": "После этих существительных — инфинитив.",
+   "examples": [
+    {
+     "en": "It's a chance to start again.",
+     "ru": "Это шанс начать сначала."
+    },
+    {
+     "en": "He made no attempt to help.",
+     "ru": "Он даже не попытался помочь."
+    },
+    {
+     "en": "There's no need to worry.",
+     "ru": "Не нужно волноваться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv093c",
+   "letter": "C",
+   "title": "Существительное + of + -ing",
+   "level": "B2",
+   "form": "the idea / way / possibility / habit + of + V-ing",
+   "rule": "После некоторых существительных — of + -ing.",
+   "examples": [
+    {
+     "en": "I like the idea of travelling.",
+     "ru": "Мне нравится идея путешествовать."
+    },
+    {
+     "en": "He has a habit of interrupting.",
+     "ru": "У него привычка перебивать."
+    },
+    {
+     "en": "Is there any possibility of changing it?",
+     "ru": "Есть ли возможность это изменить?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

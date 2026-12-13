@@ -1,0 +1,107 @@
+{
+ "id": "adv042",
+ "book": "adv",
+ "unit": 42,
+ "title": "Согласование (3): goods, series, проценты",
+ "en": "agreement (3)",
+ "section": "articles",
+ "file": "10_articles_nouns/adv042_agreement_3.json",
+ "cards": [
+  {
+   "id": "adv042a",
+   "letter": "A",
+   "title": "Слова только во мн. ч.: goods, clothes, surroundings",
+   "level": "C1",
+   "form": "goods / clothes / surroundings / earnings / belongings + are",
+   "rule": "Существительные без ед. ч.",
+   "examples": [
+    {
+     "en": "Your clothes are on the bed.",
+     "ru": "Твоя одежда на кровати."
+    },
+    {
+     "en": "The goods were delivered late.",
+     "ru": "Товар доставили поздно."
+    },
+    {
+     "en": "His earnings are high.",
+     "ru": "У него высокий доход."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv042b",
+   "letter": "B",
+   "title": "Мн. ч. с глаголом в ед. ч.",
+   "level": "C1",
+   "form": "means / series / species / news + is",
+   "rule": "Форма на -s, но глагол может быть в ед. ч.",
+   "examples": [
+    {
+     "en": "This series is great.",
+     "ru": "Этот сериал отличный."
+    },
+    {
+     "en": "A new species has been found.",
+     "ru": "Найден новый вид."
+    },
+    {
+     "en": "Is there a means of contacting him?",
+     "ru": "Есть способ с ним связаться?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv042c",
+   "letter": "C",
+   "title": "Количество как одно целое",
+   "level": "C1",
+   "form": "Ten miles / Three weeks / Fifty dollars + is",
+   "rule": "Мера, сумма, срок — ед. ч.",
+   "examples": [
+    {
+     "en": "Two weeks isn't long enough.",
+     "ru": "Двух недель недостаточно."
+    },
+    {
+     "en": "Only three seconds separates them.",
+     "ru": "Их разделяют всего три секунды."
+    },
+    {
+     "en": "Five hundred dollars is a lot.",
+     "ru": "Пятьсот долларов — это много."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv042d",
+   "letter": "D",
+   "title": "Проценты и доли: по главному слову",
+   "level": "C1",
+   "form": "50% of the money is · 50% of the houses are",
+   "rule": "После процента или доли глагол согласуется с существительным после of.",
+   "examples": [
+    {
+     "en": "Half of the cake is gone.",
+     "ru": "Половины торта уже нет."
+    },
+    {
+     "en": "About 30% of the students are from abroad.",
+     "ru": "Около 30% студентов из-за рубежа."
+    },
+    {
+     "en": "A third of the population lives in cities.",
+     "ru": "Треть населения живёт в городах."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}
