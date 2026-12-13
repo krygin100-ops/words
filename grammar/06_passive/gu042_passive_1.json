@@ -6,5 +6,126 @@
  "en": "passive (1)",
  "section": "passive",
  "file": "06_passive/gu042_passive_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu042a",
+   "letter": "A",
+   "title": "Пассив: важно действие, а не кто делает",
+   "level": "B1",
+   "form": "be + V3",
+   "rule": "Подлежащее не делает действие, а испытывает его. Используем, когда исполнитель неважен, неизвестен или и так понятен.",
+   "examples": [
+    {
+     "en": "This house was built in 1920.",
+     "ru": "Этот дом построили в 1920 году."
+    },
+    {
+     "en": "English is spoken all over the world.",
+     "ru": "На английском говорят по всему миру."
+    },
+    {
+     "en": "My bike was stolen.",
+     "ru": "У меня украли велосипед."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu042b",
+   "letter": "B",
+   "title": "by: кто сделал",
+   "level": "B1",
+   "form": "be + V3 + by + исполнитель",
+   "rule": "Если исполнитель важен, называем его через by.",
+   "examples": [
+    {
+     "en": "The book was written by a teenager.",
+     "ru": "Эту книгу написал подросток."
+    },
+    {
+     "en": "The window was broken by the kids next door.",
+     "ru": "Окно разбили соседские дети."
+    },
+    {
+     "en": "We were invited by the mayor.",
+     "ru": "Нас пригласил мэр."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu042c",
+   "letter": "C",
+   "title": "Present Simple Passive",
+   "level": "B1",
+   "form": "am / is / are + V3",
+   "rule": "Обычное, регулярное действие над предметом.",
+   "examples": [
+    {
+     "en": "The rooms are cleaned every day.",
+     "ru": "Номера убирают каждый день."
+    },
+    {
+     "en": "Is breakfast included?",
+     "ru": "Завтрак включён?"
+    },
+    {
+     "en": "How is this word pronounced?",
+     "ru": "Как произносится это слово?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu042d",
+   "letter": "D",
+   "title": "Past Simple Passive",
+   "level": "B1",
+   "form": "was / were + V3",
+   "rule": "Что сделали с предметом в прошлом.",
+   "examples": [
+    {
+     "en": "The letter was sent yesterday.",
+     "ru": "Письмо отправили вчера."
+    },
+    {
+     "en": "Where were you born?",
+     "ru": "Где ты родился?"
+    },
+    {
+     "en": "The meeting was cancelled.",
+     "ru": "Встречу отменили."
+    }
+   ],
+   "note": "be born — всегда пассив: I was born in 1995 (не I born).",
+   "image": null
+  },
+  {
+   "id": "gu042e",
+   "letter": "E",
+   "title": "Активное или пассивное: что в центре",
+   "level": "B1",
+   "form": "актив: кто делает · пассив: с чем делают",
+   "rule": "Выбираем то, о чём говорим. Начало предложения — тема.",
+   "examples": [
+    {
+     "en": "Someone stole my car. → My car was stolen.",
+     "ru": "Кто-то угнал мою машину. → Мою машину угнали."
+    },
+    {
+     "en": "They make these phones in China. → These phones are made in China.",
+     "ru": "Эти телефоны делают в Китае."
+    },
+    {
+     "en": "People use this road a lot. → This road is used a lot.",
+     "ru": "Этой дорогой много пользуются."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

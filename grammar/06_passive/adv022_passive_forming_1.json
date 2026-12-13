@@ -1,0 +1,107 @@
+{
+ "id": "adv022",
+ "book": "adv",
+ "unit": 22,
+ "title": "Углубление: какие глаголы дают пассив",
+ "en": "forming passives (1)",
+ "section": "passive",
+ "file": "06_passive/adv022_passive_forming_1.json",
+ "cards": [
+  {
+   "id": "adv022a",
+   "letter": "A",
+   "title": "Какие глаголы не бывают в пассиве",
+   "level": "B2",
+   "form": "happen, arrive, die, seem, belong, have (= иметь) — без пассива",
+   "rule": "Глаголы без дополнения и некоторые state-глаголы пассив не образуют.",
+   "examples": [
+    {
+     "en": "The accident happened at night.",
+     "ru": "Авария случилась ночью."
+    },
+    {
+     "en": "She arrived late.",
+     "ru": "Она приехала поздно."
+    },
+    {
+     "en": "This car belongs to my dad.",
+     "ru": "Эта машина принадлежит отцу."
+    }
+   ],
+   "note": "Ошибка: The accident was happened.",
+   "image": null
+  },
+  {
+   "id": "adv022b",
+   "letter": "B",
+   "title": "Пассив с that- и to-конструкциями",
+   "level": "B2",
+   "form": "be asked / told / advised + to V · be expected to",
+   "rule": "Пассив глаголов просьбы и ожидания с инфинитивом.",
+   "examples": [
+    {
+     "en": "Passengers are asked to remain seated.",
+     "ru": "Пассажиров просят оставаться на местах."
+    },
+    {
+     "en": "We were advised to book early.",
+     "ru": "Нам посоветовали бронировать заранее."
+    },
+    {
+     "en": "Prices are expected to rise.",
+     "ru": "Ожидается, что цены вырастут."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv022c",
+   "letter": "C",
+   "title": "Пассив с make, see, hear: to появляется",
+   "level": "C1",
+   "form": "be made to + V · be seen to + V",
+   "rule": "В активе после make / see глагол без to, в пассиве to появляется.",
+   "examples": [
+    {
+     "en": "They made him wait. → He was made to wait.",
+     "ru": "Его заставили ждать."
+    },
+    {
+     "en": "She was seen to leave the building.",
+     "ru": "Видели, как она вышла из здания."
+    },
+    {
+     "en": "We were made to sign the papers.",
+     "ru": "Нас заставили подписать документы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv022d",
+   "letter": "D",
+   "title": "Пассив с let нет — be allowed to",
+   "level": "B2",
+   "form": "let somebody do → be allowed to do",
+   "rule": "let в пассиве не используют.",
+   "examples": [
+    {
+     "en": "They let us leave early. → We were allowed to leave early.",
+     "ru": "Нас отпустили пораньше."
+    },
+    {
+     "en": "Kids aren't allowed to go in.",
+     "ru": "Детям нельзя входить."
+    },
+    {
+     "en": "Were you allowed to take photos?",
+     "ru": "Тебе разрешили фотографировать?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

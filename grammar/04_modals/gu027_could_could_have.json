@@ -6,5 +6,126 @@
  "en": "could / could have",
  "section": "modals",
  "file": "04_modals/gu027_could_could_have.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu027a",
+   "letter": "A",
+   "title": "could: возможность сейчас или в будущем",
+   "level": "B1",
+   "form": "could + V (= возможно, вариант)",
+   "rule": "could предлагает вариант или говорит, что что-то возможно, но не наверняка.",
+   "examples": [
+    {
+     "en": "We could go to the cinema tonight.",
+     "ru": "Можно сходить вечером в кино."
+    },
+    {
+     "en": "It could rain later.",
+     "ru": "Позже может пойти дождь."
+    },
+    {
+     "en": "You could ask Tom — he might know.",
+     "ru": "Можешь спросить Тома — может, он знает."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu027b",
+   "letter": "B",
+   "title": "could: это было бы возможно",
+   "level": "B1",
+   "form": "could + V (нереально, воображаемо)",
+   "rule": "Говорим о воображаемой ситуации: могли бы, но так не делаем.",
+   "examples": [
+    {
+     "en": "I'm so tired I could sleep for a week.",
+     "ru": "Я так устал, что мог бы проспать неделю."
+    },
+    {
+     "en": "I could live here — it's beautiful.",
+     "ru": "Я бы мог здесь жить — тут красиво."
+    },
+    {
+     "en": "You could be a model.",
+     "ru": "Ты бы мог быть моделью."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu027c",
+   "letter": "C",
+   "title": "could have done: мог, но не сделал",
+   "level": "B1",
+   "form": "could have + V3",
+   "rule": "В прошлом была возможность, но ею не воспользовались.",
+   "examples": [
+    {
+     "en": "You could have called me!",
+     "ru": "Мог бы и позвонить!"
+    },
+    {
+     "en": "We could have taken a taxi, but we walked.",
+     "ru": "Мы могли взять такси, но пошли пешком."
+    },
+    {
+     "en": "I could have won, but I made a mistake.",
+     "ru": "Я мог выиграть, но ошибся."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu027c.png"
+  },
+  {
+   "id": "gu027d",
+   "letter": "D",
+   "title": "couldn't have done: было невозможно",
+   "level": "B2",
+   "form": "couldn't have + V3",
+   "rule": "В прошлом это было невозможно, даже если бы хотели.",
+   "examples": [
+    {
+     "en": "We couldn't have done it without you.",
+     "ru": "Без тебя мы бы не справились."
+    },
+    {
+     "en": "I couldn't have been happier.",
+     "ru": "Я не мог быть счастливее."
+    },
+    {
+     "en": "He couldn't have known — nobody told him.",
+     "ru": "Он не мог знать — ему никто не сказал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu027e",
+   "letter": "E",
+   "title": "could have done: возможно, так и было",
+   "level": "B2",
+   "form": "could have + V3 (= может быть, случилось)",
+   "rule": "Предположение о прошлом: возможно, произошло.",
+   "examples": [
+    {
+     "en": "Where's my phone? — You could have left it in the car.",
+     "ru": "Где мой телефон? — Может, ты оставил его в машине."
+    },
+    {
+     "en": "The letter could have got lost.",
+     "ru": "Письмо могло потеряться."
+    },
+    {
+     "en": "It could have been worse.",
+     "ru": "Могло быть и хуже."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

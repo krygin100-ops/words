@@ -1,0 +1,83 @@
+{
+ "id": "adv023",
+ "book": "adv",
+ "unit": 23,
+ "title": "Углубление: фразовые глаголы и need в пассиве",
+ "en": "forming passives (2)",
+ "section": "passive",
+ "file": "06_passive/adv023_passive_forming_2.json",
+ "cards": [
+  {
+   "id": "adv023a",
+   "letter": "A",
+   "title": "Пассив с фразовыми глаголами",
+   "level": "B2",
+   "form": "be turned down · be called off · be put off",
+   "rule": "Частица остаётся после V3.",
+   "examples": [
+    {
+     "en": "The offer was turned down.",
+     "ru": "Предложение отклонили."
+    },
+    {
+     "en": "The match was called off.",
+     "ru": "Матч отменили."
+    },
+    {
+     "en": "The meeting has been put off till Friday.",
+     "ru": "Совещание перенесли на пятницу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv023b",
+   "letter": "B",
+   "title": "Пассив с двумя дополнениями: второй вариант",
+   "level": "C1",
+   "form": "A book was given to me (реже) · I was given a book (чаще)",
+   "rule": "Подлежащим может быть и вещь, тогда человек — после to. Но первый вариант естественнее.",
+   "examples": [
+    {
+     "en": "The prize was given to the youngest player.",
+     "ru": "Приз вручили самому молодому игроку."
+    },
+    {
+     "en": "A letter was sent to all members.",
+     "ru": "Всем членам отправили письмо."
+    },
+    {
+     "en": "I was sent a link.",
+     "ru": "Мне прислали ссылку."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv023c",
+   "letter": "C",
+   "title": "Пассив с need: needs doing",
+   "level": "B2",
+   "form": "needs + V-ing = needs to be + V3",
+   "rule": "О том, что с вещью надо что-то сделать.",
+   "examples": [
+    {
+     "en": "The car needs washing. = The car needs to be washed.",
+     "ru": "Машину нужно помыть."
+    },
+    {
+     "en": "The grass needs cutting.",
+     "ru": "Траву пора подстричь."
+    },
+    {
+     "en": "This form needs to be signed.",
+     "ru": "Эту форму нужно подписать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

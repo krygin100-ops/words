@@ -6,5 +6,102 @@
  "en": "it is said / he is said to",
  "section": "passive",
  "file": "06_passive/gu045_it_is_said.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu045a",
+   "letter": "A",
+   "title": "It is said that…: говорят, что",
+   "level": "B2",
+   "form": "It is said / believed / thought / reported + that …",
+   "rule": "Безличный пассив для мнений и слухов.",
+   "examples": [
+    {
+     "en": "It is said that the house is haunted.",
+     "ru": "Говорят, в доме водятся привидения."
+    },
+    {
+     "en": "It is believed that he left the country.",
+     "ru": "Считается, что он покинул страну."
+    },
+    {
+     "en": "It was reported that two people were injured.",
+     "ru": "Сообщалось, что пострадали два человека."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu045b",
+   "letter": "B",
+   "title": "He is said to…: о нём говорят, что",
+   "level": "B2",
+   "form": "subject + is said / believed / thought + to + V",
+   "rule": "Тот же смысл, но подлежащее — человек или вещь.",
+   "examples": [
+    {
+     "en": "He is said to be very rich.",
+     "ru": "Говорят, он очень богат."
+    },
+    {
+     "en": "The bridge is thought to be unsafe.",
+     "ru": "Мост считается небезопасным."
+    },
+    {
+     "en": "She is believed to live in Paris.",
+     "ru": "Считается, что она живёт в Париже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu045c",
+   "letter": "C",
+   "title": "is said to have done: о прошлом",
+   "level": "B2",
+   "form": "is said / believed + to have + V3",
+   "rule": "Если слух о прошлом, после to — have + V3.",
+   "examples": [
+    {
+     "en": "He is said to have left the country.",
+     "ru": "Говорят, он покинул страну."
+    },
+    {
+     "en": "The fire is thought to have started in the kitchen.",
+     "ru": "Считается, что пожар начался на кухне."
+    },
+    {
+     "en": "She is believed to have won millions.",
+     "ru": "Считается, что она выиграла миллионы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu045d",
+   "letter": "D",
+   "title": "be supposed to: якобы / должен",
+   "level": "B2",
+   "form": "be supposed to + V (= говорят, что; или: по плану должен)",
+   "rule": "Два значения: «якобы, говорят» и «должен по договорённости».",
+   "examples": [
+    {
+     "en": "This restaurant is supposed to be very good.",
+     "ru": "Говорят, этот ресторан очень хороший."
+    },
+    {
+     "en": "You were supposed to call me!",
+     "ru": "Ты должен был мне позвонить!"
+    },
+    {
+     "en": "What am I supposed to do now?",
+     "ru": "И что мне теперь делать?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

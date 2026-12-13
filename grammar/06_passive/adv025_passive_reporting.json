@@ -1,0 +1,83 @@
+{
+ "id": "adv025",
+ "book": "adv",
+ "unit": 25,
+ "title": "Углубление: is known to, there is said to be",
+ "en": "reporting with passives",
+ "section": "passive",
+ "file": "06_passive/adv025_passive_reporting.json",
+ "cards": [
+  {
+   "id": "adv025a",
+   "letter": "A",
+   "title": "Пассивные обороты мнений: всё разнообразие",
+   "level": "C1",
+   "form": "is known / considered / expected / alleged + to V",
+   "rule": "Кроме said и believed, так работают known, considered, expected, alleged, understood.",
+   "examples": [
+    {
+     "en": "He is known to be difficult.",
+     "ru": "Известно, что он человек сложный."
+    },
+    {
+     "en": "She is considered the best in her field.",
+     "ru": "Её считают лучшей в своей области."
+    },
+    {
+     "en": "The man is alleged to have stolen the money.",
+     "ru": "Предполагается, что этот человек украл деньги."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv025b",
+   "letter": "B",
+   "title": "is said to be V-ing: о процессе",
+   "level": "C1",
+   "form": "is said / thought + to be + V-ing",
+   "rule": "Слух о том, что происходит сейчас.",
+   "examples": [
+    {
+     "en": "He is said to be writing a new book.",
+     "ru": "Говорят, он пишет новую книгу."
+    },
+    {
+     "en": "The company is thought to be planning cuts.",
+     "ru": "Считается, что компания планирует сокращения."
+    },
+    {
+     "en": "They are believed to be hiding in the hills.",
+     "ru": "Предполагается, что они скрываются в горах."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv025c",
+   "letter": "C",
+   "title": "There is said to be…",
+   "level": "C1",
+   "form": "There is said / thought / believed + to be…",
+   "rule": "Безличный оборот с there.",
+   "examples": [
+    {
+     "en": "There are said to be wolves in the forest.",
+     "ru": "Говорят, в лесу водятся волки."
+    },
+    {
+     "en": "There is thought to be oil under the sea.",
+     "ru": "Считается, что под морем есть нефть."
+    },
+    {
+     "en": "There was believed to be a secret room.",
+     "ru": "Считалось, что там есть тайная комната."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

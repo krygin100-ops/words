@@ -1,0 +1,494 @@
+// Раздел 4. Модальные глаголы (синяя 26–37, зелёная 15, 17–20)
+
+@gu26
+#a | can: умею, могу | A1
+= can + V · can't / cannot
+- Способность или возможность. После can — глагол без to, у he / she / it нет -s.
+> She can speak three languages. ~ Она говорит на трёх языках.
+> I can't swim. ~ Я не умею плавать.
+> Can you see the sign? ~ Ты видишь табличку?
+! Ошибка: He cans / I can to swim. Правильно: He can / I can swim.
+#b | be able to: там, где can нет | A2
+= will be able to · have been able to · to be able to
+- У can нет будущего, перфекта и инфинитива — тогда берём be able to.
+> I'll be able to help you tomorrow. ~ Завтра я смогу тебе помочь.
+> I haven't been able to sleep lately. ~ Последнее время я не могу уснуть.
+> I'd love to be able to play the piano. ~ Я бы очень хотел уметь играть на пианино.
+#c | could: умел в прошлом вообще | A2
+= could + V (общая способность в прошлом)
+- could — умел, мог вообще, в целом, в какой-то период.
+> My grandma could dance really well. ~ Моя бабушка прекрасно танцевала.
+> I could read when I was four. ~ Я умел читать в четыре года.
+> We could see the sea from our window. ~ Из окна нам было видно море.
+#d | was able to: смог в конкретный раз | B1
+= was able to / managed to + V (один случай)
+- Если речь о конкретной ситуации, где удалось что-то сделать, говорим was able to или managed to, а не could.
+> The fire spread fast, but everyone was able to escape. ~ Пожар распространился быстро, но всем удалось спастись.
+> I managed to find a parking space. ~ Мне удалось найти место для парковки.
+> After hours of trying, we were able to fix it. ~ После нескольких часов попыток мы смогли это починить.
+! В отрицании couldn't подходит всегда: I couldn't find it.
+#e | could с глаголами восприятия | B1
+= could see / hear / smell / understand / remember
+- С глаголами чувств и понимания could нормально и для конкретного случая.
+> I could hear voices next door. ~ Я слышал голоса за стеной.
+> She could smell smoke. ~ Она почувствовала запах дыма.
+> I couldn't understand a word. ~ Я не понял ни слова.
+
+@gu27
+#a | could: возможность сейчас или в будущем | B1
+= could + V (= возможно, вариант)
+- could предлагает вариант или говорит, что что-то возможно, но не наверняка.
+> We could go to the cinema tonight. ~ Можно сходить вечером в кино.
+> It could rain later. ~ Позже может пойти дождь.
+> You could ask Tom — he might know. ~ Можешь спросить Тома — может, он знает.
+#b | could: это было бы возможно | B1
+= could + V (нереально, воображаемо)
+- Говорим о воображаемой ситуации: могли бы, но так не делаем.
+> I'm so tired I could sleep for a week. ~ Я так устал, что мог бы проспать неделю.
+> I could live here — it's beautiful. ~ Я бы мог здесь жить — тут красиво.
+> You could be a model. ~ Ты бы мог быть моделью.
+#c | could have done: мог, но не сделал | B1
+= could have + V3
+- В прошлом была возможность, но ею не воспользовались.
+> You could have called me! ~ Мог бы и позвонить!
+> We could have taken a taxi, but we walked. ~ Мы могли взять такси, но пошли пешком.
+> I could have won, but I made a mistake. ~ Я мог выиграть, но ошибся.
+tl: ring -0.5 мог;cross -0.5
+#d | couldn't have done: было невозможно | B2
+= couldn't have + V3
+- В прошлом это было невозможно, даже если бы хотели.
+> We couldn't have done it without you. ~ Без тебя мы бы не справились.
+> I couldn't have been happier. ~ Я не мог быть счастливее.
+> He couldn't have known — nobody told him. ~ Он не мог знать — ему никто не сказал.
+#e | could have done: возможно, так и было | B2
+= could have + V3 (= может быть, случилось)
+- Предположение о прошлом: возможно, произошло.
+> Where's my phone? — You could have left it in the car. ~ Где мой телефон? — Может, ты оставил его в машине.
+> The letter could have got lost. ~ Письмо могло потеряться.
+> It could have been worse. ~ Могло быть и хуже.
+
+@gu28
+#a | must: я уверен, что это так | B1
+= must + V / must be
+- Делаем вывод на основе фактов и почти уверены, что это правда.
+> You've been travelling all day. You must be tired. ~ Ты весь день в пути. Ты, должно быть, устал.
+> She must be at home — her car is outside. ~ Она, должно быть, дома — её машина у дома.
+> This must be the place. ~ Наверное, это здесь.
+tl: mode scale;ring -0.85 can't;ring -0.05 might;dot 0.85 must
+#b | can't: я уверен, что это не так | B1
+= can't + V / can't be
+- Противоположность must: вывод, что это невозможно. Не mustn't!
+> That can't be true. ~ Этого не может быть.
+> She can't be hungry — she's just eaten. ~ Она не может быть голодна — только что поела.
+> You can't be serious! ~ Ты шутишь!
+tl: mode scale;dot -0.85 can't;ring -0.05 might;ring 0.85 must
+! Ошибка: That mustn't be true. mustn't — это запрет, а не вывод.
+#c | must be V-ing: наверняка сейчас делает | B1
+= must / can't be + V-ing
+- Вывод о том, что происходит прямо сейчас.
+> He's not answering. He must be driving. ~ Не отвечает. Наверное, за рулём.
+> The lights are off. They can't be working. ~ Свет выключен. Не может быть, что они работают.
+> You must be joking! ~ Ты, должно быть, шутишь!
+#d | must have done: наверняка сделал | B1
+= must have + V3
+- Уверенный вывод о прошлом.
+> The ground is wet. It must have rained. ~ Земля мокрая. Наверное, был дождь.
+> I can't find my keys. I must have dropped them. ~ Не могу найти ключи. Видимо, обронил.
+> She must have been very tired. ~ Она, должно быть, очень устала.
+tl: dot -0.5 наверняка было;arrow -0.5 0 вывод
+#e | can't have done: не мог сделать | B1
+= can't / couldn't have + V3
+- Уверенный вывод, что в прошлом этого не было.
+> He can't have left — his coat is still here. ~ Он не мог уйти — его пальто здесь.
+> She couldn't have seen us. ~ Она не могла нас видеть.
+> You can't have finished already! ~ Не может быть, что ты уже закончил!
+
+@gu29
+#a | may / might: возможно | B1
+= may / might + V
+- Не уверены: может быть, да, может, нет. might чуть менее уверенно, но в речи разница мала.
+> I might be late tonight. ~ Возможно, я сегодня задержусь.
+> It may snow tomorrow. ~ Завтра, может быть, пойдёт снег.
+> She might know the answer. ~ Может, она знает ответ.
+tl: mode scale;ring -0.85 can't;dot -0.05 may / might;ring 0.85 must
+#b | may not / might not: может, и нет | B1
+= may not / might not (mightn't) + V
+- Отрицание возможности: возможно, не будет.
+> He might not come. ~ Он, может, и не придёт.
+> You may not like it. ~ Тебе может не понравиться.
+> I might not have time. ~ Может, у меня не будет времени.
+! may not — «возможно, не», а не «нельзя». Нельзя — mustn't / can't.
+#c | might be V-ing: может, сейчас делает | B1
+= may / might be + V-ing
+- Предположение о том, что происходит сейчас или будет происходить.
+> Don't call now — she might be sleeping. ~ Не звони сейчас — она, может, спит.
+> I might be working late tomorrow. ~ Возможно, завтра я буду задерживаться.
+> They may be waiting for us. ~ Они, возможно, нас ждут.
+#d | might have done: может, сделал | B1
+= may / might have + V3
+- Предположение о прошлом: может быть, так и было.
+> I can't find my wallet. I might have left it at work. ~ Не могу найти кошелёк. Может, оставил на работе.
+> She may have missed the bus. ~ Она, возможно, опоздала на автобус.
+> They might not have heard the news. ~ Может, они не слышали новость.
+#e | could = may / might о возможности | B1
+= could + V (= возможно)
+- В значении «возможно» could взаимозаменяем с may / might. Но couldn't — «невозможно», а не «возможно, нет».
+> It could be true. = It might be true. ~ Это может быть правдой.
+> The keys could be in the car. ~ Ключи могут быть в машине.
+> It couldn't be true. (= невозможно) ~ Это не может быть правдой.
+
+@gu30
+#a | might as well: можно и… | B2
+= may / might as well + V
+- Нет причины не делать: лучшего варианта нет.
+> The bus isn't coming. We might as well walk. ~ Автобуса нет. Можно и пешком пойти.
+> We've got nothing to do — we may as well go home. ~ Делать нечего — можно и домой пойти.
+> You might as well tell me the truth. ~ Ты уж лучше скажи мне правду.
+#b | might: на случай, если | B1
+= in case / because + might
+- might в объяснении, зачем делаем что-то заранее.
+> Take an umbrella — it might rain. ~ Возьми зонт — может пойти дождь.
+> I'll write it down, I might forget. ~ Запишу, а то вдруг забуду.
+> Call first, they might be closed. ~ Сначала позвони, они могут быть закрыты.
+#c | might: вежливая просьба или совет | B2
+= You might want to… · Might I…?
+- Очень мягкий совет или формальная просьба.
+> You might want to check that again. ~ Вам, возможно, стоит проверить это ещё раз.
+> Might I ask a question? ~ Позвольте задать вопрос?
+> You might try calling the office. ~ Можешь попробовать позвонить в офис.
+
+@gu31
+#a | have to: так нужно, так требуют | A2
+= have / has to + V · don't / doesn't have to
+- Обязанность из-за правил, обстоятельств, чужого требования. Обычный глагол: вопросы и отрицания через do.
+> I have to work on Saturday. ~ В субботу мне приходится работать.
+> Do you have to wear a uniform? ~ Тебе нужно носить форму?
+> She has to get up at five. ~ Ей приходится вставать в пять.
+#b | must: я сам считаю, что нужно | B1
+= must + V
+- Обязанность, которую чувствует говорящий: личное мнение, сильный совет. Часто в письменных правилах.
+> I must call my mum — it's her birthday. ~ Надо позвонить маме — у неё день рождения.
+> You must see this film! ~ Ты обязан посмотреть этот фильм!
+> Passengers must wear seat belts. ~ Пассажиры должны пристегнуться.
+#c | have to во всех временах | A2
+= had to · will have to · have had to
+- must бывает только в настоящем. В прошлом и будущем — have to.
+> I had to wait two hours. ~ Мне пришлось ждать два часа.
+> You'll have to pay in cash. ~ Тебе придётся заплатить наличными.
+> I've had to cancel the trip. ~ Мне пришлось отменить поездку.
+! Ошибка: I musted / I will must. Правильно: I had to / I will have to.
+#d | В американской речи — have to и have got to | B1
+= have to · have got to · gotta
+- Американцы чаще говорят have to; must звучит строго или официально.
+> I have to go now. ~ Мне пора идти.
+> I've got to finish this tonight. ~ Мне надо закончить это сегодня.
+> You gotta see this! ~ Ты должен это увидеть!
+
+@gu32
+#a | mustn't: нельзя | A2
+= mustn't + V (= запрещено)
+- Запрет: не делай этого.
+> You mustn't smoke here. ~ Здесь нельзя курить.
+> You mustn't tell anyone. ~ Никому нельзя говорить.
+> We mustn't be late. ~ Нам нельзя опаздывать.
+#b | don't have to: не обязательно | A2
+= don't / doesn't have to + V (= нет необходимости)
+- Можно, но не нужно. Совсем не то же, что mustn't.
+> You don't have to come if you're busy. ~ Можешь не приходить, если занят.
+> She doesn't have to work on Fridays. ~ По пятницам ей можно не работать.
+> We didn't have to wait long. ~ Нам не пришлось долго ждать.
+! mustn't = нельзя, don't have to = не обязательно.
+#c | needn't / don't need to: не нужно | B1
+= needn't + V · don't need to + V
+- То же, что don't have to. needn't звучит более по-британски, в США чаще don't need to.
+> You needn't worry. ~ Не нужно волноваться.
+> You don't need to bring anything. ~ Ничего приносить не надо.
+> Do I need to book in advance? ~ Мне нужно бронировать заранее?
+#d | needn't have done: сделал зря | B2
+= needn't have + V3
+- Сделал, но оказалось, что это было не нужно.
+> I needn't have cooked so much — nobody was hungry. ~ Зря я столько наготовил — никто не был голоден.
+> You needn't have bought me a present. ~ Не стоило покупать мне подарок.
+> We needn't have hurried. ~ Мы зря торопились.
+tl: dot -0.5 сделал;cross -0.5
+#e | didn't need to: не нужно было | B2
+= didn't need to + V (обычно и не делали)
+- В прошлом не было необходимости; как правило, и не сделали.
+> I didn't need to wake up early, so I slept in. ~ Мне не надо было вставать рано, так что я выспался.
+> We didn't need to take a taxi — it was close. ~ Такси не понадобилось — было близко.
+> She didn't need to ask. ~ Ей не нужно было спрашивать.
+
+@gu33
+#a | should: совет, как правильно | A2
+= should / shouldn't + V
+- Советуем, говорим, что правильно или разумно.
+> You should see a doctor. ~ Тебе стоит сходить к врачу.
+> You shouldn't eat so much sugar. ~ Тебе не стоит есть столько сахара.
+> What should I wear? ~ Что мне надеть?
+#b | I think you should / I don't think you should | A2
+= I think / I don't think + should
+- Совет часто смягчаем с think. Отрицание ставим к think.
+> I think you should apologise. ~ Думаю, тебе стоит извиниться.
+> I don't think you should go. ~ Не думаю, что тебе стоит идти.
+> Do you think I should call her? ~ Как думаешь, мне ей позвонить?
+#c | should: ожидаю, что так будет | B1
+= should + V (= скорее всего, так и будет)
+- Ожидание: всё идёт к этому.
+> She left an hour ago, so she should be here soon. ~ Она вышла час назад, так что скоро должна быть здесь.
+> The test shouldn't be too hard. ~ Тест не должен быть слишком сложным.
+> It should be a good game. ~ Игра обещает быть хорошей.
+tl: mode scale;ring -0.05 might;dot 0.4 should;ring 0.85 must
+#d | should have done: надо было | B1
+= should have + V3 · shouldn't have + V3
+- Сожаление или упрёк: в прошлом сделали неправильно.
+> I should have listened to you. ~ Надо было тебя послушать.
+> You shouldn't have said that. ~ Не надо было этого говорить.
+> We should have left earlier. ~ Надо было выйти раньше.
+tl: ring -0.5 надо было;cross -0.5
+#e | ought to = should | B1
+= ought to + V · ought not to
+- То же, что should, чуть официальнее. В американской речи редко, но встречается.
+> You ought to tell her. ~ Тебе следует ей сказать.
+> We ought to be going. ~ Нам пора.
+> He ought to have known better. ~ Ему следовало быть умнее.
+
+@gu34
+#a | suggest / insist / recommend + should | B2
+= suggest / insist / recommend / demand + (that) + should + V
+- После глаголов совета и требования в придаточном можно should.
+> The doctor suggested that I should rest. ~ Врач посоветовал мне отдохнуть.
+> They insisted that we should stay. ~ Они настояли, чтобы мы остались.
+> I recommend that you should book early. ~ Рекомендую бронировать заранее.
+#b | Без should: insist that he be | B2
+= suggest / insist (that) + V (начальная форма)
+- В американском английском should часто опускают и ставят глагол в начальной форме, даже с he / she.
+> I suggest that he see a doctor. ~ Я предлагаю ему сходить к врачу.
+> They demanded that she leave. ~ Они потребовали, чтобы она ушла.
+> It's important that everyone be on time. ~ Важно, чтобы все пришли вовремя.
+! Не he sees / she leaves — именно начальная форма.
+#c | suggest + -ing, а не suggest to | B2
+= suggest + V-ing · suggest (that) …
+- После suggest нельзя сразу to + глагол.
+> I suggest going by train. ~ Предлагаю поехать поездом.
+> She suggested that we meet later. ~ Она предложила встретиться позже.
+> What do you suggest? ~ Что предлагаешь?
+! Ошибка: She suggested me to go. Правильно: She suggested (that) I go.
+#d | important / essential / strange + should | B2
+= It's important / essential / vital (that) + should + V
+- После прилагательных важности тоже можно should или начальную форму.
+> It's essential that you should arrive on time. ~ Очень важно, чтобы ты пришёл вовремя.
+> It's vital that nobody find out. ~ Крайне важно, чтобы никто не узнал.
+> It's strange that she should say that. ~ Странно, что она так сказала.
+#e | If … should: если вдруг | B2
+= If + should + V
+- should после if делает событие менее вероятным: если вдруг.
+> If you should see Tom, tell him to call me. ~ Если вдруг увидишь Тома, пусть позвонит мне.
+> If anything should happen, call me. ~ Если что-то случится, звони.
+> If it should rain, the party will be inside. ~ Если вдруг пойдёт дождь, вечеринка будет в помещении.
+
+@gu35
+#a | had better: лучше бы (иначе плохо) | B1
+= had better ('d better) + V · had better not
+- Совет о конкретной ситуации с намёком на неприятные последствия. Звучит сильнее should.
+> You'd better hurry, or you'll miss the bus. ~ Тебе лучше поторопиться, а то опоздаешь на автобус.
+> We'd better not tell her. ~ Ей лучше не говорить.
+> I'd better go now. ~ Пожалуй, мне пора.
+! had better — о настоящем и будущем, несмотря на had. После него без to.
+#b | had better или should | B1
+= had better — сейчас, конкретно · should — вообще, совет
+- should подходит для общих советов, had better — для срочной конкретной ситуации.
+> You should exercise more. ~ Тебе стоит больше заниматься спортом.
+> You'd better take your medicine now. ~ Тебе лучше принять лекарство сейчас.
+> It's cold. You'd better wear a coat. ~ Холодно. Надень лучше пальто.
+#c | It's time + Past Simple | B2
+= It's (high / about) time + subject + V2
+- «Пора кому-то что-то сделать» — после it's time глагол в прошедшем времени, хотя смысл — настоящее.
+> It's time we went home. ~ Нам пора домой.
+> It's about time you got a job. ~ Тебе давно пора найти работу.
+> It's high time they fixed the road. ~ Давно пора отремонтировать дорогу.
+#d | It's time to + V | A2
+= It's time to + V · It's time for + сущ.
+- Если не уточняем, кому пора, — просто to.
+> It's time to go. ~ Пора идти.
+> It's time for bed. ~ Пора спать.
+> It's time for a change. ~ Пора что-то менять.
+
+@gu36
+#a | would: воображаемая ситуация | B1
+= would + V
+- Говорим о том, чего нет: как было бы.
+> It would be nice to live by the sea. ~ Было бы здорово жить у моря.
+> I'd buy a house, but it's too expensive. ~ Я бы купил дом, но слишком дорого.
+> What would you do without me? ~ Что бы ты без меня делал?
+#b | would have done: было бы в прошлом | B1
+= would have + V3
+- Воображаемое прошлое: так могло бы быть, но не было.
+> I would have called, but I didn't have your number. ~ Я бы позвонил, но у меня не было твоего номера.
+> It would have been fun. ~ Было бы весело.
+> She wouldn't have come anyway. ~ Она бы всё равно не пришла.
+tl: ring -0.5 было бы;cross -0.5
+#c | would после I'd like / I'd love | A2
+= I'd like · I'd love · I'd prefer · I'd rather
+- would делает желание вежливым.
+> I'd like a coffee, please. ~ Мне кофе, пожалуйста.
+> I'd love to come. ~ С удовольствием приду.
+> I'd prefer to stay in tonight. ~ Сегодня я бы предпочёл остаться дома.
+#d | wouldn't: отказывался | B1
+= wouldn't + V (в прошлом не хотел)
+- Как won't, только в прошлом: не хотел, отказывался; о вещах — не работало.
+> She wouldn't tell me her name. ~ Она не захотела говорить, как её зовут.
+> The car wouldn't start this morning. ~ Утром машина не заводилась.
+> He wouldn't listen. ~ Он и слушать не хотел.
+#e | would: будущее в прошлом | B1
+= said / promised / knew + would
+- То, что тогда было будущим.
+> He promised he would help. ~ Он обещал, что поможет.
+> I knew she would say yes. ~ Я знал, что она согласится.
+> They said it would rain. ~ Сказали, что будет дождь.
+
+@gu37
+#a | Просьбы: Can / Could / Would you…? | A2
+= Can you…? · Could you…? · Would you…? · Would you mind + V-ing?
+- Could и Would вежливее, чем Can. Would you mind… — очень вежливо, дальше глагол с -ing.
+> Could you open the window, please? ~ Не могли бы вы открыть окно?
+> Can you pass me the salt? ~ Передай мне соль.
+> Would you mind waiting a minute? ~ Не могли бы вы подождать минутку?
+#b | Просим что-то для себя | A2
+= Can I have…? · Could I have…? · May I have…?
+- Просим вещь или услугу. May I — самое вежливое.
+> Can I have the bill, please? ~ Можно счёт, пожалуйста?
+> Could I have a glass of water? ~ Можно мне стакан воды?
+> May I have your name? ~ Позвольте узнать ваше имя.
+#c | Разрешение: Can I…? May I…? | A2
+= Can I + V? · Could I + V? · May I + V? · Do you mind if I + V?
+- Спрашиваем, можно ли что-то сделать.
+> Can I use your phone? ~ Можно воспользоваться твоим телефоном?
+> May I come in? ~ Можно войти?
+> Do you mind if I open the window? ~ Вы не против, если я открою окно?
+! Ответ на Do you mind…? «Да, можно» — No, not at all / Go ahead (буквально «нет, не против»).
+#d | Предложения: Can I…? Would you like…? | A2
+= Can I + V? · Shall I + V? · Would you like + сущ. / to V?
+- Предлагаем помощь или угощение.
+> Can I help you? ~ Вам помочь?
+> Would you like some tea? ~ Хотите чаю?
+> Would you like to join us? ~ Хотите присоединиться к нам?
+! Не Do you like some tea? — это «любишь ли ты чай».
+#e | Приглашения | A2
+= Would you like to…? · Do you want to…? · How about + V-ing?
+- Приглашаем или предлагаем что-то сделать вместе.
+> Would you like to have dinner with us? ~ Хотите поужинать с нами?
+> Do you want to see a movie? ~ Хочешь сходить в кино?
+> How about going for a walk? ~ Как насчёт прогулки?
+
+@adv15
+#a | can о том, как бывает иногда | B2
+= can + V (= иногда бывает, может быть)
+- can описывает то, что бывает время от времени или вообще возможно.
+> Winters here can be very cold. ~ Зимы здесь бывают очень холодными.
+> He can be really rude sometimes. ~ Иногда он бывает очень грубым.
+> Children can be cruel. ~ Дети бывают жестокими.
+#b | could о том, как бывало | B2
+= could + V (= бывало)
+- То же в прошлом: иногда так бывало.
+> My father could be very strict. ~ Отец бывал очень строгим.
+> The trip could take days. ~ Поездка порой занимала несколько дней.
+> She could be very funny when she wanted. ~ Она бывала очень смешной, когда хотела.
+#c | be allowed to: разрешение по правилам | B2
+= be allowed to + V · wasn't allowed to
+- Разрешение со стороны правил или людей. В прошлом и будущем удобнее, чем can.
+> We weren't allowed to use phones at school. ~ В школе нам нельзя было пользоваться телефонами.
+> Are we allowed to park here? ~ Здесь можно парковаться?
+> You'll be allowed to leave after the test. ~ После теста вам разрешат уйти.
+#d | could: разрешение в прошлом вообще | B2
+= could (общее разрешение) · was allowed to (конкретный случай)
+- Как и со способностью: общее разрешение — could, конкретный раз — was allowed to.
+> As a kid I could stay up late on Fridays. ~ В детстве по пятницам мне разрешали ложиться поздно.
+> Yesterday I was allowed to leave early. ~ Вчера меня отпустили пораньше.
+> We couldn't go out after dark. ~ Нам нельзя было выходить после темноты.
+
+@adv17
+#a | may / might / could: степень уверенности | B2
+= could ≈ might — меньше · may — чуть больше
+- Все три значат «возможно». Носители почти не различают их по силе, но may звучит чуть официальнее.
+> The results may be ready on Monday. ~ Результаты, возможно, будут готовы в понедельник.
+> It might be a good idea. ~ Может, это и неплохая мысль.
+> That could be the reason. ~ Возможно, в этом причина.
+tl: mode scale;dot -0.15 could;dot 0 might;dot 0.15 may
+#b | may / might well: вполне возможно | C1
+= may / might / could well + V
+- well усиливает вероятность: очень даже может быть.
+> She may well be right. ~ Вполне возможно, она права.
+> It could well rain this afternoon. ~ Днём вполне может пойти дождь.
+> They might well say no. ~ Они вполне могут отказать.
+#c | Вопрос о возможности: могу ли | B2
+= Might / Could it be…? · Do you think … might…? (не May…?)
+- В вопросах о вероятности may почти не используют.
+> Could it be a mistake? ~ Может, это ошибка?
+> Do you think she might be ill? ~ Думаешь, она, может, заболела?
+> Is it likely to rain? ~ Вероятен ли дождь?
+#d | may: «хотя» в уступке | C1
+= may …, but… (= пусть даже)
+- may признаёт факт перед возражением.
+> He may be rich, but he's not happy. ~ Пусть он и богат, но не счастлив.
+> It may be expensive, but it's worth it. ~ Может, это и дорого, но оно того стоит.
+> You may not agree, but I'm right. ~ Ты можешь не соглашаться, но я прав.
+
+@adv18
+#a | must и have to: внутреннее и внешнее | B2
+= must — я считаю нужным · have to — так требуют
+- Разница тонкая: must — изнутри, have to — снаружи. В американской речи have to почти всегда.
+> I must lose some weight. ~ Мне надо похудеть (я так решил).
+> I have to lose weight — doctor's orders. ~ Мне надо похудеть — велел врач.
+> I must remember to call him. ~ Надо не забыть ему позвонить.
+#b | must в письменных правилах | B2
+= must / must not (официально)
+- На табличках и в документах must звучит как требование.
+> Visitors must sign in at reception. ~ Посетители должны зарегистрироваться на ресепшене.
+> Dogs must be kept on a lead. ~ Собак нужно держать на поводке.
+> Liquids must not exceed 100 ml. ~ Объём жидкостей не должен превышать 100 мл.
+#c | must для сильной рекомендации | B2
+= You must + V (= обязательно)
+- В разговоре must часто значит «очень советую».
+> You must try the pancakes here. ~ Обязательно попробуй здесь блины.
+> We must get together soon. ~ Надо бы скоро встретиться.
+> You must come and visit us. ~ Обязательно приезжай к нам в гости.
+
+@adv19
+#a | need как обычный глагол | B2
+= need to + V · don't need to · Do I need to…?
+- В основном need ведёт себя как обычный глагол.
+> You need to sign here. ~ Вам нужно расписаться здесь.
+> Do we need to bring food? ~ Нам нужно брать с собой еду?
+> He didn't need to say anything. ~ Ему не нужно было ничего говорить.
+#b | needn't как модальный | B2
+= needn't + V (без to)
+- В отрицании need может вести себя как модальный: без to и без do. Звучит по-британски.
+> You needn't wait for me. ~ Можешь меня не ждать.
+> Need I say more? ~ Нужно ли говорить больше?
+> We needn't decide now. ~ Нам не обязательно решать сейчас.
+#c | need + -ing: нуждается в | B2
+= something needs + V-ing (= нужно что-то с ним сделать)
+- О вещах: needs cleaning — нужно почистить.
+> The car needs washing. ~ Машину нужно помыть.
+> Your hair needs cutting. ~ Тебе пора подстричься.
+> The windows need cleaning. ~ Окна надо помыть.
+
+@adv20
+#a | should и ought to: почти одно и то же | B2
+= should = ought to
+- ought to чуть официальнее и встречается реже, особенно в вопросах и отрицаниях.
+> You should rest. = You ought to rest. ~ Тебе стоит отдохнуть.
+> Should we tell him? (Ought we to… — редко) ~ Сказать ему?
+> They ought not to park there. ~ Им не стоит там парковаться.
+#b | should: удивление | C1
+= It's odd / funny that … should + V
+- should после выражений удивления подчёркивает неожиданность.
+> It's funny that you should mention it. ~ Забавно, что ты об этом заговорил.
+> It's strange that he should be so late. ~ Странно, что он так опаздывает.
+> Why should she lie? ~ С чего бы ей врать?
+#c | should have done о том, что ожидали | B2
+= should have + V3 (= уже должно было случиться)
+- Не только упрёк, но и ожидание: к этому времени уже должно было произойти.
+> They should have arrived by now. ~ Они уже должны были приехать.
+> The parcel should have come yesterday. ~ Посылка должна была прийти вчера.
+> It's 6 — the shop should have closed. ~ Уже шесть — магазин должен был закрыться.

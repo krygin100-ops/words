@@ -1,0 +1,252 @@
+// Раздел 5. Условные и wish (синяя 38–41, зелёная 83–86)
+
+@gu38
+#a | Нулевой тип: так бывает всегда | A2
+= If + Present Simple, … Present Simple
+- Общие истины и закономерности: если так, то всегда так. if можно заменить на when.
+> If you heat ice, it melts. ~ Если нагреть лёд, он тает.
+> If I drink coffee late, I can't sleep. ~ Если я пью кофе поздно, то не могу уснуть.
+> Plants die if they don't get water. ~ Растения погибают без воды.
+tl: soft -0.95 0.95 всегда так
+#b | Первый тип: реальное будущее | A2
+= If + Present Simple, … will + V
+- Вполне возможная ситуация в будущем и её результат. После if — настоящее время, не will.
+> If it rains, we'll stay at home. ~ Если пойдёт дождь, мы останемся дома.
+> If you hurry, you'll catch the bus. ~ Если поторопишься, успеешь на автобус.
+> I'll call you if I have time. ~ Я позвоню, если будет время.
+tl: ring 0.35 if…;arrow 0.35 0.7;ring 0.7 will
+! Ошибка: If it will rain… Правильно: If it rains…
+#c | Второй тип: нереально сейчас | B1
+= If + Past Simple, … would + V
+- Воображаемая ситуация в настоящем или будущем: на самом деле не так. Прошедшее время здесь значит «нереально», а не «в прошлом».
+> If I had more money, I would travel. ~ Если бы у меня было больше денег, я бы путешествовал.
+> If I knew her number, I'd call her. ~ Если бы я знал её номер, я бы позвонил.
+> What would you do if you won the lottery? ~ Что бы ты сделал, если бы выиграл в лотерею?
+tl: cross 0 на самом деле не так;ring 0.45 would
+#d | Первый или второй: насколько реально | B1
+= if I find (вполне возможно) · if I found (вряд ли)
+- Одна и та же ситуация: если считаем её реальной — первый тип, маловероятной — второй.
+> If I get the job, I'll move to Boston. ~ Если получу эту работу, перееду в Бостон (шанс есть).
+> If I got the job, I'd move to Boston. ~ Если бы я получил эту работу, переехал бы в Бостон (вряд ли).
+> If you come, we'll be happy. / If you came, we'd be happy. ~ Если придёшь, мы обрадуемся. / Если бы ты пришёл, мы бы обрадовались.
+#e | Порядок частей | A2
+= If …, … · … if … (без запятой)
+- Условие может стоять первым или вторым. Если if в начале, ставим запятую.
+> If you're tired, go to bed. ~ Если устал, ложись спать.
+> Go to bed if you're tired. ~ Ложись спать, если устал.
+> We'd go out if it weren't so cold. ~ Мы бы вышли, если бы не было так холодно.
+
+@gu39
+#a | If I were: для всех лиц | B1
+= If I / he / she / it were…
+- Во втором типе после if для всех лиц можно were. Was тоже говорят, но were — правильнее и обязательно в If I were you.
+> If I were you, I'd take the job. ~ На твоём месте я бы согласился на эту работу.
+> If she were here, she'd know what to do. ~ Если бы она была здесь, она бы знала, что делать.
+> If it weren't so expensive, I'd buy it. ~ Если бы это не было так дорого, я бы купил.
+#b | would не ставим после if | B1
+= If + V2, … would (не If + would)
+- would — только в части с результатом.
+> If I had a car, I'd drive to work. ~ Если бы у меня была машина, я бы ездил на работу на ней.
+> If he studied more, he would pass. ~ Если бы он больше занимался, он бы сдал.
+> I'd help you if I could. ~ Я бы помог, если бы мог.
+! Ошибка: If I would have a car…
+#c | could и might вместо would | B1
+= If …, … could / might + V
+- could — «смог бы», might — «возможно, стал бы».
+> If I had time, I could help you. ~ Если бы у меня было время, я мог бы тебе помочь.
+> If you asked him, he might say yes. ~ Если бы ты его попросил, он, может, и согласился бы.
+> We could go out if it stopped raining. ~ Мы могли бы выйти, если бы дождь прекратился.
+#d | I wish + Past Simple: жаль, что сейчас не так | B1
+= I wish + V2 / were
+- Сожалеем о настоящем: хотелось бы, чтобы было иначе.
+> I wish I knew the answer. ~ Жаль, что я не знаю ответа.
+> I wish I had a car. ~ Жаль, что у меня нет машины.
+> I wish it weren't so cold. ~ Жаль, что так холодно.
+tl: cross 0 сейчас не так
+! После wish о настоящем — прошедшее время, хотя смысл «сейчас».
+
+@gu40
+#a | Третий тип: нереально в прошлом | B1
+= If + had V3, … would have V3
+- Воображаем другое прошлое: это уже случилось иначе, изменить нельзя.
+> If I had known, I would have told you. ~ Если бы я знал, я бы тебе сказал.
+> If we had left earlier, we wouldn't have missed the train. ~ Если бы мы вышли раньше, не опоздали бы на поезд.
+> She would have passed if she had studied. ~ Она бы сдала, если бы занималась.
+tl: cross -0.6 if had known;cross -0.3 would have
+#b | Сокращения в третьем типе | B1
+= If I'd known · I'd have told · would've
+- В речи: I'd = I had (после if) и I would (в результате). would have звучит как would've.
+> If I'd known, I'd have come. ~ Если бы я знал, я бы пришёл.
+> If you'd asked, I would've helped. ~ Если бы ты попросил, я бы помог.
+> I wouldn't have done it if I'd thought about it. ~ Я бы так не сделал, если бы подумал.
+! В If I'd known первое 'd — had. Ошибка: If I would have known.
+#c | could have / might have в третьем типе | B2
+= If + had V3, … could / might have V3
+- «Смог бы» или «возможно, стал бы» в прошлом.
+> If I'd had the money, I could have bought it. ~ Если бы у меня были деньги, я мог бы это купить.
+> If you'd called, we might have waited. ~ Если бы ты позвонил, мы, может, и подождали бы.
+> We could have won if we'd played better. ~ Мы могли бы выиграть, если бы играли лучше.
+#d | I wish + Past Perfect: жаль, что было так | B1
+= I wish + had V3
+- Сожаление о прошлом.
+> I wish I had studied harder. ~ Жаль, что я плохо учился.
+> I wish I hadn't said that. ~ Жаль, что я это сказал.
+> I wish you had told me earlier. ~ Жаль, что ты не сказал мне раньше.
+tl: cross -0.5 было не так
+#e | Смешанный тип: прошлое → сейчас | B2
+= If + had V3 (прошлое), … would + V (сейчас)
+- Другое прошлое изменило бы настоящее.
+> If I had taken that job, I would be rich now. ~ Если бы я тогда согласился на ту работу, сейчас был бы богат.
+> If she hadn't missed the flight, she'd be here. ~ Если бы она не опоздала на рейс, она была бы здесь.
+> If I'd slept more, I wouldn't be so tired. ~ Если бы я больше спал, не был бы таким уставшим.
+tl: cross -0.55 if had;cross 0 would be
+#f | Смешанный тип: сейчас → прошлое | B2
+= If + V2 (вообще), … would have V3 (тогда)
+- Постоянное нереальное условие объясняет прошлое.
+> If I were braver, I would have said something. ~ Будь я смелее, я бы что-нибудь сказал.
+> If he weren't so lazy, he would have finished. ~ Не будь он таким ленивым, давно бы закончил.
+> If I spoke French, I'd have understood. ~ Если бы я говорил по-французски, я бы понял.
+
+@gu41
+#a | I wish + would: хочу, чтобы кто-то изменился | B1
+= I wish + someone + would + V
+- Недовольство и желание, чтобы кто-то что-то сделал или перестал делать.
+> I wish you would listen to me. ~ Ну послушай же ты меня.
+> I wish it would stop raining. ~ Хоть бы дождь кончился.
+> I wish he wouldn't drive so fast. ~ Хотелось бы, чтобы он не гонял так.
+#b | wish would — не о себе и не о состояниях | B2
+= I wish I could (не I wish I would) · I wish I had (не would have)
+- wish + would — о чужих действиях. О себе — could; о состояниях — Past Simple.
+> I wish I could swim. ~ Жаль, что я не умею плавать.
+> I wish I had more free time. ~ Жаль, что у меня мало свободного времени.
+> I wish you would stop complaining. ~ Хватит уже жаловаться.
+#c | Три вида wish | B1
+= wish + V2 (сейчас) · wish + had V3 (прошлое) · wish + would (изменить поведение)
+- Время после wish показывает, о каком моменте сожалеем.
+> I wish I lived closer. ~ Жаль, что я живу не ближе.
+> I wish I had gone to the party. ~ Жаль, что я не пошёл на вечеринку.
+> I wish my neighbours would be quiet. ~ Хоть бы соседи вели себя тише.
+#d | If only: ещё сильнее, чем wish | B1
+= If only + V2 / had V3 / would
+- Тот же смысл, что у wish, но эмоциональнее.
+> If only I had more time! ~ Если бы только у меня было больше времени!
+> If only I hadn't lost the ticket. ~ Если бы я только не потерял билет.
+> If only she would call. ~ Хоть бы она позвонила.
+#e | wish и hope | B1
+= hope + Present / will (реально) · wish (нереально)
+- hope — о том, что может случиться. wish — о том, чего нет или не было.
+> I hope you have a great trip. ~ Надеюсь, у тебя будет отличная поездка.
+> I wish I were going with you. ~ Жаль, что я не еду с тобой.
+> I hope it doesn't rain tomorrow. ~ Надеюсь, завтра не будет дождя.
+! wish + to V = хотеть (формально): I wish to speak to the manager.
+
+@adv83
+#a | if + will: исключения | C1
+= if + will (= если ты согласен / если это приведёт к)
+- will после if возможно, когда речь о готовности или о результате, а не об условии.
+> If you'll wait a moment, I'll get the manager. ~ Если вы подождёте минутку, я позову менеджера.
+> If it will make you happy, I'll do it. ~ Если это тебя порадует, я сделаю.
+> I'll pay if it'll help. ~ Я заплачу, если это поможет.
+#b | Условие с повелительным | B2
+= If …, + повелительное · Повелительное + and / or …
+- Вместо will в главной части часто стоит просьба или команда.
+> If you see Ann, tell her to call me. ~ Увидишь Анну — передай, чтобы позвонила.
+> Hurry up, or you'll be late. ~ Поторопись, а то опоздаешь.
+> Work hard and you'll succeed. ~ Трудись — и всё получится.
+#c | if + can / may / should в главной части | B2
+= If …, you can / may / should + V
+- В результате могут стоять разные модальные, не только will.
+> If you're hungry, you can have my sandwich. ~ Если голоден, можешь взять мой бутерброд.
+> If you feel sick, you should go home. ~ Если плохо себя чувствуешь, иди домой.
+> If it's ready, we might leave early. ~ Если будет готово, может, уйдём пораньше.
+#d | if = раз уж, если правда | B2
+= If you're so smart, … (= раз ты такой умный)
+- if иногда значит «раз уж это так», а не условие.
+> If you're so clever, you do it! ~ Раз ты такой умный, сделай сам!
+> If you knew, why didn't you tell me? ~ Раз ты знал, почему не сказал?
+> If that's what you want, fine. ~ Раз ты так хочешь — пожалуйста.
+
+@adv84
+#a | Инверсия без if: Had I known | C1
+= Had I known… = If I had known… · Were I… · Should you…
+- В официальной речи if опускают и меняют порядок слов.
+> Had I known, I would have come. ~ Знай я заранее, я бы пришёл.
+> Were I in your position, I'd resign. ~ Будь я на вашем месте, я бы ушёл в отставку.
+> Should you need help, call us. ~ Если понадобится помощь, звоните.
+#b | if it weren't for / if it hadn't been for | C1
+= If it weren't for + сущ. · If it hadn't been for + сущ. · but for
+- «Если бы не…» — что-то одно меняет всё.
+> If it weren't for you, I'd be lost. ~ Если бы не ты, я бы пропал.
+> If it hadn't been for the rain, we'd have won. ~ Если бы не дождь, мы бы выиграли.
+> But for his help, we would have failed. ~ Если бы не его помощь, мы бы провалились.
+#c | if … happen to: если вдруг | B2
+= If you happen to + V · If you should + V
+- Подчёркиваем случайность, маловероятность.
+> If you happen to see my keys, let me know. ~ Если вдруг увидишь мои ключи, скажи.
+> If you happen to be in town, call me. ~ Если вдруг окажешься в городе, звони.
+> If anyone should ask, I'm at lunch. ~ Если кто спросит, я на обеде.
+#d | if not и if so | B2
+= if so (= если да) · if not (= если нет)
+- Короткие отсылки к предыдущему условию.
+> Are you free tonight? If so, let's meet. ~ Ты свободен вечером? Если да, давай встретимся.
+> Check the price. If not too high, buy it. ~ Проверь цену. Если не слишком высокая, покупай.
+> Is it ready? If not, I'll wait. ~ Готово? Если нет, я подожду.
+
+@adv85
+#a | If I were you: совет | B1
+= If I were you, I'd + V
+- Самый частый способ дать совет через условное.
+> If I were you, I'd talk to her. ~ На твоём месте я бы с ней поговорил.
+> I wouldn't worry if I were you. ~ Я бы на твоём месте не переживал.
+> If I were you, I'd take the train. ~ На твоём месте я бы поехал поездом.
+#b | were to: маловероятное будущее | C1
+= If + were to + V, … would…
+- Звучит как гипотеза, особенно маловероятная или деликатная.
+> If you were to win, what would you do? ~ А если бы ты вдруг выиграл, что бы сделал?
+> If he were to leave, we'd be in trouble. ~ Если бы он вдруг ушёл, у нас были бы проблемы.
+> Were it to rain, the event would be cancelled. ~ Если пойдёт дождь, мероприятие отменят.
+#c | imagine / suppose / what if | B2
+= Imagine / Suppose / What if + V2 / had V3
+- Ещё способы ввести воображаемую ситуацию.
+> Imagine you lived on a desert island. ~ Представь, что ты живёшь на необитаемом острове.
+> Suppose you lost your job — what would you do? ~ Допустим, ты потерял работу — что будешь делать?
+> What if we had stayed? ~ А что, если бы мы остались?
+#d | as if / as though + прошедшее | B2
+= as if + V2 (как будто, но не так)
+- Нереальное сравнение: прошедшее время показывает, что на самом деле не так.
+> He talks as if he knew everything. ~ Он говорит так, будто всё знает.
+> She looked as if she had seen a ghost. ~ Она выглядела так, будто увидела привидение.
+> Don't treat me as if I were a child. ~ Не обращайся со мной как с ребёнком.
+
+@adv86
+#a | unless = if … not | B1
+= unless + положительный глагол
+- unless — «если не», «пока не». После unless глагол без not.
+> I won't go unless you come with me. ~ Я не пойду, если ты не пойдёшь со мной.
+> Unless it rains, we'll play. ~ Если не будет дождя, сыграем.
+> Don't call me unless it's urgent. ~ Не звони, если только не срочно.
+! Ошибка: unless you don't come.
+#b | provided / as long as / on condition that | B2
+= provided (that) · as long as · on condition that + Present
+- «При условии, что» — строже, чем if.
+> You can borrow it as long as you return it. ~ Можешь взять, если вернёшь.
+> I'll lend you the money provided you pay it back. ~ Дам денег при условии, что вернёшь.
+> They agreed on condition that we paid in cash. ~ Они согласились при условии оплаты наличными.
+#c | even if: даже если | B2
+= even if + Present / V2
+- Результат не изменится при любом условии.
+> I'll go even if it rains. ~ Я пойду, даже если будет дождь.
+> Even if I had the money, I wouldn't buy it. ~ Даже если бы у меня были деньги, я бы не купил.
+> She won't forgive him even if he apologises. ~ Она не простит его, даже если он извинится.
+#d | whether … or not: в любом случае | B2
+= whether + V … or not
+- Неважно, так или иначе.
+> Whether you like it or not, we're going. ~ Нравится тебе или нет, мы идём.
+> I'll call you whether I find it or not. ~ Я позвоню, найду я это или нет.
+> Whether it rains or not, the game will go on. ~ Будет дождь или нет, игра состоится.
+#e | in case ≠ if | B2
+= in case (на случай, если) · if (если)
+- in case — делаем заранее на всякий случай. if — делаем только когда условие наступит.
+> Take an umbrella in case it rains. ~ Возьми зонт на случай дождя.
+> Take an umbrella if it rains. ~ Возьми зонт, если пойдёт дождь.
+> I'll write down the address in case I forget. ~ Запишу адрес на случай, если забуду.

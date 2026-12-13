@@ -6,5 +6,126 @@
  "en": "should (1)",
  "section": "modals",
  "file": "04_modals/gu033_should_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu033a",
+   "letter": "A",
+   "title": "should: совет, как правильно",
+   "level": "A2",
+   "form": "should / shouldn't + V",
+   "rule": "Советуем, говорим, что правильно или разумно.",
+   "examples": [
+    {
+     "en": "You should see a doctor.",
+     "ru": "Тебе стоит сходить к врачу."
+    },
+    {
+     "en": "You shouldn't eat so much sugar.",
+     "ru": "Тебе не стоит есть столько сахара."
+    },
+    {
+     "en": "What should I wear?",
+     "ru": "Что мне надеть?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu033b",
+   "letter": "B",
+   "title": "I think you should / I don't think you should",
+   "level": "A2",
+   "form": "I think / I don't think + should",
+   "rule": "Совет часто смягчаем с think. Отрицание ставим к think.",
+   "examples": [
+    {
+     "en": "I think you should apologise.",
+     "ru": "Думаю, тебе стоит извиниться."
+    },
+    {
+     "en": "I don't think you should go.",
+     "ru": "Не думаю, что тебе стоит идти."
+    },
+    {
+     "en": "Do you think I should call her?",
+     "ru": "Как думаешь, мне ей позвонить?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu033c",
+   "letter": "C",
+   "title": "should: ожидаю, что так будет",
+   "level": "B1",
+   "form": "should + V (= скорее всего, так и будет)",
+   "rule": "Ожидание: всё идёт к этому.",
+   "examples": [
+    {
+     "en": "She left an hour ago, so she should be here soon.",
+     "ru": "Она вышла час назад, так что скоро должна быть здесь."
+    },
+    {
+     "en": "The test shouldn't be too hard.",
+     "ru": "Тест не должен быть слишком сложным."
+    },
+    {
+     "en": "It should be a good game.",
+     "ru": "Игра обещает быть хорошей."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033c.png"
+  },
+  {
+   "id": "gu033d",
+   "letter": "D",
+   "title": "should have done: надо было",
+   "level": "B1",
+   "form": "should have + V3 · shouldn't have + V3",
+   "rule": "Сожаление или упрёк: в прошлом сделали неправильно.",
+   "examples": [
+    {
+     "en": "I should have listened to you.",
+     "ru": "Надо было тебя послушать."
+    },
+    {
+     "en": "You shouldn't have said that.",
+     "ru": "Не надо было этого говорить."
+    },
+    {
+     "en": "We should have left earlier.",
+     "ru": "Надо было выйти раньше."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033d.png"
+  },
+  {
+   "id": "gu033e",
+   "letter": "E",
+   "title": "ought to = should",
+   "level": "B1",
+   "form": "ought to + V · ought not to",
+   "rule": "То же, что should, чуть официальнее. В американской речи редко, но встречается.",
+   "examples": [
+    {
+     "en": "You ought to tell her.",
+     "ru": "Тебе следует ей сказать."
+    },
+    {
+     "en": "We ought to be going.",
+     "ru": "Нам пора."
+    },
+    {
+     "en": "He ought to have known better.",
+     "ru": "Ему следовало быть умнее."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

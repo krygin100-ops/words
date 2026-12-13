@@ -6,5 +6,126 @@
  "en": "can / could / be able to",
  "section": "modals",
  "file": "04_modals/gu026_can_could_able.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu026a",
+   "letter": "A",
+   "title": "can: умею, могу",
+   "level": "A1",
+   "form": "can + V · can't / cannot",
+   "rule": "Способность или возможность. После can — глагол без to, у he / she / it нет -s.",
+   "examples": [
+    {
+     "en": "She can speak three languages.",
+     "ru": "Она говорит на трёх языках."
+    },
+    {
+     "en": "I can't swim.",
+     "ru": "Я не умею плавать."
+    },
+    {
+     "en": "Can you see the sign?",
+     "ru": "Ты видишь табличку?"
+    }
+   ],
+   "note": "Ошибка: He cans / I can to swim. Правильно: He can / I can swim.",
+   "image": null
+  },
+  {
+   "id": "gu026b",
+   "letter": "B",
+   "title": "be able to: там, где can нет",
+   "level": "A2",
+   "form": "will be able to · have been able to · to be able to",
+   "rule": "У can нет будущего, перфекта и инфинитива — тогда берём be able to.",
+   "examples": [
+    {
+     "en": "I'll be able to help you tomorrow.",
+     "ru": "Завтра я смогу тебе помочь."
+    },
+    {
+     "en": "I haven't been able to sleep lately.",
+     "ru": "Последнее время я не могу уснуть."
+    },
+    {
+     "en": "I'd love to be able to play the piano.",
+     "ru": "Я бы очень хотел уметь играть на пианино."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu026c",
+   "letter": "C",
+   "title": "could: умел в прошлом вообще",
+   "level": "A2",
+   "form": "could + V (общая способность в прошлом)",
+   "rule": "could — умел, мог вообще, в целом, в какой-то период.",
+   "examples": [
+    {
+     "en": "My grandma could dance really well.",
+     "ru": "Моя бабушка прекрасно танцевала."
+    },
+    {
+     "en": "I could read when I was four.",
+     "ru": "Я умел читать в четыре года."
+    },
+    {
+     "en": "We could see the sea from our window.",
+     "ru": "Из окна нам было видно море."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu026d",
+   "letter": "D",
+   "title": "was able to: смог в конкретный раз",
+   "level": "B1",
+   "form": "was able to / managed to + V (один случай)",
+   "rule": "Если речь о конкретной ситуации, где удалось что-то сделать, говорим was able to или managed to, а не could.",
+   "examples": [
+    {
+     "en": "The fire spread fast, but everyone was able to escape.",
+     "ru": "Пожар распространился быстро, но всем удалось спастись."
+    },
+    {
+     "en": "I managed to find a parking space.",
+     "ru": "Мне удалось найти место для парковки."
+    },
+    {
+     "en": "After hours of trying, we were able to fix it.",
+     "ru": "После нескольких часов попыток мы смогли это починить."
+    }
+   ],
+   "note": "В отрицании couldn't подходит всегда: I couldn't find it.",
+   "image": null
+  },
+  {
+   "id": "gu026e",
+   "letter": "E",
+   "title": "could с глаголами восприятия",
+   "level": "B1",
+   "form": "could see / hear / smell / understand / remember",
+   "rule": "С глаголами чувств и понимания could нормально и для конкретного случая.",
+   "examples": [
+    {
+     "en": "I could hear voices next door.",
+     "ru": "Я слышал голоса за стеной."
+    },
+    {
+     "en": "She could smell smoke.",
+     "ru": "Она почувствовала запах дыма."
+    },
+    {
+     "en": "I couldn't understand a word.",
+     "ru": "Я не понял ни слова."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

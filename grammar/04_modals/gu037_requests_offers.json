@@ -6,5 +6,126 @@
  "en": "Can you…? Would you…?",
  "section": "modals",
  "file": "04_modals/gu037_requests_offers.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu037a",
+   "letter": "A",
+   "title": "Просьбы: Can / Could / Would you…?",
+   "level": "A2",
+   "form": "Can you…? · Could you…? · Would you…? · Would you mind + V-ing?",
+   "rule": "Could и Would вежливее, чем Can. Would you mind… — очень вежливо, дальше глагол с -ing.",
+   "examples": [
+    {
+     "en": "Could you open the window, please?",
+     "ru": "Не могли бы вы открыть окно?"
+    },
+    {
+     "en": "Can you pass me the salt?",
+     "ru": "Передай мне соль."
+    },
+    {
+     "en": "Would you mind waiting a minute?",
+     "ru": "Не могли бы вы подождать минутку?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu037b",
+   "letter": "B",
+   "title": "Просим что-то для себя",
+   "level": "A2",
+   "form": "Can I have…? · Could I have…? · May I have…?",
+   "rule": "Просим вещь или услугу. May I — самое вежливое.",
+   "examples": [
+    {
+     "en": "Can I have the bill, please?",
+     "ru": "Можно счёт, пожалуйста?"
+    },
+    {
+     "en": "Could I have a glass of water?",
+     "ru": "Можно мне стакан воды?"
+    },
+    {
+     "en": "May I have your name?",
+     "ru": "Позвольте узнать ваше имя."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu037c",
+   "letter": "C",
+   "title": "Разрешение: Can I…? May I…?",
+   "level": "A2",
+   "form": "Can I + V? · Could I + V? · May I + V? · Do you mind if I + V?",
+   "rule": "Спрашиваем, можно ли что-то сделать.",
+   "examples": [
+    {
+     "en": "Can I use your phone?",
+     "ru": "Можно воспользоваться твоим телефоном?"
+    },
+    {
+     "en": "May I come in?",
+     "ru": "Можно войти?"
+    },
+    {
+     "en": "Do you mind if I open the window?",
+     "ru": "Вы не против, если я открою окно?"
+    }
+   ],
+   "note": "Ответ на Do you mind…? «Да, можно» — No, not at all / Go ahead (буквально «нет, не против»).",
+   "image": null
+  },
+  {
+   "id": "gu037d",
+   "letter": "D",
+   "title": "Предложения: Can I…? Would you like…?",
+   "level": "A2",
+   "form": "Can I + V? · Shall I + V? · Would you like + сущ. / to V?",
+   "rule": "Предлагаем помощь или угощение.",
+   "examples": [
+    {
+     "en": "Can I help you?",
+     "ru": "Вам помочь?"
+    },
+    {
+     "en": "Would you like some tea?",
+     "ru": "Хотите чаю?"
+    },
+    {
+     "en": "Would you like to join us?",
+     "ru": "Хотите присоединиться к нам?"
+    }
+   ],
+   "note": "Не Do you like some tea? — это «любишь ли ты чай».",
+   "image": null
+  },
+  {
+   "id": "gu037e",
+   "letter": "E",
+   "title": "Приглашения",
+   "level": "A2",
+   "form": "Would you like to…? · Do you want to…? · How about + V-ing?",
+   "rule": "Приглашаем или предлагаем что-то сделать вместе.",
+   "examples": [
+    {
+     "en": "Would you like to have dinner with us?",
+     "ru": "Хотите поужинать с нами?"
+    },
+    {
+     "en": "Do you want to see a movie?",
+     "ru": "Хочешь сходить в кино?"
+    },
+    {
+     "en": "How about going for a walk?",
+     "ru": "Как насчёт прогулки?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

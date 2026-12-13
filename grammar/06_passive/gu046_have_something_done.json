@@ -6,5 +6,102 @@
  "en": "have something done",
  "section": "passive",
  "file": "06_passive/gu046_have_something_done.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu046a",
+   "letter": "A",
+   "title": "have something done: мне сделали",
+   "level": "B1",
+   "form": "have + предмет + V3",
+   "rule": "Не сам делаем, а кто-то делает для нас — обычно за деньги.",
+   "examples": [
+    {
+     "en": "I had my hair cut yesterday.",
+     "ru": "Вчера я подстригся (в парикмахерской)."
+    },
+    {
+     "en": "We're having the kitchen painted.",
+     "ru": "Нам красят кухню."
+    },
+    {
+     "en": "You should have your eyes tested.",
+     "ru": "Тебе стоит проверить зрение."
+    }
+   ],
+   "note": "I cut my hair — сам. I had my hair cut — в парикмахерской.",
+   "image": null
+  },
+  {
+   "id": "gu046b",
+   "letter": "B",
+   "title": "get something done: разговорно",
+   "level": "B1",
+   "form": "get + предмет + V3",
+   "rule": "То же самое, но разговорнее; часто подчёркивает, что надо добиться.",
+   "examples": [
+    {
+     "en": "I need to get my car fixed.",
+     "ru": "Мне нужно починить машину."
+    },
+    {
+     "en": "Where did you get your nails done?",
+     "ru": "Где ты делала ногти?"
+    },
+    {
+     "en": "We got the house cleaned before the party.",
+     "ru": "Перед вечеринкой мы заказали уборку дома."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu046c",
+   "letter": "C",
+   "title": "have something done: случилось неприятное",
+   "level": "B2",
+   "form": "have + предмет + V3 (= у меня украли, мне сломали)",
+   "rule": "Та же конструкция о неприятностях, которые произошли с нами.",
+   "examples": [
+    {
+     "en": "He had his phone stolen.",
+     "ru": "У него украли телефон."
+    },
+    {
+     "en": "She had her bag taken at the station.",
+     "ru": "У неё на вокзале утащили сумку."
+    },
+    {
+     "en": "We had our flight cancelled.",
+     "ru": "Нам отменили рейс."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu046d",
+   "letter": "D",
+   "title": "Все времена: have / get в любой форме",
+   "level": "B1",
+   "form": "I'm having · I've had · I'll get · I need to get + предмет + V3",
+   "rule": "have / get меняется по временам, V3 остаётся.",
+   "examples": [
+    {
+     "en": "I'm having my teeth cleaned tomorrow.",
+     "ru": "Завтра у меня чистка зубов."
+    },
+    {
+     "en": "Have you had the car checked?",
+     "ru": "Ты проверил машину?"
+    },
+    {
+     "en": "I'll get it delivered.",
+     "ru": "Я закажу доставку."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

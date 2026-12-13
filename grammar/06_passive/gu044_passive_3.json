@@ -6,5 +6,102 @@
  "en": "passive (3)",
  "section": "passive",
  "file": "06_passive/gu044_passive_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu044a",
+   "letter": "A",
+   "title": "Пассив с двумя дополнениями",
+   "level": "B2",
+   "form": "I was given… · I was told… · She was sent…",
+   "rule": "С give, send, offer, show, tell, ask, pay подлежащим пассива обычно делают человека.",
+   "examples": [
+    {
+     "en": "I was given a present.",
+     "ru": "Мне подарили подарок."
+    },
+    {
+     "en": "She was offered a job.",
+     "ru": "Ей предложили работу."
+    },
+    {
+     "en": "We were told to wait.",
+     "ru": "Нам сказали подождать."
+    }
+   ],
+   "note": "По-русски «мне сказали», по-английски I was told (не It was told to me).",
+   "image": null
+  },
+  {
+   "id": "gu044b",
+   "letter": "B",
+   "title": "get вместо be: разговорный пассив",
+   "level": "B2",
+   "form": "get + V3 (get hurt, get paid, get fired)",
+   "rule": "В разговоре вместо be часто get, особенно о неожиданном или неприятном.",
+   "examples": [
+    {
+     "en": "He got fired last week.",
+     "ru": "Его уволили на прошлой неделе."
+    },
+    {
+     "en": "I get paid on Fridays.",
+     "ru": "Мне платят по пятницам."
+    },
+    {
+     "en": "Did anyone get hurt?",
+     "ru": "Кто-нибудь пострадал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu044c",
+   "letter": "C",
+   "title": "get married / dressed / lost",
+   "level": "B1",
+   "form": "get married · get dressed · get lost · get changed",
+   "rule": "Устойчивые сочетания с get + V3 о состоянии или изменении.",
+   "examples": [
+    {
+     "en": "They got married in May.",
+     "ru": "Они поженились в мае."
+    },
+    {
+     "en": "Get dressed, we're late!",
+     "ru": "Одевайся, мы опаздываем!"
+    },
+    {
+     "en": "We got lost in the old town.",
+     "ru": "Мы заблудились в старом городе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu044d",
+   "letter": "D",
+   "title": "Пассив с глаголами + предлог",
+   "level": "B2",
+   "form": "be looked after · be laughed at · be talked about",
+   "rule": "Предлог остаётся после глагола.",
+   "examples": [
+    {
+     "en": "The kids are looked after by their grandma.",
+     "ru": "За детьми присматривает бабушка."
+    },
+    {
+     "en": "I don't like being laughed at.",
+     "ru": "Я не люблю, когда надо мной смеются."
+    },
+    {
+     "en": "This problem must be dealt with.",
+     "ru": "С этой проблемой нужно разобраться."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

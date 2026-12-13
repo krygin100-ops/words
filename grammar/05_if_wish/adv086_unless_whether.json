@@ -1,0 +1,131 @@
+{
+ "id": "adv086",
+ "book": "adv",
+ "unit": 86,
+ "title": "unless, provided, even if, whether",
+ "en": "unless / whether",
+ "section": "if",
+ "file": "05_if_wish/adv086_unless_whether.json",
+ "cards": [
+  {
+   "id": "adv086a",
+   "letter": "A",
+   "title": "unless = if … not",
+   "level": "B1",
+   "form": "unless + положительный глагол",
+   "rule": "unless — «если не», «пока не». После unless глагол без not.",
+   "examples": [
+    {
+     "en": "I won't go unless you come with me.",
+     "ru": "Я не пойду, если ты не пойдёшь со мной."
+    },
+    {
+     "en": "Unless it rains, we'll play.",
+     "ru": "Если не будет дождя, сыграем."
+    },
+    {
+     "en": "Don't call me unless it's urgent.",
+     "ru": "Не звони, если только не срочно."
+    }
+   ],
+   "note": "Ошибка: unless you don't come.",
+   "image": null
+  },
+  {
+   "id": "adv086b",
+   "letter": "B",
+   "title": "provided / as long as / on condition that",
+   "level": "B2",
+   "form": "provided (that) · as long as · on condition that + Present",
+   "rule": "«При условии, что» — строже, чем if.",
+   "examples": [
+    {
+     "en": "You can borrow it as long as you return it.",
+     "ru": "Можешь взять, если вернёшь."
+    },
+    {
+     "en": "I'll lend you the money provided you pay it back.",
+     "ru": "Дам денег при условии, что вернёшь."
+    },
+    {
+     "en": "They agreed on condition that we paid in cash.",
+     "ru": "Они согласились при условии оплаты наличными."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv086c",
+   "letter": "C",
+   "title": "even if: даже если",
+   "level": "B2",
+   "form": "even if + Present / V2",
+   "rule": "Результат не изменится при любом условии.",
+   "examples": [
+    {
+     "en": "I'll go even if it rains.",
+     "ru": "Я пойду, даже если будет дождь."
+    },
+    {
+     "en": "Even if I had the money, I wouldn't buy it.",
+     "ru": "Даже если бы у меня были деньги, я бы не купил."
+    },
+    {
+     "en": "She won't forgive him even if he apologises.",
+     "ru": "Она не простит его, даже если он извинится."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv086d",
+   "letter": "D",
+   "title": "whether … or not: в любом случае",
+   "level": "B2",
+   "form": "whether + V … or not",
+   "rule": "Неважно, так или иначе.",
+   "examples": [
+    {
+     "en": "Whether you like it or not, we're going.",
+     "ru": "Нравится тебе или нет, мы идём."
+    },
+    {
+     "en": "I'll call you whether I find it or not.",
+     "ru": "Я позвоню, найду я это или нет."
+    },
+    {
+     "en": "Whether it rains or not, the game will go on.",
+     "ru": "Будет дождь или нет, игра состоится."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv086e",
+   "letter": "E",
+   "title": "in case ≠ if",
+   "level": "B2",
+   "form": "in case (на случай, если) · if (если)",
+   "rule": "in case — делаем заранее на всякий случай. if — делаем только когда условие наступит.",
+   "examples": [
+    {
+     "en": "Take an umbrella in case it rains.",
+     "ru": "Возьми зонт на случай дождя."
+    },
+    {
+     "en": "Take an umbrella if it rains.",
+     "ru": "Возьми зонт, если пойдёт дождь."
+    },
+    {
+     "en": "I'll write down the address in case I forget.",
+     "ru": "Запишу адрес на случай, если забуду."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

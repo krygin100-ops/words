@@ -14,6 +14,7 @@ Spec is a ';'-separated list of commands. x is a position on the axis from -1 (p
   tick x label       tick with a label under the axis (a time reference)
   nonow              do not draw the "сейчас" line
   hnow label         label for the now line instead of "сейчас"
+  mode scale         certainty scale instead of time: ends are "точно нет" / "точно да", no now line
 """
 import cairosvg
 
@@ -46,11 +47,16 @@ def build(spec):
             show_now = False
         elif c.startswith('hnow '):
             now_label = c[5:]
+    scale = 'mode scale' in cmds
+    if scale:
+        show_now = False
     # axis
     body.append(f'<line x1="{X0-10}" y1="{AX}" x2="{X1+6}" y2="{AX}" stroke="{DIM}" stroke-width="3"/>')
     body.append(f'<path d="M{X1+6} {AX-7} L{X1+16} {AX} L{X1+6} {AX+7} Z" fill="{DIM}" stroke="none"/>')
-    body.append(text(X0 - 4, H - 10, 'прошлое', 11, 'start', DIM))
-    body.append(text(X1 + 8, H - 10, 'будущее', 11, 'end', DIM))
+    body.append(text(X0 - 4, H - 10, 'точно нет' if scale else 'прошлое', 11, 'start', DIM))
+    body.append(text(X1 + 8, H - 10, 'точно да' if scale else 'будущее', 11, 'end', DIM))
+    if scale:
+        body.append(text(W / 2, 24, 'насколько уверен', 13, weight='bold'))
     if show_now:
         body.append(f'<line x1="{px(0):.1f}" y1="34" x2="{px(0):.1f}" y2="{AX+18}" stroke="{LINE}" '
                     f'stroke-width="2" stroke-dasharray="5 5"/>')
@@ -59,7 +65,7 @@ def build(spec):
     for c in cmds:
         p = c.split(None, 3)
         k, a = p[0], p[1:]
-        if k in ('nonow', 'hnow'):
+        if k in ('nonow', 'hnow', 'mode'):
             continue
         if k in ('seg', 'soft'):
             x1, x2 = px(a[0]), px(a[1])

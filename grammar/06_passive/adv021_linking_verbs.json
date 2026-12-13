@@ -1,0 +1,107 @@
+{
+ "id": "adv021",
+ "book": "adv",
+ "unit": 21,
+ "title": "Глаголы-связки: seem, appear, become, get",
+ "en": "linking verbs",
+ "section": "passive",
+ "file": "06_passive/adv021_linking_verbs.json",
+ "cards": [
+  {
+   "id": "adv021a",
+   "letter": "A",
+   "title": "Глаголы-связки: be, seem, appear",
+   "level": "B2",
+   "form": "seem / appear + прилагательное · seem / appear to be",
+   "rule": "Связки соединяют подлежащее с описанием. После них прилагательное, не наречие.",
+   "examples": [
+    {
+     "en": "She seems happy.",
+     "ru": "Она кажется счастливой."
+    },
+    {
+     "en": "He appeared calm.",
+     "ru": "Он выглядел спокойным."
+    },
+    {
+     "en": "The problem seems to be the battery.",
+     "ru": "Похоже, проблема в аккумуляторе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv021b",
+   "letter": "B",
+   "title": "become, get, go, turn: стал",
+   "level": "B2",
+   "form": "become · get · go · turn · grow + прилагательное",
+   "rule": "Разные глаголы для «стать»: get — самый частый в речи, go — о плохих изменениях, turn — о цвете.",
+   "examples": [
+    {
+     "en": "It's getting dark.",
+     "ru": "Темнеет."
+    },
+    {
+     "en": "The milk has gone sour.",
+     "ru": "Молоко прокисло."
+    },
+    {
+     "en": "Her face turned red.",
+     "ru": "Она покраснела."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv021c",
+   "letter": "C",
+   "title": "look, sound, feel, taste, smell + прилагательное",
+   "level": "B1",
+   "form": "look / sound / feel / taste / smell + adj · + like + сущ.",
+   "rule": "После этих глаголов — прилагательное. Перед существительным — like.",
+   "examples": [
+    {
+     "en": "You look great.",
+     "ru": "Ты отлично выглядишь."
+    },
+    {
+     "en": "That sounds like a good idea.",
+     "ru": "Звучит как хорошая идея."
+    },
+    {
+     "en": "This soup tastes strange.",
+     "ru": "У этого супа странный вкус."
+    }
+   ],
+   "note": "Ошибка: You look greatly. That sounds a good idea (в США нужно like).",
+   "image": null
+  },
+  {
+   "id": "adv021d",
+   "letter": "D",
+   "title": "It seems that / It appears that",
+   "level": "B2",
+   "form": "It seems / appears (that) + clause · It seems as if…",
+   "rule": "Безличный вариант для впечатления.",
+   "examples": [
+    {
+     "en": "It seems that nobody knows.",
+     "ru": "Похоже, никто не знает."
+    },
+    {
+     "en": "It appears that there was a mistake.",
+     "ru": "По-видимому, произошла ошибка."
+    },
+    {
+     "en": "It seems as if it's going to rain.",
+     "ru": "Кажется, будет дождь."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

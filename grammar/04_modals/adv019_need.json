@@ -1,0 +1,83 @@
+{
+ "id": "adv019",
+ "book": "adv",
+ "unit": 19,
+ "title": "Углубление: need, needn't, don't need to",
+ "en": "need",
+ "section": "modals",
+ "file": "04_modals/adv019_need.json",
+ "cards": [
+  {
+   "id": "adv019a",
+   "letter": "A",
+   "title": "need как обычный глагол",
+   "level": "B2",
+   "form": "need to + V · don't need to · Do I need to…?",
+   "rule": "В основном need ведёт себя как обычный глагол.",
+   "examples": [
+    {
+     "en": "You need to sign here.",
+     "ru": "Вам нужно расписаться здесь."
+    },
+    {
+     "en": "Do we need to bring food?",
+     "ru": "Нам нужно брать с собой еду?"
+    },
+    {
+     "en": "He didn't need to say anything.",
+     "ru": "Ему не нужно было ничего говорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv019b",
+   "letter": "B",
+   "title": "needn't как модальный",
+   "level": "B2",
+   "form": "needn't + V (без to)",
+   "rule": "В отрицании need может вести себя как модальный: без to и без do. Звучит по-британски.",
+   "examples": [
+    {
+     "en": "You needn't wait for me.",
+     "ru": "Можешь меня не ждать."
+    },
+    {
+     "en": "Need I say more?",
+     "ru": "Нужно ли говорить больше?"
+    },
+    {
+     "en": "We needn't decide now.",
+     "ru": "Нам не обязательно решать сейчас."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv019c",
+   "letter": "C",
+   "title": "need + -ing: нуждается в",
+   "level": "B2",
+   "form": "something needs + V-ing (= нужно что-то с ним сделать)",
+   "rule": "О вещах: needs cleaning — нужно почистить.",
+   "examples": [
+    {
+     "en": "The car needs washing.",
+     "ru": "Машину нужно помыть."
+    },
+    {
+     "en": "Your hair needs cutting.",
+     "ru": "Тебе пора подстричься."
+    },
+    {
+     "en": "The windows need cleaning.",
+     "ru": "Окна надо помыть."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

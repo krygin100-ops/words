@@ -6,5 +6,102 @@
  "en": "if I knew / I wish I knew",
  "section": "if",
  "file": "05_if_wish/gu039_if_i_knew_wish_i_knew.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu039a",
+   "letter": "A",
+   "title": "If I were: для всех лиц",
+   "level": "B1",
+   "form": "If I / he / she / it were…",
+   "rule": "Во втором типе после if для всех лиц можно were. Was тоже говорят, но were — правильнее и обязательно в If I were you.",
+   "examples": [
+    {
+     "en": "If I were you, I'd take the job.",
+     "ru": "На твоём месте я бы согласился на эту работу."
+    },
+    {
+     "en": "If she were here, she'd know what to do.",
+     "ru": "Если бы она была здесь, она бы знала, что делать."
+    },
+    {
+     "en": "If it weren't so expensive, I'd buy it.",
+     "ru": "Если бы это не было так дорого, я бы купил."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu039b",
+   "letter": "B",
+   "title": "would не ставим после if",
+   "level": "B1",
+   "form": "If + V2, … would (не If + would)",
+   "rule": "would — только в части с результатом.",
+   "examples": [
+    {
+     "en": "If I had a car, I'd drive to work.",
+     "ru": "Если бы у меня была машина, я бы ездил на работу на ней."
+    },
+    {
+     "en": "If he studied more, he would pass.",
+     "ru": "Если бы он больше занимался, он бы сдал."
+    },
+    {
+     "en": "I'd help you if I could.",
+     "ru": "Я бы помог, если бы мог."
+    }
+   ],
+   "note": "Ошибка: If I would have a car…",
+   "image": null
+  },
+  {
+   "id": "gu039c",
+   "letter": "C",
+   "title": "could и might вместо would",
+   "level": "B1",
+   "form": "If …, … could / might + V",
+   "rule": "could — «смог бы», might — «возможно, стал бы».",
+   "examples": [
+    {
+     "en": "If I had time, I could help you.",
+     "ru": "Если бы у меня было время, я мог бы тебе помочь."
+    },
+    {
+     "en": "If you asked him, he might say yes.",
+     "ru": "Если бы ты его попросил, он, может, и согласился бы."
+    },
+    {
+     "en": "We could go out if it stopped raining.",
+     "ru": "Мы могли бы выйти, если бы дождь прекратился."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu039d",
+   "letter": "D",
+   "title": "I wish + Past Simple: жаль, что сейчас не так",
+   "level": "B1",
+   "form": "I wish + V2 / were",
+   "rule": "Сожалеем о настоящем: хотелось бы, чтобы было иначе.",
+   "examples": [
+    {
+     "en": "I wish I knew the answer.",
+     "ru": "Жаль, что я не знаю ответа."
+    },
+    {
+     "en": "I wish I had a car.",
+     "ru": "Жаль, что у меня нет машины."
+    },
+    {
+     "en": "I wish it weren't so cold.",
+     "ru": "Жаль, что так холодно."
+    }
+   ],
+   "note": "После wish о настоящем — прошедшее время, хотя смысл «сейчас».",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu039d.png"
+  }
+ ]
 }

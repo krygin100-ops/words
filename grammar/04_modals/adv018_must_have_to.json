@@ -1,0 +1,83 @@
+{
+ "id": "adv018",
+ "book": "adv",
+ "unit": 18,
+ "title": "Углубление: must и have to",
+ "en": "must / have to",
+ "section": "modals",
+ "file": "04_modals/adv018_must_have_to.json",
+ "cards": [
+  {
+   "id": "adv018a",
+   "letter": "A",
+   "title": "must и have to: внутреннее и внешнее",
+   "level": "B2",
+   "form": "must — я считаю нужным · have to — так требуют",
+   "rule": "Разница тонкая: must — изнутри, have to — снаружи. В американской речи have to почти всегда.",
+   "examples": [
+    {
+     "en": "I must lose some weight.",
+     "ru": "Мне надо похудеть (я так решил)."
+    },
+    {
+     "en": "I have to lose weight — doctor's orders.",
+     "ru": "Мне надо похудеть — велел врач."
+    },
+    {
+     "en": "I must remember to call him.",
+     "ru": "Надо не забыть ему позвонить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv018b",
+   "letter": "B",
+   "title": "must в письменных правилах",
+   "level": "B2",
+   "form": "must / must not (официально)",
+   "rule": "На табличках и в документах must звучит как требование.",
+   "examples": [
+    {
+     "en": "Visitors must sign in at reception.",
+     "ru": "Посетители должны зарегистрироваться на ресепшене."
+    },
+    {
+     "en": "Dogs must be kept on a lead.",
+     "ru": "Собак нужно держать на поводке."
+    },
+    {
+     "en": "Liquids must not exceed 100 ml.",
+     "ru": "Объём жидкостей не должен превышать 100 мл."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv018c",
+   "letter": "C",
+   "title": "must для сильной рекомендации",
+   "level": "B2",
+   "form": "You must + V (= обязательно)",
+   "rule": "В разговоре must часто значит «очень советую».",
+   "examples": [
+    {
+     "en": "You must try the pancakes here.",
+     "ru": "Обязательно попробуй здесь блины."
+    },
+    {
+     "en": "We must get together soon.",
+     "ru": "Надо бы скоро встретиться."
+    },
+    {
+     "en": "You must come and visit us.",
+     "ru": "Обязательно приезжай к нам в гости."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

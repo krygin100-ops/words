@@ -1,0 +1,107 @@
+{
+ "id": "adv084",
+ "book": "adv",
+ "unit": 84,
+ "title": "Углубление: инверсия, if it weren't for",
+ "en": "if (2)",
+ "section": "if",
+ "file": "05_if_wish/adv084_if_2.json",
+ "cards": [
+  {
+   "id": "adv084a",
+   "letter": "A",
+   "title": "Инверсия без if: Had I known",
+   "level": "C1",
+   "form": "Had I known… = If I had known… · Were I… · Should you…",
+   "rule": "В официальной речи if опускают и меняют порядок слов.",
+   "examples": [
+    {
+     "en": "Had I known, I would have come.",
+     "ru": "Знай я заранее, я бы пришёл."
+    },
+    {
+     "en": "Were I in your position, I'd resign.",
+     "ru": "Будь я на вашем месте, я бы ушёл в отставку."
+    },
+    {
+     "en": "Should you need help, call us.",
+     "ru": "Если понадобится помощь, звоните."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv084b",
+   "letter": "B",
+   "title": "if it weren't for / if it hadn't been for",
+   "level": "C1",
+   "form": "If it weren't for + сущ. · If it hadn't been for + сущ. · but for",
+   "rule": "«Если бы не…» — что-то одно меняет всё.",
+   "examples": [
+    {
+     "en": "If it weren't for you, I'd be lost.",
+     "ru": "Если бы не ты, я бы пропал."
+    },
+    {
+     "en": "If it hadn't been for the rain, we'd have won.",
+     "ru": "Если бы не дождь, мы бы выиграли."
+    },
+    {
+     "en": "But for his help, we would have failed.",
+     "ru": "Если бы не его помощь, мы бы провалились."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv084c",
+   "letter": "C",
+   "title": "if … happen to: если вдруг",
+   "level": "B2",
+   "form": "If you happen to + V · If you should + V",
+   "rule": "Подчёркиваем случайность, маловероятность.",
+   "examples": [
+    {
+     "en": "If you happen to see my keys, let me know.",
+     "ru": "Если вдруг увидишь мои ключи, скажи."
+    },
+    {
+     "en": "If you happen to be in town, call me.",
+     "ru": "Если вдруг окажешься в городе, звони."
+    },
+    {
+     "en": "If anyone should ask, I'm at lunch.",
+     "ru": "Если кто спросит, я на обеде."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv084d",
+   "letter": "D",
+   "title": "if not и if so",
+   "level": "B2",
+   "form": "if so (= если да) · if not (= если нет)",
+   "rule": "Короткие отсылки к предыдущему условию.",
+   "examples": [
+    {
+     "en": "Are you free tonight? If so, let's meet.",
+     "ru": "Ты свободен вечером? Если да, давай встретимся."
+    },
+    {
+     "en": "Check the price. If not too high, buy it.",
+     "ru": "Проверь цену. Если не слишком высокая, покупай."
+    },
+    {
+     "en": "Is it ready? If not, I'll wait.",
+     "ru": "Готово? Если нет, я подожду."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

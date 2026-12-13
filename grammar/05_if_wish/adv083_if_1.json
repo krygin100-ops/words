@@ -1,0 +1,107 @@
+{
+ "id": "adv083",
+ "book": "adv",
+ "unit": 83,
+ "title": "Углубление: если — реальные условия",
+ "en": "if (1)",
+ "section": "if",
+ "file": "05_if_wish/adv083_if_1.json",
+ "cards": [
+  {
+   "id": "adv083a",
+   "letter": "A",
+   "title": "if + will: исключения",
+   "level": "C1",
+   "form": "if + will (= если ты согласен / если это приведёт к)",
+   "rule": "will после if возможно, когда речь о готовности или о результате, а не об условии.",
+   "examples": [
+    {
+     "en": "If you'll wait a moment, I'll get the manager.",
+     "ru": "Если вы подождёте минутку, я позову менеджера."
+    },
+    {
+     "en": "If it will make you happy, I'll do it.",
+     "ru": "Если это тебя порадует, я сделаю."
+    },
+    {
+     "en": "I'll pay if it'll help.",
+     "ru": "Я заплачу, если это поможет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv083b",
+   "letter": "B",
+   "title": "Условие с повелительным",
+   "level": "B2",
+   "form": "If …, + повелительное · Повелительное + and / or …",
+   "rule": "Вместо will в главной части часто стоит просьба или команда.",
+   "examples": [
+    {
+     "en": "If you see Ann, tell her to call me.",
+     "ru": "Увидишь Анну — передай, чтобы позвонила."
+    },
+    {
+     "en": "Hurry up, or you'll be late.",
+     "ru": "Поторопись, а то опоздаешь."
+    },
+    {
+     "en": "Work hard and you'll succeed.",
+     "ru": "Трудись — и всё получится."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv083c",
+   "letter": "C",
+   "title": "if + can / may / should в главной части",
+   "level": "B2",
+   "form": "If …, you can / may / should + V",
+   "rule": "В результате могут стоять разные модальные, не только will.",
+   "examples": [
+    {
+     "en": "If you're hungry, you can have my sandwich.",
+     "ru": "Если голоден, можешь взять мой бутерброд."
+    },
+    {
+     "en": "If you feel sick, you should go home.",
+     "ru": "Если плохо себя чувствуешь, иди домой."
+    },
+    {
+     "en": "If it's ready, we might leave early.",
+     "ru": "Если будет готово, может, уйдём пораньше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv083d",
+   "letter": "D",
+   "title": "if = раз уж, если правда",
+   "level": "B2",
+   "form": "If you're so smart, … (= раз ты такой умный)",
+   "rule": "if иногда значит «раз уж это так», а не условие.",
+   "examples": [
+    {
+     "en": "If you're so clever, you do it!",
+     "ru": "Раз ты такой умный, сделай сам!"
+    },
+    {
+     "en": "If you knew, why didn't you tell me?",
+     "ru": "Раз ты знал, почему не сказал?"
+    },
+    {
+     "en": "If that's what you want, fine.",
+     "ru": "Раз ты так хочешь — пожалуйста."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

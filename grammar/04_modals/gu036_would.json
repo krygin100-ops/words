@@ -6,5 +6,126 @@
  "en": "would",
  "section": "modals",
  "file": "04_modals/gu036_would.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu036a",
+   "letter": "A",
+   "title": "would: воображаемая ситуация",
+   "level": "B1",
+   "form": "would + V",
+   "rule": "Говорим о том, чего нет: как было бы.",
+   "examples": [
+    {
+     "en": "It would be nice to live by the sea.",
+     "ru": "Было бы здорово жить у моря."
+    },
+    {
+     "en": "I'd buy a house, but it's too expensive.",
+     "ru": "Я бы купил дом, но слишком дорого."
+    },
+    {
+     "en": "What would you do without me?",
+     "ru": "Что бы ты без меня делал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu036b",
+   "letter": "B",
+   "title": "would have done: было бы в прошлом",
+   "level": "B1",
+   "form": "would have + V3",
+   "rule": "Воображаемое прошлое: так могло бы быть, но не было.",
+   "examples": [
+    {
+     "en": "I would have called, but I didn't have your number.",
+     "ru": "Я бы позвонил, но у меня не было твоего номера."
+    },
+    {
+     "en": "It would have been fun.",
+     "ru": "Было бы весело."
+    },
+    {
+     "en": "She wouldn't have come anyway.",
+     "ru": "Она бы всё равно не пришла."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu036b.png"
+  },
+  {
+   "id": "gu036c",
+   "letter": "C",
+   "title": "would после I'd like / I'd love",
+   "level": "A2",
+   "form": "I'd like · I'd love · I'd prefer · I'd rather",
+   "rule": "would делает желание вежливым.",
+   "examples": [
+    {
+     "en": "I'd like a coffee, please.",
+     "ru": "Мне кофе, пожалуйста."
+    },
+    {
+     "en": "I'd love to come.",
+     "ru": "С удовольствием приду."
+    },
+    {
+     "en": "I'd prefer to stay in tonight.",
+     "ru": "Сегодня я бы предпочёл остаться дома."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu036d",
+   "letter": "D",
+   "title": "wouldn't: отказывался",
+   "level": "B1",
+   "form": "wouldn't + V (в прошлом не хотел)",
+   "rule": "Как won't, только в прошлом: не хотел, отказывался; о вещах — не работало.",
+   "examples": [
+    {
+     "en": "She wouldn't tell me her name.",
+     "ru": "Она не захотела говорить, как её зовут."
+    },
+    {
+     "en": "The car wouldn't start this morning.",
+     "ru": "Утром машина не заводилась."
+    },
+    {
+     "en": "He wouldn't listen.",
+     "ru": "Он и слушать не хотел."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu036e",
+   "letter": "E",
+   "title": "would: будущее в прошлом",
+   "level": "B1",
+   "form": "said / promised / knew + would",
+   "rule": "То, что тогда было будущим.",
+   "examples": [
+    {
+     "en": "He promised he would help.",
+     "ru": "Он обещал, что поможет."
+    },
+    {
+     "en": "I knew she would say yes.",
+     "ru": "Я знал, что она согласится."
+    },
+    {
+     "en": "They said it would rain.",
+     "ru": "Сказали, что будет дождь."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

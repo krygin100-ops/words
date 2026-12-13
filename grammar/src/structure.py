@@ -192,5 +192,28 @@ ADV = {
     12: ('adv_be_to', 'be to и be about to', 'be to / be about to'),
     13: ('adv_other_future', 'Другие способы говорить о будущем', 'other future forms'),
     14: ('adv_future_in_past', 'Будущее в прошедшем', 'future in the past'),
+    15: ('adv_can_could_allowed', 'Углубление: can, could, be allowed to', 'can / could / be allowed to'),
     16: ('adv_would_used_to', 'Углубление: will / would о привычках, used to', 'would / used to'),
 }
+
+ADV.update({
+    17: ('adv_may_might_could', 'Углубление: may, might, could — возможность', 'may / might / could'),
+    18: ('adv_must_have_to', 'Углубление: must и have to', 'must / have to'),
+    19: ('adv_need', "Углубление: need, needn't, don't need to", 'need'),
+    20: ('adv_should_ought', 'Углубление: should и ought to', 'should / ought to'),
+})
+
+ADV.update({
+    83: ('adv_if_1', 'Углубление: если — реальные условия', 'if (1)'),
+    84: ('adv_if_2', 'Углубление: инверсия, if it weren\'t for', 'if (2)'),
+    85: ('adv_if_were', 'If I were you; were to; imagine', 'if I were you / were to'),
+    86: ('adv_unless_whether', 'unless, provided, even if, whether', 'unless / whether'),
+})
+
+ADV.update({
+    21: ('adv_linking_verbs', 'Глаголы-связки: seem, appear, become, get', 'linking verbs'),
+    22: ('adv_passive_forming_1', 'Углубление: какие глаголы дают пассив', 'forming passives (1)'),
+    23: ('adv_passive_forming_2', 'Углубление: фразовые глаголы и need в пассиве', 'forming passives (2)'),
+    24: ('adv_passive_using', 'Зачем и где нужен пассив', 'using passives'),
+    25: ('adv_passive_reporting', 'Углубление: is known to, there is said to be', 'reporting with passives'),
+})

@@ -6,5 +6,102 @@
  "en": "have to / must",
  "section": "modals",
  "file": "04_modals/gu031_have_to_must.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu031a",
+   "letter": "A",
+   "title": "have to: так нужно, так требуют",
+   "level": "A2",
+   "form": "have / has to + V · don't / doesn't have to",
+   "rule": "Обязанность из-за правил, обстоятельств, чужого требования. Обычный глагол: вопросы и отрицания через do.",
+   "examples": [
+    {
+     "en": "I have to work on Saturday.",
+     "ru": "В субботу мне приходится работать."
+    },
+    {
+     "en": "Do you have to wear a uniform?",
+     "ru": "Тебе нужно носить форму?"
+    },
+    {
+     "en": "She has to get up at five.",
+     "ru": "Ей приходится вставать в пять."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu031b",
+   "letter": "B",
+   "title": "must: я сам считаю, что нужно",
+   "level": "B1",
+   "form": "must + V",
+   "rule": "Обязанность, которую чувствует говорящий: личное мнение, сильный совет. Часто в письменных правилах.",
+   "examples": [
+    {
+     "en": "I must call my mum — it's her birthday.",
+     "ru": "Надо позвонить маме — у неё день рождения."
+    },
+    {
+     "en": "You must see this film!",
+     "ru": "Ты обязан посмотреть этот фильм!"
+    },
+    {
+     "en": "Passengers must wear seat belts.",
+     "ru": "Пассажиры должны пристегнуться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu031c",
+   "letter": "C",
+   "title": "have to во всех временах",
+   "level": "A2",
+   "form": "had to · will have to · have had to",
+   "rule": "must бывает только в настоящем. В прошлом и будущем — have to.",
+   "examples": [
+    {
+     "en": "I had to wait two hours.",
+     "ru": "Мне пришлось ждать два часа."
+    },
+    {
+     "en": "You'll have to pay in cash.",
+     "ru": "Тебе придётся заплатить наличными."
+    },
+    {
+     "en": "I've had to cancel the trip.",
+     "ru": "Мне пришлось отменить поездку."
+    }
+   ],
+   "note": "Ошибка: I musted / I will must. Правильно: I had to / I will have to.",
+   "image": null
+  },
+  {
+   "id": "gu031d",
+   "letter": "D",
+   "title": "В американской речи — have to и have got to",
+   "level": "B1",
+   "form": "have to · have got to · gotta",
+   "rule": "Американцы чаще говорят have to; must звучит строго или официально.",
+   "examples": [
+    {
+     "en": "I have to go now.",
+     "ru": "Мне пора идти."
+    },
+    {
+     "en": "I've got to finish this tonight.",
+     "ru": "Мне надо закончить это сегодня."
+    },
+    {
+     "en": "You gotta see this!",
+     "ru": "Ты должен это увидеть!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

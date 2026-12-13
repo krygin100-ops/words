@@ -6,5 +6,126 @@
  "en": "may / might (1)",
  "section": "modals",
  "file": "04_modals/gu029_may_might_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu029a",
+   "letter": "A",
+   "title": "may / might: возможно",
+   "level": "B1",
+   "form": "may / might + V",
+   "rule": "Не уверены: может быть, да, может, нет. might чуть менее уверенно, но в речи разница мала.",
+   "examples": [
+    {
+     "en": "I might be late tonight.",
+     "ru": "Возможно, я сегодня задержусь."
+    },
+    {
+     "en": "It may snow tomorrow.",
+     "ru": "Завтра, может быть, пойдёт снег."
+    },
+    {
+     "en": "She might know the answer.",
+     "ru": "Может, она знает ответ."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu029a.png"
+  },
+  {
+   "id": "gu029b",
+   "letter": "B",
+   "title": "may not / might not: может, и нет",
+   "level": "B1",
+   "form": "may not / might not (mightn't) + V",
+   "rule": "Отрицание возможности: возможно, не будет.",
+   "examples": [
+    {
+     "en": "He might not come.",
+     "ru": "Он, может, и не придёт."
+    },
+    {
+     "en": "You may not like it.",
+     "ru": "Тебе может не понравиться."
+    },
+    {
+     "en": "I might not have time.",
+     "ru": "Может, у меня не будет времени."
+    }
+   ],
+   "note": "may not — «возможно, не», а не «нельзя». Нельзя — mustn't / can't.",
+   "image": null
+  },
+  {
+   "id": "gu029c",
+   "letter": "C",
+   "title": "might be V-ing: может, сейчас делает",
+   "level": "B1",
+   "form": "may / might be + V-ing",
+   "rule": "Предположение о том, что происходит сейчас или будет происходить.",
+   "examples": [
+    {
+     "en": "Don't call now — she might be sleeping.",
+     "ru": "Не звони сейчас — она, может, спит."
+    },
+    {
+     "en": "I might be working late tomorrow.",
+     "ru": "Возможно, завтра я буду задерживаться."
+    },
+    {
+     "en": "They may be waiting for us.",
+     "ru": "Они, возможно, нас ждут."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu029d",
+   "letter": "D",
+   "title": "might have done: может, сделал",
+   "level": "B1",
+   "form": "may / might have + V3",
+   "rule": "Предположение о прошлом: может быть, так и было.",
+   "examples": [
+    {
+     "en": "I can't find my wallet. I might have left it at work.",
+     "ru": "Не могу найти кошелёк. Может, оставил на работе."
+    },
+    {
+     "en": "She may have missed the bus.",
+     "ru": "Она, возможно, опоздала на автобус."
+    },
+    {
+     "en": "They might not have heard the news.",
+     "ru": "Может, они не слышали новость."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu029e",
+   "letter": "E",
+   "title": "could = may / might о возможности",
+   "level": "B1",
+   "form": "could + V (= возможно)",
+   "rule": "В значении «возможно» could взаимозаменяем с may / might. Но couldn't — «невозможно», а не «возможно, нет».",
+   "examples": [
+    {
+     "en": "It could be true. = It might be true.",
+     "ru": "Это может быть правдой."
+    },
+    {
+     "en": "The keys could be in the car.",
+     "ru": "Ключи могут быть в машине."
+    },
+    {
+     "en": "It couldn't be true. (= невозможно)",
+     "ru": "Это не может быть правдой."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

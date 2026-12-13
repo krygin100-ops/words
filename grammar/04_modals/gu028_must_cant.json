@@ -6,5 +6,126 @@
  "en": "must / can't",
  "section": "modals",
  "file": "04_modals/gu028_must_cant.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu028a",
+   "letter": "A",
+   "title": "must: я уверен, что это так",
+   "level": "B1",
+   "form": "must + V / must be",
+   "rule": "Делаем вывод на основе фактов и почти уверены, что это правда.",
+   "examples": [
+    {
+     "en": "You've been travelling all day. You must be tired.",
+     "ru": "Ты весь день в пути. Ты, должно быть, устал."
+    },
+    {
+     "en": "She must be at home — her car is outside.",
+     "ru": "Она, должно быть, дома — её машина у дома."
+    },
+    {
+     "en": "This must be the place.",
+     "ru": "Наверное, это здесь."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028a.png"
+  },
+  {
+   "id": "gu028b",
+   "letter": "B",
+   "title": "can't: я уверен, что это не так",
+   "level": "B1",
+   "form": "can't + V / can't be",
+   "rule": "Противоположность must: вывод, что это невозможно. Не mustn't!",
+   "examples": [
+    {
+     "en": "That can't be true.",
+     "ru": "Этого не может быть."
+    },
+    {
+     "en": "She can't be hungry — she's just eaten.",
+     "ru": "Она не может быть голодна — только что поела."
+    },
+    {
+     "en": "You can't be serious!",
+     "ru": "Ты шутишь!"
+    }
+   ],
+   "note": "Ошибка: That mustn't be true. mustn't — это запрет, а не вывод.",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028b.png"
+  },
+  {
+   "id": "gu028c",
+   "letter": "C",
+   "title": "must be V-ing: наверняка сейчас делает",
+   "level": "B1",
+   "form": "must / can't be + V-ing",
+   "rule": "Вывод о том, что происходит прямо сейчас.",
+   "examples": [
+    {
+     "en": "He's not answering. He must be driving.",
+     "ru": "Не отвечает. Наверное, за рулём."
+    },
+    {
+     "en": "The lights are off. They can't be working.",
+     "ru": "Свет выключен. Не может быть, что они работают."
+    },
+    {
+     "en": "You must be joking!",
+     "ru": "Ты, должно быть, шутишь!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu028d",
+   "letter": "D",
+   "title": "must have done: наверняка сделал",
+   "level": "B1",
+   "form": "must have + V3",
+   "rule": "Уверенный вывод о прошлом.",
+   "examples": [
+    {
+     "en": "The ground is wet. It must have rained.",
+     "ru": "Земля мокрая. Наверное, был дождь."
+    },
+    {
+     "en": "I can't find my keys. I must have dropped them.",
+     "ru": "Не могу найти ключи. Видимо, обронил."
+    },
+    {
+     "en": "She must have been very tired.",
+     "ru": "Она, должно быть, очень устала."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028d.png"
+  },
+  {
+   "id": "gu028e",
+   "letter": "E",
+   "title": "can't have done: не мог сделать",
+   "level": "B1",
+   "form": "can't / couldn't have + V3",
+   "rule": "Уверенный вывод, что в прошлом этого не было.",
+   "examples": [
+    {
+     "en": "He can't have left — his coat is still here.",
+     "ru": "Он не мог уйти — его пальто здесь."
+    },
+    {
+     "en": "She couldn't have seen us.",
+     "ru": "Она не могла нас видеть."
+    },
+    {
+     "en": "You can't have finished already!",
+     "ru": "Не может быть, что ты уже закончил!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

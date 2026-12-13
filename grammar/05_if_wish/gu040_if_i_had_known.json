@@ -6,5 +6,150 @@
  "en": "if I had known",
  "section": "if",
  "file": "05_if_wish/gu040_if_i_had_known.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu040a",
+   "letter": "A",
+   "title": "Третий тип: нереально в прошлом",
+   "level": "B1",
+   "form": "If + had V3, … would have V3",
+   "rule": "Воображаем другое прошлое: это уже случилось иначе, изменить нельзя.",
+   "examples": [
+    {
+     "en": "If I had known, I would have told you.",
+     "ru": "Если бы я знал, я бы тебе сказал."
+    },
+    {
+     "en": "If we had left earlier, we wouldn't have missed the train.",
+     "ru": "Если бы мы вышли раньше, не опоздали бы на поезд."
+    },
+    {
+     "en": "She would have passed if she had studied.",
+     "ru": "Она бы сдала, если бы занималась."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040a.png"
+  },
+  {
+   "id": "gu040b",
+   "letter": "B",
+   "title": "Сокращения в третьем типе",
+   "level": "B1",
+   "form": "If I'd known · I'd have told · would've",
+   "rule": "В речи: I'd = I had (после if) и I would (в результате). would have звучит как would've.",
+   "examples": [
+    {
+     "en": "If I'd known, I'd have come.",
+     "ru": "Если бы я знал, я бы пришёл."
+    },
+    {
+     "en": "If you'd asked, I would've helped.",
+     "ru": "Если бы ты попросил, я бы помог."
+    },
+    {
+     "en": "I wouldn't have done it if I'd thought about it.",
+     "ru": "Я бы так не сделал, если бы подумал."
+    }
+   ],
+   "note": "В If I'd known первое 'd — had. Ошибка: If I would have known.",
+   "image": null
+  },
+  {
+   "id": "gu040c",
+   "letter": "C",
+   "title": "could have / might have в третьем типе",
+   "level": "B2",
+   "form": "If + had V3, … could / might have V3",
+   "rule": "«Смог бы» или «возможно, стал бы» в прошлом.",
+   "examples": [
+    {
+     "en": "If I'd had the money, I could have bought it.",
+     "ru": "Если бы у меня были деньги, я мог бы это купить."
+    },
+    {
+     "en": "If you'd called, we might have waited.",
+     "ru": "Если бы ты позвонил, мы, может, и подождали бы."
+    },
+    {
+     "en": "We could have won if we'd played better.",
+     "ru": "Мы могли бы выиграть, если бы играли лучше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu040d",
+   "letter": "D",
+   "title": "I wish + Past Perfect: жаль, что было так",
+   "level": "B1",
+   "form": "I wish + had V3",
+   "rule": "Сожаление о прошлом.",
+   "examples": [
+    {
+     "en": "I wish I had studied harder.",
+     "ru": "Жаль, что я плохо учился."
+    },
+    {
+     "en": "I wish I hadn't said that.",
+     "ru": "Жаль, что я это сказал."
+    },
+    {
+     "en": "I wish you had told me earlier.",
+     "ru": "Жаль, что ты не сказал мне раньше."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040d.png"
+  },
+  {
+   "id": "gu040e",
+   "letter": "E",
+   "title": "Смешанный тип: прошлое → сейчас",
+   "level": "B2",
+   "form": "If + had V3 (прошлое), … would + V (сейчас)",
+   "rule": "Другое прошлое изменило бы настоящее.",
+   "examples": [
+    {
+     "en": "If I had taken that job, I would be rich now.",
+     "ru": "Если бы я тогда согласился на ту работу, сейчас был бы богат."
+    },
+    {
+     "en": "If she hadn't missed the flight, she'd be here.",
+     "ru": "Если бы она не опоздала на рейс, она была бы здесь."
+    },
+    {
+     "en": "If I'd slept more, I wouldn't be so tired.",
+     "ru": "Если бы я больше спал, не был бы таким уставшим."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040e.png"
+  },
+  {
+   "id": "gu040f",
+   "letter": "F",
+   "title": "Смешанный тип: сейчас → прошлое",
+   "level": "B2",
+   "form": "If + V2 (вообще), … would have V3 (тогда)",
+   "rule": "Постоянное нереальное условие объясняет прошлое.",
+   "examples": [
+    {
+     "en": "If I were braver, I would have said something.",
+     "ru": "Будь я смелее, я бы что-нибудь сказал."
+    },
+    {
+     "en": "If he weren't so lazy, he would have finished.",
+     "ru": "Не будь он таким ленивым, давно бы закончил."
+    },
+    {
+     "en": "If I spoke French, I'd have understood.",
+     "ru": "Если бы я говорил по-французски, я бы понял."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

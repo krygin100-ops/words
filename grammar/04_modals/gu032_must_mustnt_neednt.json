@@ -6,5 +6,126 @@
  "en": "mustn't / needn't",
  "section": "modals",
  "file": "04_modals/gu032_must_mustnt_neednt.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu032a",
+   "letter": "A",
+   "title": "mustn't: нельзя",
+   "level": "A2",
+   "form": "mustn't + V (= запрещено)",
+   "rule": "Запрет: не делай этого.",
+   "examples": [
+    {
+     "en": "You mustn't smoke here.",
+     "ru": "Здесь нельзя курить."
+    },
+    {
+     "en": "You mustn't tell anyone.",
+     "ru": "Никому нельзя говорить."
+    },
+    {
+     "en": "We mustn't be late.",
+     "ru": "Нам нельзя опаздывать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu032b",
+   "letter": "B",
+   "title": "don't have to: не обязательно",
+   "level": "A2",
+   "form": "don't / doesn't have to + V (= нет необходимости)",
+   "rule": "Можно, но не нужно. Совсем не то же, что mustn't.",
+   "examples": [
+    {
+     "en": "You don't have to come if you're busy.",
+     "ru": "Можешь не приходить, если занят."
+    },
+    {
+     "en": "She doesn't have to work on Fridays.",
+     "ru": "По пятницам ей можно не работать."
+    },
+    {
+     "en": "We didn't have to wait long.",
+     "ru": "Нам не пришлось долго ждать."
+    }
+   ],
+   "note": "mustn't = нельзя, don't have to = не обязательно.",
+   "image": null
+  },
+  {
+   "id": "gu032c",
+   "letter": "C",
+   "title": "needn't / don't need to: не нужно",
+   "level": "B1",
+   "form": "needn't + V · don't need to + V",
+   "rule": "То же, что don't have to. needn't звучит более по-британски, в США чаще don't need to.",
+   "examples": [
+    {
+     "en": "You needn't worry.",
+     "ru": "Не нужно волноваться."
+    },
+    {
+     "en": "You don't need to bring anything.",
+     "ru": "Ничего приносить не надо."
+    },
+    {
+     "en": "Do I need to book in advance?",
+     "ru": "Мне нужно бронировать заранее?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu032d",
+   "letter": "D",
+   "title": "needn't have done: сделал зря",
+   "level": "B2",
+   "form": "needn't have + V3",
+   "rule": "Сделал, но оказалось, что это было не нужно.",
+   "examples": [
+    {
+     "en": "I needn't have cooked so much — nobody was hungry.",
+     "ru": "Зря я столько наготовил — никто не был голоден."
+    },
+    {
+     "en": "You needn't have bought me a present.",
+     "ru": "Не стоило покупать мне подарок."
+    },
+    {
+     "en": "We needn't have hurried.",
+     "ru": "Мы зря торопились."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu032d.png"
+  },
+  {
+   "id": "gu032e",
+   "letter": "E",
+   "title": "didn't need to: не нужно было",
+   "level": "B2",
+   "form": "didn't need to + V (обычно и не делали)",
+   "rule": "В прошлом не было необходимости; как правило, и не сделали.",
+   "examples": [
+    {
+     "en": "I didn't need to wake up early, so I slept in.",
+     "ru": "Мне не надо было вставать рано, так что я выспался."
+    },
+    {
+     "en": "We didn't need to take a taxi — it was close.",
+     "ru": "Такси не понадобилось — было близко."
+    },
+    {
+     "en": "She didn't need to ask.",
+     "ru": "Ей не нужно было спрашивать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

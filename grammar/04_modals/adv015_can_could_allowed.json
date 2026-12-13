@@ -1,0 +1,107 @@
+{
+ "id": "adv015",
+ "book": "adv",
+ "unit": 15,
+ "title": "Углубление: can, could, be allowed to",
+ "en": "can / could / be allowed to",
+ "section": "modals",
+ "file": "04_modals/adv015_can_could_allowed.json",
+ "cards": [
+  {
+   "id": "adv015a",
+   "letter": "A",
+   "title": "can о том, как бывает иногда",
+   "level": "B2",
+   "form": "can + V (= иногда бывает, может быть)",
+   "rule": "can описывает то, что бывает время от времени или вообще возможно.",
+   "examples": [
+    {
+     "en": "Winters here can be very cold.",
+     "ru": "Зимы здесь бывают очень холодными."
+    },
+    {
+     "en": "He can be really rude sometimes.",
+     "ru": "Иногда он бывает очень грубым."
+    },
+    {
+     "en": "Children can be cruel.",
+     "ru": "Дети бывают жестокими."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv015b",
+   "letter": "B",
+   "title": "could о том, как бывало",
+   "level": "B2",
+   "form": "could + V (= бывало)",
+   "rule": "То же в прошлом: иногда так бывало.",
+   "examples": [
+    {
+     "en": "My father could be very strict.",
+     "ru": "Отец бывал очень строгим."
+    },
+    {
+     "en": "The trip could take days.",
+     "ru": "Поездка порой занимала несколько дней."
+    },
+    {
+     "en": "She could be very funny when she wanted.",
+     "ru": "Она бывала очень смешной, когда хотела."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv015c",
+   "letter": "C",
+   "title": "be allowed to: разрешение по правилам",
+   "level": "B2",
+   "form": "be allowed to + V · wasn't allowed to",
+   "rule": "Разрешение со стороны правил или людей. В прошлом и будущем удобнее, чем can.",
+   "examples": [
+    {
+     "en": "We weren't allowed to use phones at school.",
+     "ru": "В школе нам нельзя было пользоваться телефонами."
+    },
+    {
+     "en": "Are we allowed to park here?",
+     "ru": "Здесь можно парковаться?"
+    },
+    {
+     "en": "You'll be allowed to leave after the test.",
+     "ru": "После теста вам разрешат уйти."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv015d",
+   "letter": "D",
+   "title": "could: разрешение в прошлом вообще",
+   "level": "B2",
+   "form": "could (общее разрешение) · was allowed to (конкретный случай)",
+   "rule": "Как и со способностью: общее разрешение — could, конкретный раз — was allowed to.",
+   "examples": [
+    {
+     "en": "As a kid I could stay up late on Fridays.",
+     "ru": "В детстве по пятницам мне разрешали ложиться поздно."
+    },
+    {
+     "en": "Yesterday I was allowed to leave early.",
+     "ru": "Вчера меня отпустили пораньше."
+    },
+    {
+     "en": "We couldn't go out after dark.",
+     "ru": "Нам нельзя было выходить после темноты."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

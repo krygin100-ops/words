@@ -1,0 +1,107 @@
+{
+ "id": "adv085",
+ "book": "adv",
+ "unit": 85,
+ "title": "If I were you; were to; imagine",
+ "en": "if I were you / were to",
+ "section": "if",
+ "file": "05_if_wish/adv085_if_were.json",
+ "cards": [
+  {
+   "id": "adv085a",
+   "letter": "A",
+   "title": "If I were you: совет",
+   "level": "B1",
+   "form": "If I were you, I'd + V",
+   "rule": "Самый частый способ дать совет через условное.",
+   "examples": [
+    {
+     "en": "If I were you, I'd talk to her.",
+     "ru": "На твоём месте я бы с ней поговорил."
+    },
+    {
+     "en": "I wouldn't worry if I were you.",
+     "ru": "Я бы на твоём месте не переживал."
+    },
+    {
+     "en": "If I were you, I'd take the train.",
+     "ru": "На твоём месте я бы поехал поездом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv085b",
+   "letter": "B",
+   "title": "were to: маловероятное будущее",
+   "level": "C1",
+   "form": "If + were to + V, … would…",
+   "rule": "Звучит как гипотеза, особенно маловероятная или деликатная.",
+   "examples": [
+    {
+     "en": "If you were to win, what would you do?",
+     "ru": "А если бы ты вдруг выиграл, что бы сделал?"
+    },
+    {
+     "en": "If he were to leave, we'd be in trouble.",
+     "ru": "Если бы он вдруг ушёл, у нас были бы проблемы."
+    },
+    {
+     "en": "Were it to rain, the event would be cancelled.",
+     "ru": "Если пойдёт дождь, мероприятие отменят."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv085c",
+   "letter": "C",
+   "title": "imagine / suppose / what if",
+   "level": "B2",
+   "form": "Imagine / Suppose / What if + V2 / had V3",
+   "rule": "Ещё способы ввести воображаемую ситуацию.",
+   "examples": [
+    {
+     "en": "Imagine you lived on a desert island.",
+     "ru": "Представь, что ты живёшь на необитаемом острове."
+    },
+    {
+     "en": "Suppose you lost your job — what would you do?",
+     "ru": "Допустим, ты потерял работу — что будешь делать?"
+    },
+    {
+     "en": "What if we had stayed?",
+     "ru": "А что, если бы мы остались?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv085d",
+   "letter": "D",
+   "title": "as if / as though + прошедшее",
+   "level": "B2",
+   "form": "as if + V2 (как будто, но не так)",
+   "rule": "Нереальное сравнение: прошедшее время показывает, что на самом деле не так.",
+   "examples": [
+    {
+     "en": "He talks as if he knew everything.",
+     "ru": "Он говорит так, будто всё знает."
+    },
+    {
+     "en": "She looked as if she had seen a ghost.",
+     "ru": "Она выглядела так, будто увидела привидение."
+    },
+    {
+     "en": "Don't treat me as if I were a child.",
+     "ru": "Не обращайся со мной как с ребёнком."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

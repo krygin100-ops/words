@@ -6,5 +6,78 @@
  "en": "may / might (2)",
  "section": "modals",
  "file": "04_modals/gu030_may_might_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu030a",
+   "letter": "A",
+   "title": "might as well: можно и…",
+   "level": "B2",
+   "form": "may / might as well + V",
+   "rule": "Нет причины не делать: лучшего варианта нет.",
+   "examples": [
+    {
+     "en": "The bus isn't coming. We might as well walk.",
+     "ru": "Автобуса нет. Можно и пешком пойти."
+    },
+    {
+     "en": "We've got nothing to do — we may as well go home.",
+     "ru": "Делать нечего — можно и домой пойти."
+    },
+    {
+     "en": "You might as well tell me the truth.",
+     "ru": "Ты уж лучше скажи мне правду."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu030b",
+   "letter": "B",
+   "title": "might: на случай, если",
+   "level": "B1",
+   "form": "in case / because + might",
+   "rule": "might в объяснении, зачем делаем что-то заранее.",
+   "examples": [
+    {
+     "en": "Take an umbrella — it might rain.",
+     "ru": "Возьми зонт — может пойти дождь."
+    },
+    {
+     "en": "I'll write it down, I might forget.",
+     "ru": "Запишу, а то вдруг забуду."
+    },
+    {
+     "en": "Call first, they might be closed.",
+     "ru": "Сначала позвони, они могут быть закрыты."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu030c",
+   "letter": "C",
+   "title": "might: вежливая просьба или совет",
+   "level": "B2",
+   "form": "You might want to… · Might I…?",
+   "rule": "Очень мягкий совет или формальная просьба.",
+   "examples": [
+    {
+     "en": "You might want to check that again.",
+     "ru": "Вам, возможно, стоит проверить это ещё раз."
+    },
+    {
+     "en": "Might I ask a question?",
+     "ru": "Позвольте задать вопрос?"
+    },
+    {
+     "en": "You might try calling the office.",
+     "ru": "Можешь попробовать позвонить в офис."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

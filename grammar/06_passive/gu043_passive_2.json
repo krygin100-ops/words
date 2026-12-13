@@ -6,5 +6,126 @@
  "en": "passive (2)",
  "section": "passive",
  "file": "06_passive/gu043_passive_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu043a",
+   "letter": "A",
+   "title": "Пассив с модальными и will",
+   "level": "B1",
+   "form": "will / can / must / should + be + V3",
+   "rule": "После модального глагола — be + третья форма.",
+   "examples": [
+    {
+     "en": "The work will be finished tomorrow.",
+     "ru": "Работа будет закончена завтра."
+    },
+    {
+     "en": "This can't be done in a day.",
+     "ru": "Это нельзя сделать за день."
+    },
+    {
+     "en": "Phones must be switched off.",
+     "ru": "Телефоны должны быть выключены."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu043b",
+   "letter": "B",
+   "title": "Пассив с have been / had been",
+   "level": "B1",
+   "form": "have / has been + V3 · had been + V3",
+   "rule": "Перфектный пассив: результат действия над предметом.",
+   "examples": [
+    {
+     "en": "My car has been repaired.",
+     "ru": "Мою машину починили."
+    },
+    {
+     "en": "Have you been told about the changes?",
+     "ru": "Тебе сказали об изменениях?"
+    },
+    {
+     "en": "The room had been cleaned before we arrived.",
+     "ru": "Комнату убрали до нашего приезда."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu043c",
+   "letter": "C",
+   "title": "Пассив в процессе: is being done",
+   "level": "B1",
+   "form": "am / is / are being + V3 · was / were being + V3",
+   "rule": "Над предметом работают прямо сейчас или в тот момент.",
+   "examples": [
+    {
+     "en": "The road is being repaired.",
+     "ru": "Дорогу ремонтируют."
+    },
+    {
+     "en": "I felt I was being watched.",
+     "ru": "Мне казалось, что за мной следят."
+    },
+    {
+     "en": "Your order is being prepared.",
+     "ru": "Ваш заказ готовят."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu043d",
+   "letter": "D",
+   "title": "Пассивный инфинитив и -ing",
+   "level": "B2",
+   "form": "to be + V3 · being + V3",
+   "rule": "После глаголов, требующих to или -ing, пассив тоже возможен.",
+   "examples": [
+    {
+     "en": "I don't like being told what to do.",
+     "ru": "Я не люблю, когда мне указывают."
+    },
+    {
+     "en": "She wants to be promoted.",
+     "ru": "Она хочет, чтобы её повысили."
+    },
+    {
+     "en": "He hates being interrupted.",
+     "ru": "Он терпеть не может, когда его перебивают."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu043e",
+   "letter": "E",
+   "title": "Вопросы в пассиве",
+   "level": "B1",
+   "form": "Was it made…? · When was it built? · Who was it written by?",
+   "rule": "Вспомогательный глагол be выходит вперёд.",
+   "examples": [
+    {
+     "en": "When was the bridge built?",
+     "ru": "Когда построили мост?"
+    },
+    {
+     "en": "Are you being served?",
+     "ru": "Вас обслуживают?"
+    },
+    {
+     "en": "Who was this painted by?",
+     "ru": "Кто это нарисовал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

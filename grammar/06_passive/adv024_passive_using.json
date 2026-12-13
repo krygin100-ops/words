@@ -1,0 +1,83 @@
+{
+ "id": "adv024",
+ "book": "adv",
+ "unit": 24,
+ "title": "Зачем и где нужен пассив",
+ "en": "using passives",
+ "section": "passive",
+ "file": "06_passive/adv024_passive_using.json",
+ "cards": [
+  {
+   "id": "adv024a",
+   "letter": "A",
+   "title": "Зачем пассив: новая информация в конце",
+   "level": "C1",
+   "form": "известное — в начале, новое — в конце",
+   "rule": "Пассив помогает поставить новое и важное в конец предложения.",
+   "examples": [
+    {
+     "en": "The Mona Lisa was painted by Leonardo.",
+     "ru": "«Мону Лизу» написал Леонардо."
+    },
+    {
+     "en": "This app was created by two students.",
+     "ru": "Это приложение создали два студента."
+    },
+    {
+     "en": "The song was recorded in 1975.",
+     "ru": "Песню записали в 1975 году."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv024b",
+   "letter": "B",
+   "title": "Пассив в официальных и научных текстах",
+   "level": "B2",
+   "form": "is measured · was found · are required",
+   "rule": "В инструкциях, науке и новостях пассив делает текст безличным.",
+   "examples": [
+    {
+     "en": "The samples were tested in a lab.",
+     "ru": "Образцы проверили в лаборатории."
+    },
+    {
+     "en": "Applicants are required to send a CV.",
+     "ru": "Кандидаты должны прислать резюме."
+    },
+    {
+     "en": "Mistakes were made.",
+     "ru": "Были допущены ошибки."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv024c",
+   "letter": "C",
+   "title": "Избегаем пассива в живой речи",
+   "level": "B2",
+   "form": "разговор: they / you / someone + актив",
+   "rule": "В разговоре вместо пассива часто говорят they, you или someone.",
+   "examples": [
+    {
+     "en": "They're building a new mall.",
+     "ru": "Строят новый торговый центр."
+    },
+    {
+     "en": "You can't smoke here.",
+     "ru": "Здесь нельзя курить."
+    },
+    {
+     "en": "Someone took my umbrella.",
+     "ru": "Кто-то взял мой зонт."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

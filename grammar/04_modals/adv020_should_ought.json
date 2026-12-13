@@ -1,0 +1,83 @@
+{
+ "id": "adv020",
+ "book": "adv",
+ "unit": 20,
+ "title": "Углубление: should и ought to",
+ "en": "should / ought to",
+ "section": "modals",
+ "file": "04_modals/adv020_should_ought.json",
+ "cards": [
+  {
+   "id": "adv020a",
+   "letter": "A",
+   "title": "should и ought to: почти одно и то же",
+   "level": "B2",
+   "form": "should = ought to",
+   "rule": "ought to чуть официальнее и встречается реже, особенно в вопросах и отрицаниях.",
+   "examples": [
+    {
+     "en": "You should rest. = You ought to rest.",
+     "ru": "Тебе стоит отдохнуть."
+    },
+    {
+     "en": "Should we tell him? (Ought we to… — редко)",
+     "ru": "Сказать ему?"
+    },
+    {
+     "en": "They ought not to park there.",
+     "ru": "Им не стоит там парковаться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv020b",
+   "letter": "B",
+   "title": "should: удивление",
+   "level": "C1",
+   "form": "It's odd / funny that … should + V",
+   "rule": "should после выражений удивления подчёркивает неожиданность.",
+   "examples": [
+    {
+     "en": "It's funny that you should mention it.",
+     "ru": "Забавно, что ты об этом заговорил."
+    },
+    {
+     "en": "It's strange that he should be so late.",
+     "ru": "Странно, что он так опаздывает."
+    },
+    {
+     "en": "Why should she lie?",
+     "ru": "С чего бы ей врать?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv020c",
+   "letter": "C",
+   "title": "should have done о том, что ожидали",
+   "level": "B2",
+   "form": "should have + V3 (= уже должно было случиться)",
+   "rule": "Не только упрёк, но и ожидание: к этому времени уже должно было произойти.",
+   "examples": [
+    {
+     "en": "They should have arrived by now.",
+     "ru": "Они уже должны были приехать."
+    },
+    {
+     "en": "The parcel should have come yesterday.",
+     "ru": "Посылка должна была прийти вчера."
+    },
+    {
+     "en": "It's 6 — the shop should have closed.",
+     "ru": "Уже шесть — магазин должен был закрыться."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

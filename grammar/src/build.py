@@ -108,6 +108,17 @@ def main():
         w.writerow(['id', 'section', 'topic', 'topic_title', 'letter', 'title', 'level', 'form', 'rule'] +
                    [f'ex{i}_{l}' for i in range(1, 5) for l in ('en', 'ru')] + ['note', 'image'])
         w.writerows(rows)
+    written = {t['file'] for sec in index for t in sec['topics']}
+    for sid, folder, *_ in SECTIONS:
+        for fn in os.listdir(os.path.join(ROOT, folder)):
+            if f'{folder}/{fn}' not in written:
+                os.remove(os.path.join(ROOT, folder, fn))
+                print('removed', folder, fn)
+    imgs = {r[-1].rsplit('/', 1)[-1] for r in rows if r[-1]}
+    for fn in os.listdir(os.path.join(ROOT, 'img')):
+        if fn not in imgs:
+            os.remove(os.path.join(ROOT, 'img', fn))
+            print('removed img', fn)
     known = {(b, u) for _, _, _, _, gu, adv in SECTIONS for b, nums in (('gu', gu), ('adv', adv)) for u in nums}
     stray = set(units) - known
     assert not stray, stray

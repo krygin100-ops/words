@@ -6,5 +6,102 @@
  "en": "had better / it's time",
  "section": "modals",
  "file": "04_modals/gu035_had_better_its_time.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu035a",
+   "letter": "A",
+   "title": "had better: лучше бы (иначе плохо)",
+   "level": "B1",
+   "form": "had better ('d better) + V · had better not",
+   "rule": "Совет о конкретной ситуации с намёком на неприятные последствия. Звучит сильнее should.",
+   "examples": [
+    {
+     "en": "You'd better hurry, or you'll miss the bus.",
+     "ru": "Тебе лучше поторопиться, а то опоздаешь на автобус."
+    },
+    {
+     "en": "We'd better not tell her.",
+     "ru": "Ей лучше не говорить."
+    },
+    {
+     "en": "I'd better go now.",
+     "ru": "Пожалуй, мне пора."
+    }
+   ],
+   "note": "had better — о настоящем и будущем, несмотря на had. После него без to.",
+   "image": null
+  },
+  {
+   "id": "gu035b",
+   "letter": "B",
+   "title": "had better или should",
+   "level": "B1",
+   "form": "had better — сейчас, конкретно · should — вообще, совет",
+   "rule": "should подходит для общих советов, had better — для срочной конкретной ситуации.",
+   "examples": [
+    {
+     "en": "You should exercise more.",
+     "ru": "Тебе стоит больше заниматься спортом."
+    },
+    {
+     "en": "You'd better take your medicine now.",
+     "ru": "Тебе лучше принять лекарство сейчас."
+    },
+    {
+     "en": "It's cold. You'd better wear a coat.",
+     "ru": "Холодно. Надень лучше пальто."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu035c",
+   "letter": "C",
+   "title": "It's time + Past Simple",
+   "level": "B2",
+   "form": "It's (high / about) time + subject + V2",
+   "rule": "«Пора кому-то что-то сделать» — после it's time глагол в прошедшем времени, хотя смысл — настоящее.",
+   "examples": [
+    {
+     "en": "It's time we went home.",
+     "ru": "Нам пора домой."
+    },
+    {
+     "en": "It's about time you got a job.",
+     "ru": "Тебе давно пора найти работу."
+    },
+    {
+     "en": "It's high time they fixed the road.",
+     "ru": "Давно пора отремонтировать дорогу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu035d",
+   "letter": "D",
+   "title": "It's time to + V",
+   "level": "A2",
+   "form": "It's time to + V · It's time for + сущ.",
+   "rule": "Если не уточняем, кому пора, — просто to.",
+   "examples": [
+    {
+     "en": "It's time to go.",
+     "ru": "Пора идти."
+    },
+    {
+     "en": "It's time for bed.",
+     "ru": "Пора спать."
+    },
+    {
+     "en": "It's time for a change.",
+     "ru": "Пора что-то менять."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

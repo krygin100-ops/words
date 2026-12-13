@@ -6,5 +6,126 @@
  "en": "if I do / if I did",
  "section": "if",
  "file": "05_if_wish/gu038_if_i_do_if_i_did.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu038a",
+   "letter": "A",
+   "title": "Нулевой тип: так бывает всегда",
+   "level": "A2",
+   "form": "If + Present Simple, … Present Simple",
+   "rule": "Общие истины и закономерности: если так, то всегда так. if можно заменить на when.",
+   "examples": [
+    {
+     "en": "If you heat ice, it melts.",
+     "ru": "Если нагреть лёд, он тает."
+    },
+    {
+     "en": "If I drink coffee late, I can't sleep.",
+     "ru": "Если я пью кофе поздно, то не могу уснуть."
+    },
+    {
+     "en": "Plants die if they don't get water.",
+     "ru": "Растения погибают без воды."
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038a.png"
+  },
+  {
+   "id": "gu038b",
+   "letter": "B",
+   "title": "Первый тип: реальное будущее",
+   "level": "A2",
+   "form": "If + Present Simple, … will + V",
+   "rule": "Вполне возможная ситуация в будущем и её результат. После if — настоящее время, не will.",
+   "examples": [
+    {
+     "en": "If it rains, we'll stay at home.",
+     "ru": "Если пойдёт дождь, мы останемся дома."
+    },
+    {
+     "en": "If you hurry, you'll catch the bus.",
+     "ru": "Если поторопишься, успеешь на автобус."
+    },
+    {
+     "en": "I'll call you if I have time.",
+     "ru": "Я позвоню, если будет время."
+    }
+   ],
+   "note": "Ошибка: If it will rain… Правильно: If it rains…",
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038b.png"
+  },
+  {
+   "id": "gu038c",
+   "letter": "C",
+   "title": "Второй тип: нереально сейчас",
+   "level": "B1",
+   "form": "If + Past Simple, … would + V",
+   "rule": "Воображаемая ситуация в настоящем или будущем: на самом деле не так. Прошедшее время здесь значит «нереально», а не «в прошлом».",
+   "examples": [
+    {
+     "en": "If I had more money, I would travel.",
+     "ru": "Если бы у меня было больше денег, я бы путешествовал."
+    },
+    {
+     "en": "If I knew her number, I'd call her.",
+     "ru": "Если бы я знал её номер, я бы позвонил."
+    },
+    {
+     "en": "What would you do if you won the lottery?",
+     "ru": "Что бы ты сделал, если бы выиграл в лотерею?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038c.png"
+  },
+  {
+   "id": "gu038d",
+   "letter": "D",
+   "title": "Первый или второй: насколько реально",
+   "level": "B1",
+   "form": "if I find (вполне возможно) · if I found (вряд ли)",
+   "rule": "Одна и та же ситуация: если считаем её реальной — первый тип, маловероятной — второй.",
+   "examples": [
+    {
+     "en": "If I get the job, I'll move to Boston.",
+     "ru": "Если получу эту работу, перееду в Бостон (шанс есть)."
+    },
+    {
+     "en": "If I got the job, I'd move to Boston.",
+     "ru": "Если бы я получил эту работу, переехал бы в Бостон (вряд ли)."
+    },
+    {
+     "en": "If you come, we'll be happy. / If you came, we'd be happy.",
+     "ru": "Если придёшь, мы обрадуемся. / Если бы ты пришёл, мы бы обрадовались."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu038e",
+   "letter": "E",
+   "title": "Порядок частей",
+   "level": "A2",
+   "form": "If …, … · … if … (без запятой)",
+   "rule": "Условие может стоять первым или вторым. Если if в начале, ставим запятую.",
+   "examples": [
+    {
+     "en": "If you're tired, go to bed.",
+     "ru": "Если устал, ложись спать."
+    },
+    {
+     "en": "Go to bed if you're tired.",
+     "ru": "Ложись спать, если устал."
+    },
+    {
+     "en": "We'd go out if it weren't so cold.",
+     "ru": "Мы бы вышли, если бы не было так холодно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

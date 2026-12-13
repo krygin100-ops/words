@@ -6,5 +6,126 @@
  "en": "wish",
  "section": "if",
  "file": "05_if_wish/gu041_wish.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu041a",
+   "letter": "A",
+   "title": "I wish + would: хочу, чтобы кто-то изменился",
+   "level": "B1",
+   "form": "I wish + someone + would + V",
+   "rule": "Недовольство и желание, чтобы кто-то что-то сделал или перестал делать.",
+   "examples": [
+    {
+     "en": "I wish you would listen to me.",
+     "ru": "Ну послушай же ты меня."
+    },
+    {
+     "en": "I wish it would stop raining.",
+     "ru": "Хоть бы дождь кончился."
+    },
+    {
+     "en": "I wish he wouldn't drive so fast.",
+     "ru": "Хотелось бы, чтобы он не гонял так."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu041b",
+   "letter": "B",
+   "title": "wish would — не о себе и не о состояниях",
+   "level": "B2",
+   "form": "I wish I could (не I wish I would) · I wish I had (не would have)",
+   "rule": "wish + would — о чужих действиях. О себе — could; о состояниях — Past Simple.",
+   "examples": [
+    {
+     "en": "I wish I could swim.",
+     "ru": "Жаль, что я не умею плавать."
+    },
+    {
+     "en": "I wish I had more free time.",
+     "ru": "Жаль, что у меня мало свободного времени."
+    },
+    {
+     "en": "I wish you would stop complaining.",
+     "ru": "Хватит уже жаловаться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu041c",
+   "letter": "C",
+   "title": "Три вида wish",
+   "level": "B1",
+   "form": "wish + V2 (сейчас) · wish + had V3 (прошлое) · wish + would (изменить поведение)",
+   "rule": "Время после wish показывает, о каком моменте сожалеем.",
+   "examples": [
+    {
+     "en": "I wish I lived closer.",
+     "ru": "Жаль, что я живу не ближе."
+    },
+    {
+     "en": "I wish I had gone to the party.",
+     "ru": "Жаль, что я не пошёл на вечеринку."
+    },
+    {
+     "en": "I wish my neighbours would be quiet.",
+     "ru": "Хоть бы соседи вели себя тише."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu041d",
+   "letter": "D",
+   "title": "If only: ещё сильнее, чем wish",
+   "level": "B1",
+   "form": "If only + V2 / had V3 / would",
+   "rule": "Тот же смысл, что у wish, но эмоциональнее.",
+   "examples": [
+    {
+     "en": "If only I had more time!",
+     "ru": "Если бы только у меня было больше времени!"
+    },
+    {
+     "en": "If only I hadn't lost the ticket.",
+     "ru": "Если бы я только не потерял билет."
+    },
+    {
+     "en": "If only she would call.",
+     "ru": "Хоть бы она позвонила."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu041e",
+   "letter": "E",
+   "title": "wish и hope",
+   "level": "B1",
+   "form": "hope + Present / will (реально) · wish (нереально)",
+   "rule": "hope — о том, что может случиться. wish — о том, чего нет или не было.",
+   "examples": [
+    {
+     "en": "I hope you have a great trip.",
+     "ru": "Надеюсь, у тебя будет отличная поездка."
+    },
+    {
+     "en": "I wish I were going with you.",
+     "ru": "Жаль, что я не еду с тобой."
+    },
+    {
+     "en": "I hope it doesn't rain tomorrow.",
+     "ru": "Надеюсь, завтра не будет дождя."
+    }
+   ],
+   "note": "wish + to V = хотеть (формально): I wish to speak to the manager.",
+   "image": null
+  }
+ ]
 }

@@ -6,5 +6,126 @@
  "en": "should (2)",
  "section": "modals",
  "file": "04_modals/gu034_should_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu034a",
+   "letter": "A",
+   "title": "suggest / insist / recommend + should",
+   "level": "B2",
+   "form": "suggest / insist / recommend / demand + (that) + should + V",
+   "rule": "После глаголов совета и требования в придаточном можно should.",
+   "examples": [
+    {
+     "en": "The doctor suggested that I should rest.",
+     "ru": "Врач посоветовал мне отдохнуть."
+    },
+    {
+     "en": "They insisted that we should stay.",
+     "ru": "Они настояли, чтобы мы остались."
+    },
+    {
+     "en": "I recommend that you should book early.",
+     "ru": "Рекомендую бронировать заранее."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu034b",
+   "letter": "B",
+   "title": "Без should: insist that he be",
+   "level": "B2",
+   "form": "suggest / insist (that) + V (начальная форма)",
+   "rule": "В американском английском should часто опускают и ставят глагол в начальной форме, даже с he / she.",
+   "examples": [
+    {
+     "en": "I suggest that he see a doctor.",
+     "ru": "Я предлагаю ему сходить к врачу."
+    },
+    {
+     "en": "They demanded that she leave.",
+     "ru": "Они потребовали, чтобы она ушла."
+    },
+    {
+     "en": "It's important that everyone be on time.",
+     "ru": "Важно, чтобы все пришли вовремя."
+    }
+   ],
+   "note": "Не he sees / she leaves — именно начальная форма.",
+   "image": null
+  },
+  {
+   "id": "gu034c",
+   "letter": "C",
+   "title": "suggest + -ing, а не suggest to",
+   "level": "B2",
+   "form": "suggest + V-ing · suggest (that) …",
+   "rule": "После suggest нельзя сразу to + глагол.",
+   "examples": [
+    {
+     "en": "I suggest going by train.",
+     "ru": "Предлагаю поехать поездом."
+    },
+    {
+     "en": "She suggested that we meet later.",
+     "ru": "Она предложила встретиться позже."
+    },
+    {
+     "en": "What do you suggest?",
+     "ru": "Что предлагаешь?"
+    }
+   ],
+   "note": "Ошибка: She suggested me to go. Правильно: She suggested (that) I go.",
+   "image": null
+  },
+  {
+   "id": "gu034d",
+   "letter": "D",
+   "title": "important / essential / strange + should",
+   "level": "B2",
+   "form": "It's important / essential / vital (that) + should + V",
+   "rule": "После прилагательных важности тоже можно should или начальную форму.",
+   "examples": [
+    {
+     "en": "It's essential that you should arrive on time.",
+     "ru": "Очень важно, чтобы ты пришёл вовремя."
+    },
+    {
+     "en": "It's vital that nobody find out.",
+     "ru": "Крайне важно, чтобы никто не узнал."
+    },
+    {
+     "en": "It's strange that she should say that.",
+     "ru": "Странно, что она так сказала."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu034e",
+   "letter": "E",
+   "title": "If … should: если вдруг",
+   "level": "B2",
+   "form": "If + should + V",
+   "rule": "should после if делает событие менее вероятным: если вдруг.",
+   "examples": [
+    {
+     "en": "If you should see Tom, tell him to call me.",
+     "ru": "Если вдруг увидишь Тома, пусть позвонит мне."
+    },
+    {
+     "en": "If anything should happen, call me.",
+     "ru": "Если что-то случится, звони."
+    },
+    {
+     "en": "If it should rain, the party will be inside.",
+     "ru": "Если вдруг пойдёт дождь, вечеринка будет в помещении."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
