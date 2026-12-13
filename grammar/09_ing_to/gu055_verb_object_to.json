@@ -6,5 +6,126 @@
  "en": "verb + object + to",
  "section": "verbforms",
  "file": "09_ing_to/gu055_verb_object_to.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu055a",
+   "letter": "A",
+   "title": "want somebody to do",
+   "level": "A2",
+   "form": "want / would like / expect + somebody + to V",
+   "rule": "«Хочу, чтобы кто-то…» — объект + to. Не that!",
+   "examples": [
+    {
+     "en": "I want you to help me.",
+     "ru": "Я хочу, чтобы ты мне помог."
+    },
+    {
+     "en": "She'd like us to come early.",
+     "ru": "Она хочет, чтобы мы пришли пораньше."
+    },
+    {
+     "en": "I didn't expect him to win.",
+     "ru": "Я не ожидал, что он выиграет."
+    }
+   ],
+   "note": "Ошибка: I want that you help me.",
+   "image": null
+  },
+  {
+   "id": "gu055b",
+   "letter": "B",
+   "title": "tell / ask / advise somebody to",
+   "level": "B1",
+   "form": "tell / ask / advise / remind / warn / encourage / persuade + somebody + to V",
+   "rule": "Глаголы влияния на другого человека.",
+   "examples": [
+    {
+     "en": "She told me to wait.",
+     "ru": "Она велела мне подождать."
+    },
+    {
+     "en": "I advised him to see a doctor.",
+     "ru": "Я посоветовал ему сходить к врачу."
+    },
+    {
+     "en": "Remind me to buy bread.",
+     "ru": "Напомни мне купить хлеб."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu055c",
+   "letter": "C",
+   "title": "make / let: без to",
+   "level": "A2",
+   "form": "make / let + somebody + V",
+   "rule": "После make (заставлять) и let (позволять) глагол без to.",
+   "examples": [
+    {
+     "en": "My mom made me clean my room.",
+     "ru": "Мама заставила меня убрать комнату."
+    },
+    {
+     "en": "Let me help you.",
+     "ru": "Давай я помогу."
+    },
+    {
+     "en": "They didn't let us go in.",
+     "ru": "Нас не пустили внутрь."
+    }
+   ],
+   "note": "Ошибка: She made me to clean. They let us to go.",
+   "image": null
+  },
+  {
+   "id": "gu055d",
+   "letter": "D",
+   "title": "help somebody (to) do",
+   "level": "B1",
+   "form": "help + somebody + (to) V",
+   "rule": "После help — с to или без, оба варианта правильны. Без to чаще в США.",
+   "examples": [
+    {
+     "en": "Can you help me carry this?",
+     "ru": "Поможешь мне это донести?"
+    },
+    {
+     "en": "She helped me (to) find a job.",
+     "ru": "Она помогла мне найти работу."
+    },
+    {
+     "en": "This will help you relax.",
+     "ru": "Это поможет тебе расслабиться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu055e",
+   "letter": "E",
+   "title": "allow / force / get somebody to",
+   "level": "B1",
+   "form": "allow / force / get + somebody + to V",
+   "rule": "get somebody to do — уговорить, добиться, чтобы сделал.",
+   "examples": [
+    {
+     "en": "They don't allow people to smoke here.",
+     "ru": "Здесь не разрешают курить."
+    },
+    {
+     "en": "I got him to fix my car.",
+     "ru": "Я уговорил его починить мне машину."
+    },
+    {
+     "en": "She was forced to resign.",
+     "ru": "Её вынудили уйти в отставку."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

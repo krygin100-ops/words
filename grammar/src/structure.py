@@ -230,3 +230,10 @@ ADV.update({
     38: ('adv_reported_patterns', 'Шаблоны пересказа и разговорное was like', 'reporting patterns'),
     39: ('adv_reporting_other', 'По словам, apparently, мысли и чувства', 'other reporting'),
 })
+
+ADV.update({
+    28: ('adv_two_objects', 'Глаголы с двумя дополнениями', 'verbs with two objects'),
+    29: ('adv_verb_patterns_meaning', 'mean to / meaning, be supposed to', 'verb patterns and meaning'),
+    30: ('adv_bare_infinitive', 'Инфинитив без to; to вместо глагола', 'bare infinitive'),
+    31: ('adv_ing_subject', '-ing как подлежащее; my opening', '-ing forms'),
+})

@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 400,
+ "total": 486,
  "sections": [
   {
    "id": "present",
@@ -898,7 +898,7 @@
    "folder": "09_ing_to",
    "title": "-ing и инфинитив",
    "en": "-ing and to-infinitive",
-   "count": 0,
+   "count": 86,
    "topics": [
     {
      "id": "gu053",
@@ -907,7 +907,7 @@
      "title": "Глагол + -ing",
      "en": "verb + -ing",
      "file": "09_ing_to/gu053_verb_ing.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu054",
@@ -916,7 +916,7 @@
      "title": "Глагол + to …",
      "en": "verb + to",
      "file": "09_ing_to/gu054_verb_to.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu055",
@@ -925,7 +925,7 @@
      "title": "Глагол + кто-то + to …",
      "en": "verb + object + to",
      "file": "09_ing_to/gu055_verb_object_to.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu056",
@@ -934,7 +934,7 @@
      "title": "-ing или to (1): remember, regret, go on",
      "en": "-ing or to (1)",
      "file": "09_ing_to/gu056_ing_or_to_1.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu057",
@@ -943,7 +943,7 @@
      "title": "-ing или to (2): try, need, help",
      "en": "-ing or to (2)",
      "file": "09_ing_to/gu057_ing_or_to_2.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu058",
@@ -952,7 +952,7 @@
      "title": "-ing или to (3): like, would like",
      "en": "-ing or to (3)",
      "file": "09_ing_to/gu058_ing_or_to_3.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu059",
@@ -961,7 +961,7 @@
      "title": "prefer и would rather",
      "en": "prefer / would rather",
      "file": "09_ing_to/gu059_prefer_would_rather.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu060",
@@ -970,7 +970,7 @@
      "title": "Предлог + -ing",
      "en": "preposition + -ing",
      "file": "09_ing_to/gu060_preposition_ing.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu061",
@@ -979,7 +979,7 @@
      "title": "be / get used to doing",
      "en": "be used to",
      "file": "09_ing_to/gu061_be_get_used_to.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu062",
@@ -988,7 +988,7 @@
      "title": "Глагол + предлог + -ing",
      "en": "verb + preposition + -ing",
      "file": "09_ing_to/gu062_verb_prep_ing.json",
-     "count": 0
+     "count": 3
     },
     {
      "id": "gu063",
@@ -997,7 +997,7 @@
      "title": "Выражения + -ing",
      "en": "expressions + -ing",
      "file": "09_ing_to/gu063_expressions_ing.json",
-     "count": 0
+     "count": 6
     },
     {
      "id": "gu064",
@@ -1006,7 +1006,7 @@
      "title": "Цель: to, for, so that",
      "en": "to / for / so that",
      "file": "09_ing_to/gu064_to_for_so_that.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu065",
@@ -1015,7 +1015,7 @@
      "title": "Прилагательное + to …",
      "en": "adjective + to",
      "file": "09_ing_to/gu065_adjective_to.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu066",
@@ -1024,7 +1024,7 @@
      "title": "afraid to do и afraid of doing",
      "en": "to / preposition + -ing",
      "file": "09_ing_to/gu066_afraid_to_of.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu067",
@@ -1033,7 +1033,7 @@
      "title": "see somebody do / doing",
      "en": "see somebody do",
      "file": "09_ing_to/gu067_see_somebody_do.json",
-     "count": 0
+     "count": 3
     },
     {
      "id": "gu068",
@@ -1042,43 +1042,43 @@
      "title": "-ing-обороты",
      "en": "-ing clauses",
      "file": "09_ing_to/gu068_ing_clauses.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "adv028",
      "book": "adv",
      "unit": 28,
-     "title": "Углубление (Advanced, урок 28)",
-     "en": "",
-     "file": "09_ing_to/adv028_028.json",
-     "count": 0
+     "title": "Глаголы с двумя дополнениями",
+     "en": "verbs with two objects",
+     "file": "09_ing_to/adv028_two_objects.json",
+     "count": 3
     },
     {
      "id": "adv029",
      "book": "adv",
      "unit": 29,
-     "title": "Углубление (Advanced, урок 29)",
-     "en": "",
-     "file": "09_ing_to/adv029_029.json",
-     "count": 0
+     "title": "mean to / meaning, be supposed to",
+     "en": "verb patterns and meaning",
+     "file": "09_ing_to/adv029_verb_patterns_meaning.json",
+     "count": 3
     },
     {
      "id": "adv030",
      "book": "adv",
      "unit": 30,
-     "title": "Углубление (Advanced, урок 30)",
-     "en": "",
-     "file": "09_ing_to/adv030_030.json",
-     "count": 0
+     "title": "Инфинитив без to; to вместо глагола",
+     "en": "bare infinitive",
+     "file": "09_ing_to/adv030_bare_infinitive.json",
+     "count": 3
     },
     {
      "id": "adv031",
      "book": "adv",
      "unit": 31,
-     "title": "Углубление (Advanced, урок 31)",
-     "en": "",
-     "file": "09_ing_to/adv031_031.json",
-     "count": 0
+     "title": "-ing как подлежащее; my opening",
+     "en": "-ing forms",
+     "file": "09_ing_to/adv031_ing_subject.json",
+     "count": 3
     }
    ]
   },

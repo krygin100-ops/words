@@ -6,5 +6,126 @@
  "en": "prefer / would rather",
  "section": "verbforms",
  "file": "09_ing_to/gu059_prefer_would_rather.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu059a",
+   "letter": "A",
+   "title": "prefer A to B",
+   "level": "B1",
+   "form": "prefer + сущ. / V-ing + to + сущ. / V-ing",
+   "rule": "Предпочитаю одно другому вообще.",
+   "examples": [
+    {
+     "en": "I prefer tea to coffee.",
+     "ru": "Я предпочитаю чай кофе."
+    },
+    {
+     "en": "I prefer walking to driving.",
+     "ru": "Я предпочитаю ходить пешком, а не ездить."
+    },
+    {
+     "en": "She prefers summer to winter.",
+     "ru": "Ей лето нравится больше зимы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu059b",
+   "letter": "B",
+   "title": "prefer to do rather than do",
+   "level": "B1",
+   "form": "prefer + to V + rather than + V",
+   "rule": "С инфинитивом сравнение через rather than.",
+   "examples": [
+    {
+     "en": "I prefer to stay home rather than go out.",
+     "ru": "Я предпочитаю остаться дома, чем куда-то идти."
+    },
+    {
+     "en": "She prefers to read rather than watch TV.",
+     "ru": "Она предпочитает читать, а не смотреть телевизор."
+    },
+    {
+     "en": "We prefer to walk rather than take the bus.",
+     "ru": "Мы предпочитаем ходить пешком, а не ездить на автобусе."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu059c",
+   "letter": "C",
+   "title": "would rather + V: я бы лучше",
+   "level": "B1",
+   "form": "would rather ('d rather) + V (+ than + V)",
+   "rule": "Предпочтение в конкретной ситуации. После would rather — глагол без to.",
+   "examples": [
+    {
+     "en": "I'd rather stay home tonight.",
+     "ru": "Сегодня я бы лучше остался дома."
+    },
+    {
+     "en": "I'd rather walk than take a taxi.",
+     "ru": "Я бы лучше прошёлся, чем брать такси."
+    },
+    {
+     "en": "Would you rather have tea or coffee?",
+     "ru": "Ты бы предпочёл чай или кофе?"
+    }
+   ],
+   "note": "Ошибка: I'd rather to stay.",
+   "image": null
+  },
+  {
+   "id": "gu059d",
+   "letter": "D",
+   "title": "would rather not",
+   "level": "B1",
+   "form": "would rather not + V",
+   "rule": "Вежливый отказ.",
+   "examples": [
+    {
+     "en": "I'd rather not talk about it.",
+     "ru": "Я бы предпочёл об этом не говорить."
+    },
+    {
+     "en": "Can you come? — I'd rather not.",
+     "ru": "Придёшь? — Лучше не надо."
+    },
+    {
+     "en": "She'd rather not drive at night.",
+     "ru": "Ей лучше не ездить ночью."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu059e",
+   "letter": "E",
+   "title": "would rather somebody did",
+   "level": "B2",
+   "form": "would rather + somebody + V2",
+   "rule": "«Я бы предпочёл, чтобы ты…» — дальше прошедшее время, хотя смысл — настоящее.",
+   "examples": [
+    {
+     "en": "I'd rather you didn't smoke here.",
+     "ru": "Я бы предпочёл, чтобы ты здесь не курил."
+    },
+    {
+     "en": "I'd rather you came tomorrow.",
+     "ru": "Лучше бы ты пришёл завтра."
+    },
+    {
+     "en": "She'd rather we didn't tell anyone.",
+     "ru": "Она бы предпочла, чтобы мы никому не говорили."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

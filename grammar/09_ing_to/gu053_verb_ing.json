@@ -6,5 +6,126 @@
  "en": "verb + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu053_verb_ing.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu053a",
+   "letter": "A",
+   "title": "Глаголы, после которых -ing",
+   "level": "A2",
+   "form": "enjoy · mind · finish · avoid · suggest · keep · consider · practise · miss · imagine + V-ing",
+   "rule": "После этих глаголов второй глагол стоит в форме -ing.",
+   "examples": [
+    {
+     "en": "I enjoy cooking.",
+     "ru": "Мне нравится готовить."
+    },
+    {
+     "en": "Have you finished eating?",
+     "ru": "Ты доел?"
+    },
+    {
+     "en": "She keeps calling me.",
+     "ru": "Она всё время мне звонит."
+    }
+   ],
+   "note": "Ошибка: I enjoy to cook.",
+   "image": null
+  },
+  {
+   "id": "gu053b",
+   "letter": "B",
+   "title": "Отрицание: not + V-ing",
+   "level": "A2",
+   "form": "verb + not + V-ing",
+   "rule": "not ставим перед -ing.",
+   "examples": [
+    {
+     "en": "I enjoy not working on Sundays.",
+     "ru": "Мне нравится не работать по воскресеньям."
+    },
+    {
+     "en": "Try to avoid not sleeping enough.",
+     "ru": "Старайся не недосыпать."
+    },
+    {
+     "en": "I suggest not telling her.",
+     "ru": "Предлагаю ей не говорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu053c",
+   "letter": "C",
+   "title": "Фразовые глаголы + -ing",
+   "level": "B1",
+   "form": "give up · go on · carry on · put off · keep on · end up + V-ing",
+   "rule": "После фразовых глаголов тоже -ing.",
+   "examples": [
+    {
+     "en": "He gave up smoking.",
+     "ru": "Он бросил курить."
+    },
+    {
+     "en": "Don't put off calling the doctor.",
+     "ru": "Не откладывай звонок врачу."
+    },
+    {
+     "en": "We ended up staying at home.",
+     "ru": "В итоге мы остались дома."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu053d",
+   "letter": "D",
+   "title": "Перфектное -ing: having done",
+   "level": "B2",
+   "form": "deny / admit / regret + having + V3",
+   "rule": "Подчёркиваем, что действие было раньше. Часто можно и обычное -ing.",
+   "examples": [
+    {
+     "en": "He denied having lied. = He denied lying.",
+     "ru": "Он отрицал, что солгал."
+    },
+    {
+     "en": "She admitted having taken the money.",
+     "ru": "Она призналась, что взяла деньги."
+    },
+    {
+     "en": "I don't remember having seen him.",
+     "ru": "Не помню, чтобы видел его."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu053e",
+   "letter": "E",
+   "title": "-ing или that-придаточное",
+   "level": "B1",
+   "form": "suggest / admit / deny + V-ing или + that …",
+   "rule": "С некоторыми глаголами можно и -ing, и целое предложение.",
+   "examples": [
+    {
+     "en": "She suggested going out. = She suggested (that) we go out.",
+     "ru": "Она предложила выйти."
+    },
+    {
+     "en": "He admitted making a mistake. = He admitted (that) he'd made a mistake.",
+     "ru": "Он признал ошибку."
+    },
+    {
+     "en": "I denied taking it. = I denied (that) I had taken it.",
+     "ru": "Я отрицал, что взял это."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

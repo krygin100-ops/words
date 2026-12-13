@@ -6,5 +6,126 @@
  "en": "verb + to",
  "section": "verbforms",
  "file": "09_ing_to/gu054_verb_to.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu054a",
+   "letter": "A",
+   "title": "Глаголы, после которых to",
+   "level": "A2",
+   "form": "want · decide · hope · plan · agree · refuse · promise · offer · learn · manage · forget + to V",
+   "rule": "После этих глаголов — инфинитив с to.",
+   "examples": [
+    {
+     "en": "I decided to stay.",
+     "ru": "Я решил остаться."
+    },
+    {
+     "en": "She promised to call.",
+     "ru": "Она пообещала позвонить."
+    },
+    {
+     "en": "We managed to find a taxi.",
+     "ru": "Нам удалось поймать такси."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu054b",
+   "letter": "B",
+   "title": "Отрицание: not to",
+   "level": "A2",
+   "form": "verb + not to + V",
+   "rule": "not ставим перед to.",
+   "examples": [
+    {
+     "en": "I decided not to go.",
+     "ru": "Я решил не идти."
+    },
+    {
+     "en": "Try not to be late.",
+     "ru": "Постарайся не опаздывать."
+    },
+    {
+     "en": "She promised not to tell anyone.",
+     "ru": "Она пообещала никому не говорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu054c",
+   "letter": "C",
+   "title": "seem / appear / pretend + to",
+   "level": "B1",
+   "form": "seem / appear / pretend / tend + to V",
+   "rule": "Эти глаголы тоже требуют to.",
+   "examples": [
+    {
+     "en": "He seems to be busy.",
+     "ru": "Он, кажется, занят."
+    },
+    {
+     "en": "She pretended not to see me.",
+     "ru": "Она сделала вид, что меня не видит."
+    },
+    {
+     "en": "I tend to eat too much.",
+     "ru": "Я склонен переедать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu054d",
+   "letter": "D",
+   "title": "to + be V-ing / have V3",
+   "level": "B2",
+   "form": "seem / pretend + to be V-ing · to have V3",
+   "rule": "Инфинитив тоже бывает в процессе или перфектным.",
+   "examples": [
+    {
+     "en": "She seems to be working hard.",
+     "ru": "Похоже, она много работает."
+    },
+    {
+     "en": "He pretended to be sleeping.",
+     "ru": "Он притворился спящим."
+    },
+    {
+     "en": "They seem to have left.",
+     "ru": "Похоже, они ушли."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu054e",
+   "letter": "E",
+   "title": "Глагол + вопросительное слово + to",
+   "level": "B1",
+   "form": "know / decide / ask / explain + what / how / where + to V",
+   "rule": "Короткий способ сказать «что делать, как сделать».",
+   "examples": [
+    {
+     "en": "I don't know what to do.",
+     "ru": "Не знаю, что делать."
+    },
+    {
+     "en": "Can you explain how to use it?",
+     "ru": "Объяснишь, как этим пользоваться?"
+    },
+    {
+     "en": "We discussed where to go.",
+     "ru": "Мы обсуждали, куда поехать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

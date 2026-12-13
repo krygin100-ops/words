@@ -1,0 +1,83 @@
+{
+ "id": "adv029",
+ "book": "adv",
+ "unit": 29,
+ "title": "mean to / meaning, be supposed to",
+ "en": "verb patterns and meaning",
+ "section": "verbforms",
+ "file": "09_ing_to/adv029_verb_patterns_meaning.json",
+ "cards": [
+  {
+   "id": "adv029a",
+   "letter": "A",
+   "title": "Глагол + that или -ing или to: разный смысл",
+   "level": "C1",
+   "form": "mean to (намереваться) · mean + V-ing (означать)",
+   "rule": "mean to do — собираться. mean doing — повлечь за собой.",
+   "examples": [
+    {
+     "en": "I didn't mean to upset you.",
+     "ru": "Я не хотел тебя расстроить."
+    },
+    {
+     "en": "Taking the job means moving to Texas.",
+     "ru": "Согласиться на работу — значит переехать в Техас."
+    },
+    {
+     "en": "I meant to call, but I forgot.",
+     "ru": "Я собирался позвонить, но забыл."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv029b",
+   "letter": "B",
+   "title": "be supposed to / be meant to",
+   "level": "B2",
+   "form": "be supposed / meant to + V (= должен по плану, считается)",
+   "rule": "Ожидание или правило.",
+   "examples": [
+    {
+     "en": "You're supposed to take your shoes off here.",
+     "ru": "Здесь положено разуваться."
+    },
+    {
+     "en": "This was meant to be a surprise.",
+     "ru": "Это должно было быть сюрпризом."
+    },
+    {
+     "en": "What's this button supposed to do?",
+     "ru": "Для чего эта кнопка?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv029c",
+   "letter": "C",
+   "title": "propose + to / + -ing",
+   "level": "C1",
+   "form": "propose to V (собираться) · propose + V-ing (предлагать)",
+   "rule": "Ещё одна пара с разным смыслом.",
+   "examples": [
+    {
+     "en": "I propose to leave at dawn.",
+     "ru": "Я собираюсь выехать на рассвете."
+    },
+    {
+     "en": "I propose leaving at dawn.",
+     "ru": "Предлагаю выехать на рассвете."
+    },
+    {
+     "en": "What do you propose to do?",
+     "ru": "Что вы собираетесь делать?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

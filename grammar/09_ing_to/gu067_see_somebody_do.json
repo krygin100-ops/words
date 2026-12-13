@@ -6,5 +6,78 @@
  "en": "see somebody do",
  "section": "verbforms",
  "file": "09_ing_to/gu067_see_somebody_do.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu067a",
+   "letter": "A",
+   "title": "see somebody do: видел целиком",
+   "level": "B1",
+   "form": "see / hear / watch / feel + somebody + V",
+   "rule": "Видели всё действие от начала до конца.",
+   "examples": [
+    {
+     "en": "I saw him leave.",
+     "ru": "Я видел, как он ушёл."
+    },
+    {
+     "en": "I heard her close the door.",
+     "ru": "Я слышал, как она закрыла дверь."
+    },
+    {
+     "en": "We watched them play.",
+     "ru": "Мы смотрели, как они играют (всю игру)."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu067b",
+   "letter": "B",
+   "title": "see somebody doing: видел в процессе",
+   "level": "B1",
+   "form": "see / hear / watch / feel + somebody + V-ing",
+   "rule": "Застали действие в процессе.",
+   "examples": [
+    {
+     "en": "I saw him crossing the street.",
+     "ru": "Я видел, как он переходил улицу."
+    },
+    {
+     "en": "I heard someone singing.",
+     "ru": "Я слышал, как кто-то пел."
+    },
+    {
+     "en": "I felt something crawling on my arm.",
+     "ru": "Я почувствовал, как что-то ползёт по руке."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu067c",
+   "letter": "C",
+   "title": "Пассив: be seen to do",
+   "level": "C1",
+   "form": "be seen / heard + to V · be seen + V-ing",
+   "rule": "В пассиве после see / hear появляется to.",
+   "examples": [
+    {
+     "en": "He was seen to leave at 10.",
+     "ru": "Видели, как он ушёл в десять."
+    },
+    {
+     "en": "She was heard shouting.",
+     "ru": "Слышали, как она кричала."
+    },
+    {
+     "en": "They were seen entering the bank.",
+     "ru": "Видели, как они заходили в банк."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

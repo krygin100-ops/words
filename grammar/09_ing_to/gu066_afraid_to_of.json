@@ -6,5 +6,102 @@
  "en": "to / preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu066_afraid_to_of.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu066a",
+   "letter": "A",
+   "title": "afraid to do / afraid of doing",
+   "level": "B2",
+   "form": "afraid to V (боюсь и не делаю) · afraid of V-ing (боюсь, что случится)",
+   "rule": "afraid to — не решаюсь сделать. afraid of -ing — боюсь, что это произойдёт само.",
+   "examples": [
+    {
+     "en": "I was afraid to tell her.",
+     "ru": "Я боялся ей сказать."
+    },
+    {
+     "en": "I'm afraid of falling.",
+     "ru": "Я боюсь упасть."
+    },
+    {
+     "en": "Don't be afraid to ask.",
+     "ru": "Не бойся спрашивать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu066b",
+   "letter": "B",
+   "title": "interested to / interested in",
+   "level": "B2",
+   "form": "interested in + V-ing (интересно заниматься) · interested to hear / know (интересно узнать)",
+   "rule": "in -ing — интерес к занятию; to hear / know — реакция на новость.",
+   "examples": [
+    {
+     "en": "I'm interested in learning Japanese.",
+     "ru": "Мне интересно учить японский."
+    },
+    {
+     "en": "I'd be interested to hear what you think.",
+     "ru": "Мне было бы интересно узнать твоё мнение."
+    },
+    {
+     "en": "I was interested to read about it.",
+     "ru": "Мне было интересно прочитать об этом."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu066c",
+   "letter": "C",
+   "title": "sorry to / sorry for",
+   "level": "B2",
+   "form": "sorry to + V (сейчас, жаль) · sorry for / about + V-ing (за то, что сделал)",
+   "rule": "sorry to — извиняюсь за то, что делаю сейчас. sorry for -ing — за прошлое.",
+   "examples": [
+    {
+     "en": "Sorry to keep you waiting.",
+     "ru": "Извини, что заставляю ждать."
+    },
+    {
+     "en": "I'm sorry for shouting at you.",
+     "ru": "Прости, что накричал на тебя."
+    },
+    {
+     "en": "Sorry to hear about your dad.",
+     "ru": "Сочувствую насчёт твоего отца."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu066d",
+   "letter": "D",
+   "title": "sure to / sure of",
+   "level": "B2",
+   "form": "sure to + V (точно сделает) · sure of / about + V-ing (уверен в)",
+   "rule": "sure to — мнение говорящего; sure of — уверенность самого человека.",
+   "examples": [
+    {
+     "en": "She's sure to win.",
+     "ru": "Она точно победит (я уверен)."
+    },
+    {
+     "en": "She's sure of winning.",
+     "ru": "Она уверена, что победит."
+    },
+    {
+     "en": "He's sure to call.",
+     "ru": "Он обязательно позвонит."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

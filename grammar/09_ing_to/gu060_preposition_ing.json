@@ -6,5 +6,126 @@
  "en": "preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu060_preposition_ing.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu060a",
+   "letter": "A",
+   "title": "После предлога — только -ing",
+   "level": "A2",
+   "form": "предлог + V-ing",
+   "rule": "Если после предлога глагол, он всегда в форме -ing.",
+   "examples": [
+    {
+     "en": "I'm interested in learning Spanish.",
+     "ru": "Мне интересно выучить испанский."
+    },
+    {
+     "en": "Thanks for helping me.",
+     "ru": "Спасибо, что помог."
+    },
+    {
+     "en": "She left without saying goodbye.",
+     "ru": "Она ушла, не попрощавшись."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu060b",
+   "letter": "B",
+   "title": "before / after + -ing",
+   "level": "B1",
+   "form": "before / after + V-ing (подлежащее то же)",
+   "rule": "Если подлежащее одно, можно не повторять его.",
+   "examples": [
+    {
+     "en": "Wash your hands before eating.",
+     "ru": "Мой руки перед едой."
+    },
+    {
+     "en": "After finishing work, she went home.",
+     "ru": "Закончив работу, она пошла домой."
+    },
+    {
+     "en": "Think before speaking.",
+     "ru": "Думай, прежде чем говорить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu060c",
+   "letter": "C",
+   "title": "by + -ing: каким способом",
+   "level": "B1",
+   "form": "by + V-ing (= путём, тем, что)",
+   "rule": "Как, каким образом что-то сделали.",
+   "examples": [
+    {
+     "en": "You can improve by practising every day.",
+     "ru": "Улучшить можно, занимаясь каждый день."
+    },
+    {
+     "en": "She paid by using her phone.",
+     "ru": "Она заплатила телефоном."
+    },
+    {
+     "en": "He got in by breaking a window.",
+     "ru": "Он залез внутрь, разбив окно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu060d",
+   "letter": "D",
+   "title": "without + -ing",
+   "level": "B1",
+   "form": "without + V-ing (= не делая)",
+   "rule": "«Не сделав, не делая».",
+   "examples": [
+    {
+     "en": "He left without paying.",
+     "ru": "Он ушёл не заплатив."
+    },
+    {
+     "en": "She did it without thinking.",
+     "ru": "Она сделала это не думая."
+    },
+    {
+     "en": "Don't go without telling me.",
+     "ru": "Не уходи, не сказав мне."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu060e",
+   "letter": "E",
+   "title": "instead of / apart from + -ing",
+   "level": "B1",
+   "form": "instead of / apart from / as well as + V-ing",
+   "rule": "«Вместо того чтобы», «кроме того что».",
+   "examples": [
+    {
+     "en": "Instead of complaining, do something.",
+     "ru": "Вместо того чтобы жаловаться, сделай что-нибудь."
+    },
+    {
+     "en": "Apart from swimming, I also run.",
+     "ru": "Кроме плавания я ещё бегаю."
+    },
+    {
+     "en": "As well as teaching, she writes books.",
+     "ru": "Помимо преподавания она пишет книги."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

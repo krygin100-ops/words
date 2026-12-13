@@ -6,5 +6,150 @@
  "en": "expressions + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu063_expressions_ing.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu063a",
+   "letter": "A",
+   "title": "It's no use / It's no good + -ing",
+   "level": "B1",
+   "form": "It's no use / It's no good + V-ing",
+   "rule": "Бесполезно что-то делать.",
+   "examples": [
+    {
+     "en": "It's no use crying.",
+     "ru": "Плакать бесполезно."
+    },
+    {
+     "en": "It's no good talking to him.",
+     "ru": "Говорить с ним бесполезно."
+    },
+    {
+     "en": "It's no use waiting — he won't come.",
+     "ru": "Ждать бесполезно — он не придёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu063b",
+   "letter": "B",
+   "title": "There's no point + -ing",
+   "level": "B1",
+   "form": "There's no point (in) + V-ing",
+   "rule": "Нет смысла.",
+   "examples": [
+    {
+     "en": "There's no point in arguing.",
+     "ru": "Нет смысла спорить."
+    },
+    {
+     "en": "There's no point calling now.",
+     "ru": "Сейчас звонить смысла нет."
+    },
+    {
+     "en": "What's the point of going?",
+     "ru": "Какой смысл идти?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu063c",
+   "letter": "C",
+   "title": "It's worth + -ing",
+   "level": "B1",
+   "form": "It's (not) worth + V-ing · worth it",
+   "rule": "Стоит того, чтобы сделать.",
+   "examples": [
+    {
+     "en": "The museum is worth visiting.",
+     "ru": "Музей стоит посетить."
+    },
+    {
+     "en": "It's not worth fixing.",
+     "ru": "Чинить не стоит."
+    },
+    {
+     "en": "Was it worth it?",
+     "ru": "Оно того стоило?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu063d",
+   "letter": "D",
+   "title": "have trouble / difficulty + -ing",
+   "level": "B1",
+   "form": "have trouble / difficulty / problems + V-ing",
+   "rule": "Мне трудно что-то делать.",
+   "examples": [
+    {
+     "en": "I have trouble sleeping.",
+     "ru": "У меня проблемы со сном."
+    },
+    {
+     "en": "She had difficulty finding a job.",
+     "ru": "Ей было трудно найти работу."
+    },
+    {
+     "en": "Did you have any problems getting here?",
+     "ru": "Были проблемы, пока добирался?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu063e",
+   "letter": "E",
+   "title": "spend / waste time + -ing",
+   "level": "B1",
+   "form": "spend / waste + время / деньги + V-ing",
+   "rule": "На что уходит время.",
+   "examples": [
+    {
+     "en": "I spent the day cleaning.",
+     "ru": "Я весь день убирался."
+    },
+    {
+     "en": "Don't waste time worrying.",
+     "ru": "Не трать время на переживания."
+    },
+    {
+     "en": "He spends hours playing games.",
+     "ru": "Он часами играет в игры."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu063f",
+   "letter": "F",
+   "title": "go + -ing: заниматься",
+   "level": "A2",
+   "form": "go shopping / swimming / skiing / fishing / running",
+   "rule": "go + -ing — пойти что-то делать, обычно активный отдых.",
+   "examples": [
+    {
+     "en": "Let's go swimming.",
+     "ru": "Пойдём поплаваем."
+    },
+    {
+     "en": "She went shopping yesterday.",
+     "ru": "Вчера она ходила по магазинам."
+    },
+    {
+     "en": "We go skiing every winter.",
+     "ru": "Каждую зиму мы ездим кататься на лыжах."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

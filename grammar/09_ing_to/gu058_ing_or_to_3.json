@@ -6,5 +6,126 @@
  "en": "-ing or to (3)",
  "section": "verbforms",
  "file": "09_ing_to/gu058_ing_or_to_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu058a",
+   "letter": "A",
+   "title": "like / love / hate + -ing или to",
+   "level": "B1",
+   "form": "like / love / hate / prefer + V-ing или to V",
+   "rule": "Оба варианта возможны и почти равны. В США чаще to.",
+   "examples": [
+    {
+     "en": "I like swimming. = I like to swim.",
+     "ru": "Я люблю плавать."
+    },
+    {
+     "en": "She hates getting up early.",
+     "ru": "Она ненавидит рано вставать."
+    },
+    {
+     "en": "I love to travel.",
+     "ru": "Я обожаю путешествовать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu058b",
+   "letter": "B",
+   "title": "like to: считаю правильным",
+   "level": "B2",
+   "form": "like + to V (= мне кажется, так правильно)",
+   "rule": "like to иногда значит «предпочитаю, считаю разумным», а не «получаю удовольствие».",
+   "examples": [
+    {
+     "en": "I like to pay my bills on time.",
+     "ru": "Я предпочитаю оплачивать счета вовремя."
+    },
+    {
+     "en": "She likes to check everything twice.",
+     "ru": "Она любит всё перепроверять."
+    },
+    {
+     "en": "I like to be early.",
+     "ru": "Я предпочитаю приходить заранее."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu058c",
+   "letter": "C",
+   "title": "would like / would love + to",
+   "level": "A2",
+   "form": "would like / love / hate / prefer + to V",
+   "rule": "С would — только инфинитив: конкретное желание сейчас.",
+   "examples": [
+    {
+     "en": "I'd like to order, please.",
+     "ru": "Я хотел бы сделать заказ."
+    },
+    {
+     "en": "Would you like to come with us?",
+     "ru": "Хочешь пойти с нами?"
+    },
+    {
+     "en": "I'd love to see you again.",
+     "ru": "Я был бы рад увидеть тебя снова."
+    }
+   ],
+   "note": "Ошибка: I'd like going. Правильно: I'd like to go.",
+   "image": null
+  },
+  {
+   "id": "gu058d",
+   "letter": "D",
+   "title": "would like to have done: хотел бы, но не вышло",
+   "level": "B2",
+   "form": "would like / love + to have V3",
+   "rule": "Желание о прошлом, которое не исполнилось.",
+   "examples": [
+    {
+     "en": "I'd like to have seen the show.",
+     "ru": "Я бы хотел посмотреть то шоу (но не получилось)."
+    },
+    {
+     "en": "She'd love to have met him.",
+     "ru": "Она очень хотела бы с ним познакомиться."
+    },
+    {
+     "en": "We would have liked to stay longer.",
+     "ru": "Мы бы хотели остаться подольше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu058e",
+   "letter": "E",
+   "title": "begin / start / continue + -ing или to",
+   "level": "A2",
+   "form": "begin / start / continue + V-ing или to V",
+   "rule": "Разницы почти нет.",
+   "examples": [
+    {
+     "en": "It started raining. = It started to rain.",
+     "ru": "Начался дождь."
+    },
+    {
+     "en": "She began to cry.",
+     "ru": "Она заплакала."
+    },
+    {
+     "en": "Prices continue to rise.",
+     "ru": "Цены продолжают расти."
+    }
+   ],
+   "note": "После начинающегося -ing лучше to: It's starting to rain (не starting raining).",
+   "image": null
+  }
+ ]
 }

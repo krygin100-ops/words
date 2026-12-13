@@ -6,5 +6,102 @@
  "en": "-ing or to (2)",
  "section": "verbforms",
  "file": "09_ing_to/gu057_ing_or_to_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu057a",
+   "letter": "A",
+   "title": "try + to / + -ing",
+   "level": "B1",
+   "form": "try + to V (стараться) · try + V-ing (попробовать как способ)",
+   "rule": "try to do — делать усилие, может, не получится. try doing — попробовать метод и посмотреть.",
+   "examples": [
+    {
+     "en": "I tried to open the window, but it was stuck.",
+     "ru": "Я пытался открыть окно, но его заело."
+    },
+    {
+     "en": "If you can't sleep, try drinking warm milk.",
+     "ru": "Если не спится, попробуй выпить тёплого молока."
+    },
+    {
+     "en": "Try restarting your phone.",
+     "ru": "Попробуй перезагрузить телефон."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu057b",
+   "letter": "B",
+   "title": "need + to / + -ing",
+   "level": "B1",
+   "form": "need + to V (нужно сделать) · need + V-ing (нужно, чтобы сделали)",
+   "rule": "need doing = need to be done (о предмете).",
+   "examples": [
+    {
+     "en": "I need to call my mum.",
+     "ru": "Мне нужно позвонить маме."
+    },
+    {
+     "en": "The car needs washing.",
+     "ru": "Машину нужно помыть."
+    },
+    {
+     "en": "Your shoes need cleaning.",
+     "ru": "Твои туфли надо почистить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu057c",
+   "letter": "C",
+   "title": "can't help + -ing",
+   "level": "B1",
+   "form": "can't help + V-ing (не могу удержаться)",
+   "rule": "Не могу не, ничего не могу с собой поделать.",
+   "examples": [
+    {
+     "en": "I can't help laughing when I see him.",
+     "ru": "Не могу не смеяться, когда вижу его."
+    },
+    {
+     "en": "She couldn't help crying.",
+     "ru": "Она не смогла сдержать слёз."
+    },
+    {
+     "en": "I can't help thinking we made a mistake.",
+     "ru": "Не могу отделаться от мысли, что мы ошиблись."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu057d",
+   "letter": "D",
+   "title": "help + (to) V",
+   "level": "B1",
+   "form": "help (somebody) (to) V",
+   "rule": "help в обычном значении — с инфинитивом.",
+   "examples": [
+    {
+     "en": "Can you help me move?",
+     "ru": "Поможешь мне с переездом?"
+    },
+    {
+     "en": "This helps keep you warm.",
+     "ru": "Это помогает сохранять тепло."
+    },
+    {
+     "en": "They helped (to) build the school.",
+     "ru": "Они помогли построить школу."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

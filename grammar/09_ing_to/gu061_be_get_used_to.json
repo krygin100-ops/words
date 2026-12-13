@@ -6,5 +6,102 @@
  "en": "be used to",
  "section": "verbforms",
  "file": "09_ing_to/gu061_be_get_used_to.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu061a",
+   "letter": "A",
+   "title": "be used to + -ing: привык",
+   "level": "B1",
+   "form": "be used to + V-ing / сущ.",
+   "rule": "Это уже привычно, не странно и не трудно.",
+   "examples": [
+    {
+     "en": "I'm used to getting up early.",
+     "ru": "Я привык рано вставать."
+    },
+    {
+     "en": "She's used to the noise.",
+     "ru": "Она привыкла к шуму."
+    },
+    {
+     "en": "We're not used to this weather.",
+     "ru": "Мы не привыкли к такой погоде."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu061b",
+   "letter": "B",
+   "title": "get used to + -ing: привыкаю",
+   "level": "B1",
+   "form": "get used to + V-ing / сущ.",
+   "rule": "Процесс привыкания.",
+   "examples": [
+    {
+     "en": "You'll get used to driving on the right.",
+     "ru": "Ты привыкнешь ездить по правой стороне."
+    },
+    {
+     "en": "It took me a year to get used to the food.",
+     "ru": "Мне понадобился год, чтобы привыкнуть к еде."
+    },
+    {
+     "en": "I'm getting used to it.",
+     "ru": "Я привыкаю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu061c",
+   "letter": "C",
+   "title": "Во всех временах",
+   "level": "B1",
+   "form": "was used to · got used to · will get used to",
+   "rule": "be / get меняются по времени, to + -ing остаётся.",
+   "examples": [
+    {
+     "en": "I wasn't used to working nights.",
+     "ru": "Я не привык работать по ночам."
+    },
+    {
+     "en": "He soon got used to living alone.",
+     "ru": "Он быстро привык жить один."
+    },
+    {
+     "en": "You'll never get used to it.",
+     "ru": "Ты никогда к этому не привыкнешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu061d",
+   "letter": "D",
+   "title": "Ловушка: to — это предлог",
+   "level": "B1",
+   "form": "used to + V-ing (не used to + V)",
+   "rule": "В be used to частица to — предлог, поэтому дальше -ing.",
+   "examples": [
+    {
+     "en": "I'm used to working hard.",
+     "ru": "Я привык много работать."
+    },
+    {
+     "en": "I used to work hard.",
+     "ru": "Раньше я много работал."
+    },
+    {
+     "en": "She's used to being alone.",
+     "ru": "Она привыкла быть одна."
+    }
+   ],
+   "note": "Ошибка: I'm used to work hard.",
+   "image": null
+  }
+ ]
 }

@@ -6,5 +6,126 @@
  "en": "to / for / so that",
  "section": "verbforms",
  "file": "09_ing_to/gu064_to_for_so_that.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu064a",
+   "letter": "A",
+   "title": "to + V: цель",
+   "level": "A2",
+   "form": "to + V (= чтобы)",
+   "rule": "Зачем делаем что-то. Самый частый способ выразить цель.",
+   "examples": [
+    {
+     "en": "I went to the shop to buy milk.",
+     "ru": "Я пошёл в магазин купить молоко."
+    },
+    {
+     "en": "She's saving money to buy a car.",
+     "ru": "Она копит деньги на машину."
+    },
+    {
+     "en": "I called to say sorry.",
+     "ru": "Я позвонил извиниться."
+    }
+   ],
+   "note": "Ошибка: I went for buy milk.",
+   "image": null
+  },
+  {
+   "id": "gu064b",
+   "letter": "B",
+   "title": "for + сущ.: цель-предмет",
+   "level": "A2",
+   "form": "for + сущ. · for + V-ing (о назначении вещи)",
+   "rule": "Перед существительным — for. О назначении предмета — for + -ing.",
+   "examples": [
+    {
+     "en": "I went out for a walk.",
+     "ru": "Я вышел прогуляться."
+    },
+    {
+     "en": "We stopped for lunch.",
+     "ru": "Мы остановились пообедать."
+    },
+    {
+     "en": "This knife is for cutting bread.",
+     "ru": "Этот нож для хлеба."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu064c",
+   "letter": "C",
+   "title": "so that: чтобы кто-то мог",
+   "level": "B1",
+   "form": "so that + subject + can / will / could / would",
+   "rule": "Если цель с другим подлежащим или с модальным глаголом.",
+   "examples": [
+    {
+     "en": "I'll write it down so that I don't forget.",
+     "ru": "Запишу, чтобы не забыть."
+    },
+    {
+     "en": "Speak louder so that everyone can hear.",
+     "ru": "Говори громче, чтобы все слышали."
+    },
+    {
+     "en": "She left early so she wouldn't miss the bus.",
+     "ru": "Она вышла рано, чтобы не опоздать на автобус."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu064d",
+   "letter": "D",
+   "title": "in order to / so as to",
+   "level": "B2",
+   "form": "in order (not) to · so as (not) to + V",
+   "rule": "Официальнее, чем просто to. В отрицании удобнее, чем not to.",
+   "examples": [
+    {
+     "en": "We left early in order to avoid traffic.",
+     "ru": "Мы выехали рано, чтобы избежать пробок."
+    },
+    {
+     "en": "She whispered so as not to wake the baby.",
+     "ru": "Она шептала, чтобы не разбудить ребёнка."
+    },
+    {
+     "en": "In order to apply, fill in this form.",
+     "ru": "Чтобы подать заявку, заполните эту форму."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu064e",
+   "letter": "E",
+   "title": "something to do: что сделать",
+   "level": "A2",
+   "form": "сущ. / something + to V",
+   "rule": "Инфинитив после существительного: «что / чем можно».",
+   "examples": [
+    {
+     "en": "I need something to eat.",
+     "ru": "Мне нужно что-нибудь поесть."
+    },
+    {
+     "en": "Give me a pen to write with.",
+     "ru": "Дай мне ручку, чтобы писать."
+    },
+    {
+     "en": "There's nothing to do here.",
+     "ru": "Здесь нечем заняться."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

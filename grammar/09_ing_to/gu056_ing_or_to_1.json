@@ -6,5 +6,126 @@
  "en": "-ing or to (1)",
  "section": "verbforms",
  "file": "09_ing_to/gu056_ing_or_to_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu056a",
+   "letter": "A",
+   "title": "remember / forget + to: не забыть сделать",
+   "level": "B1",
+   "form": "remember / forget + to V (сначала помнить, потом сделать)",
+   "rule": "О том, что нужно сделать.",
+   "examples": [
+    {
+     "en": "Remember to lock the door.",
+     "ru": "Не забудь запереть дверь."
+    },
+    {
+     "en": "I forgot to call her.",
+     "ru": "Я забыл ей позвонить."
+    },
+    {
+     "en": "Did you remember to buy milk?",
+     "ru": "Ты не забыл купить молоко?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056a.png"
+  },
+  {
+   "id": "gu056b",
+   "letter": "B",
+   "title": "remember / forget + -ing: помнить, как было",
+   "level": "B1",
+   "form": "remember / forget + V-ing (сначала сделал, потом помню)",
+   "rule": "О том, что уже произошло.",
+   "examples": [
+    {
+     "en": "I remember meeting her at a party.",
+     "ru": "Помню, как познакомился с ней на вечеринке."
+    },
+    {
+     "en": "I'll never forget seeing the ocean for the first time.",
+     "ru": "Никогда не забуду, как впервые увидел океан."
+    },
+    {
+     "en": "Do you remember locking the door?",
+     "ru": "Ты помнишь, как запирал дверь?"
+    }
+   ],
+   "note": null,
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056b.png"
+  },
+  {
+   "id": "gu056c",
+   "letter": "C",
+   "title": "regret + to / + -ing",
+   "level": "B2",
+   "form": "regret to say / inform (сожалею сообщить) · regret + V-ing (жалею, что сделал)",
+   "rule": "regret to — формально, о плохих новостях. regret -ing — сожаление о прошлом.",
+   "examples": [
+    {
+     "en": "I regret to tell you that the flight is cancelled.",
+     "ru": "С сожалением сообщаю, что рейс отменён."
+    },
+    {
+     "en": "I regret leaving my job.",
+     "ru": "Жалею, что ушёл с работы."
+    },
+    {
+     "en": "She regrets not studying harder.",
+     "ru": "Она жалеет, что плохо училась."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu056d",
+   "letter": "D",
+   "title": "go on + to / + -ing",
+   "level": "B2",
+   "form": "go on + V-ing (продолжать то же) · go on + to V (перейти к другому)",
+   "rule": "go on doing — не останавливаться. go on to do — следующим шагом сделать новое.",
+   "examples": [
+    {
+     "en": "She went on talking for an hour.",
+     "ru": "Она продолжала говорить ещё час."
+    },
+    {
+     "en": "After school, he went on to study law.",
+     "ru": "После школы он пошёл учиться на юриста."
+    },
+    {
+     "en": "Go on reading.",
+     "ru": "Читай дальше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu056e",
+   "letter": "E",
+   "title": "stop + -ing / + to",
+   "level": "B1",
+   "form": "stop + V-ing (перестать) · stop + to V (остановиться, чтобы)",
+   "rule": "stop doing — прекратить действие. stop to do — остановиться ради другого действия.",
+   "examples": [
+    {
+     "en": "I stopped smoking.",
+     "ru": "Я бросил курить."
+    },
+    {
+     "en": "We stopped to buy coffee.",
+     "ru": "Мы остановились купить кофе."
+    },
+    {
+     "en": "Stop talking!",
+     "ru": "Хватит болтать!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

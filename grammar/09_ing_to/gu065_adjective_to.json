@@ -6,5 +6,126 @@
  "en": "adjective + to",
  "section": "verbforms",
  "file": "09_ing_to/gu065_adjective_to.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu065a",
+   "letter": "A",
+   "title": "Прилагательное + to",
+   "level": "B1",
+   "form": "It's easy / hard / nice / dangerous + to V",
+   "rule": "Оценка действия.",
+   "examples": [
+    {
+     "en": "It's easy to make mistakes.",
+     "ru": "Ошибиться легко."
+    },
+    {
+     "en": "It's nice to see you.",
+     "ru": "Приятно тебя видеть."
+    },
+    {
+     "en": "It's dangerous to swim here.",
+     "ru": "Здесь опасно плавать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu065b",
+   "letter": "B",
+   "title": "He's easy to talk to",
+   "level": "B2",
+   "form": "subject + is + adj + to V",
+   "rule": "Подлежащим можно сделать объект действия.",
+   "examples": [
+    {
+     "en": "This book is hard to read.",
+     "ru": "Эту книгу трудно читать."
+    },
+    {
+     "en": "She's easy to talk to.",
+     "ru": "С ней легко разговаривать."
+    },
+    {
+     "en": "The question was difficult to answer.",
+     "ru": "На этот вопрос было трудно ответить."
+    }
+   ],
+   "note": "Не This book is hard to read it.",
+   "image": null
+  },
+  {
+   "id": "gu065c",
+   "letter": "C",
+   "title": "It's kind of you to…",
+   "level": "B1",
+   "form": "It's kind / nice / silly / stupid + of somebody + to V",
+   "rule": "Оценка поступка человека — через of.",
+   "examples": [
+    {
+     "en": "It's kind of you to help.",
+     "ru": "Как мило с твоей стороны помочь."
+    },
+    {
+     "en": "It was silly of me to say that.",
+     "ru": "Глупо с моей стороны было это сказать."
+    },
+    {
+     "en": "That's very generous of you.",
+     "ru": "Очень щедро с твоей стороны."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu065d",
+   "letter": "D",
+   "title": "glad / sorry / surprised + to",
+   "level": "B1",
+   "form": "I'm glad / sorry / surprised / sad + to V",
+   "rule": "Чувство из-за события.",
+   "examples": [
+    {
+     "en": "I'm glad to hear that.",
+     "ru": "Рад это слышать."
+    },
+    {
+     "en": "I'm sorry to bother you.",
+     "ru": "Извините, что беспокою."
+    },
+    {
+     "en": "She was surprised to see me.",
+     "ru": "Она удивилась, увидев меня."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu065e",
+   "letter": "E",
+   "title": "the first / the last / the only + to",
+   "level": "B2",
+   "form": "the first / last / next / only + to V",
+   "rule": "Кто первым / последним сделал.",
+   "examples": [
+    {
+     "en": "She was the first to arrive.",
+     "ru": "Она пришла первой."
+    },
+    {
+     "en": "He's the only one to know the truth.",
+     "ru": "Он единственный, кто знает правду."
+    },
+    {
+     "en": "Who was the last to leave?",
+     "ru": "Кто ушёл последним?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

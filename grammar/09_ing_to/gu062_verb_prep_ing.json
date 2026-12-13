@@ -6,5 +6,78 @@
  "en": "verb + preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu062_verb_prep_ing.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu062a",
+   "letter": "A",
+   "title": "Глагол + предлог + -ing",
+   "level": "B1",
+   "form": "think of · talk about · insist on · succeed in · look forward to + V-ing",
+   "rule": "Глагол с предлогом, дальше -ing.",
+   "examples": [
+    {
+     "en": "I'm thinking of moving.",
+     "ru": "Подумываю переехать."
+    },
+    {
+     "en": "She insisted on paying.",
+     "ru": "Она настояла на том, чтобы заплатить."
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "ru": "Жду вашего ответа."
+    }
+   ],
+   "note": "look forward to + -ing: to — предлог.",
+   "image": null
+  },
+  {
+   "id": "gu062b",
+   "letter": "B",
+   "title": "Глагол + кого-то + предлог + -ing",
+   "level": "B2",
+   "form": "accuse of · thank for · stop from · congratulate on · blame for + V-ing",
+   "rule": "Между глаголом и предлогом стоит человек.",
+   "examples": [
+    {
+     "en": "They accused him of lying.",
+     "ru": "Его обвинили во лжи."
+    },
+    {
+     "en": "Thanks for coming.",
+     "ru": "Спасибо, что пришёл."
+    },
+    {
+     "en": "Nothing will stop me from going.",
+     "ru": "Ничто не помешает мне пойти."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu062c",
+   "letter": "C",
+   "title": "Пассив с предлогом + -ing",
+   "level": "B2",
+   "form": "be accused of / be blamed for / be prevented from + V-ing",
+   "rule": "Те же сочетания в пассиве.",
+   "examples": [
+    {
+     "en": "He was accused of stealing.",
+     "ru": "Его обвинили в краже."
+    },
+    {
+     "en": "We were prevented from leaving.",
+     "ru": "Нам помешали уйти."
+    },
+    {
+     "en": "She was blamed for losing the keys.",
+     "ru": "Её обвинили в том, что потеряла ключи."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

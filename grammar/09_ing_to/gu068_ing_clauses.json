@@ -6,5 +6,126 @@
  "en": "-ing clauses",
  "section": "verbforms",
  "file": "09_ing_to/gu068_ing_clauses.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu068a",
+   "letter": "A",
+   "title": "-ing-оборот: одновременно",
+   "level": "B1",
+   "form": "…, V-ing … (= и при этом)",
+   "rule": "Два действия одного человека в одно время.",
+   "examples": [
+    {
+     "en": "She sat by the window, reading a book.",
+     "ru": "Она сидела у окна с книгой."
+    },
+    {
+     "en": "He walked out, laughing.",
+     "ru": "Он вышел, смеясь."
+    },
+    {
+     "en": "I spent the evening watching TV.",
+     "ru": "Я провёл вечер за телевизором."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu068b",
+   "letter": "B",
+   "title": "-ing-оборот: одно сразу за другим",
+   "level": "B2",
+   "form": "V-ing …, … (= сделав, …)",
+   "rule": "Первое действие, затем второе.",
+   "examples": [
+    {
+     "en": "Opening the door, she saw a stranger.",
+     "ru": "Открыв дверь, она увидела незнакомца."
+    },
+    {
+     "en": "Taking out his phone, he called the police.",
+     "ru": "Достав телефон, он позвонил в полицию."
+    },
+    {
+     "en": "Arriving home, I made some tea.",
+     "ru": "Придя домой, я заварил чай."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu068c",
+   "letter": "C",
+   "title": "Having done: сначала закончил",
+   "level": "B2",
+   "form": "Having + V3, …",
+   "rule": "Подчёркиваем, что первое действие закончилось до второго.",
+   "examples": [
+    {
+     "en": "Having finished work, he went home.",
+     "ru": "Закончив работу, он пошёл домой."
+    },
+    {
+     "en": "Having lived there, I know the area well.",
+     "ru": "Пожив там, я хорошо знаю район."
+    },
+    {
+     "en": "Having lost the map, we asked for directions.",
+     "ru": "Потеряв карту, мы спросили дорогу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu068d",
+   "letter": "D",
+   "title": "-ing-оборот: причина",
+   "level": "B2",
+   "form": "V-ing / Not V-ing …, … (= так как)",
+   "rule": "Оборот объясняет причину.",
+   "examples": [
+    {
+     "en": "Feeling tired, I went to bed.",
+     "ru": "Чувствуя усталость, я лёг спать."
+    },
+    {
+     "en": "Not knowing what to do, she called her mum.",
+     "ru": "Не зная, что делать, она позвонила маме."
+    },
+    {
+     "en": "Being a doctor, he knew what to do.",
+     "ru": "Будучи врачом, он знал, что делать."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu068e",
+   "letter": "E",
+   "title": "Ошибка: «висящий» оборот",
+   "level": "B2",
+   "form": "подлежащее оборота = подлежащее предложения",
+   "rule": "-ing-оборот относится к подлежащему главной части. Иначе выходит нелепость.",
+   "examples": [
+    {
+     "en": "Walking home, I saw a fox.",
+     "ru": "Идя домой, я увидел лису."
+    },
+    {
+     "en": "Walking home, it started to rain. ✗ → As I was walking home, it started to rain.",
+     "ru": "Когда я шёл домой, начался дождь."
+    },
+    {
+     "en": "Looking out of the window, we saw the sea.",
+     "ru": "Выглянув в окно, мы увидели море."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
