@@ -1,0 +1,83 @@
+{
+ "id": "adv078",
+ "book": "adv",
+ "unit": 78,
+ "title": "only, just, also, too",
+ "en": "focus adverbs",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv078_focus_adverbs.json",
+ "cards": [
+  {
+   "id": "adv078a",
+   "letter": "A",
+   "title": "only: место меняет смысл",
+   "level": "B2",
+   "form": "only + то, что ограничиваем",
+   "rule": "В речи only обычно перед глаголом, а ударение показывает смысл. На письме ставим рядом с нужным словом.",
+   "examples": [
+    {
+     "en": "I only eat fish on Fridays.",
+     "ru": "Я ем рыбу только по пятницам."
+    },
+    {
+     "en": "Only Tom knows.",
+     "ru": "Знает только Том."
+    },
+    {
+     "en": "She only had $5.",
+     "ru": "У неё было всего 5 долларов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv078b",
+   "letter": "B",
+   "title": "just: только что, просто, как раз",
+   "level": "B1",
+   "form": "just = только что / просто / как раз / всего лишь",
+   "rule": "Многозначное слово.",
+   "examples": [
+    {
+     "en": "I just got home.",
+     "ru": "Я только что пришёл домой."
+    },
+    {
+     "en": "Just relax.",
+     "ru": "Просто расслабься."
+    },
+    {
+     "en": "It's just what I needed.",
+     "ru": "Это как раз то, что мне было нужно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv078c",
+   "letter": "C",
+   "title": "also, too, as well",
+   "level": "A2",
+   "form": "also (середина) · too / as well (конец)",
+   "rule": "Все значат «тоже, также».",
+   "examples": [
+    {
+     "en": "I also like jazz.",
+     "ru": "Я тоже люблю джаз."
+    },
+    {
+     "en": "I like jazz too.",
+     "ru": "Я тоже люблю джаз."
+    },
+    {
+     "en": "She speaks French as well.",
+     "ru": "Она ещё и по-французски говорит."
+    }
+   ],
+   "note": "В отрицании — either: I don't like it either.",
+   "image": null
+  }
+ ]
+}

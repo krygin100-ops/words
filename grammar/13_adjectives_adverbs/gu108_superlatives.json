@@ -6,5 +6,102 @@
  "en": "superlatives",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu108_superlatives.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu108a",
+   "letter": "A",
+   "title": "Превосходная: -est или most",
+   "level": "A2",
+   "form": "the + adj-est · the most + adj",
+   "rule": "Самый из группы.",
+   "examples": [
+    {
+     "en": "It's the biggest city in the country.",
+     "ru": "Это самый большой город в стране."
+    },
+    {
+     "en": "She's the most popular girl in class.",
+     "ru": "Она самая популярная девочка в классе."
+    },
+    {
+     "en": "That was the best day of my life.",
+     "ru": "Это был лучший день в моей жизни."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu108b",
+   "letter": "B",
+   "title": "in / of после превосходной",
+   "level": "B1",
+   "form": "the … in + место / группа · the … of + период / группа",
+   "rule": "in — место или коллектив, of — период или «из всех».",
+   "examples": [
+    {
+     "en": "the tallest building in the world",
+     "ru": "самое высокое здание в мире"
+    },
+    {
+     "en": "the happiest day of my life",
+     "ru": "самый счастливый день в моей жизни"
+    },
+    {
+     "en": "the best of all",
+     "ru": "лучший из всех"
+    }
+   ],
+   "note": "Ошибка: the tallest building of the world.",
+   "image": null
+  },
+  {
+   "id": "gu108c",
+   "letter": "C",
+   "title": "the … I've ever + V3",
+   "level": "B1",
+   "form": "the + превосх. + (that) + I've ever + V3",
+   "rule": "Самый за всю жизнь.",
+   "examples": [
+    {
+     "en": "It's the worst movie I've ever seen.",
+     "ru": "Это худший фильм, который я когда-либо видел."
+    },
+    {
+     "en": "She's the nicest person I've ever met.",
+     "ru": "Она самый приятный человек из всех, кого я встречал."
+    },
+    {
+     "en": "That's the craziest thing I've ever heard.",
+     "ru": "Ничего безумнее я не слышал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu108d",
+   "letter": "D",
+   "title": "one of the + превосходная + мн. ч.",
+   "level": "B1",
+   "form": "one of the + adj-est + мн. ч.",
+   "rule": "«Один из самых».",
+   "examples": [
+    {
+     "en": "It's one of the best restaurants in town.",
+     "ru": "Это один из лучших ресторанов в городе."
+    },
+    {
+     "en": "She's one of the richest women in the world.",
+     "ru": "Она одна из богатейших женщин мира."
+    },
+    {
+     "en": "One of the biggest problems is money.",
+     "ru": "Одна из главных проблем — деньги."
+    }
+   ],
+   "note": "После one of the — мн. ч.: one of the best restaurants.",
+   "image": null
+  }
+ ]
 }

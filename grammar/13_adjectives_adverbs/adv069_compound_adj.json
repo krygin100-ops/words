@@ -1,0 +1,83 @@
+{
+ "id": "adv069",
+ "book": "adv",
+ "unit": 69,
+ "title": "Сложные прилагательные",
+ "en": "compound adjectives",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv069_compound_adj.json",
+ "cards": [
+  {
+   "id": "adv069a",
+   "letter": "A",
+   "title": "Сложные прилагательные",
+   "level": "B2",
+   "form": "well-known · good-looking · old-fashioned · self-confident",
+   "rule": "Прилагательное из двух слов через дефис.",
+   "examples": [
+    {
+     "en": "She's a well-known actress.",
+     "ru": "Она известная актриса."
+    },
+    {
+     "en": "He's very good-looking.",
+     "ru": "Он очень симпатичный."
+    },
+    {
+     "en": "That's so old-fashioned.",
+     "ru": "Это так старомодно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv069b",
+   "letter": "B",
+   "title": "Число + сущ. как прилагательное",
+   "level": "B2",
+   "form": "a five-year-old boy · a ten-minute break · a two-day trip",
+   "rule": "Существительное в ед. ч., через дефис.",
+   "examples": [
+    {
+     "en": "We took a ten-minute break.",
+     "ru": "Мы сделали десятиминутный перерыв."
+    },
+    {
+     "en": "They have a three-year-old son.",
+     "ru": "У них трёхлетний сын."
+    },
+    {
+     "en": "It's a two-hour drive.",
+     "ru": "Это два часа езды."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv069c",
+   "letter": "C",
+   "title": "Сложные с причастием",
+   "level": "B2",
+   "form": "hard-working · English-speaking · long-lasting · time-consuming",
+   "rule": "Часто с -ing или -ed.",
+   "examples": [
+    {
+     "en": "She's very hard-working.",
+     "ru": "Она очень трудолюбивая."
+    },
+    {
+     "en": "It's a time-consuming task.",
+     "ru": "Это трудоёмкая задача."
+    },
+    {
+     "en": "He's a well-paid lawyer.",
+     "ru": "Он хорошо оплачиваемый юрист."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

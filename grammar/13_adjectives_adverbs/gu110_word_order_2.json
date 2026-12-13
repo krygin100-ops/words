@@ -6,5 +6,102 @@
  "en": "word order (2)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu110_word_order_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu110a",
+   "letter": "A",
+   "title": "Наречия частоты в середине",
+   "level": "A2",
+   "form": "subject + adv + V · be + adv · aux + adv + V",
+   "rule": "always, usually, often, never, also, just, already — перед глаголом, после be и вспомогательного.",
+   "examples": [
+    {
+     "en": "I always drink tea in the morning.",
+     "ru": "Я всегда пью чай по утрам."
+    },
+    {
+     "en": "She's often late.",
+     "ru": "Она часто опаздывает."
+    },
+    {
+     "en": "I've never been there.",
+     "ru": "Я никогда там не был."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu110b",
+   "letter": "B",
+   "title": "При двух вспомогательных — после первого",
+   "level": "B1",
+   "form": "aux + adv + aux + V",
+   "rule": "Наречие после первого вспомогательного.",
+   "examples": [
+    {
+     "en": "I've always been interested in art.",
+     "ru": "Мне всегда было интересно искусство."
+    },
+    {
+     "en": "She will probably be late.",
+     "ru": "Она, наверное, опоздает."
+    },
+    {
+     "en": "They must have already left.",
+     "ru": "Они, должно быть, уже ушли."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu110c",
+   "letter": "C",
+   "title": "probably, definitely, certainly",
+   "level": "B1",
+   "form": "will probably · probably won't",
+   "rule": "В отрицаниях — перед won't, doesn't.",
+   "examples": [
+    {
+     "en": "He'll definitely come.",
+     "ru": "Он точно придёт."
+    },
+    {
+     "en": "She probably doesn't know.",
+     "ru": "Она, наверное, не знает."
+    },
+    {
+     "en": "I certainly won't forget.",
+     "ru": "Я точно не забуду."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu110d",
+   "letter": "D",
+   "title": "also, all, both — в середине",
+   "level": "B1",
+   "form": "subject + also / all / both + V",
+   "rule": "Те же места, что у частотных.",
+   "examples": [
+    {
+     "en": "I also speak French.",
+     "ru": "Я также говорю по-французски."
+    },
+    {
+     "en": "We all agreed.",
+     "ru": "Мы все согласились."
+    },
+    {
+     "en": "They're both doctors.",
+     "ru": "Они оба врачи."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

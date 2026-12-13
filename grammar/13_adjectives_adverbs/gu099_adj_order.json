@@ -6,5 +6,102 @@
  "en": "a nice new house",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu099_adj_order.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu099a",
+   "letter": "A",
+   "title": "Порядок: мнение перед фактом",
+   "level": "B1",
+   "form": "мнение (nice, beautiful) + факт (new, big, red)",
+   "rule": "Оценочные прилагательные идут раньше описательных.",
+   "examples": [
+    {
+     "en": "a nice new car",
+     "ru": "хорошая новая машина"
+    },
+    {
+     "en": "a beautiful old house",
+     "ru": "красивый старый дом"
+    },
+    {
+     "en": "a delicious hot soup",
+     "ru": "вкусный горячий суп"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu099b",
+   "letter": "B",
+   "title": "Порядок фактов",
+   "level": "B2",
+   "form": "размер → возраст → форма → цвет → происхождение → материал → назначение + сущ.",
+   "rule": "Если прилагательных много, порядок такой. В речи больше двух-трёх подряд редко.",
+   "examples": [
+    {
+     "en": "a big old wooden table",
+     "ru": "большой старый деревянный стол"
+    },
+    {
+     "en": "a small round black bag",
+     "ru": "маленькая круглая чёрная сумка"
+    },
+    {
+     "en": "an old Italian leather jacket",
+     "ru": "старая итальянская кожаная куртка"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu099c",
+   "letter": "C",
+   "title": "Прилагательные после глаголов-связок",
+   "level": "A2",
+   "form": "be / look / feel / sound / taste / seem + adj",
+   "rule": "После этих глаголов — прилагательное, а не наречие.",
+   "examples": [
+    {
+     "en": "You look tired.",
+     "ru": "Ты выглядишь усталым."
+    },
+    {
+     "en": "This sounds great.",
+     "ru": "Звучит отлично."
+    },
+    {
+     "en": "The soup tastes salty.",
+     "ru": "Суп солёный на вкус."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu099d",
+   "letter": "D",
+   "title": "Два прилагательных после be: and",
+   "level": "B1",
+   "form": "be + adj + and + adj",
+   "rule": "После связки прилагательные соединяем через and.",
+   "examples": [
+    {
+     "en": "The room was big and bright.",
+     "ru": "Комната была большой и светлой."
+    },
+    {
+     "en": "She's smart and funny.",
+     "ru": "Она умная и смешная."
+    },
+    {
+     "en": "The weather was cold and windy.",
+     "ru": "Погода была холодной и ветреной."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

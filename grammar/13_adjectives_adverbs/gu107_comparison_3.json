@@ -6,5 +6,126 @@
  "en": "comparison (3)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu107_comparison_3.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu107a",
+   "letter": "A",
+   "title": "as … as: такой же, как",
+   "level": "A2",
+   "form": "as + adj / adv + as",
+   "rule": "Равенство.",
+   "examples": [
+    {
+     "en": "She's as tall as her mom.",
+     "ru": "Она такого же роста, как мама."
+    },
+    {
+     "en": "Come as fast as you can.",
+     "ru": "Приходи как можно скорее."
+    },
+    {
+     "en": "It's as easy as that.",
+     "ru": "Вот так просто."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu107b",
+   "letter": "B",
+   "title": "not as … as: не такой, как",
+   "level": "A2",
+   "form": "not as / so + adj + as",
+   "rule": "«Менее, чем».",
+   "examples": [
+    {
+     "en": "It's not as cold as yesterday.",
+     "ru": "Не так холодно, как вчера."
+    },
+    {
+     "en": "He isn't as smart as he thinks.",
+     "ru": "Он не такой умный, как думает."
+    },
+    {
+     "en": "The film wasn't as good as the book.",
+     "ru": "Фильм был не таким хорошим, как книга."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu107c",
+   "letter": "C",
+   "title": "twice as … as / half as …",
+   "level": "B2",
+   "form": "twice / three times / half + as + adj + as",
+   "rule": "Во сколько раз.",
+   "examples": [
+    {
+     "en": "It's twice as expensive.",
+     "ru": "Это вдвое дороже."
+    },
+    {
+     "en": "Our flat is half as big as theirs.",
+     "ru": "Наша квартира вдвое меньше их."
+    },
+    {
+     "en": "She earns three times as much as me.",
+     "ru": "Она зарабатывает втрое больше меня."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu107d",
+   "letter": "D",
+   "title": "the same as",
+   "level": "A2",
+   "form": "the same + (сущ.) + as",
+   "rule": "«Такой же, как».",
+   "examples": [
+    {
+     "en": "My phone is the same as yours.",
+     "ru": "У меня такой же телефон, как у тебя."
+    },
+    {
+     "en": "She has the same name as her grandma.",
+     "ru": "Её зовут так же, как бабушку."
+    },
+    {
+     "en": "It's not the same as before.",
+     "ru": "Это уже не то, что раньше."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu107e",
+   "letter": "E",
+   "title": "as much / as many as",
+   "level": "B1",
+   "form": "as much / many + (сущ.) + as",
+   "rule": "Такое же количество.",
+   "examples": [
+    {
+     "en": "Eat as much as you want.",
+     "ru": "Ешь сколько хочешь."
+    },
+    {
+     "en": "I don't have as many friends as you.",
+     "ru": "У меня не так много друзей, как у тебя."
+    },
+    {
+     "en": "It costs as much as a car.",
+     "ru": "Это стоит как машина."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

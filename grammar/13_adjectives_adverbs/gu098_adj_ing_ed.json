@@ -6,5 +6,78 @@
  "en": "boring / bored",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu098_adj_ing_ed.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu098a",
+   "letter": "A",
+   "title": "-ed: что я чувствую",
+   "level": "A2",
+   "form": "bored · tired · interested · excited · surprised · confused",
+   "rule": "Прилагательное на -ed описывает состояние человека.",
+   "examples": [
+    {
+     "en": "I'm bored.",
+     "ru": "Мне скучно."
+    },
+    {
+     "en": "She was surprised by the news.",
+     "ru": "Она была удивлена новостью."
+    },
+    {
+     "en": "Are you interested in art?",
+     "ru": "Тебе интересно искусство?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu098b",
+   "letter": "B",
+   "title": "-ing: что вызывает чувство",
+   "level": "A2",
+   "form": "boring · tiring · interesting · exciting · surprising · confusing",
+   "rule": "На -ing — то, что вызывает это чувство.",
+   "examples": [
+    {
+     "en": "The film was boring.",
+     "ru": "Фильм был скучным."
+    },
+    {
+     "en": "It's a really exciting game.",
+     "ru": "Это очень захватывающая игра."
+    },
+    {
+     "en": "These instructions are confusing.",
+     "ru": "Эти инструкции запутанные."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu098c",
+   "letter": "C",
+   "title": "Ловушка: I'm boring",
+   "level": "B1",
+   "form": "I'm bored (мне скучно) · I'm boring (я скучный)",
+   "rule": "Перепутать -ed и -ing — значит сказать о себе совсем другое.",
+   "examples": [
+    {
+     "en": "I'm so bored at work.",
+     "ru": "Мне так скучно на работе."
+    },
+    {
+     "en": "He's boring — he only talks about cars.",
+     "ru": "Он зануда — говорит только о машинах."
+    },
+    {
+     "en": "I was embarrassed. / It was embarrassing.",
+     "ru": "Мне было неловко. / Это было неловко."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

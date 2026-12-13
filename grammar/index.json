@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 680,
+ "total": 778,
  "sections": [
   {
    "id": "present",
@@ -1609,7 +1609,7 @@
    "folder": "13_adjectives_adverbs",
    "title": "Прилагательные и наречия",
    "en": "Adjectives and adverbs",
-   "count": 0,
+   "count": 98,
    "topics": [
     {
      "id": "gu098",
@@ -1618,7 +1618,7 @@
      "title": "Прилагательные на -ing и -ed",
      "en": "boring / bored",
      "file": "13_adjectives_adverbs/gu098_adj_ing_ed.json",
-     "count": 0
+     "count": 3
     },
     {
      "id": "gu099",
@@ -1627,7 +1627,7 @@
      "title": "Порядок прилагательных",
      "en": "a nice new house",
      "file": "13_adjectives_adverbs/gu099_adj_order.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu100",
@@ -1636,7 +1636,7 @@
      "title": "Прилагательное или наречие (1)",
      "en": "quick / quickly",
      "file": "13_adjectives_adverbs/gu100_adj_adv_1.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu101",
@@ -1645,7 +1645,7 @@
      "title": "Прилагательное или наречие (2): well, fast, hard",
      "en": "well / fast / hard",
      "file": "13_adjectives_adverbs/gu101_adj_adv_2.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu102",
@@ -1654,7 +1654,7 @@
      "title": "so и such",
      "en": "so / such",
      "file": "13_adjectives_adverbs/gu102_so_such.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu103",
@@ -1663,7 +1663,7 @@
      "title": "enough и too",
      "en": "enough / too",
      "file": "13_adjectives_adverbs/gu103_enough_too.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu104",
@@ -1672,7 +1672,7 @@
      "title": "quite, pretty, rather, fairly",
      "en": "quite / rather",
      "file": "13_adjectives_adverbs/gu104_quite_rather.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu105",
@@ -1681,7 +1681,7 @@
      "title": "Сравнительная степень (1)",
      "en": "comparison (1)",
      "file": "13_adjectives_adverbs/gu105_comparison_1.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu106",
@@ -1690,7 +1690,7 @@
      "title": "Сравнение (2): much better, the sooner the better",
      "en": "comparison (2)",
      "file": "13_adjectives_adverbs/gu106_comparison_2.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu107",
@@ -1699,7 +1699,7 @@
      "title": "Сравнение (3): as … as, than",
      "en": "comparison (3)",
      "file": "13_adjectives_adverbs/gu107_comparison_3.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu108",
@@ -1708,7 +1708,7 @@
      "title": "Превосходная степень",
      "en": "superlatives",
      "file": "13_adjectives_adverbs/gu108_superlatives.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu109",
@@ -1717,7 +1717,7 @@
      "title": "Порядок слов (1): дополнение, место, время",
      "en": "word order (1)",
      "file": "13_adjectives_adverbs/gu109_word_order_1.json",
-     "count": 0
+     "count": 3
     },
     {
      "id": "gu110",
@@ -1726,7 +1726,7 @@
      "title": "Порядок слов (2): наречия при глаголе",
      "en": "word order (2)",
      "file": "13_adjectives_adverbs/gu110_word_order_2.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu111",
@@ -1735,7 +1735,7 @@
      "title": "still, yet, already; any more, no longer",
      "en": "still / yet / already",
      "file": "13_adjectives_adverbs/gu111_still_yet_already.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu112",
@@ -1744,124 +1744,124 @@
      "title": "even",
      "en": "even",
      "file": "13_adjectives_adverbs/gu112_even.json",
-     "count": 0
+     "count": 3
     },
     {
      "id": "adv066",
      "book": "adv",
      "unit": 66,
-     "title": "Углубление (Advanced, урок 66)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv066_066.json",
-     "count": 0
+     "title": "Где стоят прилагательные: asleep, main",
+     "en": "adjective position",
+     "file": "13_adjectives_adverbs/adv066_adj_position.json",
+     "count": 3
     },
     {
      "id": "adv067",
      "book": "adv",
      "unit": 67,
-     "title": "Углубление (Advanced, урок 67)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv067_067.json",
-     "count": 0
+     "title": "very или absolutely: крайние прилагательные",
+     "en": "gradable / ungradable",
+     "file": "13_adjectives_adverbs/adv067_gradable.json",
+     "count": 3
     },
     {
      "id": "adv068",
      "book": "adv",
      "unit": 68,
-     "title": "Углубление (Advanced, урок 68)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv068_068.json",
-     "count": 0
+     "title": "Прилагательное + that / to / -ing",
+     "en": "adjective + that / to",
+     "file": "13_adjectives_adverbs/adv068_adj_that_to.json",
+     "count": 3
     },
     {
      "id": "adv069",
      "book": "adv",
      "unit": 69,
-     "title": "Углубление (Advanced, урок 69)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv069_069.json",
-     "count": 0
+     "title": "Сложные прилагательные",
+     "en": "compound adjectives",
+     "file": "13_adjectives_adverbs/adv069_compound_adj.json",
+     "count": 3
     },
     {
      "id": "adv070",
      "book": "adv",
      "unit": 70,
-     "title": "Углубление (Advanced, урок 70)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv070_070.json",
-     "count": 0
+     "title": "Наречия с двумя формами; разговорное real good",
+     "en": "adverb forms",
+     "file": "13_adjectives_adverbs/adv070_adverb_forms.json",
+     "count": 3
     },
     {
      "id": "adv071",
      "book": "adv",
      "unit": 71,
-     "title": "Углубление (Advanced, урок 71)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv071_071.json",
-     "count": 0
+     "title": "Место наречий в предложении",
+     "en": "adverb position",
+     "file": "13_adjectives_adverbs/adv071_adverb_position.json",
+     "count": 3
     },
     {
      "id": "adv072",
      "book": "adv",
      "unit": 72,
-     "title": "Углубление (Advanced, урок 72)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv072_072.json",
-     "count": 0
+     "title": "Наречия-комментарии: honestly, apparently",
+     "en": "comment adverbs",
+     "file": "13_adjectives_adverbs/adv072_comment_adverbs.json",
+     "count": 3
     },
     {
      "id": "adv073",
      "book": "adv",
      "unit": 73,
-     "title": "Углубление (Advanced, урок 73)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv073_073.json",
-     "count": 0
+     "title": "Наречия степени: a bit … extremely",
+     "en": "degree adverbs",
+     "file": "13_adjectives_adverbs/adv073_degree_adverbs.json",
+     "count": 3
     },
     {
      "id": "adv074",
      "book": "adv",
      "unit": 74,
-     "title": "Углубление (Advanced, урок 74)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv074_074.json",
-     "count": 0
+     "title": "Углубление: сравнение, way better",
+     "en": "comparison",
+     "file": "13_adjectives_adverbs/adv074_comparison_more.json",
+     "count": 3
     },
     {
      "id": "adv075",
      "book": "adv",
      "unit": 75,
-     "title": "Углубление (Advanced, урок 75)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv075_075.json",
-     "count": 0
+     "title": "Углубление: as … as possible, nowhere near as",
+     "en": "as … as",
+     "file": "13_adjectives_adverbs/adv075_as_as_more.json",
+     "count": 3
     },
     {
      "id": "adv076",
      "book": "adv",
      "unit": 76,
-     "title": "Углубление (Advanced, урок 76)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv076_076.json",
-     "count": 0
+     "title": "Углубление: by far the best, the second largest",
+     "en": "superlatives",
+     "file": "13_adjectives_adverbs/adv076_superlative_more.json",
+     "count": 3
     },
     {
      "id": "adv077",
      "book": "adv",
      "unit": 77,
-     "title": "Углубление (Advanced, урок 77)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv077_077.json",
-     "count": 0
+     "title": "Углубление: enough, far too",
+     "en": "enough / too",
+     "file": "13_adjectives_adverbs/adv077_enough_too_more.json",
+     "count": 3
     },
     {
      "id": "adv078",
      "book": "adv",
      "unit": 78,
-     "title": "Углубление (Advanced, урок 78)",
-     "en": "",
-     "file": "13_adjectives_adverbs/adv078_078.json",
-     "count": 0
+     "title": "only, just, also, too",
+     "en": "focus adverbs",
+     "file": "13_adjectives_adverbs/adv078_focus_adverbs.json",
+     "count": 3
     }
    ]
   },

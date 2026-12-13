@@ -1,0 +1,83 @@
+{
+ "id": "adv066",
+ "book": "adv",
+ "unit": 66,
+ "title": "Где стоят прилагательные: asleep, main",
+ "en": "adjective position",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv066_adj_position.json",
+ "cards": [
+  {
+   "id": "adv066a",
+   "letter": "A",
+   "title": "Прилагательные только после be",
+   "level": "B2",
+   "form": "asleep · awake · alone · afraid · alive · ill — после связки",
+   "rule": "Эти прилагательные не ставят перед существительным.",
+   "examples": [
+    {
+     "en": "The baby is asleep.",
+     "ru": "Малыш спит."
+    },
+    {
+     "en": "She was alone.",
+     "ru": "Она была одна."
+    },
+    {
+     "en": "I'm afraid.",
+     "ru": "Мне страшно."
+    }
+   ],
+   "note": "Нельзя an asleep baby → a sleeping baby. An alone woman → a woman on her own.",
+   "image": null
+  },
+  {
+   "id": "adv066b",
+   "letter": "B",
+   "title": "Прилагательные только перед существительным",
+   "level": "B2",
+   "form": "main · only · chief · former · upper · elder",
+   "rule": "Эти — только перед существительным.",
+   "examples": [
+    {
+     "en": "The main problem is money.",
+     "ru": "Главная проблема — деньги."
+    },
+    {
+     "en": "She's my elder sister.",
+     "ru": "Она моя старшая сестра."
+    },
+    {
+     "en": "He's a former teacher.",
+     "ru": "Он бывший учитель."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv066c",
+   "letter": "C",
+   "title": "Разный смысл до и после",
+   "level": "C1",
+   "form": "the people concerned (те, кого касается) · a concerned look (обеспокоенный)",
+   "rule": "Некоторые прилагательные меняют смысл в зависимости от места.",
+   "examples": [
+    {
+     "en": "The people present voted.",
+     "ru": "Присутствующие проголосовали."
+    },
+    {
+     "en": "The present situation is bad.",
+     "ru": "Нынешняя ситуация плохая."
+    },
+    {
+     "en": "Talk to the person responsible.",
+     "ru": "Поговори с ответственным человеком."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

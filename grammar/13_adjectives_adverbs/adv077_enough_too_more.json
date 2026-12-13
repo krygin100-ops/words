@@ -1,0 +1,83 @@
+{
+ "id": "adv077",
+ "book": "adv",
+ "unit": 77,
+ "title": "Углубление: enough, far too",
+ "en": "enough / too",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv077_enough_too_more.json",
+ "cards": [
+  {
+   "id": "adv077a",
+   "letter": "A",
+   "title": "enough перед прилагательным — ошибка",
+   "level": "B2",
+   "form": "adj + enough (не enough + adj)",
+   "rule": "enough всегда после прилагательного и наречия.",
+   "examples": [
+    {
+     "en": "Is the room big enough?",
+     "ru": "Комната достаточно большая?"
+    },
+    {
+     "en": "You're not trying hard enough.",
+     "ru": "Ты недостаточно стараешься."
+    },
+    {
+     "en": "It's good enough.",
+     "ru": "Сойдёт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077b",
+   "letter": "B",
+   "title": "enough of / enough without noun",
+   "level": "B2",
+   "form": "enough of + the / my · That's enough.",
+   "rule": "enough может стоять без существительного.",
+   "examples": [
+    {
+     "en": "I've had enough.",
+     "ru": "С меня хватит."
+    },
+    {
+     "en": "That's enough, kids!",
+     "ru": "Хватит, дети!"
+    },
+    {
+     "en": "We've seen enough of this place.",
+     "ru": "Мы насмотрелись на это место."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv077c",
+   "letter": "C",
+   "title": "far too / much too",
+   "level": "B2",
+   "form": "far / much / way + too + adj",
+   "rule": "Усиление too.",
+   "examples": [
+    {
+     "en": "It's far too expensive.",
+     "ru": "Это слишком уж дорого."
+    },
+    {
+     "en": "You're driving way too fast.",
+     "ru": "Ты едешь чересчур быстро."
+    },
+    {
+     "en": "The music is much too loud.",
+     "ru": "Музыка слишком громкая."
+    }
+   ],
+   "note": "Не too much expensive.",
+   "image": null
+  }
+ ]
+}

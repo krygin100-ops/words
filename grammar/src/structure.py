@@ -272,3 +272,19 @@ ADV.update({
     58: ('adv_adj_after_noun', 'Прилагательное после существительного', 'adjective after noun'),
     59: ('adv_long_relative', 'Придаточные в длинных предложениях', 'relative clauses in long sentences'),
 })
+
+ADV.update({
+    66: ('adv_adj_position', 'Где стоят прилагательные: asleep, main', 'adjective position'),
+    67: ('adv_gradable', 'very или absolutely: крайние прилагательные', 'gradable / ungradable'),
+    68: ('adv_adj_that_to', 'Прилагательное + that / to / -ing', 'adjective + that / to'),
+    69: ('adv_compound_adj', 'Сложные прилагательные', 'compound adjectives'),
+    70: ('adv_adverb_forms', 'Наречия с двумя формами; разговорное real good', 'adverb forms'),
+    71: ('adv_adverb_position', 'Место наречий в предложении', 'adverb position'),
+    72: ('adv_comment_adverbs', 'Наречия-комментарии: honestly, apparently', 'comment adverbs'),
+    73: ('adv_degree_adverbs', 'Наречия степени: a bit … extremely', 'degree adverbs'),
+    74: ('adv_comparison_more', 'Углубление: сравнение, way better', 'comparison'),
+    75: ('adv_as_as_more', 'Углубление: as … as possible, nowhere near as', 'as … as'),
+    76: ('adv_superlative_more', 'Углубление: by far the best, the second largest', 'superlatives'),
+    77: ('adv_enough_too_more', 'Углубление: enough, far too', 'enough / too'),
+    78: ('adv_focus_adverbs', 'only, just, also, too', 'focus adverbs'),
+})

@@ -6,5 +6,102 @@
  "en": "quite / rather",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu104_quite_rather.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu104a",
+   "letter": "A",
+   "title": "quite и pretty: довольно",
+   "level": "B1",
+   "form": "quite / pretty + adj",
+   "rule": "«Довольно, весьма». pretty — разговорное, очень частое в США.",
+   "examples": [
+    {
+     "en": "It's pretty good.",
+     "ru": "Довольно неплохо."
+    },
+    {
+     "en": "The test was quite easy.",
+     "ru": "Тест был довольно лёгким."
+    },
+    {
+     "en": "She's pretty smart.",
+     "ru": "Она довольно умная."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu104b",
+   "letter": "B",
+   "title": "quite = completely",
+   "level": "B2",
+   "form": "quite + абсолютное прилагательное (right, sure, different)",
+   "rule": "С «абсолютными» словами quite значит «совершенно».",
+   "examples": [
+    {
+     "en": "You're quite right.",
+     "ru": "Ты совершенно прав."
+    },
+    {
+     "en": "I'm not quite sure.",
+     "ru": "Я не совсем уверен."
+    },
+    {
+     "en": "That's quite different.",
+     "ru": "Это совсем другое."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu104c",
+   "letter": "C",
+   "title": "rather: довольно (часто неодобрительно)",
+   "level": "B2",
+   "form": "rather + adj (часто с негативом)",
+   "rule": "rather чаще с отрицательными словами или с удивлением.",
+   "examples": [
+    {
+     "en": "It's rather cold today.",
+     "ru": "Сегодня довольно холодно."
+    },
+    {
+     "en": "The film was rather long.",
+     "ru": "Фильм был длинноват."
+    },
+    {
+     "en": "That's rather a good idea.",
+     "ru": "А это неплохая мысль."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu104d",
+   "letter": "D",
+   "title": "fairly: в меру",
+   "level": "B2",
+   "form": "fairly + adj (= умеренно)",
+   "rule": "Слабее, чем quite и rather.",
+   "examples": [
+    {
+     "en": "I know him fairly well.",
+     "ru": "Я знаю его неплохо."
+    },
+    {
+     "en": "It's a fairly easy job.",
+     "ru": "Работа довольно простая."
+    },
+    {
+     "en": "I'm fairly sure.",
+     "ru": "Я почти уверен."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

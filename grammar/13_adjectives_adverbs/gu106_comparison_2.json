@@ -6,5 +6,102 @@
  "en": "comparison (2)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu106_comparison_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu106a",
+   "letter": "A",
+   "title": "much / far / a lot / a bit + сравнительная",
+   "level": "B1",
+   "form": "much / far / a lot / a bit / slightly + сравн.",
+   "rule": "Насколько больше или меньше.",
+   "examples": [
+    {
+     "en": "It's much cheaper online.",
+     "ru": "В интернете намного дешевле."
+    },
+    {
+     "en": "She's a bit older than me.",
+     "ru": "Она чуть старше меня."
+    },
+    {
+     "en": "This is far better.",
+     "ru": "Так гораздо лучше."
+    }
+   ],
+   "note": "Нельзя very: very cheaper — ошибка.",
+   "image": null
+  },
+  {
+   "id": "gu106b",
+   "letter": "B",
+   "title": "any / no + сравнительная",
+   "level": "B1",
+   "form": "any + сравн. (в вопросах, отрицаниях) · no + сравн.",
+   "rule": "«Хоть немного», «ничуть не».",
+   "examples": [
+    {
+     "en": "Is it any better?",
+     "ru": "Хоть сколько-нибудь лучше?"
+    },
+    {
+     "en": "It's no cheaper.",
+     "ru": "Ничуть не дешевле."
+    },
+    {
+     "en": "I can't walk any faster.",
+     "ru": "Быстрее я идти не могу."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu106c",
+   "letter": "C",
+   "title": "всё больше и больше",
+   "level": "B1",
+   "form": "сравн. + and + сравн. · more and more + adj",
+   "rule": "Постепенное нарастание.",
+   "examples": [
+    {
+     "en": "It's getting colder and colder.",
+     "ru": "Становится всё холоднее."
+    },
+    {
+     "en": "She's becoming more and more confident.",
+     "ru": "Она становится всё увереннее."
+    },
+    {
+     "en": "Prices keep going up and up.",
+     "ru": "Цены всё растут и растут."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu106d",
+   "letter": "D",
+   "title": "the … the: чем …, тем",
+   "level": "B2",
+   "form": "the + сравн. …, the + сравн.",
+   "rule": "Одно зависит от другого.",
+   "examples": [
+    {
+     "en": "The sooner, the better.",
+     "ru": "Чем раньше, тем лучше."
+    },
+    {
+     "en": "The more I read, the less I understand.",
+     "ru": "Чем больше читаю, тем меньше понимаю."
+    },
+    {
+     "en": "The bigger the car, the more it costs.",
+     "ru": "Чем больше машина, тем она дороже."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

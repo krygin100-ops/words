@@ -1,0 +1,83 @@
+{
+ "id": "adv072",
+ "book": "adv",
+ "unit": 72,
+ "title": "Наречия-комментарии: honestly, apparently",
+ "en": "comment adverbs",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv072_comment_adverbs.json",
+ "cards": [
+  {
+   "id": "adv072a",
+   "letter": "A",
+   "title": "Наречия-комментарии",
+   "level": "B2",
+   "form": "frankly · honestly · luckily · apparently · obviously · surprisingly",
+   "rule": "Оценка говорящего всего высказывания, обычно в начале.",
+   "examples": [
+    {
+     "en": "Honestly, I don't care.",
+     "ru": "Честно, мне всё равно."
+    },
+    {
+     "en": "Apparently, they broke up.",
+     "ru": "Говорят, они расстались."
+    },
+    {
+     "en": "Surprisingly, it worked.",
+     "ru": "Как ни странно, это сработало."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072b",
+   "letter": "B",
+   "title": "Наречия точки зрения",
+   "level": "C1",
+   "form": "technically · financially · personally · basically",
+   "rule": "«С точки зрения…».",
+   "examples": [
+    {
+     "en": "Technically, it's not allowed.",
+     "ru": "Формально это не разрешено."
+    },
+    {
+     "en": "Personally, I prefer tea.",
+     "ru": "Лично я предпочитаю чай."
+    },
+    {
+     "en": "Financially, it's a disaster.",
+     "ru": "С финансовой точки зрения это катастрофа."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv072c",
+   "letter": "C",
+   "title": "Смысл зависит от места",
+   "level": "C1",
+   "form": "Clearly, he lied (очевидно) · He spoke clearly (чётко)",
+   "rule": "Одно наречие в начале — комментарий, в конце — образ действия.",
+   "examples": [
+    {
+     "en": "Honestly, she didn't know.",
+     "ru": "Честно говоря, она не знала."
+    },
+    {
+     "en": "She answered honestly.",
+     "ru": "Она ответила честно."
+    },
+    {
+     "en": "Naturally, he refused. / He spoke naturally.",
+     "ru": "Естественно, он отказался. / Он говорил естественно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

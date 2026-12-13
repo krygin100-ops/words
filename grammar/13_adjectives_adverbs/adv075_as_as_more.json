@@ -1,0 +1,83 @@
+{
+ "id": "adv075",
+ "book": "adv",
+ "unit": 75,
+ "title": "Углубление: as … as possible, nowhere near as",
+ "en": "as … as",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv075_as_as_more.json",
+ "cards": [
+  {
+   "id": "adv075a",
+   "letter": "A",
+   "title": "as … as possible / as … as I can",
+   "level": "B2",
+   "form": "as + adj / adv + as possible / as I can",
+   "rule": "«Как можно…».",
+   "examples": [
+    {
+     "en": "Come as soon as possible.",
+     "ru": "Приходи как можно скорее."
+    },
+    {
+     "en": "I ran as fast as I could.",
+     "ru": "Я бежал изо всех сил."
+    },
+    {
+     "en": "Keep it as short as possible.",
+     "ru": "Сделай как можно короче."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv075b",
+   "letter": "B",
+   "title": "not nearly as / nowhere near as",
+   "level": "C1",
+   "form": "not nearly / nowhere near + as … as",
+   "rule": "«Далеко не такой».",
+   "examples": [
+    {
+     "en": "It's not nearly as hard as it looks.",
+     "ru": "Это далеко не так сложно, как кажется."
+    },
+    {
+     "en": "He's nowhere near as good as his brother.",
+     "ru": "Ему далеко до брата."
+    },
+    {
+     "en": "The sequel isn't nearly as funny.",
+     "ru": "Продолжение и близко не такое смешное."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv075c",
+   "letter": "C",
+   "title": "just as / almost as",
+   "level": "B2",
+   "form": "just / almost / nearly + as … as",
+   "rule": "«Точно такой же», «почти такой же».",
+   "examples": [
+    {
+     "en": "She's just as smart as you.",
+     "ru": "Она ничуть не глупее тебя."
+    },
+    {
+     "en": "It's almost as big as a house.",
+     "ru": "Он почти размером с дом."
+    },
+    {
+     "en": "The new one is just as expensive.",
+     "ru": "Новый ничуть не дешевле."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

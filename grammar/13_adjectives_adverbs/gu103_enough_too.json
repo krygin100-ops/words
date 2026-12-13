@@ -6,5 +6,102 @@
  "en": "enough / too",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu103_enough_too.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu103a",
+   "letter": "A",
+   "title": "enough: достаточно",
+   "level": "A2",
+   "form": "adj / adv + enough · enough + сущ.",
+   "rule": "После прилагательного, но перед существительным.",
+   "examples": [
+    {
+     "en": "Is it warm enough?",
+     "ru": "Достаточно тепло?"
+    },
+    {
+     "en": "We don't have enough time.",
+     "ru": "У нас недостаточно времени."
+    },
+    {
+     "en": "She didn't run fast enough.",
+     "ru": "Она бежала недостаточно быстро."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu103b",
+   "letter": "B",
+   "title": "too: слишком",
+   "level": "A2",
+   "form": "too + adj / adv · too much / many + сущ.",
+   "rule": "too — больше, чем нужно, с отрицательным оттенком.",
+   "examples": [
+    {
+     "en": "This coffee is too hot.",
+     "ru": "Этот кофе слишком горячий."
+    },
+    {
+     "en": "You drive too fast.",
+     "ru": "Ты слишком быстро ездишь."
+    },
+    {
+     "en": "There are too many cars.",
+     "ru": "Слишком много машин."
+    }
+   ],
+   "note": "too ≠ very: It's very hot — очень; It's too hot — слишком (нельзя пить).",
+   "image": null
+  },
+  {
+   "id": "gu103c",
+   "letter": "C",
+   "title": "too / enough + to V",
+   "level": "B1",
+   "form": "too + adj + to V · adj + enough + to V",
+   "rule": "«Слишком…, чтобы» и «достаточно…, чтобы».",
+   "examples": [
+    {
+     "en": "He's too young to drive.",
+     "ru": "Он слишком молод, чтобы водить."
+    },
+    {
+     "en": "She's old enough to vote.",
+     "ru": "Она достаточно взрослая, чтобы голосовать."
+    },
+    {
+     "en": "It's too cold to swim.",
+     "ru": "Слишком холодно, чтобы купаться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu103d",
+   "letter": "D",
+   "title": "too … for + кто-то",
+   "level": "B1",
+   "form": "too / enough + for + сущ. + (to V)",
+   "rule": "Для кого слишком или достаточно.",
+   "examples": [
+    {
+     "en": "This box is too heavy for me.",
+     "ru": "Эта коробка слишком тяжёлая для меня."
+    },
+    {
+     "en": "The text is easy enough for kids to read.",
+     "ru": "Текст достаточно лёгкий, чтобы его прочитали дети."
+    },
+    {
+     "en": "It's too late for that.",
+     "ru": "Для этого уже слишком поздно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

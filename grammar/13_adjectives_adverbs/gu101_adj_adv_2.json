@@ -6,5 +6,102 @@
  "en": "well / fast / hard",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu101_adj_adv_2.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu101a",
+   "letter": "A",
+   "title": "well — наречие от good",
+   "level": "A2",
+   "form": "good (прил.) · well (нареч.)",
+   "rule": "good — какой, well — как.",
+   "examples": [
+    {
+     "en": "She's a good singer. She sings well.",
+     "ru": "Она хорошая певица. Она хорошо поёт."
+    },
+    {
+     "en": "You did well.",
+     "ru": "Ты хорошо справился."
+    },
+    {
+     "en": "I don't feel well.",
+     "ru": "Я плохо себя чувствую."
+    }
+   ],
+   "note": "well о здоровье — прилагательное: I'm well.",
+   "image": null
+  },
+  {
+   "id": "gu101b",
+   "letter": "B",
+   "title": "fast, hard, late, early — без -ly",
+   "level": "A2",
+   "form": "fast · hard · late · early · straight — одна форма",
+   "rule": "Эти слова и прилагательные, и наречия.",
+   "examples": [
+    {
+     "en": "He drives fast.",
+     "ru": "Он быстро ездит."
+    },
+    {
+     "en": "She works hard.",
+     "ru": "Она много работает."
+    },
+    {
+     "en": "I got up late.",
+     "ru": "Я поздно встал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu101c",
+   "letter": "C",
+   "title": "hardly ≠ hard",
+   "level": "B1",
+   "form": "hardly = почти не",
+   "rule": "hardly — совсем другое слово: «едва, почти не».",
+   "examples": [
+    {
+     "en": "I can hardly hear you.",
+     "ru": "Я тебя почти не слышу."
+    },
+    {
+     "en": "She hardly ever calls.",
+     "ru": "Она почти никогда не звонит."
+    },
+    {
+     "en": "He works hard. / He hardly works.",
+     "ru": "Он много работает. / Он почти не работает."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu101d",
+   "letter": "D",
+   "title": "lately ≠ late",
+   "level": "B1",
+   "form": "lately = в последнее время",
+   "rule": "lately — не «поздно».",
+   "examples": [
+    {
+     "en": "I've been busy lately.",
+     "ru": "Последнее время я занят."
+    },
+    {
+     "en": "Have you seen him lately?",
+     "ru": "Ты видел его в последнее время?"
+    },
+    {
+     "en": "He came home late.",
+     "ru": "Он пришёл домой поздно."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

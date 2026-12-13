@@ -6,5 +6,102 @@
  "en": "so / such",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu102_so_such.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu102a",
+   "letter": "A",
+   "title": "so + прилагательное / наречие",
+   "level": "B1",
+   "form": "so + adj / adv",
+   "rule": "so — «так, настолько» перед прилагательным без существительного.",
+   "examples": [
+    {
+     "en": "It's so hot today.",
+     "ru": "Сегодня так жарко."
+    },
+    {
+     "en": "She speaks so fast.",
+     "ru": "Она так быстро говорит."
+    },
+    {
+     "en": "I'm so tired.",
+     "ru": "Я так устал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu102b",
+   "letter": "B",
+   "title": "such + (a) + прилагательное + сущ.",
+   "level": "B1",
+   "form": "such a + adj + ед. ч. · such + adj + мн. ч. / неисч.",
+   "rule": "such — перед существительным.",
+   "examples": [
+    {
+     "en": "It's such a beautiful day.",
+     "ru": "Такой прекрасный день."
+    },
+    {
+     "en": "They're such nice people.",
+     "ru": "Они такие милые люди."
+    },
+    {
+     "en": "We had such fun.",
+     "ru": "Нам было так весело."
+    }
+   ],
+   "note": "Ошибка: so beautiful day / such beautiful day.",
+   "image": null
+  },
+  {
+   "id": "gu102c",
+   "letter": "C",
+   "title": "so / such … that",
+   "level": "B1",
+   "form": "so + adj + that · such (a) + сущ. + that",
+   "rule": "«Настолько…, что».",
+   "examples": [
+    {
+     "en": "It was so cold that we stayed in.",
+     "ru": "Было так холодно, что мы остались дома."
+    },
+    {
+     "en": "It was such a good film that I watched it twice.",
+     "ru": "Фильм был таким хорошим, что я посмотрел его дважды."
+    },
+    {
+     "en": "She was so tired she fell asleep.",
+     "ru": "Она так устала, что уснула."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu102d",
+   "letter": "D",
+   "title": "so much / so many / such a lot",
+   "level": "B1",
+   "form": "so much / many + сущ. · such a lot of",
+   "rule": "С количеством — so much / many.",
+   "examples": [
+    {
+     "en": "There were so many people.",
+     "ru": "Там было так много людей."
+    },
+    {
+     "en": "I have so much work.",
+     "ru": "У меня столько работы."
+    },
+    {
+     "en": "We spent such a lot of money.",
+     "ru": "Мы потратили кучу денег."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

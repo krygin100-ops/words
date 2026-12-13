@@ -6,5 +6,102 @@
  "en": "still / yet / already",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu111_still_yet_already.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu111a",
+   "letter": "A",
+   "title": "still: всё ещё",
+   "level": "A2",
+   "form": "still + V · be + still",
+   "rule": "Ситуация продолжается дольше ожидаемого.",
+   "examples": [
+    {
+     "en": "It's still raining.",
+     "ru": "Всё ещё идёт дождь."
+    },
+    {
+     "en": "She still lives with her parents.",
+     "ru": "Она всё ещё живёт с родителями."
+    },
+    {
+     "en": "Are you still here?",
+     "ru": "Ты всё ещё здесь?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu111b",
+   "letter": "B",
+   "title": "still в отрицании: до сих пор не",
+   "level": "B1",
+   "form": "subject + still + don't / haven't",
+   "rule": "still перед отрицанием.",
+   "examples": [
+    {
+     "en": "I still don't understand.",
+     "ru": "Я до сих пор не понимаю."
+    },
+    {
+     "en": "He still hasn't called.",
+     "ru": "Он до сих пор не позвонил."
+    },
+    {
+     "en": "She still can't drive.",
+     "ru": "Она всё ещё не умеет водить."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu111c",
+   "letter": "C",
+   "title": "yet и already",
+   "level": "A2",
+   "form": "yet — ещё не / уже? (конец) · already — уже (середина)",
+   "rule": "Подробнее — в разделе Present Perfect.",
+   "examples": [
+    {
+     "en": "Has the film started yet?",
+     "ru": "Фильм уже начался?"
+    },
+    {
+     "en": "It's already started.",
+     "ru": "Он уже начался."
+    },
+    {
+     "en": "It hasn't started yet.",
+     "ru": "Он ещё не начался."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu111d",
+   "letter": "D",
+   "title": "any more / no longer: больше не",
+   "level": "B1",
+   "form": "not … any more / any longer · no longer + V",
+   "rule": "Ситуация прекратилась.",
+   "examples": [
+    {
+     "en": "I don't live there any more.",
+     "ru": "Я там больше не живу."
+    },
+    {
+     "en": "She no longer works here.",
+     "ru": "Она здесь больше не работает."
+    },
+    {
+     "en": "We can't wait any longer.",
+     "ru": "Мы больше не можем ждать."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

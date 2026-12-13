@@ -1,0 +1,83 @@
+{
+ "id": "adv076",
+ "book": "adv",
+ "unit": 76,
+ "title": "Углубление: by far the best, the second largest",
+ "en": "superlatives",
+ "section": "adjadv",
+ "file": "13_adjectives_adverbs/adv076_superlative_more.json",
+ "cards": [
+  {
+   "id": "adv076a",
+   "letter": "A",
+   "title": "Превосходная: усилители",
+   "level": "B2",
+   "form": "by far / easily / much + the + превосх.",
+   "rule": "«Безусловно самый».",
+   "examples": [
+    {
+     "en": "She's by far the best player.",
+     "ru": "Она безусловно лучшая игрок."
+    },
+    {
+     "en": "It's easily the biggest mall in the city.",
+     "ru": "Это без сомнения самый большой торговый центр в городе."
+    },
+    {
+     "en": "That's much the best option.",
+     "ru": "Это гораздо лучший вариант."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv076b",
+   "letter": "B",
+   "title": "the second / third + превосходная",
+   "level": "B2",
+   "form": "the second / third + adj-est",
+   "rule": "«Второй по…».",
+   "examples": [
+    {
+     "en": "It's the second largest city in the US.",
+     "ru": "Это второй по величине город США."
+    },
+    {
+     "en": "He's the third richest man in the world.",
+     "ru": "Он третий по богатству человек в мире."
+    },
+    {
+     "en": "It's the second most popular app.",
+     "ru": "Это второе по популярности приложение."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv076c",
+   "letter": "C",
+   "title": "most без the: очень",
+   "level": "C1",
+   "form": "a most + adj (= очень, официально)",
+   "rule": "most без the может значить «чрезвычайно».",
+   "examples": [
+    {
+     "en": "It was a most interesting talk.",
+     "ru": "Это был чрезвычайно интересный доклад."
+    },
+    {
+     "en": "You've been most helpful.",
+     "ru": "Вы очень помогли."
+    },
+    {
+     "en": "That's most kind of you.",
+     "ru": "Это очень любезно с вашей стороны."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

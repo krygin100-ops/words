@@ -6,5 +6,126 @@
  "en": "comparison (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu105_comparison_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu105a",
+   "letter": "A",
+   "title": "Сравнительная: -er или more",
+   "level": "A2",
+   "form": "короткое + -er · длинное: more + adj",
+   "rule": "Односложные и на -y: -er. Остальные: more.",
+   "examples": [
+    {
+     "en": "My car is older than yours.",
+     "ru": "Моя машина старше твоей."
+    },
+    {
+     "en": "This is easier.",
+     "ru": "Так проще."
+    },
+    {
+     "en": "It's more expensive than I thought.",
+     "ru": "Это дороже, чем я думал."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu105b",
+   "letter": "B",
+   "title": "Правописание -er",
+   "level": "A2",
+   "form": "big → bigger · nice → nicer · happy → happier",
+   "rule": "Удвоение согласной, -e → -r, -y → -ier.",
+   "examples": [
+    {
+     "en": "The new room is bigger.",
+     "ru": "Новая комната больше."
+    },
+    {
+     "en": "She's happier now.",
+     "ru": "Сейчас она счастливее."
+    },
+    {
+     "en": "It's hotter today.",
+     "ru": "Сегодня жарче."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu105c",
+   "letter": "C",
+   "title": "Неправильные формы",
+   "level": "A2",
+   "form": "good → better · bad → worse · far → farther / further",
+   "rule": "Запоминаем.",
+   "examples": [
+    {
+     "en": "Your English is better than mine.",
+     "ru": "Твой английский лучше моего."
+    },
+    {
+     "en": "The weather is getting worse.",
+     "ru": "Погода становится хуже."
+    },
+    {
+     "en": "How much further is it?",
+     "ru": "Ещё далеко?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu105d",
+   "letter": "D",
+   "title": "than: чем",
+   "level": "A2",
+   "form": "сравн. + than + сущ. / me / I am",
+   "rule": "После than в речи — me / him: taller than me.",
+   "examples": [
+    {
+     "en": "She's taller than me.",
+     "ru": "Она выше меня."
+    },
+    {
+     "en": "He's older than I am.",
+     "ru": "Он старше меня."
+    },
+    {
+     "en": "It's cheaper than it looks.",
+     "ru": "Это дешевле, чем выглядит."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu105e",
+   "letter": "E",
+   "title": "less: менее",
+   "level": "B1",
+   "form": "less + adj · less + неисч. · fewer + мн. ч.",
+   "rule": "Противоположность more.",
+   "examples": [
+    {
+     "en": "This one is less expensive.",
+     "ru": "Этот подешевле."
+    },
+    {
+     "en": "I eat less meat now.",
+     "ru": "Сейчас я ем меньше мяса."
+    },
+    {
+     "en": "Fewer people came this year.",
+     "ru": "В этом году пришло меньше людей."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

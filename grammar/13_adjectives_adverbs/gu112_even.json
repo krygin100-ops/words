@@ -6,5 +6,78 @@
  "en": "even",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu112_even.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu112a",
+   "letter": "A",
+   "title": "even: даже",
+   "level": "B1",
+   "form": "even + слово, которое удивляет",
+   "rule": "even подчёркивает неожиданность.",
+   "examples": [
+    {
+     "en": "Everyone came, even Tom.",
+     "ru": "Пришли все, даже Том."
+    },
+    {
+     "en": "She didn't even say hello.",
+     "ru": "Она даже не поздоровалась."
+    },
+    {
+     "en": "Even my grandma has a smartphone.",
+     "ru": "Даже у моей бабушки смартфон."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu112b",
+   "letter": "B",
+   "title": "even + сравнительная",
+   "level": "B1",
+   "form": "even + сравн. (= ещё)",
+   "rule": "«Ещё более».",
+   "examples": [
+    {
+     "en": "Today is even hotter.",
+     "ru": "Сегодня ещё жарче."
+    },
+    {
+     "en": "It's even better than I expected.",
+     "ru": "Это даже лучше, чем я ожидал."
+    },
+    {
+     "en": "The second film was even worse.",
+     "ru": "Второй фильм был ещё хуже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu112c",
+   "letter": "C",
+   "title": "even if / even though / even so",
+   "level": "B2",
+   "form": "even if (даже если) · even though (хотя) · even so (и всё же)",
+   "rule": "Три связки с even.",
+   "examples": [
+    {
+     "en": "I'll go even if it rains.",
+     "ru": "Я пойду, даже если пойдёт дождь."
+    },
+    {
+     "en": "Even though I was tired, I finished.",
+     "ru": "Хотя я устал, я закончил."
+    },
+    {
+     "en": "It was expensive. Even so, I bought it.",
+     "ru": "Было дорого. И всё же я купил."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

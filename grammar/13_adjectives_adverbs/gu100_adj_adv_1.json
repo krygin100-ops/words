@@ -6,5 +6,102 @@
  "en": "quick / quickly",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu100_adj_adv_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu100a",
+   "letter": "A",
+   "title": "Наречие на -ly: как делает",
+   "level": "A2",
+   "form": "adj + -ly: quick → quickly, careful → carefully",
+   "rule": "Прилагательное описывает существительное, наречие — глагол.",
+   "examples": [
+    {
+     "en": "She's a careful driver. She drives carefully.",
+     "ru": "Она осторожный водитель. Она водит осторожно."
+    },
+    {
+     "en": "He spoke quietly.",
+     "ru": "Он говорил тихо."
+    },
+    {
+     "en": "Please listen carefully.",
+     "ru": "Пожалуйста, слушайте внимательно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu100b",
+   "letter": "B",
+   "title": "Правописание -ly",
+   "level": "B1",
+   "form": "happy → happily · gentle → gently · basic → basically · full → fully",
+   "rule": "-y → -ily; -le → -ly; -ic → -ically.",
+   "examples": [
+    {
+     "en": "They lived happily.",
+     "ru": "Они жили счастливо."
+    },
+    {
+     "en": "Hold it gently.",
+     "ru": "Держи бережно."
+    },
+    {
+     "en": "Basically, it's free.",
+     "ru": "По сути, это бесплатно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu100c",
+   "letter": "C",
+   "title": "Наречие перед прилагательным",
+   "level": "B1",
+   "form": "adv + adj: really good, incredibly fast",
+   "rule": "Наречие может усиливать прилагательное.",
+   "examples": [
+    {
+     "en": "It's really cold today.",
+     "ru": "Сегодня очень холодно."
+    },
+    {
+     "en": "She's incredibly talented.",
+     "ru": "Она невероятно талантлива."
+    },
+    {
+     "en": "The test was surprisingly easy.",
+     "ru": "Тест был на удивление лёгким."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu100d",
+   "letter": "D",
+   "title": "Прилагательные на -ly: friendly, lonely",
+   "level": "B2",
+   "form": "friendly · lovely · lonely · lively · silly — это прилагательные",
+   "rule": "У них нет наречия на -ly; говорят in a friendly way.",
+   "examples": [
+    {
+     "en": "She's very friendly.",
+     "ru": "Она очень дружелюбная."
+    },
+    {
+     "en": "He smiled in a friendly way.",
+     "ru": "Он дружелюбно улыбнулся."
+    },
+    {
+     "en": "What a lovely day!",
+     "ru": "Какой чудесный день!"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

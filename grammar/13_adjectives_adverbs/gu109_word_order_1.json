@@ -6,5 +6,78 @@
  "en": "word order (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu109_word_order_1.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu109a",
+   "letter": "A",
+   "title": "Глагол и дополнение — рядом",
+   "level": "A2",
+   "form": "verb + object (ничего между ними)",
+   "rule": "Между глаголом и дополнением наречие не ставим.",
+   "examples": [
+    {
+     "en": "I like coffee very much.",
+     "ru": "Я очень люблю кофе."
+    },
+    {
+     "en": "She speaks English well.",
+     "ru": "Она хорошо говорит по-английски."
+    },
+    {
+     "en": "He reads the news every morning.",
+     "ru": "Он читает новости каждое утро."
+    }
+   ],
+   "note": "Ошибка: I like very much coffee. She speaks well English.",
+   "image": null
+  },
+  {
+   "id": "gu109b",
+   "letter": "B",
+   "title": "Место перед временем",
+   "level": "A2",
+   "form": "verb + (object) + место + время",
+   "rule": "Сначала где, потом когда.",
+   "examples": [
+    {
+     "en": "I'm going to Paris next week.",
+     "ru": "На следующей неделе я еду в Париж."
+    },
+    {
+     "en": "She was at home all day.",
+     "ru": "Она весь день была дома."
+    },
+    {
+     "en": "We arrived at the hotel at midnight.",
+     "ru": "Мы приехали в отель в полночь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu109c",
+   "letter": "C",
+   "title": "Время в начале — для акцента",
+   "level": "B1",
+   "form": "Время, + subject + verb + …",
+   "rule": "Время можно вынести в начало.",
+   "examples": [
+    {
+     "en": "Yesterday I saw Anna.",
+     "ru": "Вчера я видел Анну."
+    },
+    {
+     "en": "Next year we're moving.",
+     "ru": "В следующем году мы переезжаем."
+    },
+    {
+     "en": "In the morning she runs.",
+     "ru": "По утрам она бегает."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }
