@@ -1,0 +1,83 @@
+{
+ "id": "adv048",
+ "book": "adv",
+ "unit": 48,
+ "title": "Углубление: some — некоторые, какой-то, около",
+ "en": "some / any",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv048_some_any.json",
+ "cards": [
+  {
+   "id": "adv048a",
+   "letter": "A",
+   "title": "some — с ударением: некоторые, но не все",
+   "level": "B2",
+   "form": "SOME people… (а не все)",
+   "rule": "С ударением some противопоставляет: часть, но не все.",
+   "examples": [
+    {
+     "en": "Some people like it, others don't.",
+     "ru": "Кому-то нравится, кому-то нет."
+    },
+    {
+     "en": "Some of the answers were correct.",
+     "ru": "Некоторые ответы были правильными."
+    },
+    {
+     "en": "Some days are better than others.",
+     "ru": "Бывают дни лучше, бывают хуже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv048b",
+   "letter": "B",
+   "title": "some + ед. ч.: какой-то",
+   "level": "B2",
+   "form": "some + ед. ч. (= какой-то, неизвестный)",
+   "rule": "some с единственным числом — «какой-то», часто с пренебрежением.",
+   "examples": [
+    {
+     "en": "Some guy called for you.",
+     "ru": "Тебе звонил какой-то парень."
+    },
+    {
+     "en": "She's living in some village.",
+     "ru": "Она живёт в какой-то деревне."
+    },
+    {
+     "en": "I read it in some magazine.",
+     "ru": "Я прочитал это в каком-то журнале."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv048c",
+   "letter": "C",
+   "title": "some + число: примерно",
+   "level": "C1",
+   "form": "some + число (= около)",
+   "rule": "В официальной речи some перед числом значит «примерно».",
+   "examples": [
+    {
+     "en": "Some 200 people attended.",
+     "ru": "Пришло около 200 человек."
+    },
+    {
+     "en": "It happened some ten years ago.",
+     "ru": "Это случилось лет десять назад."
+    },
+    {
+     "en": "The town is some 30 miles away.",
+     "ru": "Город примерно в 30 милях."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

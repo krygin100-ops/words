@@ -1,0 +1,83 @@
+{
+ "id": "adv060",
+ "book": "adv",
+ "unit": 60,
+ "title": "Углубление: возвратные местоимения",
+ "en": "reflexive pronouns",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv060_reflexive.json",
+ "cards": [
+  {
+   "id": "adv060a",
+   "letter": "A",
+   "title": "-self после предлога места: him / himself",
+   "level": "C1",
+   "form": "She put her bag beside her (не herself) · He looked at himself",
+   "rule": "После предлогов места обычно простое местоимение, если смысл ясен.",
+   "examples": [
+    {
+     "en": "She closed the door behind her.",
+     "ru": "Она закрыла за собой дверь."
+    },
+    {
+     "en": "I have no money on me.",
+     "ru": "У меня нет с собой денег."
+    },
+    {
+     "en": "He was talking to himself.",
+     "ru": "Он разговаривал сам с собой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv060b",
+   "letter": "B",
+   "title": "Глаголы, где -self обязательно",
+   "level": "B2",
+   "form": "enjoy / behave / help / introduce / express + oneself",
+   "rule": "С этими глаголами -self нужен.",
+   "examples": [
+    {
+     "en": "Let me introduce myself.",
+     "ru": "Позвольте представиться."
+    },
+    {
+     "en": "Behave yourself!",
+     "ru": "Веди себя прилично!"
+    },
+    {
+     "en": "She expressed herself clearly.",
+     "ru": "Она ясно выразила мысль."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv060c",
+   "letter": "C",
+   "title": "myself вместо me — ошибка",
+   "level": "B2",
+   "form": "Please contact me (не myself)",
+   "rule": "-self не заменяет обычное местоимение «для солидности».",
+   "examples": [
+    {
+     "en": "Please contact me or Anna.",
+     "ru": "Свяжитесь со мной или с Анной."
+    },
+    {
+     "en": "Tom and I went there.",
+     "ru": "Мы с Томом ходили туда."
+    },
+    {
+     "en": "She invited my wife and me.",
+     "ru": "Она пригласила меня с женой."
+    }
+   ],
+   "note": "Ошибка: Contact myself. Tom and myself went.",
+   "image": null
+  }
+ ]
+}

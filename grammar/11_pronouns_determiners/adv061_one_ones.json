@@ -1,0 +1,83 @@
+{
+ "id": "adv061",
+ "book": "adv",
+ "unit": 61,
+ "title": "one и ones",
+ "en": "one / ones",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv061_one_ones.json",
+ "cards": [
+  {
+   "id": "adv061a",
+   "letter": "A",
+   "title": "one / ones вместо повтора",
+   "level": "B1",
+   "form": "the red one · the new ones · this one",
+   "rule": "one заменяет исчисляемое существительное в ед. ч., ones — во мн. ч.",
+   "examples": [
+    {
+     "en": "I don't like this shirt. Show me the blue one.",
+     "ru": "Мне не нравится эта рубашка. Покажите синюю."
+    },
+    {
+     "en": "These shoes are old. I need new ones.",
+     "ru": "Эти туфли старые. Мне нужны новые."
+    },
+    {
+     "en": "Which one do you want?",
+     "ru": "Какой ты хочешь?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv061b",
+   "letter": "B",
+   "title": "one — не для неисчисляемых",
+   "level": "B2",
+   "form": "some / it вместо one для неисчисляемого",
+   "rule": "С неисчисляемыми one не используют.",
+   "examples": [
+    {
+     "en": "I need some milk. Do you have any?",
+     "ru": "Мне нужно молоко. У тебя есть?"
+    },
+    {
+     "en": "Red wine or white? — White, please.",
+     "ru": "Красное вино или белое? — Белое."
+    },
+    {
+     "en": "I like this music more than that.",
+     "ru": "Эта музыка мне нравится больше той."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv061c",
+   "letter": "C",
+   "title": "one: любой человек (официально)",
+   "level": "C1",
+   "form": "one (= человек вообще)",
+   "rule": "one как «каждый, любой человек» — очень книжно. В речи — you.",
+   "examples": [
+    {
+     "en": "One should always be polite.",
+     "ru": "Всегда следует быть вежливым."
+    },
+    {
+     "en": "You never know.",
+     "ru": "Никогда не знаешь."
+    },
+    {
+     "en": "One can't be too careful.",
+     "ru": "Лишняя осторожность не помешает."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

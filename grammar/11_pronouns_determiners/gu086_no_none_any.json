@@ -6,5 +6,102 @@
  "en": "no / none / any",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu086_no_none_any.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu086a",
+   "letter": "A",
+   "title": "no = not any",
+   "level": "A2",
+   "form": "no + сущ. = not any + сущ.",
+   "rule": "no сильнее и эмоциональнее, чем not any.",
+   "examples": [
+    {
+     "en": "I have no money. = I don't have any money.",
+     "ru": "У меня нет денег."
+    },
+    {
+     "en": "There's no milk left.",
+     "ru": "Молока не осталось."
+    },
+    {
+     "en": "No problem!",
+     "ru": "Без проблем!"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu086b",
+   "letter": "B",
+   "title": "none: без существительного",
+   "level": "B1",
+   "form": "none (= ни одного, ничего) · none of + …",
+   "rule": "none — вместо существительного.",
+   "examples": [
+    {
+     "en": "How many tickets are left? — None.",
+     "ru": "Сколько билетов осталось? — Ни одного."
+    },
+    {
+     "en": "None of my friends came.",
+     "ru": "Никто из моих друзей не пришёл."
+    },
+    {
+     "en": "I wanted some cake, but there was none left.",
+     "ru": "Я хотел торта, но его не осталось."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu086c",
+   "letter": "C",
+   "title": "nobody, nothing, nowhere",
+   "level": "A2",
+   "form": "nobody / no one · nothing · nowhere + положительный глагол",
+   "rule": "В английском одно отрицание в предложении. С nobody / nothing глагол без not.",
+   "examples": [
+    {
+     "en": "Nobody knows.",
+     "ru": "Никто не знает."
+    },
+    {
+     "en": "I said nothing. = I didn't say anything.",
+     "ru": "Я ничего не сказал."
+    },
+    {
+     "en": "There's nowhere to sit.",
+     "ru": "Сесть негде."
+    }
+   ],
+   "note": "Ошибка: I didn't say nothing. Nobody doesn't know.",
+   "image": null
+  },
+  {
+   "id": "gu086d",
+   "letter": "D",
+   "title": "any в значении «вообще»",
+   "level": "B1",
+   "form": "not … any longer / any more · any better",
+   "rule": "any с прилагательным в сравнительной степени.",
+   "examples": [
+    {
+     "en": "I can't wait any longer.",
+     "ru": "Я больше не могу ждать."
+    },
+    {
+     "en": "Is she any better today?",
+     "ru": "Ей сегодня хоть немного лучше?"
+    },
+    {
+     "en": "It's not any cheaper online.",
+     "ru": "В интернете ничуть не дешевле."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

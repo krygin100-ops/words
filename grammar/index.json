@@ -1,6 +1,6 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 560,
+ "total": 638,
  "sections": [
   {
    "id": "present",
@@ -1285,7 +1285,7 @@
    "folder": "11_pronouns_determiners",
    "title": "Местоимения и определители",
    "en": "Pronouns and determiners",
-   "count": 0,
+   "count": 78,
    "topics": [
     {
      "id": "gu082",
@@ -1294,7 +1294,7 @@
      "title": "myself, by myself",
      "en": "myself / by myself",
      "file": "11_pronouns_determiners/gu082_myself.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu083",
@@ -1303,7 +1303,7 @@
      "title": "a friend of mine, my own",
      "en": "a friend of mine / my own",
      "file": "11_pronouns_determiners/gu083_friend_of_mine_own.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu084",
@@ -1312,7 +1312,7 @@
      "title": "there и it",
      "en": "there / it",
      "file": "11_pronouns_determiners/gu084_there_it.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu085",
@@ -1321,7 +1321,7 @@
      "title": "some и any",
      "en": "some / any",
      "file": "11_pronouns_determiners/gu085_some_any.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu086",
@@ -1330,7 +1330,7 @@
      "title": "no, none, any; nothing, nobody",
      "en": "no / none / any",
      "file": "11_pronouns_determiners/gu086_no_none_any.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu087",
@@ -1339,7 +1339,7 @@
      "title": "much, many, little, few, a lot",
      "en": "much / many / few / little",
      "file": "11_pronouns_determiners/gu087_much_many_few_little.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu088",
@@ -1348,7 +1348,7 @@
      "title": "all, most, no, none (of)",
      "en": "all / most / none",
      "file": "11_pronouns_determiners/gu088_all_most_none.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu089",
@@ -1357,7 +1357,7 @@
      "title": "both, neither, either",
      "en": "both / neither / either",
      "file": "11_pronouns_determiners/gu089_both_neither_either.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "gu090",
@@ -1366,7 +1366,7 @@
      "title": "all, every, whole",
      "en": "all / every / whole",
      "file": "11_pronouns_determiners/gu090_all_every_whole.json",
-     "count": 0
+     "count": 5
     },
     {
      "id": "gu091",
@@ -1375,106 +1375,106 @@
      "title": "each и every",
      "en": "each / every",
      "file": "11_pronouns_determiners/gu091_each_every.json",
-     "count": 0
+     "count": 4
     },
     {
      "id": "adv048",
      "book": "adv",
      "unit": 48,
-     "title": "Углубление (Advanced, урок 48)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv048_048.json",
-     "count": 0
+     "title": "Углубление: some — некоторые, какой-то, около",
+     "en": "some / any",
+     "file": "11_pronouns_determiners/adv048_some_any.json",
+     "count": 3
     },
     {
      "id": "adv049",
      "book": "adv",
      "unit": 49,
-     "title": "Углубление (Advanced, урок 49)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv049_049.json",
-     "count": 0
+     "title": "Углубление: no, none, not any",
+     "en": "no / none",
+     "file": "11_pronouns_determiners/adv049_no_none.json",
+     "count": 3
     },
     {
      "id": "adv050",
      "book": "adv",
      "unit": 50,
-     "title": "Углубление (Advanced, урок 50)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv050_050.json",
-     "count": 0
+     "title": "Углубление: much, many, few, a few",
+     "en": "much / many",
+     "file": "11_pronouns_determiners/adv050_much_many.json",
+     "count": 3
     },
     {
      "id": "adv051",
      "book": "adv",
      "unit": 51,
-     "title": "Углубление (Advanced, урок 51)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv051_051.json",
-     "count": 0
+     "title": "Углубление: all, everything, whole",
+     "en": "all / whole",
+     "file": "11_pronouns_determiners/adv051_all_whole.json",
+     "count": 3
     },
     {
      "id": "adv052",
      "book": "adv",
      "unit": 52,
-     "title": "Углубление (Advanced, урок 52)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv052_052.json",
-     "count": 0
+     "title": "Углубление: each и every",
+     "en": "each / every",
+     "file": "11_pronouns_determiners/adv052_each_every.json",
+     "count": 3
     },
     {
      "id": "adv060",
      "book": "adv",
      "unit": 60,
-     "title": "Углубление (Advanced, урок 60)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv060_060.json",
-     "count": 0
+     "title": "Углубление: возвратные местоимения",
+     "en": "reflexive pronouns",
+     "file": "11_pronouns_determiners/adv060_reflexive.json",
+     "count": 3
     },
     {
      "id": "adv061",
      "book": "adv",
      "unit": 61,
-     "title": "Углубление (Advanced, урок 61)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv061_061.json",
-     "count": 0
+     "title": "one и ones",
+     "en": "one / ones",
+     "file": "11_pronouns_determiners/adv061_one_ones.json",
+     "count": 3
     },
     {
      "id": "adv062",
      "book": "adv",
      "unit": 62,
-     "title": "Углубление (Advanced, урок 62)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv062_062.json",
-     "count": 0
+     "title": "I think so, I hope not, so I hear",
+     "en": "so / not",
+     "file": "11_pronouns_determiners/adv062_so_not.json",
+     "count": 3
     },
     {
      "id": "adv063",
      "book": "adv",
      "unit": 63,
-     "title": "Углубление (Advanced, урок 63)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv063_063.json",
-     "count": 0
+     "title": "do so, do it, such",
+     "en": "do so / such",
+     "file": "11_pronouns_determiners/adv063_do_so_such.json",
+     "count": 3
     },
     {
      "id": "adv064",
      "book": "adv",
      "unit": 64,
-     "title": "Углубление (Advanced, урок 64)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv064_064.json",
-     "count": 0
+     "title": "Пропуск слов в предложении",
+     "en": "leaving out words",
+     "file": "11_pronouns_determiners/adv064_ellipsis.json",
+     "count": 3
     },
     {
      "id": "adv065",
      "book": "adv",
      "unit": 65,
-     "title": "Углубление (Advanced, урок 65)",
-     "en": "",
-     "file": "11_pronouns_determiners/adv065_065.json",
-     "count": 0
+     "title": "to вместо глагола",
+     "en": "leaving out to-infinitives",
+     "file": "11_pronouns_determiners/adv065_leaving_out_to.json",
+     "count": 3
     }
    ]
   },

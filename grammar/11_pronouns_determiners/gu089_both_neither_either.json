@@ -6,5 +6,102 @@
  "en": "both / neither / either",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu089_both_neither_either.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu089a",
+   "letter": "A",
+   "title": "both: оба",
+   "level": "B1",
+   "form": "both + мн. ч. · both of + the / us · both … and",
+   "rule": "О двух предметах или людях.",
+   "examples": [
+    {
+     "en": "Both my parents are teachers.",
+     "ru": "Мои родители оба учителя."
+    },
+    {
+     "en": "Both of us were late.",
+     "ru": "Мы оба опоздали."
+    },
+    {
+     "en": "She speaks both English and French.",
+     "ru": "Она говорит и по-английски, и по-французски."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu089b",
+   "letter": "B",
+   "title": "neither: ни тот, ни другой",
+   "level": "B1",
+   "form": "neither + ед. ч. · neither of + … · neither … nor",
+   "rule": "Отрицание для двух. Глагол положительный.",
+   "examples": [
+    {
+     "en": "Neither answer is correct.",
+     "ru": "Ни один из двух ответов не верен."
+    },
+    {
+     "en": "Neither of them came.",
+     "ru": "Ни один из них не пришёл."
+    },
+    {
+     "en": "It's neither cheap nor good.",
+     "ru": "Это ни дёшево, ни хорошо."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu089c",
+   "letter": "C",
+   "title": "either: любой из двух",
+   "level": "B1",
+   "form": "either + ед. ч. · either of · either … or",
+   "rule": "Один из двух, любой.",
+   "examples": [
+    {
+     "en": "You can take either bus.",
+     "ru": "Можешь сесть на любой из двух автобусов."
+    },
+    {
+     "en": "I don't like either of them.",
+     "ru": "Мне не нравится ни один из них."
+    },
+    {
+     "en": "You can pay either by card or in cash.",
+     "ru": "Можно заплатить или картой, или наличными."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu089d",
+   "letter": "D",
+   "title": "Место both: после be и вспомогательного",
+   "level": "B2",
+   "form": "They are both… · We have both… · They both work",
+   "rule": "both ставим как наречие частоты.",
+   "examples": [
+    {
+     "en": "They're both doctors.",
+     "ru": "Они оба врачи."
+    },
+    {
+     "en": "We've both been there.",
+     "ru": "Мы оба там были."
+    },
+    {
+     "en": "My brothers both live in Texas.",
+     "ru": "Мои братья оба живут в Техасе."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

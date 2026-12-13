@@ -6,5 +6,126 @@
  "en": "myself / by myself",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu082_myself.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu082a",
+   "letter": "A",
+   "title": "myself, yourself…: сам себя",
+   "level": "A2",
+   "form": "myself · yourself · himself · herself · itself · ourselves · yourselves · themselves",
+   "rule": "Когда действие направлено на того же, кто его делает.",
+   "examples": [
+    {
+     "en": "I cut myself.",
+     "ru": "Я порезался."
+    },
+    {
+     "en": "Help yourself!",
+     "ru": "Угощайся!"
+    },
+    {
+     "en": "They enjoyed themselves.",
+     "ru": "Они хорошо провели время."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu082b",
+   "letter": "B",
+   "title": "Без -self: wash, dress, relax, feel",
+   "level": "B1",
+   "form": "wash · shave · dress · relax · feel · concentrate — без myself",
+   "rule": "В английском с этими глаголами -self обычно не нужен, хотя в русском есть «-ся».",
+   "examples": [
+    {
+     "en": "I got up and got dressed.",
+     "ru": "Я встал и оделся."
+    },
+    {
+     "en": "Try to relax.",
+     "ru": "Постарайся расслабиться."
+    },
+    {
+     "en": "I feel great.",
+     "ru": "Я чувствую себя отлично."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu082c",
+   "letter": "C",
+   "title": "each other: друг друга",
+   "level": "B1",
+   "form": "each other / one another",
+   "rule": "Действие взаимное, между двумя и более.",
+   "examples": [
+    {
+     "en": "They love each other.",
+     "ru": "Они любят друг друга."
+    },
+    {
+     "en": "We don't know each other well.",
+     "ru": "Мы плохо знаем друг друга."
+    },
+    {
+     "en": "They looked at each other.",
+     "ru": "Они посмотрели друг на друга."
+    }
+   ],
+   "note": "themselves ≠ each other: They looked at themselves — каждый на себя.",
+   "image": null
+  },
+  {
+   "id": "gu082d",
+   "letter": "D",
+   "title": "-self для усиления: сам",
+   "level": "B1",
+   "form": "I did it myself · The president himself called",
+   "rule": "-self подчёркивает: именно он, сам, без помощи.",
+   "examples": [
+    {
+     "en": "I fixed it myself.",
+     "ru": "Я сам это починил."
+    },
+    {
+     "en": "The manager himself apologised.",
+     "ru": "Сам менеджер извинился."
+    },
+    {
+     "en": "Did you make this yourself?",
+     "ru": "Ты сам это сделал?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu082e",
+   "letter": "E",
+   "title": "by myself: один, без помощи",
+   "level": "B1",
+   "form": "by myself / on my own (= один, самостоятельно)",
+   "rule": "by + -self — в одиночестве или без чьей-то помощи.",
+   "examples": [
+    {
+     "en": "She lives by herself.",
+     "ru": "Она живёт одна."
+    },
+    {
+     "en": "I can do it by myself.",
+     "ru": "Я справлюсь сам."
+    },
+    {
+     "en": "Don't walk home by yourself.",
+     "ru": "Не иди домой один."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

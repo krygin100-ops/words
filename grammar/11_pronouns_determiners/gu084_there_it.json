@@ -6,5 +6,126 @@
  "en": "there / it",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu084_there_it.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu084a",
+   "letter": "A",
+   "title": "there is: что-то есть где-то",
+   "level": "A1",
+   "form": "there is + ед. ч. · there are + мн. ч.",
+   "rule": "Сообщаем, что что-то существует или находится где-то. Обычно с a / some.",
+   "examples": [
+    {
+     "en": "There's a café on the corner.",
+     "ru": "На углу есть кафе."
+    },
+    {
+     "en": "There are two bedrooms.",
+     "ru": "Здесь две спальни."
+    },
+    {
+     "en": "Is there a bank near here?",
+     "ru": "Здесь есть поблизости банк?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu084b",
+   "letter": "B",
+   "title": "there во всех временах",
+   "level": "A2",
+   "form": "there was / were · there will be · there has been · there must be",
+   "rule": "there + любая форма be.",
+   "examples": [
+    {
+     "en": "There was a lot of traffic.",
+     "ru": "Было много машин."
+    },
+    {
+     "en": "There will be a meeting tomorrow.",
+     "ru": "Завтра будет совещание."
+    },
+    {
+     "en": "There's been an accident.",
+     "ru": "Произошла авария."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu084c",
+   "letter": "C",
+   "title": "it: оценка, время, погода",
+   "level": "A1",
+   "form": "it + is + adj / время / погода",
+   "rule": "it — «пустое» подлежащее для погоды, времени, расстояния и оценок.",
+   "examples": [
+    {
+     "en": "It's cold today.",
+     "ru": "Сегодня холодно."
+    },
+    {
+     "en": "It's ten o'clock.",
+     "ru": "Сейчас десять часов."
+    },
+    {
+     "en": "It's nice to meet you.",
+     "ru": "Приятно познакомиться."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu084d",
+   "letter": "D",
+   "title": "there is или it is",
+   "level": "A2",
+   "form": "there is — есть что-то · it is — оно (уже известное)",
+   "rule": "there вводит новое, it — о том, что уже упомянули.",
+   "examples": [
+    {
+     "en": "There's a new restaurant in town. It's very good.",
+     "ru": "В городе открылся новый ресторан. Он очень хороший."
+    },
+    {
+     "en": "There's a letter for you. It's from Mom.",
+     "ru": "Тебе письмо. От мамы."
+    },
+    {
+     "en": "It's a long way to the airport.",
+     "ru": "До аэропорта далеко."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu084e",
+   "letter": "E",
+   "title": "there is supposed to / there seems to be",
+   "level": "B1",
+   "form": "there + seems / appears / used to / is likely to + be",
+   "rule": "there может стоять с разными глаголами.",
+   "examples": [
+    {
+     "en": "There seems to be a problem.",
+     "ru": "Похоже, возникла проблема."
+    },
+    {
+     "en": "There used to be a park here.",
+     "ru": "Раньше здесь был парк."
+    },
+    {
+     "en": "There's bound to be traffic.",
+     "ru": "Пробки будут наверняка."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

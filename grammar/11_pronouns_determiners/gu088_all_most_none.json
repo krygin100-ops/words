@@ -6,5 +6,102 @@
  "en": "all / most / none",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu088_all_most_none.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu088a",
+   "letter": "A",
+   "title": "all / most / some / no + сущ.",
+   "level": "B1",
+   "form": "all / most / some / no + сущ. (вообще)",
+   "rule": "Без the — о предметах вообще.",
+   "examples": [
+    {
+     "en": "All children love games.",
+     "ru": "Все дети любят игры."
+    },
+    {
+     "en": "Most people agree.",
+     "ru": "Большинство людей согласны."
+    },
+    {
+     "en": "Some cars are very expensive.",
+     "ru": "Некоторые машины очень дорогие."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu088b",
+   "letter": "B",
+   "title": "all of / most of + the / my…",
+   "level": "B1",
+   "form": "all / most / some / none + of + the / my / these + сущ.",
+   "rule": "С of — о конкретной группе. После of обязательно the, my, these и т. п.",
+   "examples": [
+    {
+     "en": "Most of my friends live nearby.",
+     "ru": "Большинство моих друзей живут рядом."
+    },
+    {
+     "en": "Some of the photos are blurry.",
+     "ru": "Некоторые фотографии размытые."
+    },
+    {
+     "en": "None of the shops were open.",
+     "ru": "Ни один из магазинов не работал."
+    }
+   ],
+   "note": "Ошибка: most of people. Правильно: most people / most of the people.",
+   "image": null
+  },
+  {
+   "id": "gu088c",
+   "letter": "C",
+   "title": "of + местоимение",
+   "level": "B1",
+   "form": "all of us · most of them · some of it · none of you",
+   "rule": "Перед местоимением всегда of.",
+   "examples": [
+    {
+     "en": "All of us were tired.",
+     "ru": "Мы все устали."
+    },
+    {
+     "en": "Some of them are here.",
+     "ru": "Некоторые из них здесь."
+    },
+    {
+     "en": "None of it was true.",
+     "ru": "Ничего из этого не было правдой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu088d",
+   "letter": "D",
+   "title": "all без of",
+   "level": "B1",
+   "form": "all the… = all of the…",
+   "rule": "Перед the / my можно опустить of только после all и half.",
+   "examples": [
+    {
+     "en": "All (of) the guests have arrived.",
+     "ru": "Все гости пришли."
+    },
+    {
+     "en": "I spent all (of) my money.",
+     "ru": "Я потратил все деньги."
+    },
+    {
+     "en": "Half (of) the class was absent.",
+     "ru": "Половины класса не было."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -6,5 +6,126 @@
  "en": "much / many / few / little",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu087_much_many_few_little.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu087a",
+   "letter": "A",
+   "title": "much и many",
+   "level": "A2",
+   "form": "many + мн. ч. · much + неисч.",
+   "rule": "many — для того, что считается; much — для того, что нет. Чаще в вопросах и отрицаниях.",
+   "examples": [
+    {
+     "en": "How many people came?",
+     "ru": "Сколько людей пришло?"
+    },
+    {
+     "en": "I don't have much time.",
+     "ru": "У меня мало времени."
+    },
+    {
+     "en": "There aren't many shops here.",
+     "ru": "Здесь немного магазинов."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu087b",
+   "letter": "B",
+   "title": "a lot of / lots of",
+   "level": "A2",
+   "form": "a lot of / lots of + мн. ч. / неисч.",
+   "rule": "В утверждениях вместо much / many обычно a lot of.",
+   "examples": [
+    {
+     "en": "She has a lot of friends.",
+     "ru": "У неё много друзей."
+    },
+    {
+     "en": "We have lots of time.",
+     "ru": "У нас куча времени."
+    },
+    {
+     "en": "I eat a lot.",
+     "ru": "Я много ем."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu087c",
+   "letter": "C",
+   "title": "few / a few",
+   "level": "B1",
+   "form": "a few + мн. ч. (несколько, есть) · few (мало, почти нет)",
+   "rule": "a few — положительно: хватает. few — отрицательно: недостаточно.",
+   "examples": [
+    {
+     "en": "I have a few friends here.",
+     "ru": "У меня здесь есть несколько друзей."
+    },
+    {
+     "en": "Few people know about it.",
+     "ru": "Мало кто об этом знает."
+    },
+    {
+     "en": "Very few students passed.",
+     "ru": "Сдали совсем немногие."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu087d",
+   "letter": "D",
+   "title": "little / a little",
+   "level": "B1",
+   "form": "a little + неисч. (немного, есть) · little (мало, почти нет)",
+   "rule": "То же, но с неисчисляемыми.",
+   "examples": [
+    {
+     "en": "I have a little money left.",
+     "ru": "У меня осталось немного денег."
+    },
+    {
+     "en": "There's little hope.",
+     "ru": "Надежды мало."
+    },
+    {
+     "en": "Can you speak a little slower?",
+     "ru": "Можете говорить чуть помедленнее?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu087e",
+   "letter": "E",
+   "title": "plenty of: более чем достаточно",
+   "level": "B1",
+   "form": "plenty of + мн. ч. / неисч.",
+   "rule": "«Полно, предостаточно».",
+   "examples": [
+    {
+     "en": "Don't hurry, we have plenty of time.",
+     "ru": "Не торопись, у нас полно времени."
+    },
+    {
+     "en": "There's plenty of food.",
+     "ru": "Еды предостаточно."
+    },
+    {
+     "en": "She has plenty of ideas.",
+     "ru": "У неё масса идей."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

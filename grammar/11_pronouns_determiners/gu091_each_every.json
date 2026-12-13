@@ -6,5 +6,102 @@
  "en": "each / every",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu091_each_every.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu091a",
+   "letter": "A",
+   "title": "each и every: разница",
+   "level": "B1",
+   "form": "each — каждый по отдельности · every — все вместе, без исключения",
+   "rule": "each — когда смотрим на каждого отдельно, часто в малой группе. every — когда думаем обо всех.",
+   "examples": [
+    {
+     "en": "Each child got a gift.",
+     "ru": "Каждый ребёнок получил подарок."
+    },
+    {
+     "en": "Every child loves presents.",
+     "ru": "Все дети любят подарки."
+    },
+    {
+     "en": "She kissed each of them.",
+     "ru": "Она поцеловала каждого."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu091b",
+   "letter": "B",
+   "title": "each of / every one of",
+   "level": "B1",
+   "form": "each of + the / us · every one of + the / us",
+   "rule": "После every нельзя of; нужно every one of.",
+   "examples": [
+    {
+     "en": "Each of us has a key.",
+     "ru": "У каждого из нас есть ключ."
+    },
+    {
+     "en": "Every one of them was wrong.",
+     "ru": "Все до одного ошибались."
+    },
+    {
+     "en": "I've read each of these books.",
+     "ru": "Я прочитал каждую из этих книг."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu091c",
+   "letter": "C",
+   "title": "each без существительного",
+   "level": "B2",
+   "form": "They cost $5 each. · We each have…",
+   "rule": "each может стоять отдельно — «каждый, за штуку».",
+   "examples": [
+    {
+     "en": "The tickets are $10 each.",
+     "ru": "Билеты по 10 долларов."
+    },
+    {
+     "en": "We each paid $20.",
+     "ru": "Каждый из нас заплатил по 20 долларов."
+    },
+    {
+     "en": "They each have their own room.",
+     "ru": "У каждого своя комната."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu091d",
+   "letter": "D",
+   "title": "every two days, every other week",
+   "level": "B1",
+   "form": "every + число + мн. ч. · every other + ед. ч.",
+   "rule": "Частота через промежуток.",
+   "examples": [
+    {
+     "en": "Take one pill every six hours.",
+     "ru": "Принимайте по таблетке каждые шесть часов."
+    },
+    {
+     "en": "We meet every other week.",
+     "ru": "Мы встречаемся раз в две недели."
+    },
+    {
+     "en": "The bus comes every ten minutes.",
+     "ru": "Автобус ходит каждые десять минут."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

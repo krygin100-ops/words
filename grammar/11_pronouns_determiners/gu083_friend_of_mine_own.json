@@ -6,5 +6,102 @@
  "en": "a friend of mine / my own",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu083_friend_of_mine_own.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu083a",
+   "letter": "A",
+   "title": "a friend of mine",
+   "level": "B1",
+   "form": "a + сущ. + of + mine / yours / his / hers / ours / theirs",
+   "rule": "«Один из моих друзей» — не a my friend.",
+   "examples": [
+    {
+     "en": "A friend of mine lives in LA.",
+     "ru": "Один мой друг живёт в Лос-Анджелесе."
+    },
+    {
+     "en": "Is he a colleague of yours?",
+     "ru": "Он твой коллега?"
+    },
+    {
+     "en": "That's a cousin of Tom's.",
+     "ru": "Это двоюродный брат Тома."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu083b",
+   "letter": "B",
+   "title": "mine, yours: без существительного",
+   "level": "A2",
+   "form": "mine · yours · his · hers · ours · theirs",
+   "rule": "Притяжательное без существительного после него.",
+   "examples": [
+    {
+     "en": "Is this pen yours? — No, it's hers.",
+     "ru": "Это твоя ручка? — Нет, её."
+    },
+    {
+     "en": "Your car is newer than mine.",
+     "ru": "Твоя машина новее моей."
+    },
+    {
+     "en": "The choice is yours.",
+     "ru": "Выбор за тобой."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu083c",
+   "letter": "C",
+   "title": "my own: свой собственный",
+   "level": "B1",
+   "form": "my / your / his + own + сущ.",
+   "rule": "own подчёркивает, что своё, не чужое.",
+   "examples": [
+    {
+     "en": "I want my own room.",
+     "ru": "Я хочу свою комнату."
+    },
+    {
+     "en": "She has her own business.",
+     "ru": "У неё свой бизнес."
+    },
+    {
+     "en": "Mind your own business.",
+     "ru": "Не лезь не в своё дело."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu083d",
+   "letter": "D",
+   "title": "on my own: один, сам",
+   "level": "B1",
+   "form": "on my own = by myself",
+   "rule": "То же, что by myself.",
+   "examples": [
+    {
+     "en": "I live on my own.",
+     "ru": "Я живу один."
+    },
+    {
+     "en": "He built the house on his own.",
+     "ru": "Он построил дом сам."
+    },
+    {
+     "en": "You're on your own now.",
+     "ru": "Теперь ты сам по себе."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

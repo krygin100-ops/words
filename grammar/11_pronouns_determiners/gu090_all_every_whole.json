@@ -6,5 +6,126 @@
  "en": "all / every / whole",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu090_all_every_whole.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu090a",
+   "letter": "A",
+   "title": "all: весь, всё",
+   "level": "B1",
+   "form": "all + the / my + сущ. · all day / all night",
+   "rule": "all — «весь, все».",
+   "examples": [
+    {
+     "en": "I worked all day.",
+     "ru": "Я работал весь день."
+    },
+    {
+     "en": "All the lights were on.",
+     "ru": "Все лампы горели."
+    },
+    {
+     "en": "She ate all the cake.",
+     "ru": "Она съела весь торт."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu090b",
+   "letter": "B",
+   "title": "every: каждый",
+   "level": "A2",
+   "form": "every + ед. ч.",
+   "rule": "Каждый из группы, глагол в ед. ч.",
+   "examples": [
+    {
+     "en": "Every room has a balcony.",
+     "ru": "В каждом номере есть балкон."
+    },
+    {
+     "en": "I go there every week.",
+     "ru": "Я хожу туда каждую неделю."
+    },
+    {
+     "en": "Every student must pass the test.",
+     "ru": "Каждый студент должен сдать тест."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu090c",
+   "letter": "C",
+   "title": "whole: целый",
+   "level": "B1",
+   "form": "the / my + whole + ед. ч.",
+   "rule": "whole — «целиком, весь целый». Ставим после артикля.",
+   "examples": [
+    {
+     "en": "I read the whole book in a day.",
+     "ru": "Я прочитал всю книгу за день."
+    },
+    {
+     "en": "She spent her whole life here.",
+     "ru": "Она прожила здесь всю жизнь."
+    },
+    {
+     "en": "The whole family came.",
+     "ru": "Пришла вся семья."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu090d",
+   "letter": "D",
+   "title": "every day ≠ all day",
+   "level": "A2",
+   "form": "every day — каждый день · all day — весь день",
+   "rule": "Разные значения: частота или длительность.",
+   "examples": [
+    {
+     "en": "I run every day.",
+     "ru": "Я бегаю каждый день."
+    },
+    {
+     "en": "I was in bed all day.",
+     "ru": "Я весь день провалялся в постели."
+    },
+    {
+     "en": "She calls every morning. / She was busy all morning.",
+     "ru": "Она звонит каждое утро. / Всё утро она была занята."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu090e",
+   "letter": "E",
+   "title": "all = everything в речи",
+   "level": "B1",
+   "form": "all (that) … = the only thing · everything",
+   "rule": "all + определение = «всё, что». Одно all — редко; лучше everything.",
+   "examples": [
+    {
+     "en": "All I want is sleep.",
+     "ru": "Всё, чего я хочу, — это спать."
+    },
+    {
+     "en": "Everything is fine.",
+     "ru": "Всё в порядке."
+    },
+    {
+     "en": "That's all I know.",
+     "ru": "Это всё, что я знаю."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

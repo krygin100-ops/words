@@ -1,0 +1,83 @@
+{
+ "id": "adv065",
+ "book": "adv",
+ "unit": 65,
+ "title": "to вместо глагола",
+ "en": "leaving out to-infinitives",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv065_leaving_out_to.json",
+ "cards": [
+  {
+   "id": "adv065a",
+   "letter": "A",
+   "title": "to вместо глагола",
+   "level": "B2",
+   "form": "want to · hope to · try to · have to (без повтора)",
+   "rule": "В конце остаётся только to.",
+   "examples": [
+    {
+     "en": "Do you want to come? — I'd love to.",
+     "ru": "Хочешь пойти? — С удовольствием."
+    },
+    {
+     "en": "I meant to call, but I forgot to.",
+     "ru": "Я собирался позвонить, но забыл."
+    },
+    {
+     "en": "You don't have to if you don't want to.",
+     "ru": "Не обязательно, если не хочешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv065b",
+   "letter": "B",
+   "title": "Без to после like, want в придаточных",
+   "level": "B2",
+   "form": "if you like · when you want · as you wish",
+   "rule": "После if / when / as you like, want частица to часто опускается.",
+   "examples": [
+    {
+     "en": "Come over if you like.",
+     "ru": "Заходи, если хочешь."
+    },
+    {
+     "en": "Do it however you want.",
+     "ru": "Делай как хочешь."
+    },
+    {
+     "en": "Stay as long as you like.",
+     "ru": "Оставайся сколько угодно."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv065c",
+   "letter": "C",
+   "title": "Не опускаем to после глаголов типа be able, used",
+   "level": "B2",
+   "form": "I'd like to · I used to · I've never been able to",
+   "rule": "После этих конструкций to оставляем.",
+   "examples": [
+    {
+     "en": "Do you smoke? — I used to.",
+     "ru": "Ты куришь? — Раньше курил."
+    },
+    {
+     "en": "I'd help, but I'm not able to.",
+     "ru": "Я бы помог, но не могу."
+    },
+    {
+     "en": "She wanted to come, but she wasn't allowed to.",
+     "ru": "Она хотела прийти, но ей не разрешили."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

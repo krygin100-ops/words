@@ -1,0 +1,83 @@
+{
+ "id": "adv052",
+ "book": "adv",
+ "unit": 52,
+ "title": "Углубление: each и every",
+ "en": "each / every",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv052_each_every.json",
+ "cards": [
+  {
+   "id": "adv052a",
+   "letter": "A",
+   "title": "each — каждый из двух",
+   "level": "B2",
+   "form": "each (из двух и более) · every (из трёх и более)",
+   "rule": "Для двух предметов — только each.",
+   "examples": [
+    {
+     "en": "She had a bag in each hand.",
+     "ru": "У неё в каждой руке было по сумке."
+    },
+    {
+     "en": "There are shops on each side of the street.",
+     "ru": "Магазины по обе стороны улицы."
+    },
+    {
+     "en": "Each twin has their own room.",
+     "ru": "У каждого из близнецов своя комната."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv052b",
+   "letter": "B",
+   "title": "every с almost, nearly",
+   "level": "B2",
+   "form": "almost / nearly / practically + every",
+   "rule": "every можно усилить: почти каждый. С each так нельзя.",
+   "examples": [
+    {
+     "en": "Almost every house has a garden.",
+     "ru": "Почти у каждого дома есть сад."
+    },
+    {
+     "en": "I see him nearly every day.",
+     "ru": "Я вижу его почти каждый день."
+    },
+    {
+     "en": "Practically every student passed.",
+     "ru": "Практически все студенты сдали."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv052c",
+   "letter": "C",
+   "title": "every single",
+   "level": "B2",
+   "form": "every single + ед. ч. (= абсолютно каждый)",
+   "rule": "Усиление: все до единого.",
+   "examples": [
+    {
+     "en": "I read every single page.",
+     "ru": "Я прочитал каждую страницу до единой."
+    },
+    {
+     "en": "He calls every single day.",
+     "ru": "Он звонит каждый божий день."
+    },
+    {
+     "en": "Every single person was there.",
+     "ru": "Пришли все до одного."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

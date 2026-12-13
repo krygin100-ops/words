@@ -1,0 +1,83 @@
+{
+ "id": "adv062",
+ "book": "adv",
+ "unit": 62,
+ "title": "I think so, I hope not, so I hear",
+ "en": "so / not",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv062_so_not.json",
+ "cards": [
+  {
+   "id": "adv062a",
+   "letter": "A",
+   "title": "I think so / I hope not",
+   "level": "B1",
+   "form": "think / hope / suppose / guess / expect + so / not",
+   "rule": "so заменяет придаточное. С hope и afraid отрицание — not.",
+   "examples": [
+    {
+     "en": "Is it going to rain? — I hope not.",
+     "ru": "Пойдёт дождь? — Надеюсь, нет."
+    },
+    {
+     "en": "Will she come? — I expect so.",
+     "ru": "Она придёт? — Думаю, да."
+    },
+    {
+     "en": "Are we late? — I'm afraid so.",
+     "ru": "Мы опоздали? — Боюсь, что да."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv062b",
+   "letter": "B",
+   "title": "I don't think so — частое отрицание",
+   "level": "B1",
+   "form": "I don't think / suppose / expect so",
+   "rule": "С think, suppose, expect отрицание чаще ставят к глаголу.",
+   "examples": [
+    {
+     "en": "Is he coming? — I don't think so.",
+     "ru": "Он придёт? — Не думаю."
+    },
+    {
+     "en": "Is it open? — I don't suppose so.",
+     "ru": "Открыто? — Вряд ли."
+    },
+    {
+     "en": "I don't expect so.",
+     "ru": "Не думаю."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv062c",
+   "letter": "C",
+   "title": "So I hear / So it seems",
+   "level": "B2",
+   "form": "So I see / hear / believe · So it seems",
+   "rule": "so в начале — «вот, как вижу / слышу».",
+   "examples": [
+    {
+     "en": "You've had a haircut. — So I have!",
+     "ru": "Ты подстригся. — И правда!"
+    },
+    {
+     "en": "They're getting married. — So I hear.",
+     "ru": "Они женятся. — Да, я слышал."
+    },
+    {
+     "en": "We're late. — So it seems.",
+     "ru": "Мы опоздали. — Похоже на то."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

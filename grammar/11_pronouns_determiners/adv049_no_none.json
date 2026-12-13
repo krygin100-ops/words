@@ -1,0 +1,83 @@
+{
+ "id": "adv049",
+ "book": "adv",
+ "unit": 49,
+ "title": "Углубление: no, none, not any",
+ "en": "no / none",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv049_no_none.json",
+ "cards": [
+  {
+   "id": "adv049a",
+   "letter": "A",
+   "title": "not any / no / none: оттенки",
+   "level": "B2",
+   "form": "no — сильнее · not any — нейтрально · none — самостоятельно",
+   "rule": "Разница в силе и в том, есть ли существительное после.",
+   "examples": [
+    {
+     "en": "There isn't any coffee.",
+     "ru": "Кофе нет."
+    },
+    {
+     "en": "There's no coffee!",
+     "ru": "Кофе нет совсем!"
+    },
+    {
+     "en": "Coffee? There's none.",
+     "ru": "Кофе? Его нет."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv049b",
+   "letter": "B",
+   "title": "none: ед. или мн. ч.",
+   "level": "B2",
+   "form": "none of + мн. ч. + is / are",
+   "rule": "После none of + мн. ч. глагол может быть и в ед., и во мн. ч. Ед. ч. — более строго.",
+   "examples": [
+    {
+     "en": "None of my friends is / are coming.",
+     "ru": "Никто из моих друзей не придёт."
+    },
+    {
+     "en": "None of the work was done.",
+     "ru": "Ничего из работы не было сделано."
+    },
+    {
+     "en": "None of us knows.",
+     "ru": "Никто из нас не знает."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv049c",
+   "letter": "C",
+   "title": "no + сравнительная",
+   "level": "B2",
+   "form": "no better / no more / no longer",
+   "rule": "no перед сравнительной степенью.",
+   "examples": [
+    {
+     "en": "She's no better today.",
+     "ru": "Ей сегодня не лучше."
+    },
+    {
+     "en": "He no longer works here.",
+     "ru": "Он здесь больше не работает."
+    },
+    {
+     "en": "It's no bigger than a coin.",
+     "ru": "Он не больше монеты."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

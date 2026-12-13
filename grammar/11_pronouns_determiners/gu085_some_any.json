@@ -6,5 +6,126 @@
  "en": "some / any",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu085_some_any.json",
- "cards": []
+ "cards": [
+  {
+   "id": "gu085a",
+   "letter": "A",
+   "title": "some — в утверждениях",
+   "level": "A1",
+   "form": "some + мн. ч. / неисч.",
+   "rule": "«Несколько, немного, какие-то» в утвердительных предложениях.",
+   "examples": [
+    {
+     "en": "I bought some eggs.",
+     "ru": "Я купил яиц."
+    },
+    {
+     "en": "There's some milk in the fridge.",
+     "ru": "В холодильнике есть молоко."
+    },
+    {
+     "en": "Some people are very rude.",
+     "ru": "Некоторые люди очень грубые."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu085b",
+   "letter": "B",
+   "title": "any — в вопросах и отрицаниях",
+   "level": "A1",
+   "form": "any + мн. ч. / неисч. (вопрос, отрицание)",
+   "rule": "«Сколько-нибудь, какие-нибудь, нисколько».",
+   "examples": [
+    {
+     "en": "Do you have any questions?",
+     "ru": "У вас есть вопросы?"
+    },
+    {
+     "en": "I don't have any money.",
+     "ru": "У меня совсем нет денег."
+    },
+    {
+     "en": "Are there any shops nearby?",
+     "ru": "Есть поблизости магазины?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu085c",
+   "letter": "C",
+   "title": "some в вопросах: предложение и просьба",
+   "level": "A2",
+   "form": "Would you like some…? · Can I have some…?",
+   "rule": "Если ждём ответа «да», в вопросе some.",
+   "examples": [
+    {
+     "en": "Would you like some tea?",
+     "ru": "Хотите чаю?"
+    },
+    {
+     "en": "Can I have some water?",
+     "ru": "Можно воды?"
+    },
+    {
+     "en": "Could you lend me some money?",
+     "ru": "Можешь одолжить мне денег?"
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu085d",
+   "letter": "D",
+   "title": "any в утверждении: любой",
+   "level": "B1",
+   "form": "any + ед. ч. (= любой, неважно какой)",
+   "rule": "В утверждении any значит «любой».",
+   "examples": [
+    {
+     "en": "Call me any time.",
+     "ru": "Звони в любое время."
+    },
+    {
+     "en": "Take any seat.",
+     "ru": "Садитесь куда угодно."
+    },
+    {
+     "en": "Any bus will take you there.",
+     "ru": "Туда идёт любой автобус."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "gu085e",
+   "letter": "E",
+   "title": "someone / anyone, something / anything",
+   "level": "A2",
+   "form": "someone, something, somewhere · anyone, anything, anywhere",
+   "rule": "Те же правила, что у some / any.",
+   "examples": [
+    {
+     "en": "Someone called you.",
+     "ru": "Тебе кто-то звонил."
+    },
+    {
+     "en": "Did anyone see it?",
+     "ru": "Кто-нибудь видел?"
+    },
+    {
+     "en": "I don't want anything.",
+     "ru": "Я ничего не хочу."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
 }

@@ -1,0 +1,83 @@
+{
+ "id": "adv050",
+ "book": "adv",
+ "unit": 50,
+ "title": "Углубление: much, many, few, a few",
+ "en": "much / many",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv050_much_many.json",
+ "cards": [
+  {
+   "id": "adv050a",
+   "letter": "A",
+   "title": "much / many в утверждении: официально",
+   "level": "B2",
+   "form": "Much has been written… · Many believe…",
+   "rule": "В утверждении much / many звучит книжно. В речи — a lot of.",
+   "examples": [
+    {
+     "en": "Much has changed since then.",
+     "ru": "С тех пор многое изменилось."
+    },
+    {
+     "en": "Many believe it's true.",
+     "ru": "Многие считают, что это правда."
+    },
+    {
+     "en": "I have a lot of work. (разговор)",
+     "ru": "У меня много работы."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv050b",
+   "letter": "B",
+   "title": "too much / so many / as much",
+   "level": "B1",
+   "form": "too / so / as / how + much / many",
+   "rule": "После too, so, as, how much / many нормальны и в утверждениях.",
+   "examples": [
+    {
+     "en": "You eat too much sugar.",
+     "ru": "Ты ешь слишком много сахара."
+    },
+    {
+     "en": "There were so many people!",
+     "ru": "Там было так много людей!"
+    },
+    {
+     "en": "Take as much as you want.",
+     "ru": "Бери сколько хочешь."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv050c",
+   "letter": "C",
+   "title": "quite a few / not many",
+   "level": "B2",
+   "form": "quite a few (= довольно много) · only a few (= совсем немного)",
+   "rule": "quite a few — неожиданно много.",
+   "examples": [
+    {
+     "en": "Quite a few people came.",
+     "ru": "Пришло довольно много людей."
+    },
+    {
+     "en": "Only a few tickets are left.",
+     "ru": "Осталось всего несколько билетов."
+    },
+    {
+     "en": "I've been there quite a few times.",
+     "ru": "Я был там много раз."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

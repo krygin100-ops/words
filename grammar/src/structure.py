@@ -248,3 +248,17 @@ ADV.update({
     46: ('adv_the_special', 'the: превосходная, the more…, части тела', 'the'),
     47: ('adv_article_phrases', 'Артикли в устойчивых выражениях', 'articles in phrases'),
 })
+
+ADV.update({
+    48: ('adv_some_any', 'Углубление: some — некоторые, какой-то, около', 'some / any'),
+    49: ('adv_no_none', 'Углубление: no, none, not any', 'no / none'),
+    50: ('adv_much_many', 'Углубление: much, many, few, a few', 'much / many'),
+    51: ('adv_all_whole', 'Углубление: all, everything, whole', 'all / whole'),
+    52: ('adv_each_every', 'Углубление: each и every', 'each / every'),
+    60: ('adv_reflexive', 'Углубление: возвратные местоимения', 'reflexive pronouns'),
+    61: ('adv_one_ones', 'one и ones', 'one / ones'),
+    62: ('adv_so_not', 'I think so, I hope not, so I hear', 'so / not'),
+    63: ('adv_do_so_such', 'do so, do it, such', 'do so / such'),
+    64: ('adv_ellipsis', 'Пропуск слов в предложении', 'leaving out words'),
+    65: ('adv_leaving_out_to', 'to вместо глагола', 'leaving out to-infinitives'),
+})

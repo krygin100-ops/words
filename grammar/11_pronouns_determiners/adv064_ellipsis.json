@@ -1,0 +1,83 @@
+{
+ "id": "adv064",
+ "book": "adv",
+ "unit": 64,
+ "title": "Пропуск слов в предложении",
+ "en": "leaving out words",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv064_ellipsis.json",
+ "cards": [
+  {
+   "id": "adv064a",
+   "letter": "A",
+   "title": "Пропуск слов после and / but",
+   "level": "B2",
+   "form": "She cooked and (she) cleaned.",
+   "rule": "После and, but, or повтор подлежащего и вспомогательного можно опустить.",
+   "examples": [
+    {
+     "en": "I've washed and dried the dishes.",
+     "ru": "Я помыл и вытер посуду."
+    },
+    {
+     "en": "She can sing but can't dance.",
+     "ru": "Она умеет петь, но не умеет танцевать."
+    },
+    {
+     "en": "We'll go out or stay in.",
+     "ru": "Мы выйдем или останемся дома."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv064b",
+   "letter": "B",
+   "title": "Пропуск после вспомогательного",
+   "level": "B2",
+   "form": "I haven't, but she has.",
+   "rule": "Вспомогательный глагол заменяет повтор.",
+   "examples": [
+    {
+     "en": "I can't swim, but my sister can.",
+     "ru": "Я не умею плавать, а сестра умеет."
+    },
+    {
+     "en": "Have you finished? — Yes, I have.",
+     "ru": "Ты закончил? — Да."
+    },
+    {
+     "en": "He said he'd come, and he did.",
+     "ru": "Он сказал, что придёт, и пришёл."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv064c",
+   "letter": "C",
+   "title": "Разговорный пропуск начала фразы",
+   "level": "B2",
+   "form": "(Have you) Got a minute? · (I'll) See you later.",
+   "rule": "В речи американцы часто опускают начало.",
+   "examples": [
+    {
+     "en": "Got a pen?",
+     "ru": "Есть ручка?"
+    },
+    {
+     "en": "Sounds good.",
+     "ru": "Звучит неплохо."
+    },
+    {
+     "en": "Want some coffee?",
+     "ru": "Хочешь кофе?"
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}

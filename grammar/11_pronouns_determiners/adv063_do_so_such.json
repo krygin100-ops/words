@@ -1,0 +1,83 @@
+{
+ "id": "adv063",
+ "book": "adv",
+ "unit": 63,
+ "title": "do so, do it, such",
+ "en": "do so / such",
+ "section": "determiners",
+ "file": "11_pronouns_determiners/adv063_do_so_such.json",
+ "cards": [
+  {
+   "id": "adv063a",
+   "letter": "A",
+   "title": "do so: сделать это",
+   "level": "C1",
+   "form": "do so (= сделать это, официально)",
+   "rule": "do so заменяет действие, чтобы не повторять.",
+   "examples": [
+    {
+     "en": "He promised to call, but he didn't do so.",
+     "ru": "Он обещал позвонить, но не сделал этого."
+    },
+    {
+     "en": "If you want to leave, please do so quietly.",
+     "ru": "Если хотите уйти, сделайте это тихо."
+    },
+    {
+     "en": "I asked her to sit, and she did so.",
+     "ru": "Я попросил её сесть, и она села."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv063b",
+   "letter": "B",
+   "title": "do it / do that в речи",
+   "level": "B2",
+   "form": "do it / do that / do the same",
+   "rule": "В разговоре вместо do so говорят do it / do that.",
+   "examples": [
+    {
+     "en": "I told him to stop, but he wouldn't do it.",
+     "ru": "Я сказал ему перестать, но он не стал."
+    },
+    {
+     "en": "Don't do that!",
+     "ru": "Не делай этого!"
+    },
+    {
+     "en": "She quit, and I did the same.",
+     "ru": "Она уволилась, и я тоже."
+    }
+   ],
+   "note": null,
+   "image": null
+  },
+  {
+   "id": "adv063c",
+   "letter": "C",
+   "title": "such: такой",
+   "level": "B2",
+   "form": "such + (a) + сущ. · such as (= например)",
+   "rule": "such — «такой, подобный».",
+   "examples": [
+    {
+     "en": "I've never seen such a mess.",
+     "ru": "Никогда не видел такого бардака."
+    },
+    {
+     "en": "Such people are rare.",
+     "ru": "Такие люди редкость."
+    },
+    {
+     "en": "I like fruit such as apples and pears.",
+     "ru": "Я люблю фрукты, например яблоки и груши."
+    }
+   ],
+   "note": null,
+   "image": null
+  }
+ ]
+}
