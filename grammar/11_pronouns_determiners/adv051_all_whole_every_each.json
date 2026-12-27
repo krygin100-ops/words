@@ -6,9 +6,56 @@
  "en": "all / whole / every / each",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv051_all_whole_every_each.json",
+ "lesson": {
+  "id": "adv051",
+  "kind": "topic",
+  "title": "all, whole, every, each",
+  "form": "we all · each hand · not all",
+  "idea": "all после подлежащего, each для двух, every с almost.",
+  "rows": [
+   {
+    "label": "мы все",
+    "card": "adv051a",
+    "en": "We all agreed.",
+    "marked": "We [all] agreed.",
+    "ru": "Мы все согласились."
+   },
+   {
+    "label": "в каждой",
+    "card": "adv051d",
+    "en": "She had a bag in each hand.",
+    "marked": "She had a bag in [each] hand.",
+    "ru": "У неё в каждой руке было по сумке."
+   },
+   {
+    "label": "почти",
+    "card": "adv051e",
+    "en": "I see him nearly every day.",
+    "marked": "I see him nearly [every] day.",
+    "ru": "Я вижу его почти каждый день."
+   },
+   {
+    "label": "каждый божий",
+    "card": "adv051f",
+    "en": "He calls every single day.",
+    "marked": "He calls [every single] day.",
+    "ru": "Он звонит каждый божий день."
+   }
+  ],
+  "trap": {
+   "text": "Not all — некоторые нет. None — никто.",
+   "text_marked": "Not all — некоторые нет. None — никто.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv051.png"
+ },
  "cards": [
   {
    "id": "adv051a",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "A",
    "title": "all в позиции наречия",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We all agreed.",
-     "ru": "Мы все согласились."
+     "ru": "Мы все согласились.",
+     "marked": "We [all] agreed."
     },
     {
      "en": "They're all here.",
-     "ru": "Они все здесь."
+     "ru": "Они все здесь.",
+     "marked": "They're [all] here."
     },
     {
      "en": "We've all been there.",
-     "ru": "Мы все через это проходили."
+     "ru": "Мы все через это проходили.",
+     "marked": "We've [all] been there."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv051b",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "B",
    "title": "all и everything / everybody",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Everyone was happy.",
-     "ru": "Все были счастливы."
+     "ru": "Все были счастливы.",
+     "marked": "[Everyone] was happy."
     },
     {
      "en": "Everything went wrong.",
-     "ru": "Всё пошло не так."
+     "ru": "Всё пошло не так.",
+     "marked": "[Everything] went wrong."
     },
     {
      "en": "All of us were happy. / We were all happy.",
-     "ru": "Мы все были счастливы."
+     "ru": "Мы все были счастливы.",
+     "marked": "[All of] us were happy. / We were [all] happy."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "adv051c",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "C",
    "title": "whole vs all",
    "level": "B2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "I spent the whole day at home.",
-     "ru": "Я весь день провёл дома."
+     "ru": "Я весь день провёл дома.",
+     "marked": "I spent [the whole] day at home."
     },
     {
      "en": "The whole of Texas was affected.",
-     "ru": "Пострадал весь Техас."
+     "ru": "Пострадал весь Техас.",
+     "marked": "[The whole] of Texas was affected."
     },
     {
      "en": "I ate the whole pizza.",
-     "ru": "Я съел всю пиццу."
+     "ru": "Я съел всю пиццу.",
+     "marked": "I ate [the whole] pizza."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv051d",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "D",
    "title": "each — каждый из двух",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "She had a bag in each hand.",
-     "ru": "У неё в каждой руке было по сумке."
+     "ru": "У неё в каждой руке было по сумке.",
+     "marked": "She had a bag in [each] hand."
     },
     {
      "en": "There are shops on each side of the street.",
-     "ru": "Магазины по обе стороны улицы."
+     "ru": "Магазины по обе стороны улицы.",
+     "marked": "There are shops on [each] side of the street."
     },
     {
      "en": "Each twin has their own room.",
-     "ru": "У каждого из близнецов своя комната."
+     "ru": "У каждого из близнецов своя комната.",
+     "marked": "[Each] twin has their own room."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "adv051e",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "E",
    "title": "every с almost, nearly",
    "level": "B2",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "Almost every house has a garden.",
-     "ru": "Почти у каждого дома есть сад."
+     "ru": "Почти у каждого дома есть сад.",
+     "marked": "Almost [every] house has a garden."
     },
     {
      "en": "I see him nearly every day.",
-     "ru": "Я вижу его почти каждый день."
+     "ru": "Я вижу его почти каждый день.",
+     "marked": "I see him nearly [every] day."
     },
     {
      "en": "Practically every student passed.",
-     "ru": "Практически все студенты сдали."
+     "ru": "Практически все студенты сдали.",
+     "marked": "Practically [every] student passed."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "adv051f",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "F",
    "title": "every single",
    "level": "B2",
@@ -213,15 +285,18 @@
    "examples": [
     {
      "en": "I read every single page.",
-     "ru": "Я прочитал каждую страницу до единой."
+     "ru": "Я прочитал каждую страницу до единой.",
+     "marked": "I read [every single] page."
     },
     {
      "en": "He calls every single day.",
-     "ru": "Он звонит каждый божий день."
+     "ru": "Он звонит каждый божий день.",
+     "marked": "He calls [every single] day."
     },
     {
      "en": "Every single person was there.",
-     "ru": "Пришли все до одного."
+     "ru": "Пришли все до одного.",
+     "marked": "[Every single] person was there."
     }
    ],
    "note": null,
@@ -245,6 +320,8 @@
   },
   {
    "id": "adv051g",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "G",
    "title": "not all ≠ none",
    "level": "B2",
@@ -253,15 +330,18 @@
    "examples": [
     {
      "en": "Not all students passed.",
-     "ru": "Сдали не все студенты."
+     "ru": "Сдали не все студенты.",
+     "marked": "[Not all] students passed."
     },
     {
      "en": "None of the students passed.",
-     "ru": "Никто из студентов не сдал."
+     "ru": "Никто из студентов не сдал.",
+     "marked": "[None] of the students passed."
     },
     {
      "en": "Not everyone likes jazz.",
-     "ru": "Не все любят джаз."
+     "ru": "Не все любят джаз.",
+     "marked": "[Not everyone] likes jazz."
     }
    ],
    "note": null,
@@ -285,6 +365,8 @@
   },
   {
    "id": "adv051h",
+   "kind": "card",
+   "topic": "adv051",
    "letter": "H",
    "title": "every now and then, every few days",
    "level": "B1",
@@ -293,15 +375,18 @@
    "examples": [
     {
      "en": "We meet every now and then.",
-     "ru": "Мы время от времени видимся."
+     "ru": "Мы время от времени видимся.",
+     "marked": "We meet [every] now and then."
     },
     {
      "en": "I water it every few days.",
-     "ru": "Я поливаю его раз в несколько дней."
+     "ru": "Я поливаю его раз в несколько дней.",
+     "marked": "I water it [every] [few] days."
     },
     {
      "en": "Every so often he calls.",
-     "ru": "Время от времени он звонит."
+     "ru": "Время от времени он звонит.",
+     "marked": "[Every] [so] often he calls."
     }
    ],
    "note": null,

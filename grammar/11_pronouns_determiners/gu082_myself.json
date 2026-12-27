@@ -6,9 +6,56 @@
  "en": "myself / by myself",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu082_myself.json",
+ "lesson": {
+  "id": "gu082",
+  "kind": "topic",
+  "title": "myself, by myself",
+  "form": "myself · yourself · each other",
+  "idea": "-self — сам себя или «сам, без помощи». each other — друг друга.",
+  "rows": [
+   {
+    "label": "себя",
+    "card": "gu082a",
+    "en": "I cut myself.",
+    "marked": "I cut [myself].",
+    "ru": "Я порезался."
+   },
+   {
+    "label": "сам",
+    "card": "gu082d",
+    "en": "I fixed it myself.",
+    "marked": "I fixed it [myself].",
+    "ru": "Я сам это починил."
+   },
+   {
+    "label": "одна",
+    "card": "gu082e",
+    "en": "She lives by herself.",
+    "marked": "She lives by [herself].",
+    "ru": "Она живёт одна."
+   },
+   {
+    "label": "друг друга",
+    "card": "gu082c",
+    "en": "They love each other.",
+    "marked": "They love [each other].",
+    "ru": "Они любят друг друга."
+   }
+  ],
+  "trap": {
+   "text": "С feel, relax, wash -self не нужен: ✗ I feel myself good.",
+   "text_marked": "С feel, relax, wash -self не нужен: ✗ I feel myself good.",
+   "en": "I feel good.",
+   "marked": "I _feel_ good.",
+   "ru": "Я хорошо себя чувствую."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu082.png"
+ },
  "cards": [
   {
    "id": "gu082a",
+   "kind": "card",
+   "topic": "gu082",
    "letter": "A",
    "title": "myself, yourself…: сам себя",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I cut myself.",
-     "ru": "Я порезался."
+     "ru": "Я порезался.",
+     "marked": "I cut [myself]."
     },
     {
      "en": "Help yourself!",
-     "ru": "Угощайся!"
+     "ru": "Угощайся!",
+     "marked": "Help [yourself]!"
     },
     {
      "en": "They enjoyed themselves.",
-     "ru": "Они хорошо провели время."
+     "ru": "Они хорошо провели время.",
+     "marked": "They enjoyed [themselves]."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu082b",
+   "kind": "card",
+   "topic": "gu082",
    "letter": "B",
    "title": "Без -self: wash, dress, relax, feel",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I got up and got dressed.",
-     "ru": "Я встал и оделся."
+     "ru": "Я встал и оделся.",
+     "marked": "I got up and got dressed."
     },
     {
      "en": "Try to relax.",
-     "ru": "Постарайся расслабиться."
+     "ru": "Постарайся расслабиться.",
+     "marked": "Try to relax."
     },
     {
      "en": "I feel great.",
-     "ru": "Я чувствую себя отлично."
+     "ru": "Я чувствую себя отлично.",
+     "marked": "I feel great."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu082c",
+   "kind": "card",
+   "topic": "gu082",
    "letter": "C",
    "title": "each other: друг друга",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "They love each other.",
-     "ru": "Они любят друг друга."
+     "ru": "Они любят друг друга.",
+     "marked": "They love [each other]."
     },
     {
      "en": "We don't know each other well.",
-     "ru": "Мы плохо знаем друг друга."
+     "ru": "Мы плохо знаем друг друга.",
+     "marked": "We don't know [each other] well."
     },
     {
      "en": "They looked at each other.",
-     "ru": "Они посмотрели друг на друга."
+     "ru": "Они посмотрели друг на друга.",
+     "marked": "They looked at [each other]."
     }
    ],
    "note": "themselves ≠ each other: They looked at themselves — каждый на себя.",
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu082d",
+   "kind": "card",
+   "topic": "gu082",
    "letter": "D",
    "title": "-self для усиления: сам",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I fixed it myself.",
-     "ru": "Я сам это починил."
+     "ru": "Я сам это починил.",
+     "marked": "I fixed it [myself]."
     },
     {
      "en": "The manager himself apologised.",
-     "ru": "Сам менеджер извинился."
+     "ru": "Сам менеджер извинился.",
+     "marked": "The manager [himself] apologised."
     },
     {
      "en": "Did you make this yourself?",
-     "ru": "Ты сам это сделал?"
+     "ru": "Ты сам это сделал?",
+     "marked": "Did you make this [yourself]?"
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu082e",
+   "kind": "card",
+   "topic": "gu082",
    "letter": "E",
    "title": "by myself: один, без помощи",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "She lives by herself.",
-     "ru": "Она живёт одна."
+     "ru": "Она живёт одна.",
+     "marked": "She lives by [herself]."
     },
     {
      "en": "I can do it by myself.",
-     "ru": "Я справлюсь сам."
+     "ru": "Я справлюсь сам.",
+     "marked": "I can do it by [myself]."
     },
     {
      "en": "Don't walk home by yourself.",
-     "ru": "Не иди домой один."
+     "ru": "Не иди домой один.",
+     "marked": "Don't walk home by [yourself]."
     }
    ],
    "note": null,

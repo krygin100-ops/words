@@ -6,9 +6,56 @@
  "en": "had better / it's time",
  "section": "modals",
  "file": "04_modals/gu035_had_better_its_time.json",
+ "lesson": {
+  "id": "gu035",
+  "kind": "topic",
+  "title": "had better и it's time",
+  "form": "'d better + глагол · it's time",
+  "idea": "'d better — сделай, а то будет хуже. it's time — пора.",
+  "rows": [
+   {
+    "label": "лучше бы",
+    "card": "gu035a",
+    "en": "I'd better go now.",
+    "marked": "I_'d better go_ now.",
+    "ru": "Пожалуй, мне пора."
+   },
+   {
+    "label": "срочно",
+    "card": "gu035b",
+    "en": "You'd better take your medicine now.",
+    "marked": "You_'d better take_ your medicine now.",
+    "ru": "Тебе лучше принять лекарство сейчас."
+   },
+   {
+    "label": "давно пора",
+    "card": "gu035c",
+    "en": "It's time we went home.",
+    "marked": "It_'s_ time we _went_ home.",
+    "ru": "Нам пора домой."
+   },
+   {
+    "label": "пора",
+    "card": "gu035d",
+    "en": "It's time to go.",
+    "marked": "It_'s_ time _to go_.",
+    "ru": "Пора идти."
+   }
+  ],
+  "trap": {
+   "text": "После better нет to, и had тут не прошлое: You'd better go.",
+   "text_marked": "После better нет to, и had тут не прошлое: You_'d better go_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu035.png"
+ },
  "cards": [
   {
    "id": "gu035a",
+   "kind": "card",
+   "topic": "gu035",
    "letter": "A",
    "title": "had better: лучше бы (иначе плохо)",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You'd better hurry, or you'll miss the bus.",
-     "ru": "Тебе лучше поторопиться, а то опоздаешь на автобус."
+     "ru": "Тебе лучше поторопиться, а то опоздаешь на автобус.",
+     "marked": "You_'d better hurry_, or you_'ll miss_ the bus."
     },
     {
      "en": "We'd better not tell her.",
-     "ru": "Ей лучше не говорить."
+     "ru": "Ей лучше не говорить.",
+     "marked": "We_'d better not tell_ her."
     },
     {
      "en": "I'd better go now.",
-     "ru": "Пожалуй, мне пора."
+     "ru": "Пожалуй, мне пора.",
+     "marked": "I_'d better go_ now."
     }
    ],
    "note": "had better — о настоящем и будущем, несмотря на had. После него без to.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu035b",
+   "kind": "card",
+   "topic": "gu035",
    "letter": "B",
    "title": "had better или should",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "You should exercise more.",
-     "ru": "Тебе стоит больше заниматься спортом."
+     "ru": "Тебе стоит больше заниматься спортом.",
+     "marked": "You _should exercise_ more."
     },
     {
      "en": "You'd better take your medicine now.",
-     "ru": "Тебе лучше принять лекарство сейчас."
+     "ru": "Тебе лучше принять лекарство сейчас.",
+     "marked": "You_'d better take_ your medicine now."
     },
     {
      "en": "It's cold. You'd better wear a coat.",
-     "ru": "Холодно. Надень лучше пальто."
+     "ru": "Холодно. Надень лучше пальто.",
+     "marked": "It_'s_ cold. You_'d better wear_ a coat."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu035c",
+   "kind": "card",
+   "topic": "gu035",
    "letter": "C",
    "title": "It's time + Past Simple",
    "level": "B2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "It's time we went home.",
-     "ru": "Нам пора домой."
+     "ru": "Нам пора домой.",
+     "marked": "It_'s_ time we _went_ home."
     },
     {
      "en": "It's about time you got a job.",
-     "ru": "Тебе давно пора найти работу."
+     "ru": "Тебе давно пора найти работу.",
+     "marked": "It_'s_ about time you _got_ a job."
     },
     {
      "en": "It's high time they fixed the road.",
-     "ru": "Давно пора отремонтировать дорогу."
+     "ru": "Давно пора отремонтировать дорогу.",
+     "marked": "It_'s_ high time they _fixed_ the road."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu035d",
+   "kind": "card",
+   "topic": "gu035",
    "letter": "D",
    "title": "It's time to + V",
    "level": "A2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "It's time to go.",
-     "ru": "Пора идти."
+     "ru": "Пора идти.",
+     "marked": "It_'s_ time _to go_."
     },
     {
      "en": "It's time for bed.",
-     "ru": "Пора спать."
+     "ru": "Пора спать.",
+     "marked": "It_'s_ time for bed."
     },
     {
      "en": "It's time for a change.",
-     "ru": "Пора что-то менять."
+     "ru": "Пора что-то менять.",
+     "marked": "It_'s_ time for a change."
     }
    ],
    "note": null,

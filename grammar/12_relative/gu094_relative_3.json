@@ -6,9 +6,56 @@
  "en": "relative clauses (3)",
  "section": "relative",
  "file": "12_relative/gu094_relative_3.json",
+ "lesson": {
+  "id": "gu094",
+  "kind": "topic",
+  "title": "whose, whom, where",
+  "form": "whose · where · the way",
+  "idea": "Чей, где, когда, как: без лишнего «который».",
+  "rows": [
+   {
+    "label": "чей",
+    "card": "gu094a",
+    "en": "I have a friend whose dad is a pilot.",
+    "marked": "I have a friend [whose] dad is a pilot.",
+    "ru": "У меня есть друг, чей папа — пилот."
+   },
+   {
+    "label": "где",
+    "card": "gu094c",
+    "en": "I know a place where we can eat.",
+    "marked": "I know a place [where] we can eat.",
+    "ru": "Я знаю место, где можно поесть."
+   },
+   {
+    "label": "почему",
+    "card": "gu094d",
+    "en": "That's the reason (why) I left.",
+    "marked": "[That]'s [the reason] ([why]) I left.",
+    "ru": "Вот почему я ушёл."
+   },
+   {
+    "label": "то, как",
+    "card": "gu094e",
+    "en": "I like the way you smile.",
+    "marked": "I like [the way] you smile.",
+    "ru": "Мне нравится, как ты улыбаешься."
+   }
+  ],
+  "trap": {
+   "text": "✗ the way how you smile.",
+   "text_marked": "✗ the way how you smile.",
+   "en": "the way you smile",
+   "marked": "[the way] you smile",
+   "ru": "то, как ты улыбаешься"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu094.png"
+ },
  "cards": [
   {
    "id": "gu094a",
+   "kind": "card",
+   "topic": "gu094",
    "letter": "A",
    "title": "whose — чей",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I have a friend whose dad is a pilot.",
-     "ru": "У меня есть друг, чей папа — пилот."
+     "ru": "У меня есть друг, чей папа — пилот.",
+     "marked": "I have a friend [whose] dad is a pilot."
     },
     {
      "en": "The woman whose car was stolen called the police.",
-     "ru": "Женщина, у которой угнали машину, позвонила в полицию."
+     "ru": "Женщина, у которой угнали машину, позвонила в полицию.",
+     "marked": "The woman [whose] car was stolen called the police."
     },
     {
      "en": "That's the guy whose wife is a singer.",
-     "ru": "Это парень, у которого жена певица."
+     "ru": "Это парень, у которого жена певица.",
+     "marked": "[That]'s the guy [whose] wife is a singer."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu094b",
+   "kind": "card",
+   "topic": "gu094",
    "letter": "B",
    "title": "whom — официальный вариант who",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The man to whom I spoke was polite.",
-     "ru": "Мужчина, с которым я говорил, был вежлив."
+     "ru": "Мужчина, с которым я говорил, был вежлив.",
+     "marked": "The man [to whom] I spoke was polite."
     },
     {
      "en": "The person (who) I spoke to was polite.",
-     "ru": "Человек, с которым я говорил, был вежлив."
+     "ru": "Человек, с которым я говорил, был вежлив.",
+     "marked": "The person ([who]) I spoke to was polite."
     },
     {
      "en": "To whom it may concern",
-     "ru": "Для предъявления по месту требования"
+     "ru": "Для предъявления по месту требования",
+     "marked": "[To whom] it may concern"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu094c",
+   "kind": "card",
+   "topic": "gu094",
    "letter": "C",
    "title": "where — где",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "This is the hotel where we stayed.",
-     "ru": "Это отель, в котором мы останавливались."
+     "ru": "Это отель, в котором мы останавливались.",
+     "marked": "This is the hotel [where] we stayed."
     },
     {
      "en": "I know a place where we can eat.",
-     "ru": "Я знаю место, где можно поесть."
+     "ru": "Я знаю место, где можно поесть.",
+     "marked": "I know a place [where] we can eat."
     },
     {
      "en": "The town where I was born is small.",
-     "ru": "Город, где я родился, маленький."
+     "ru": "Город, где я родился, маленький.",
+     "marked": "The town [where] I was born is small."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu094d",
+   "kind": "card",
+   "topic": "gu094",
    "letter": "D",
    "title": "when и why",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I remember the day (when) we met.",
-     "ru": "Я помню день, когда мы познакомились."
+     "ru": "Я помню день, когда мы познакомились.",
+     "marked": "I remember [the day] (when) we met."
     },
     {
      "en": "That's the reason (why) I left.",
-     "ru": "Вот почему я ушёл."
+     "ru": "Вот почему я ушёл.",
+     "marked": "[That]'s [the reason] ([why]) I left."
     },
     {
      "en": "Summer is the time (when) everyone travels.",
-     "ru": "Лето — время, когда все путешествуют."
+     "ru": "Лето — время, когда все путешествуют.",
+     "marked": "Summer is the time (when) everyone travels."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu094e",
+   "kind": "card",
+   "topic": "gu094",
    "letter": "E",
    "title": "the last time I…, the way you…: без «который»",
    "level": "B1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "The last time I saw him, he was happy.",
-     "ru": "Когда я видел его в последний раз, он был счастлив."
+     "ru": "Когда я видел его в последний раз, он был счастлив.",
+     "marked": "[The last time] I saw him, he was happy."
     },
     {
      "en": "I like the way you smile.",
-     "ru": "Мне нравится, как ты улыбаешься."
+     "ru": "Мне нравится, как ты улыбаешься.",
+     "marked": "I like [the way] you smile."
     },
     {
      "en": "I'll never forget the day we met.",
-     "ru": "Никогда не забуду день, когда мы встретились."
+     "ru": "Никогда не забуду день, когда мы встретились.",
+     "marked": "I'll never forget [the day] we met."
     }
    ],
    "note": "Нельзя: the way how you smile.",

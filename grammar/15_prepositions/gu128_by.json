@@ -6,9 +6,56 @@
  "en": "by",
  "section": "preps",
  "file": "15_prepositions/gu128_by.json",
+ "lesson": {
+  "id": "gu128",
+  "kind": "topic",
+  "title": "by",
+  "form": "by bus · by Friday · by me",
+  "idea": "by — способ, автор, рядом, на сколько.",
+  "rows": [
+   {
+    "label": "способ",
+    "card": "gu128a",
+    "en": "Send it by email.",
+    "marked": "Send it [by] email.",
+    "ru": "Пришли по электронной почте."
+   },
+   {
+    "label": "автор",
+    "card": "gu128b",
+    "en": "A painting by Monet.",
+    "marked": "A painting [by] Monet.",
+    "ru": "Картина Моне."
+   },
+   {
+    "label": "рядом",
+    "card": "gu128c",
+    "en": "Come and sit by me.",
+    "marked": "Come and sit [by] me.",
+    "ru": "Сядь рядом со мной."
+   },
+   {
+    "label": "на сколько",
+    "card": "gu128d",
+    "en": "I missed the bus by a minute.",
+    "marked": "I missed the bus [by] a minute.",
+    "ru": "Я опоздал на автобус на минуту."
+   }
+  ],
+  "trap": {
+   "text": "by bus, но on the bus. Чем — with: with a key.",
+   "text_marked": "by bus, но on [the] bus. Чем — with: [with] a key.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu128.png"
+ },
  "cards": [
   {
    "id": "gu128a",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "A",
    "title": "by — способ передвижения и связи",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I go to work by bus.",
-     "ru": "Я езжу на работу на автобусе."
+     "ru": "Я езжу на работу на автобусе.",
+     "marked": "I go to work [by] bus."
     },
     {
      "en": "Send it by email.",
-     "ru": "Пришли по электронной почте."
+     "ru": "Пришли по электронной почте.",
+     "marked": "Send it [by] email."
     },
     {
      "en": "Can I pay by card?",
-     "ru": "Можно оплатить картой?"
+     "ru": "Можно оплатить картой?",
+     "marked": "Can I pay [by] card?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu128b",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "B",
    "title": "by — автор, исполнитель",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's a song by Taylor Swift.",
-     "ru": "Это песня Тейлор Свифт."
+     "ru": "Это песня Тейлор Свифт.",
+     "marked": "It's a song [by] Taylor Swift."
     },
     {
      "en": "A painting by Monet.",
-     "ru": "Картина Моне."
+     "ru": "Картина Моне.",
+     "marked": "A painting [by] Monet."
     },
     {
      "en": "The window was broken by a ball.",
-     "ru": "Окно разбили мячом."
+     "ru": "Окно разбили мячом.",
+     "marked": "The window was broken [by] a ball."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu128c",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "C",
    "title": "by — рядом",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Come and sit by me.",
-     "ru": "Сядь рядом со мной."
+     "ru": "Сядь рядом со мной.",
+     "marked": "Come and sit [by] me."
     },
     {
      "en": "We have a house by the sea.",
-     "ru": "У нас дом у моря."
+     "ru": "У нас дом у моря.",
+     "marked": "We have a house [by] the sea."
     },
     {
      "en": "She was standing by the window.",
-     "ru": "Она стояла у окна."
+     "ru": "Она стояла у окна.",
+     "marked": "She was standing [by] the window."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu128d",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "D",
    "title": "by — на сколько",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Prices went up by 10%.",
-     "ru": "Цены выросли на 10%."
+     "ru": "Цены выросли на 10%.",
+     "marked": "Prices went up [by] 10%."
     },
     {
      "en": "We won by two goals.",
-     "ru": "Мы выиграли с разницей в два гола."
+     "ru": "Мы выиграли с разницей в два гола.",
+     "marked": "We won [by] two goals."
     },
     {
      "en": "I missed the bus by a minute.",
-     "ru": "Я опоздал на автобус на минуту."
+     "ru": "Я опоздал на автобус на минуту.",
+     "marked": "I missed the bus [by] a minute."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu128e",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "E",
    "title": "by mistake, by chance, by heart",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I took your pen by mistake.",
-     "ru": "Я взял твою ручку по ошибке."
+     "ru": "Я взял твою ручку по ошибке.",
+     "marked": "I took your pen [by] mistake."
     },
     {
      "en": "We met by chance.",
-     "ru": "Мы встретились случайно."
+     "ru": "Мы встретились случайно.",
+     "marked": "We met [by] chance."
     },
     {
      "en": "Learn it by heart.",
-     "ru": "Выучи наизусть."
+     "ru": "Выучи наизусть.",
+     "marked": "Learn it [by] heart."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu128f",
+   "kind": "card",
+   "topic": "gu128",
    "letter": "F",
    "title": "by car, но in my car; с ключом — with",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "We went by car. / We went in my car.",
-     "ru": "Мы поехали на машине. / Мы поехали на моей машине."
+     "ru": "Мы поехали на машине. / Мы поехали на моей машине.",
+     "marked": "We went [by] car. / We went [in] my car."
     },
     {
      "en": "I came on the 6:45 train.",
-     "ru": "Я приехал поездом в 6:45."
+     "ru": "Я приехал поездом в 6:45.",
+     "marked": "I came [on] the 6:45 train."
     },
     {
      "en": "He opened the door with a key.",
-     "ru": "Он открыл дверь ключом."
+     "ru": "Он открыл дверь ключом.",
+     "marked": "He opened the door [with] a key."
     }
    ],
    "note": "by — кто сделал, with — чем: opened by the guard with a key.",

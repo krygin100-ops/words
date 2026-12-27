@@ -6,9 +6,56 @@
  "en": "wh-questions",
  "section": "questions",
  "file": "08_questions/adv026_wh_questions.json",
+ "lesson": {
+  "id": "adv026",
+  "kind": "topic",
+  "title": "Вопросы с who, whom, which, how, whose",
+  "form": "which · what like · whose",
+  "idea": "Маленькие слова, которые меняют вопрос.",
+  "rows": [
+   {
+    "label": "из этих",
+    "card": "adv026c",
+    "en": "Which of these is yours?",
+    "marked": "[Which] of these _is_ yours?",
+    "ru": "Какой из них твой?"
+   },
+   {
+    "label": "как так",
+    "card": "adv026b",
+    "en": "How come you're so late?",
+    "marked": "[How come] you_'re_ [so] late?",
+    "ru": "Как так вышло, что ты так поздно?"
+   },
+   {
+    "label": "какой он",
+    "card": "adv026g",
+    "en": "What's your new boss like?",
+    "marked": "What_'s_ your new boss like?",
+    "ru": "Какой у тебя новый начальник?"
+   },
+   {
+    "label": "чей",
+    "card": "adv026h",
+    "en": "Whose is this?",
+    "marked": "[Whose] _is_ this?",
+    "ru": "Это чьё?"
+   }
+  ],
+  "trap": {
+   "text": "«Какой он?» — ✗ How is he like?",
+   "text_marked": "«Какой он?» — ✗ How is he like?",
+   "en": "What's he like?",
+   "marked": "_What's_ he [like]?",
+   "ru": "Какой он?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv026.png"
+ },
  "cards": [
   {
    "id": "adv026a",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "A",
    "title": "Вопрос-утверждение в речи",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You're coming tonight?",
-     "ru": "Ты придёшь вечером?"
+     "ru": "Ты придёшь вечером?",
+     "marked": "You_'re coming_ tonight?"
     },
     {
      "en": "She said that?",
-     "ru": "Она так сказала?"
+     "ru": "Она так сказала?",
+     "marked": "She _said_ that?"
     },
     {
      "en": "You've never seen snow?",
-     "ru": "Ты никогда не видел снег?"
+     "ru": "Ты никогда не видел снег?",
+     "marked": "You_'ve_ never _seen_ snow?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv026b",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "B",
    "title": "Короткие вопросы-уточнения",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I've got lots to do. — Like what?",
-     "ru": "У меня куча дел. — Например?"
+     "ru": "У меня куча дел. — Например?",
+     "marked": "I_'ve got_ lots _to do_. — Like what?"
     },
     {
      "en": "She's a vegetarian now. — Since when?",
-     "ru": "Она теперь вегетарианка. — С каких пор?"
+     "ru": "Она теперь вегетарианка. — С каких пор?",
+     "marked": "She_'s_ a vegetarian now. — Since when?"
     },
     {
      "en": "How come you're so late?",
-     "ru": "Как так вышло, что ты так поздно?"
+     "ru": "Как так вышло, что ты так поздно?",
+     "marked": "[How come] you_'re_ [so] late?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv026c",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "C",
    "title": "what / which: выбор",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Which color do you want, red or blue?",
-     "ru": "Какой цвет хочешь, красный или синий?"
+     "ru": "Какой цвет хочешь, красный или синий?",
+     "marked": "[Which] color _do_ you _want_, red or blue?"
     },
     {
      "en": "What's your favourite color?",
-     "ru": "Какой твой любимый цвет?"
+     "ru": "Какой твой любимый цвет?",
+     "marked": "What_'s_ your favourite color?"
     },
     {
      "en": "Which of these is yours?",
-     "ru": "Какой из них твой?"
+     "ru": "Какой из них твой?",
+     "marked": "[Which] of these _is_ yours?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv026d",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "D",
    "title": "How + прилагательное / наречие",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "How far is the airport?",
-     "ru": "Далеко до аэропорта?"
+     "ru": "Далеко до аэропорта?",
+     "marked": "How far _is_ the airport?"
     },
     {
      "en": "How often do you exercise?",
-     "ru": "Как часто ты занимаешься спортом?"
+     "ru": "Как часто ты занимаешься спортом?",
+     "marked": "How often _do_ you _exercise_?"
     },
     {
      "en": "How long does it take?",
-     "ru": "Сколько это займёт времени?"
+     "ru": "Сколько это займёт времени?",
+     "marked": "How long _does_ it _take_?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv026e",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "E",
    "title": "who, whom, which: тонкости",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Who did you meet? (Whom — формально)",
-     "ru": "С кем ты встретился?"
+     "ru": "С кем ты встретился?",
+     "marked": "Who _did_ you _meet_? (Whom — формально)"
     },
     {
      "en": "To whom should I send this?",
-     "ru": "Кому мне это отправить?"
+     "ru": "Кому мне это отправить?",
+     "marked": "To whom _should_ I _send_ this?"
     },
     {
      "en": "Which of you wants to go first?",
-     "ru": "Кто из вас хочет первым?"
+     "ru": "Кто из вас хочет первым?",
+     "marked": "[Which] of you _wants_ to go first?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv026f",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "F",
    "title": "Who / What + глагол в ед. ч.",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Who wants coffee?",
-     "ru": "Кто хочет кофе?"
+     "ru": "Кто хочет кофе?",
+     "marked": "Who _wants_ coffee?"
     },
     {
      "en": "What's there to do here?",
-     "ru": "Чем тут можно заняться?"
+     "ru": "Чем тут можно заняться?",
+     "marked": "What_'s_ there to do here?"
     },
     {
      "en": "Who's coming tonight?",
-     "ru": "Кто придёт вечером?"
+     "ru": "Кто придёт вечером?",
+     "marked": "Who_'s coming_ tonight?"
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv026g",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "G",
    "title": "What's it like? и How is it?",
    "level": "A2",
@@ -257,19 +334,23 @@
    "examples": [
     {
      "en": "What's your new boss like?",
-     "ru": "Какой у тебя новый начальник?"
+     "ru": "Какой у тебя новый начальник?",
+     "marked": "What_'s_ your new boss like?"
     },
     {
      "en": "How's your mum?",
-     "ru": "Как твоя мама?"
+     "ru": "Как твоя мама?",
+     "marked": "How_'s_ your mum?"
     },
     {
      "en": "What does he look like?",
-     "ru": "Как он выглядит?"
+     "ru": "Как он выглядит?",
+     "marked": "What _does_ he _look_ like?"
     },
     {
      "en": "What was the weather like?",
-     "ru": "Какая была погода?"
+     "ru": "Какая была погода?",
+     "marked": "What _was_ the weather like?"
     }
    ],
    "note": "Нельзя: How is he like?",
@@ -297,6 +378,8 @@
   },
   {
    "id": "adv026h",
+   "kind": "card",
+   "topic": "adv026",
    "letter": "H",
    "title": "Whose is this?: чьё",
    "level": "A2",
@@ -305,15 +388,18 @@
    "examples": [
     {
      "en": "Whose phone is this?",
-     "ru": "Чей это телефон?"
+     "ru": "Чей это телефон?",
+     "marked": "[Whose] phone _is_ this?"
     },
     {
      "en": "Whose is this?",
-     "ru": "Это чьё?"
+     "ru": "Это чьё?",
+     "marked": "[Whose] _is_ this?"
     },
     {
      "en": "Whose turn is it?",
-     "ru": "Чья очередь?"
+     "ru": "Чья очередь?",
+     "marked": "[Whose] turn _is_ it?"
     }
    ],
    "note": null,

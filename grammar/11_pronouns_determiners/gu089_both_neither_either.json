@@ -6,9 +6,56 @@
  "en": "both / neither / either",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu089_both_neither_either.json",
+ "lesson": {
+  "id": "gu089",
+  "kind": "topic",
+  "title": "both, neither, either",
+  "form": "both · either · neither",
+  "idea": "Когда их ровно два: оба, любой из двух, ни один.",
+  "rows": [
+   {
+    "label": "оба",
+    "card": "gu089a",
+    "en": "Both of us were late.",
+    "marked": "[Both] of us were late.",
+    "ru": "Мы оба опоздали."
+   },
+   {
+    "label": "любой",
+    "card": "gu089c",
+    "en": "You can take either bus.",
+    "marked": "You can take [either] bus.",
+    "ru": "Можешь сесть на любой из двух автобусов."
+   },
+   {
+    "label": "ни один",
+    "card": "gu089b",
+    "en": "Neither of them came.",
+    "marked": "[Neither] of them came.",
+    "ru": "Ни один из них не пришёл."
+   },
+   {
+    "label": "после be",
+    "card": "gu089d",
+    "en": "They're both doctors.",
+    "marked": "They're [both] doctors.",
+    "ru": "Они оба врачи."
+   }
+  ],
+  "trap": {
+   "text": "neither уже отрицание: Neither of them came, не didn't come.",
+   "text_marked": "neither уже отрицание: Neither of them _came_, не didn't come.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu089.png"
+ },
  "cards": [
   {
    "id": "gu089a",
+   "kind": "card",
+   "topic": "gu089",
    "letter": "A",
    "title": "both: оба",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Both my parents are teachers.",
-     "ru": "Мои родители оба учителя."
+     "ru": "Мои родители оба учителя.",
+     "marked": "[Both] my parents are teachers."
     },
     {
      "en": "Both of us were late.",
-     "ru": "Мы оба опоздали."
+     "ru": "Мы оба опоздали.",
+     "marked": "[Both] of us were late."
     },
     {
      "en": "She speaks both English and French.",
-     "ru": "Она говорит и по-английски, и по-французски."
+     "ru": "Она говорит и по-английски, и по-французски.",
+     "marked": "She speaks [both] English and French."
     }
    ],
    "note": "Артикль перед both не нужен: both the books или both books (не the both books).",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu089b",
+   "kind": "card",
+   "topic": "gu089",
    "letter": "B",
    "title": "neither: ни тот, ни другой",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Neither answer is correct.",
-     "ru": "Ни один из двух ответов не верен."
+     "ru": "Ни один из двух ответов не верен.",
+     "marked": "[Neither] answer is correct."
     },
     {
      "en": "Neither of them came.",
-     "ru": "Ни один из них не пришёл."
+     "ru": "Ни один из них не пришёл.",
+     "marked": "[Neither] of them came."
     },
     {
      "en": "It's neither cheap nor good.",
-     "ru": "Это ни дёшево, ни хорошо."
+     "ru": "Это ни дёшево, ни хорошо.",
+     "marked": "It's [neither] cheap [nor] good."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu089c",
+   "kind": "card",
+   "topic": "gu089",
    "letter": "C",
    "title": "either: любой из двух",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You can take either bus.",
-     "ru": "Можешь сесть на любой из двух автобусов."
+     "ru": "Можешь сесть на любой из двух автобусов.",
+     "marked": "You can take [either] bus."
     },
     {
      "en": "I don't like either of them.",
-     "ru": "Мне не нравится ни один из них."
+     "ru": "Мне не нравится ни один из них.",
+     "marked": "I don't like [either] of them."
     },
     {
      "en": "You can pay either by card or in cash.",
-     "ru": "Можно заплатить или картой, или наличными."
+     "ru": "Можно заплатить или картой, или наличными.",
+     "marked": "You can pay [either] by card or in cash."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu089d",
+   "kind": "card",
+   "topic": "gu089",
    "letter": "D",
    "title": "Место both: после be и вспомогательного",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "They're both doctors.",
-     "ru": "Они оба врачи."
+     "ru": "Они оба врачи.",
+     "marked": "They're [both] doctors."
     },
     {
      "en": "We've both been there.",
-     "ru": "Мы оба там были."
+     "ru": "Мы оба там были.",
+     "marked": "We've [both] been there."
     },
     {
      "en": "My brothers both live in Texas.",
-     "ru": "Мои братья оба живут в Техасе."
+     "ru": "Мои братья оба живут в Техасе.",
+     "marked": "My brothers [both] live in Texas."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu089e",
+   "kind": "card",
+   "topic": "gu089",
    "letter": "E",
    "title": "both / either / neither (2) — all / any / none (больше)",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "There are two hotels. You can stay at either of them.",
-     "ru": "Тут два отеля. Можешь остановиться в любом из двух."
+     "ru": "Тут два отеля. Можешь остановиться в любом из двух.",
+     "marked": "There are two hotels. You can stay at [either] of them."
     },
     {
      "en": "There are many hotels. You can stay at any of them.",
-     "ru": "Тут много отелей. Можешь остановиться в любом."
+     "ru": "Тут много отелей. Можешь остановиться в любом.",
+     "marked": "There are many hotels. You can stay at [any] of them."
     },
     {
      "en": "Neither of my parents smokes. / None of my friends smoke.",
-     "ru": "Ни один из моих родителей не курит. / Никто из моих друзей не курит."
+     "ru": "Ни один из моих родителей не курит. / Никто из моих друзей не курит.",
+     "marked": "[Neither] of my parents smokes. / [None] of my friends smoke."
     }
    ],
    "note": null,

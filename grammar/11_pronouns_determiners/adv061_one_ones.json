@@ -6,9 +6,56 @@
  "en": "one / ones",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv061_one_ones.json",
+ "lesson": {
+  "id": "adv061",
+  "kind": "topic",
+  "title": "one и ones",
+  "form": "the blue one · the ones",
+  "idea": "one и ones вместо повтора: «тот, который».",
+  "rows": [
+   {
+    "label": "какой",
+    "card": "adv061a",
+    "en": "Which one do you want?",
+    "marked": "Which [one] do you want?",
+    "ru": "Какой ты хочешь?"
+   },
+   {
+    "label": "не штуки",
+    "card": "adv061b",
+    "en": "Red wine or white? — White, please.",
+    "marked": "Red wine or white? — White, please.",
+    "ru": "Красное вино или белое? — Белое."
+   },
+   {
+    "label": "твой",
+    "card": "adv061d",
+    "en": "I forgot my pen. Can I use yours?",
+    "marked": "I forgot my pen. Can I use [yours]?",
+    "ru": "Я забыл ручку. Можно твою?"
+   },
+   {
+    "label": "тот, что",
+    "card": "adv061e",
+    "en": "I like the ones you bought.",
+    "marked": "I like the [ones] you bought.",
+    "ru": "Мне нравятся те, что ты купил."
+   }
+  ],
+  "trap": {
+   "text": "✗ my one.",
+   "text_marked": "✗ my one.",
+   "en": "Yours is new, mine is old.",
+   "marked": "Yours is new, [mine] is old.",
+   "ru": "Твой новый, мой старый."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv061.png"
+ },
  "cards": [
   {
    "id": "adv061a",
+   "kind": "card",
+   "topic": "adv061",
    "letter": "A",
    "title": "one / ones вместо повтора",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I don't like this shirt. Show me the blue one.",
-     "ru": "Мне не нравится эта рубашка. Покажите синюю."
+     "ru": "Мне не нравится эта рубашка. Покажите синюю.",
+     "marked": "I don't like this shirt. Show me the blue [one]."
     },
     {
      "en": "These shoes are old. I need new ones.",
-     "ru": "Эти туфли старые. Мне нужны новые."
+     "ru": "Эти туфли старые. Мне нужны новые.",
+     "marked": "These shoes are old. I need new [ones]."
     },
     {
      "en": "Which one do you want?",
-     "ru": "Какой ты хочешь?"
+     "ru": "Какой ты хочешь?",
+     "marked": "Which [one] do you want?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv061b",
+   "kind": "card",
+   "topic": "adv061",
    "letter": "B",
    "title": "one — не для неисчисляемых",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I need some milk. Do you have any?",
-     "ru": "Мне нужно молоко. У тебя есть?"
+     "ru": "Мне нужно молоко. У тебя есть?",
+     "marked": "I need [some] milk. Do you have any?"
     },
     {
      "en": "Red wine or white? — White, please.",
-     "ru": "Красное вино или белое? — Белое."
+     "ru": "Красное вино или белое? — Белое.",
+     "marked": "Red wine or white? — White, please."
     },
     {
      "en": "I like this music more than that.",
-     "ru": "Эта музыка мне нравится больше той."
+     "ru": "Эта музыка мне нравится больше той.",
+     "marked": "I like this music more than that."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv061c",
+   "kind": "card",
+   "topic": "adv061",
    "letter": "C",
    "title": "one: любой человек (официально)",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "One should always be polite.",
-     "ru": "Всегда следует быть вежливым."
+     "ru": "Всегда следует быть вежливым.",
+     "marked": "[One] should always be polite."
     },
     {
      "en": "You never know.",
-     "ru": "Никогда не знаешь."
+     "ru": "Никогда не знаешь.",
+     "marked": "You never know."
     },
     {
      "en": "One can't be too careful.",
-     "ru": "Лишняя осторожность не помешает."
+     "ru": "Лишняя осторожность не помешает.",
+     "marked": "[One] can't be too careful."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv061d",
+   "kind": "card",
+   "topic": "adv061",
    "letter": "D",
    "title": "mine вместо my one",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Is this your bag? — No, mine is black.",
-     "ru": "Это твоя сумка? — Нет, моя чёрная."
+     "ru": "Это твоя сумка? — Нет, моя чёрная.",
+     "marked": "Is this your bag? — No, [mine] is black."
     },
     {
      "en": "Your car is faster than ours.",
-     "ru": "Ваша машина быстрее нашей."
+     "ru": "Ваша машина быстрее нашей.",
+     "marked": "Your car is faster than ours."
     },
     {
      "en": "I forgot my pen. Can I use yours?",
-     "ru": "Я забыл ручку. Можно твою?"
+     "ru": "Я забыл ручку. Можно твою?",
+     "marked": "I forgot my pen. Can I use [yours]?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv061e",
+   "kind": "card",
+   "topic": "adv061",
    "letter": "E",
    "title": "the one on the left, the ones I bought",
    "level": "B1",
@@ -177,19 +244,23 @@
    "examples": [
     {
      "en": "Which car is yours? — The one on the left.",
-     "ru": "Какая машина твоя? — Та, что слева."
+     "ru": "Какая машина твоя? — Та, что слева.",
+     "marked": "Which car is yours? — The [one] on the left."
     },
     {
      "en": "I like the ones you bought.",
-     "ru": "Мне нравятся те, что ты купил."
+     "ru": "Мне нравятся те, что ты купил.",
+     "marked": "I like the [ones] you bought."
     },
     {
      "en": "She's the one I told you about.",
-     "ru": "Это та, о которой я тебе рассказывал."
+     "ru": "Это та, о которой я тебе рассказывал.",
+     "marked": "She's the [one] I told you about."
     },
     {
      "en": "We need cups. — I'll buy some.",
-     "ru": "Нам нужны чашки. — Я куплю."
+     "ru": "Нам нужны чашки. — Я куплю.",
+     "marked": "We need cups. — I'll buy some."
     }
    ],
    "note": null,

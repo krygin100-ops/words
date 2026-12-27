@@ -6,9 +6,56 @@
  "en": "have to / must",
  "section": "modals",
  "file": "04_modals/gu031_have_to_must.json",
+ "lesson": {
+  "id": "gu031",
+  "kind": "topic",
+  "title": "have to и must",
+  "form": "have to · must",
+  "idea": "have to — так надо. must — я сам так считаю.",
+  "rows": [
+   {
+    "label": "приходится",
+    "card": "gu031a",
+    "en": "She has to get up at five.",
+    "marked": "She _has to get_ up at five.",
+    "ru": "Ей приходится вставать в пять."
+   },
+   {
+    "label": "очень советую",
+    "card": "gu031b",
+    "en": "You must see this film!",
+    "marked": "You _must see_ this film!",
+    "ru": "Ты обязан посмотреть этот фильм!"
+   },
+   {
+    "label": "пришлось",
+    "card": "gu031c",
+    "en": "I had to wait two hours.",
+    "marked": "I _had to wait_ two hours.",
+    "ru": "Мне пришлось ждать два часа."
+   },
+   {
+    "label": "в речи",
+    "card": "gu031d",
+    "en": "I've got to finish this tonight.",
+    "marked": "I_'ve got to finish_ this tonight.",
+    "ru": "Мне надо закончить это сегодня."
+   }
+  ],
+  "trap": {
+   "text": "У must нет прошедшего.",
+   "text_marked": "У must нет прошедшего.",
+   "en": "I had to wait.",
+   "marked": "I _had to_ wait.",
+   "ru": "Мне пришлось ждать."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu031.png"
+ },
  "cards": [
   {
    "id": "gu031a",
+   "kind": "card",
+   "topic": "gu031",
    "letter": "A",
    "title": "have to: так нужно, так требуют",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I have to work on Saturday.",
-     "ru": "В субботу мне приходится работать."
+     "ru": "В субботу мне приходится работать.",
+     "marked": "I _have to work_ on Saturday."
     },
     {
      "en": "Do you have to wear a uniform?",
-     "ru": "Тебе нужно носить форму?"
+     "ru": "Тебе нужно носить форму?",
+     "marked": "_Do_ you _have to wear_ a uniform?"
     },
     {
      "en": "She has to get up at five.",
-     "ru": "Ей приходится вставать в пять."
+     "ru": "Ей приходится вставать в пять.",
+     "marked": "She _has to get_ up at five."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu031b",
+   "kind": "card",
+   "topic": "gu031",
    "letter": "B",
    "title": "must: я сам считаю, что нужно",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I must call my mum — it's her birthday.",
-     "ru": "Надо позвонить маме — у неё день рождения."
+     "ru": "Надо позвонить маме — у неё день рождения.",
+     "marked": "I _must call_ my mum — it_'s_ her birthday."
     },
     {
      "en": "You must see this film!",
-     "ru": "Ты обязан посмотреть этот фильм!"
+     "ru": "Ты обязан посмотреть этот фильм!",
+     "marked": "You _must see_ this film!"
     },
     {
      "en": "Passengers must wear seat belts.",
-     "ru": "Пассажиры должны пристегнуться."
+     "ru": "Пассажиры должны пристегнуться.",
+     "marked": "Passengers _must wear_ seat belts."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu031c",
+   "kind": "card",
+   "topic": "gu031",
    "letter": "C",
    "title": "have to во всех временах",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I had to wait two hours.",
-     "ru": "Мне пришлось ждать два часа."
+     "ru": "Мне пришлось ждать два часа.",
+     "marked": "I _had to wait_ two hours."
     },
     {
      "en": "You'll have to pay in cash.",
-     "ru": "Тебе придётся заплатить наличными."
+     "ru": "Тебе придётся заплатить наличными.",
+     "marked": "You_'ll have to pay_ in cash."
     },
     {
      "en": "I've had to cancel the trip.",
-     "ru": "Мне пришлось отменить поездку."
+     "ru": "Мне пришлось отменить поездку.",
+     "marked": "I_'ve had to cancel_ the trip."
     }
    ],
    "note": "Ошибка: I musted / I will must. Правильно: I had to / I will have to.",
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu031d",
+   "kind": "card",
+   "topic": "gu031",
    "letter": "D",
    "title": "В американской речи — have to и have got to",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I have to go now.",
-     "ru": "Мне пора идти."
+     "ru": "Мне пора идти.",
+     "marked": "I _have to go_ now."
     },
     {
      "en": "I've got to finish this tonight.",
-     "ru": "Мне надо закончить это сегодня."
+     "ru": "Мне надо закончить это сегодня.",
+     "marked": "I_'ve got to finish_ this tonight."
     },
     {
      "en": "You gotta see this!",
-     "ru": "Ты должен это увидеть!"
+     "ru": "Ты должен это увидеть!",
+     "marked": "You _gotta see_ this!"
     }
    ],
    "note": null,

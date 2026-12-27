@@ -6,9 +6,56 @@
  "en": "no / none",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv049_no_none.json",
+ "lesson": {
+  "id": "adv049",
+  "kind": "topic",
+  "title": "no, none (of), not any",
+  "form": "no · none · not a single",
+  "idea": "no сильнее, чем not any. В начале фразы только no.",
+  "rows": [
+   {
+    "label": "совсем нет",
+    "card": "adv049a",
+    "en": "There's no coffee!",
+    "marked": "There's [no] coffee!",
+    "ru": "Кофе нет совсем!"
+   },
+   {
+    "label": "больше не",
+    "card": "adv049c",
+    "en": "He no longer works here.",
+    "marked": "He [no] longer works here.",
+    "ru": "Он здесь больше не работает."
+   },
+   {
+    "label": "в начале",
+    "card": "adv049d",
+    "en": "Nothing was said.",
+    "marked": "[Nothing] was said.",
+    "ru": "Ничего не было сказано."
+   },
+   {
+    "label": "ответ",
+    "card": "adv049f",
+    "en": "Where is he? — No idea.",
+    "marked": "Where is he? — [No] idea.",
+    "ru": "Где он? — Понятия не имею."
+   }
+  ],
+  "trap": {
+   "text": "✗ Anybody called.",
+   "text_marked": "✗ Anybody called.",
+   "en": "Nobody called.",
+   "marked": "[Nobody] called.",
+   "ru": "Никто не звонил."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv049.png"
+ },
  "cards": [
   {
    "id": "adv049a",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "A",
    "title": "not any / no / none: оттенки",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "There isn't any coffee.",
-     "ru": "Кофе нет."
+     "ru": "Кофе нет.",
+     "marked": "There isn't [any] coffee."
     },
     {
      "en": "There's no coffee!",
-     "ru": "Кофе нет совсем!"
+     "ru": "Кофе нет совсем!",
+     "marked": "There's [no] coffee!"
     },
     {
      "en": "Coffee? There's none.",
-     "ru": "Кофе? Его нет."
+     "ru": "Кофе? Его нет.",
+     "marked": "Coffee? There's [none]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv049b",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "B",
    "title": "none: ед. или мн. ч.",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "None of my friends is / are coming.",
-     "ru": "Никто из моих друзей не придёт."
+     "ru": "Никто из моих друзей не придёт.",
+     "marked": "[None] of my friends is / are coming."
     },
     {
      "en": "None of the work was done.",
-     "ru": "Ничего из работы не было сделано."
+     "ru": "Ничего из работы не было сделано.",
+     "marked": "[None] of the work was done."
     },
     {
      "en": "None of us knows.",
-     "ru": "Никто из нас не знает."
+     "ru": "Никто из нас не знает.",
+     "marked": "[None] of us knows."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "adv049c",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "C",
    "title": "no + сравнительная",
    "level": "B2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "She's no better today.",
-     "ru": "Ей сегодня не лучше."
+     "ru": "Ей сегодня не лучше.",
+     "marked": "She's [no] better today."
     },
     {
      "en": "He no longer works here.",
-     "ru": "Он здесь больше не работает."
+     "ru": "Он здесь больше не работает.",
+     "marked": "He [no] longer works here."
     },
     {
      "en": "It's no bigger than a coin.",
-     "ru": "Он не больше монеты."
+     "ru": "Он не больше монеты.",
+     "marked": "It's [no] bigger than a coin."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv049d",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "D",
    "title": "В начале фразы — no, а не not any",
    "level": "C1",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "No one called. (не Not anyone called)",
-     "ru": "Никто не звонил."
+     "ru": "Никто не звонил.",
+     "marked": "[No one] called. (не Not anyone called)"
     },
     {
      "en": "Nothing was said.",
-     "ru": "Ничего не было сказано."
+     "ru": "Ничего не было сказано.",
+     "marked": "[Nothing] was said."
     },
     {
      "en": "No student passed the test.",
-     "ru": "Ни один студент не сдал тест."
+     "ru": "Ни один студент не сдал тест.",
+     "marked": "[No] student passed the test."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "adv049e",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "E",
    "title": "not a single: ни одного",
    "level": "B2",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "I didn't sleep a single minute.",
-     "ru": "Я ни минуты не спал."
+     "ru": "Я ни минуты не спал.",
+     "marked": "I didn't sleep [a single] minute."
     },
     {
      "en": "Not a single person called.",
-     "ru": "Ни один человек не позвонил."
+     "ru": "Ни один человек не позвонил.",
+     "marked": "[Not a single] person called."
     },
     {
      "en": "He didn't say a word.",
-     "ru": "Он не сказал ни слова."
+     "ru": "Он не сказал ни слова.",
+     "marked": "He didn't say a word."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "adv049f",
+   "kind": "card",
+   "topic": "adv049",
    "letter": "F",
    "title": "No wonder, No idea, No way",
    "level": "A2",
@@ -213,19 +285,23 @@
    "examples": [
     {
      "en": "No wonder you're tired.",
-     "ru": "Неудивительно, что ты устал."
+     "ru": "Неудивительно, что ты устал.",
+     "marked": "[No] wonder you're tired."
     },
     {
      "en": "Where is he? — No idea.",
-     "ru": "Где он? — Понятия не имею."
+     "ru": "Где он? — Понятия не имею.",
+     "marked": "Where is he? — [No] idea."
     },
     {
      "en": "No way!",
-     "ru": "Да ладно! / Ни за что!"
+     "ru": "Да ладно! / Ни за что!",
+     "marked": "[No] way!"
     },
     {
      "en": "No rush.",
-     "ru": "Не к спеху."
+     "ru": "Не к спеху.",
+     "marked": "[No] rush."
     }
    ],
    "note": null,

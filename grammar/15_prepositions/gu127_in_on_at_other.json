@@ -6,9 +6,56 @@
  "en": "in / on / at (other)",
  "section": "preps",
  "file": "15_prepositions/gu127_in_on_at_other.json",
+ "lesson": {
+  "id": "gu127",
+  "kind": "topic",
+  "title": "in / on / at: другие случаи",
+  "form": "in the rain · on TV · at 25",
+  "idea": "Устойчивые сочетания: учим парой, не переводим предлог.",
+  "rows": [
+   {
+    "label": "погода",
+    "card": "gu127f",
+    "en": "Let's sit in the shade.",
+    "marked": "Let's sit [in] the shade.",
+    "ru": "Давай сядем в тени."
+   },
+   {
+    "label": "канал",
+    "card": "gu127b",
+    "en": "I saw it on TV.",
+    "marked": "I saw it [on] TV.",
+    "ru": "Я видел это по телевизору."
+   },
+   {
+    "label": "возраст",
+    "card": "gu127c",
+    "en": "She got married at 25.",
+    "marked": "She got married [at] 25.",
+    "ru": "Она вышла замуж в 25 лет."
+   },
+   {
+    "label": "состояние",
+    "card": "gu127h",
+    "en": "I'm in a hurry.",
+    "marked": "I'm [in] a hurry.",
+    "ru": "Я спешу."
+   }
+  ],
+  "trap": {
+   "text": "По телефону — on the phone, по-английски — in English.",
+   "text_marked": "По телефону — [on] the phone, по-английски — [in] English.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu127.png"
+ },
  "cards": [
   {
    "id": "gu127a",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "A",
    "title": "in: в книге, в фильме, в газете",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I read it in a magazine.",
-     "ru": "Я прочитал это в журнале."
+     "ru": "Я прочитал это в журнале.",
+     "marked": "I read it [in] a magazine."
     },
     {
      "en": "Who's in the film?",
-     "ru": "Кто играет в фильме?"
+     "ru": "Кто играет в фильме?",
+     "marked": "Who's [in] the film?"
     },
     {
      "en": "There's a mistake in your email.",
-     "ru": "В твоём письме ошибка."
+     "ru": "В твоём письме ошибка.",
+     "marked": "There's a mistake [in] your email."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu127b",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "B",
    "title": "on: по телевизору, по радио, онлайн",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I saw it on TV.",
-     "ru": "Я видел это по телевизору."
+     "ru": "Я видел это по телевизору.",
+     "marked": "I saw it [on] TV."
     },
     {
      "en": "She's on the phone.",
-     "ru": "Она разговаривает по телефону."
+     "ru": "Она разговаривает по телефону.",
+     "marked": "She's [on] the phone."
     },
     {
      "en": "I found it online / on the internet.",
-     "ru": "Я нашёл это в интернете."
+     "ru": "Я нашёл это в интернете.",
+     "marked": "I found it online / [on] the internet."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu127c",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "C",
    "title": "at: возраст и скорость",
    "level": "B1",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "She got married at 25.",
-     "ru": "Она вышла замуж в 25 лет."
+     "ru": "Она вышла замуж в 25 лет.",
+     "marked": "She got married [at] 25."
     },
     {
      "en": "We were driving at 70 mph.",
-     "ru": "Мы ехали со скоростью 70 миль в час."
+     "ru": "Мы ехали со скоростью 70 миль в час.",
+     "marked": "We were driving [at] 70 mph."
     },
     {
      "en": "Water freezes at 0 degrees.",
-     "ru": "Вода замерзает при нуле градусов."
+     "ru": "Вода замерзает при нуле градусов.",
+     "marked": "Water freezes [at] 0 degrees."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "gu127d",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "D",
    "title": "in: в одежде, в цвете, в языке",
    "level": "B1",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "The man in the blue jacket.",
-     "ru": "Мужчина в синей куртке."
+     "ru": "Мужчина в синей куртке.",
+     "marked": "The man [in] the blue jacket."
     },
     {
      "en": "Say it in English.",
-     "ru": "Скажи по-английски."
+     "ru": "Скажи по-английски.",
+     "marked": "Say it [in] English."
     },
     {
      "en": "Can I pay in cash?",
-     "ru": "Можно заплатить наличными?"
+     "ru": "Можно заплатить наличными?",
+     "marked": "Can I pay [in] cash?"
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu127e",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "E",
    "title": "on: в устойчивых сочетаниях",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "She's on holiday in Spain.",
-     "ru": "Она в отпуске в Испании."
+     "ru": "Она в отпуске в Испании.",
+     "marked": "She's [on] holiday in Spain."
     },
     {
      "en": "He did it on purpose.",
-     "ru": "Он сделал это нарочно."
+     "ru": "Он сделал это нарочно.",
+     "marked": "He did it [on] purpose."
     },
     {
      "en": "We came on foot.",
-     "ru": "Мы пришли пешком."
+     "ru": "Мы пришли пешком.",
+     "marked": "We came [on] foot."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "gu127f",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "F",
    "title": "in the rain, in the sun, in the dark",
    "level": "A2",
@@ -213,15 +285,18 @@
    "examples": [
     {
      "en": "We walked home in the rain.",
-     "ru": "Мы шли домой под дождём."
+     "ru": "Мы шли домой под дождём.",
+     "marked": "We walked home [in] the rain."
     },
     {
      "en": "Let's sit in the shade.",
-     "ru": "Давай сядем в тени."
+     "ru": "Давай сядем в тени.",
+     "marked": "Let's sit [in] the shade."
     },
     {
      "en": "I can't read in the dark.",
-     "ru": "Я не могу читать в темноте."
+     "ru": "Я не могу читать в темноте.",
+     "marked": "I can't read [in] the dark."
     }
    ],
    "note": null,
@@ -245,6 +320,8 @@
   },
   {
    "id": "gu127g",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "G",
    "title": "on a diet, on strike, on the whole",
    "level": "B1",
@@ -253,15 +330,18 @@
    "examples": [
     {
      "en": "I'm on a diet.",
-     "ru": "Я на диете."
+     "ru": "Я на диете.",
+     "marked": "I'm [on] a diet."
     },
     {
      "en": "The drivers are on strike.",
-     "ru": "Водители бастуют."
+     "ru": "Водители бастуют.",
+     "marked": "The drivers are [on] strike."
     },
     {
      "en": "On the whole, I like my job.",
-     "ru": "В целом мне нравится моя работа."
+     "ru": "В целом мне нравится моя работа.",
+     "marked": "[On] the whole, I like my job."
     }
    ],
    "note": null,
@@ -285,6 +365,8 @@
   },
   {
    "id": "gu127h",
+   "kind": "card",
+   "topic": "gu127",
    "letter": "H",
    "title": "in love, in my opinion, in a hurry",
    "level": "A2",
@@ -293,19 +375,23 @@
    "examples": [
     {
      "en": "They're in love.",
-     "ru": "Они влюблены друг в друга."
+     "ru": "Они влюблены друг в друга.",
+     "marked": "They're [in] love."
     },
     {
      "en": "I'm in a hurry.",
-     "ru": "Я спешу."
+     "ru": "Я спешу.",
+     "marked": "I'm [in] a hurry."
     },
     {
      "en": "In my opinion, he's right.",
-     "ru": "По-моему, он прав."
+     "ru": "По-моему, он прав.",
+     "marked": "[In] my opinion, he's right."
     },
     {
      "en": "Write your name in capital letters.",
-     "ru": "Напиши имя печатными буквами."
+     "ru": "Напиши имя печатными буквами.",
+     "marked": "Write your name [in] capital letters."
     }
    ],
    "note": null,

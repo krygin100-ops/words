@@ -6,9 +6,56 @@
  "en": "noun + preposition",
  "section": "preps",
  "file": "15_prepositions/gu129_noun_prep.json",
+ "lesson": {
+  "id": "gu129",
+  "kind": "topic",
+  "title": "Существительное + предлог",
+  "form": "reason for · photo of · rise in",
+  "idea": "Существительное тянет свой предлог.",
+  "rows": [
+   {
+    "label": "причина",
+    "card": "gu129a",
+    "en": "What's the reason for the delay?",
+    "marked": "What's the reason [for] the delay?",
+    "ru": "В чём причина задержки?"
+   },
+   {
+    "label": "фото",
+    "card": "gu129b",
+    "en": "Here's a photo of my dog.",
+    "marked": "Here's a photo [of] my dog.",
+    "ru": "Вот фото моей собаки."
+   },
+   {
+    "label": "решение",
+    "card": "gu129c",
+    "en": "Is there a solution to this?",
+    "marked": "Is there a solution [to] this?",
+    "ru": "У этого есть решение?"
+   },
+   {
+    "label": "ключ от",
+    "card": "gu129e",
+    "en": "Where's the key to the garage?",
+    "marked": "Where's the key [to] the garage?",
+    "ru": "Где ключ от гаража?"
+   }
+  ],
+  "trap": {
+   "text": "✗ solution of, ✗ key from.",
+   "text_marked": "✗ solution of, ✗ key from.",
+   "en": "the key to the door",
+   "marked": "the key [to] the door",
+   "ru": "ключ от двери"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu129.png"
+ },
  "cards": [
   {
    "id": "gu129a",
+   "kind": "card",
+   "topic": "gu129",
    "letter": "A",
    "title": "Существительное + for",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "What's the reason for the delay?",
-     "ru": "В чём причина задержки?"
+     "ru": "В чём причина задержки?",
+     "marked": "What's the reason [for] the delay?"
     },
     {
      "en": "There's no need for that.",
-     "ru": "В этом нет необходимости."
+     "ru": "В этом нет необходимости.",
+     "marked": "There's no need [for] that."
     },
     {
      "en": "Demand for electric cars is growing.",
-     "ru": "Спрос на электромобили растёт."
+     "ru": "Спрос на электромобили растёт.",
+     "marked": "Demand [for] electric cars is growing."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu129b",
+   "kind": "card",
+   "topic": "gu129",
    "letter": "B",
    "title": "Существительное + of",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "What was the cause of the fire?",
-     "ru": "Что стало причиной пожара?"
+     "ru": "Что стало причиной пожара?",
+     "marked": "What was the cause [of] the fire?"
     },
     {
      "en": "Here's a photo of my dog.",
-     "ru": "Вот фото моей собаки."
+     "ru": "Вот фото моей собаки.",
+     "marked": "Here's a photo [of] my dog."
     },
     {
      "en": "One advantage of living here is the weather.",
-     "ru": "Одно из преимуществ жизни здесь — погода."
+     "ru": "Одно из преимуществ жизни здесь — погода.",
+     "marked": "One advantage [of] living here is the weather."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu129c",
+   "kind": "card",
+   "topic": "gu129",
    "letter": "C",
    "title": "Существительное + in / to / with",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "There's been a rise in prices.",
-     "ru": "Цены выросли."
+     "ru": "Цены выросли.",
+     "marked": "There's been a rise [in] prices."
     },
     {
      "en": "Is there a solution to this?",
-     "ru": "У этого есть решение?"
+     "ru": "У этого есть решение?",
+     "marked": "Is there a solution [to] this?"
     },
     {
      "en": "I have a problem with my phone.",
-     "ru": "У меня проблема с телефоном."
+     "ru": "У меня проблема с телефоном.",
+     "marked": "I have a problem [with] my phone."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu129d",
+   "kind": "card",
+   "topic": "gu129",
    "letter": "D",
    "title": "Существительное + between / towards",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "What's the difference between them?",
-     "ru": "Какая между ними разница?"
+     "ru": "Какая между ними разница?",
+     "marked": "What's the difference [between] them?"
     },
     {
      "en": "His attitude towards work is great.",
-     "ru": "У него отличное отношение к работе."
+     "ru": "У него отличное отношение к работе.",
+     "marked": "His attitude [towards] work is great."
     },
     {
      "en": "There's no connection between the two.",
-     "ru": "Между ними нет связи."
+     "ru": "Между ними нет связи.",
+     "marked": "There's no connection [between] the two."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu129e",
+   "kind": "card",
+   "topic": "gu129",
    "letter": "E",
    "title": "invitation to, damage to, key to",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Did you get an invitation to the wedding?",
-     "ru": "Ты получил приглашение на свадьбу?"
+     "ru": "Ты получил приглашение на свадьбу?",
+     "marked": "Did you get an invitation [to] the wedding?"
     },
     {
      "en": "Where's the key to the garage?",
-     "ru": "Где ключ от гаража?"
+     "ru": "Где ключ от гаража?",
+     "marked": "Where's the key [to] the garage?"
     },
     {
      "en": "The storm did a lot of damage to the roof.",
-     "ru": "Ураган сильно повредил крышу."
+     "ru": "Ураган сильно повредил крышу.",
+     "marked": "The storm did a lot of damage [to] the roof."
     }
    ],
    "note": null,

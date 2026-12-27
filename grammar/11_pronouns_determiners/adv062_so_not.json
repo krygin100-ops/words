@@ -6,9 +6,56 @@
  "en": "so / not",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv062_so_not.json",
+ "lesson": {
+  "id": "adv062",
+  "kind": "topic",
+  "title": "I think so, I hope not, so I hear",
+  "form": "I think so · I hope not · I doubt it",
+  "idea": "so заменяет целую фразу: «думаю, что да».",
+  "rows": [
+   {
+    "label": "надеюсь, нет",
+    "card": "adv062a",
+    "en": "Is it going to rain? — I hope not.",
+    "marked": "Is it going to rain? — I hope not.",
+    "ru": "Пойдёт дождь? — Надеюсь, нет."
+   },
+   {
+    "label": "вряд ли",
+    "card": "adv062b",
+    "en": "Is it open? — I don't suppose so.",
+    "marked": "Is it open? — I don't suppose [so].",
+    "ru": "Открыто? — Вряд ли."
+   },
+   {
+    "label": "да, слышал",
+    "card": "adv062c",
+    "en": "They're getting married. — So I hear.",
+    "marked": "They're getting married. — [So] I hear.",
+    "ru": "Они женятся. — Да, я слышал."
+   },
+   {
+    "label": "сомневаюсь",
+    "card": "adv062d",
+    "en": "Will he come? — I doubt it.",
+    "marked": "Will he come? — I doubt it.",
+    "ru": "Он придёт? — Сомневаюсь."
+   }
+  ],
+  "trap": {
+   "text": "✗ I don't hope so.",
+   "text_marked": "✗ I don't hope so.",
+   "en": "I hope not.",
+   "marked": "I _hope_ [not].",
+   "ru": "Надеюсь, нет."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv062.png"
+ },
  "cards": [
   {
    "id": "adv062a",
+   "kind": "card",
+   "topic": "adv062",
    "letter": "A",
    "title": "I think so / I hope not",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Is it going to rain? — I hope not.",
-     "ru": "Пойдёт дождь? — Надеюсь, нет."
+     "ru": "Пойдёт дождь? — Надеюсь, нет.",
+     "marked": "Is it going to rain? — I hope not."
     },
     {
      "en": "Will she come? — I expect so.",
-     "ru": "Она придёт? — Думаю, да."
+     "ru": "Она придёт? — Думаю, да.",
+     "marked": "Will she come? — I expect [so]."
     },
     {
      "en": "Are we late? — I'm afraid so.",
-     "ru": "Мы опоздали? — Боюсь, что да."
+     "ru": "Мы опоздали? — Боюсь, что да.",
+     "marked": "Are we late? — I'm afraid [so]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv062b",
+   "kind": "card",
+   "topic": "adv062",
    "letter": "B",
    "title": "I don't think so — частое отрицание",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Is he coming? — I don't think so.",
-     "ru": "Он придёт? — Не думаю."
+     "ru": "Он придёт? — Не думаю.",
+     "marked": "Is he coming? — I don't think [so]."
     },
     {
      "en": "Is it open? — I don't suppose so.",
-     "ru": "Открыто? — Вряд ли."
+     "ru": "Открыто? — Вряд ли.",
+     "marked": "Is it open? — I don't suppose [so]."
     },
     {
      "en": "I don't expect so.",
-     "ru": "Не думаю."
+     "ru": "Не думаю.",
+     "marked": "I don't expect [so]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv062c",
+   "kind": "card",
+   "topic": "adv062",
    "letter": "C",
    "title": "So I hear / So it seems",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You've had a haircut. — So I have!",
-     "ru": "Ты подстригся. — И правда!"
+     "ru": "Ты подстригся. — И правда!",
+     "marked": "You've had a haircut. — [So] I have!"
     },
     {
      "en": "They're getting married. — So I hear.",
-     "ru": "Они женятся. — Да, я слышал."
+     "ru": "Они женятся. — Да, я слышал.",
+     "marked": "They're getting married. — [So] I hear."
     },
     {
      "en": "We're late. — So it seems.",
-     "ru": "Мы опоздали. — Похоже на то."
+     "ru": "Мы опоздали. — Похоже на то.",
+     "marked": "We're late. — [So] it seems."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv062d",
+   "kind": "card",
+   "topic": "adv062",
    "letter": "D",
    "title": "I doubt it, I know: без so",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Will he come? — I doubt it.",
-     "ru": "Он придёт? — Сомневаюсь."
+     "ru": "Он придёт? — Сомневаюсь.",
+     "marked": "Will he come? — I doubt it."
     },
     {
      "en": "She's leaving. — I know.",
-     "ru": "Она уезжает. — Знаю."
+     "ru": "Она уезжает. — Знаю.",
+     "marked": "She's leaving. — I know."
     },
     {
      "en": "Are they married? — I'm not sure.",
-     "ru": "Они женаты? — Не уверен."
+     "ru": "Они женаты? — Не уверен.",
+     "marked": "Are they married? — I'm not sure."
     }
    ],
    "note": "Нельзя: I doubt so. I know so говорят только в споре: «знаю точно».",

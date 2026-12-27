@@ -6,9 +6,56 @@
  "en": "verb + preposition (5)",
  "section": "preps",
  "file": "15_prepositions/gu136_verb_prep_5.json",
+ "lesson": {
+  "id": "gu136",
+  "kind": "topic",
+  "title": "Глагол + предлог (5): in, into, with, to, on",
+  "form": "believe in · agree with · happen to",
+  "idea": "in — внутрь, with — вместе, to — к кому.",
+  "rows": [
+   {
+    "label": "верить",
+    "card": "gu136a",
+    "en": "Do you believe in ghosts?",
+    "marked": "Do you believe [in] ghosts?",
+    "ru": "Ты веришь в привидения?"
+   },
+   {
+    "label": "наткнуться",
+    "card": "gu136b",
+    "en": "I bumped into an old friend.",
+    "marked": "I bumped [into] an old friend.",
+    "ru": "Я случайно встретил старого друга."
+   },
+   {
+    "label": "согласен",
+    "card": "gu136c",
+    "en": "I agree with you.",
+    "marked": "I agree [with] you.",
+    "ru": "Я с тобой согласен."
+   },
+   {
+    "label": "с кем",
+    "card": "gu136d",
+    "en": "What happened to you?",
+    "marked": "What happened [to] you?",
+    "ru": "Что с тобой случилось?"
+   }
+  ],
+  "trap": {
+   "text": "✗ I'm agree.",
+   "text_marked": "✗ I'm agree.",
+   "en": "I agree with you.",
+   "marked": "I _agree_ [with] you.",
+   "ru": "Я с тобой согласен."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu136.png"
+ },
  "cards": [
   {
    "id": "gu136a",
+   "kind": "card",
+   "topic": "gu136",
    "letter": "A",
    "title": "in: верить, участвовать, специализироваться",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Do you believe in ghosts?",
-     "ru": "Ты веришь в привидения?"
+     "ru": "Ты веришь в привидения?",
+     "marked": "Do you believe [in] ghosts?"
     },
     {
      "en": "She specialises in tax law.",
-     "ru": "Она специализируется на налоговом праве."
+     "ru": "Она специализируется на налоговом праве.",
+     "marked": "She specialises [in] tax law."
     },
     {
      "en": "He invested in real estate.",
-     "ru": "Он вложился в недвижимость."
+     "ru": "Он вложился в недвижимость.",
+     "marked": "He invested [in] real estate."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu136b",
+   "kind": "card",
+   "topic": "gu136",
    "letter": "B",
    "title": "into: врезаться, превратиться",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The car crashed into a tree.",
-     "ru": "Машина врезалась в дерево."
+     "ru": "Машина врезалась в дерево.",
+     "marked": "The car crashed [into] a tree."
     },
     {
      "en": "I bumped into an old friend.",
-     "ru": "Я случайно встретил старого друга."
+     "ru": "Я случайно встретил старого друга.",
+     "marked": "I bumped [into] an old friend."
     },
     {
      "en": "Translate this into English.",
-     "ru": "Переведи это на английский."
+     "ru": "Переведи это на английский.",
+     "marked": "Translate this [into] English."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu136c",
+   "kind": "card",
+   "topic": "gu136",
    "letter": "C",
    "title": "with: согласиться, справиться",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I agree with you.",
-     "ru": "Я с тобой согласен."
+     "ru": "Я с тобой согласен.",
+     "marked": "I agree [with] you."
     },
     {
      "en": "I'll deal with it.",
-     "ru": "Я с этим разберусь."
+     "ru": "Я с этим разберусь.",
+     "marked": "I'll deal [with] it."
     },
     {
      "en": "They provided us with food.",
-     "ru": "Нас обеспечили едой."
+     "ru": "Нас обеспечили едой.",
+     "marked": "They provided us [with] food."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu136d",
+   "kind": "card",
+   "topic": "gu136",
    "letter": "D",
    "title": "to: случаться, принадлежать",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "What happened to you?",
-     "ru": "Что с тобой случилось?"
+     "ru": "Что с тобой случилось?",
+     "marked": "What happened [to] you?"
     },
     {
      "en": "This bag belongs to me.",
-     "ru": "Эта сумка моя."
+     "ru": "Эта сумка моя.",
+     "marked": "This bag belongs [to] me."
     },
     {
      "en": "How did she react to the news?",
-     "ru": "Как она отреагировала на новость?"
+     "ru": "Как она отреагировала на новость?",
+     "marked": "How did she react [to] the news?"
     }
    ],
    "note": null,

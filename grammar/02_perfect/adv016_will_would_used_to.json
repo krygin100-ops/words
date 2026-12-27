@@ -6,9 +6,56 @@
  "en": "will / would / used to",
  "section": "perfect",
  "file": "02_perfect/adv016_will_would_used_to.json",
+ "lesson": {
+  "id": "adv016",
+  "kind": "topic",
+  "title": "will, would и used to",
+  "form": "would · used to · will",
+  "idea": "Привычки прошлого: used to для всего, would только для действий.",
+  "rows": [
+   {
+    "label": "бывало",
+    "card": "adv016a",
+    "en": "We would play outside until dark.",
+    "marked": "We _would play_ outside [until] dark.",
+    "ru": "Мы играли на улице до темноты."
+   },
+   {
+    "label": "состояние",
+    "card": "adv016b",
+    "en": "I used to have a bike.",
+    "marked": "I _used to have_ a bike.",
+    "ru": "Раньше у меня был велосипед."
+   },
+   {
+    "label": "так всегда",
+    "card": "adv016c",
+    "en": "My car won't start when it's cold.",
+    "marked": "My car _won't start_ [when] it_'s_ cold.",
+    "ru": "Моя машина не заводится в холод."
+   },
+   {
+    "label": "раздражает",
+    "card": "adv016d",
+    "en": "He would forget my birthday.",
+    "marked": "He _would forget_ my birthday.",
+    "ru": "Ну конечно, он забыл мой день рождения."
+   }
+  ],
+  "trap": {
+   "text": "✗ I would have a bike.",
+   "text_marked": "✗ I would have a bike.",
+   "en": "I used to have a bike.",
+   "marked": "I _used to have_ a bike.",
+   "ru": "Раньше у меня был велосипед."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv016.png"
+ },
  "cards": [
   {
    "id": "adv016a",
+   "kind": "card",
+   "topic": "adv016",
    "letter": "A",
    "title": "would: ностальгия о привычках",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Every summer we would go to the lake.",
-     "ru": "Каждое лето мы ездили на озеро."
+     "ru": "Каждое лето мы ездили на озеро.",
+     "marked": "[Every summer] we _would go_ to the lake."
     },
     {
      "en": "Grandpa would tell us stories every night.",
-     "ru": "Дедушка каждый вечер рассказывал нам истории."
+     "ru": "Дедушка каждый вечер рассказывал нам истории.",
+     "marked": "Grandpa _would tell_ us stories [every night]."
     },
     {
      "en": "We would play outside until dark.",
-     "ru": "Мы играли на улице до темноты."
+     "ru": "Мы играли на улице до темноты.",
+     "marked": "We _would play_ outside [until] dark."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "adv016b",
+   "kind": "card",
+   "topic": "adv016",
    "letter": "B",
    "title": "would — не для состояний",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I used to have a bike.",
-     "ru": "Раньше у меня был велосипед."
+     "ru": "Раньше у меня был велосипед.",
+     "marked": "I _used to have_ a bike."
     },
     {
      "en": "We used to live in a small town.",
-     "ru": "Раньше мы жили в маленьком городе."
+     "ru": "Раньше мы жили в маленьком городе.",
+     "marked": "We _used to live_ in a small town."
     },
     {
      "en": "She used to be very shy.",
-     "ru": "Раньше она была очень застенчивой."
+     "ru": "Раньше она была очень застенчивой.",
+     "marked": "She _used to be_ very shy."
     }
    ],
    "note": "Ошибка: I would have a bike when I was a kid.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "adv016c",
+   "kind": "card",
+   "topic": "adv016",
    "letter": "C",
    "title": "will: типичное поведение сейчас",
    "level": "B2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "He'll sit there for hours without saying a word.",
-     "ru": "Он может часами сидеть, не говоря ни слова."
+     "ru": "Он может часами сидеть, не говоря ни слова.",
+     "marked": "He_'ll sit_ there [for hours] without saying a word."
     },
     {
      "en": "My car won't start when it's cold.",
-     "ru": "Моя машина не заводится в холод."
+     "ru": "Моя машина не заводится в холод.",
+     "marked": "My car _won't start_ [when] it_'s_ cold."
     },
     {
      "en": "Kids will be kids.",
-     "ru": "Дети есть дети."
+     "ru": "Дети есть дети.",
+     "marked": "Kids _will be_ kids."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "adv016d",
+   "kind": "card",
+   "topic": "adv016",
    "letter": "D",
    "title": "WILL / WOULD с ударением — раздражение",
    "level": "C1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "She will leave her shoes in the hall!",
-     "ru": "Вечно она бросает туфли в коридоре!"
+     "ru": "Вечно она бросает туфли в коридоре!",
+     "marked": "She _will leave_ her shoes in the hall!"
     },
     {
      "en": "He would forget my birthday.",
-     "ru": "Ну конечно, он забыл мой день рождения."
+     "ru": "Ну конечно, он забыл мой день рождения.",
+     "marked": "He _would forget_ my birthday."
     },
     {
      "en": "You would say that, wouldn't you?",
-     "ru": "Кто бы сомневался, что ты так скажешь."
+     "ru": "Кто бы сомневался, что ты так скажешь.",
+     "marked": "You _would say_ that, _wouldn't_ you?"
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "present perfect continuous",
  "section": "perfect",
  "file": "02_perfect/adv006_ppc.json",
+ "lesson": {
+  "id": "adv006",
+  "kind": "topic",
+  "title": "Present Perfect Continuous и Present Perfect",
+  "form": "have been doing · have done",
+  "idea": "-ing — улики и повторы. Без -ing — готовый итог.",
+  "rows": [
+   {
+    "label": "улика",
+    "card": "adv006a",
+    "en": "Somebody's been using my computer.",
+    "marked": "Somebody_'s been using_ my computer.",
+    "ru": "Кто-то пользовался моим компьютером."
+   },
+   {
+    "label": "всё равно",
+    "card": "adv006b",
+    "en": "How long have you worked here?",
+    "marked": "[How long] _have_ you _worked_ here?",
+    "ru": "Сколько ты здесь работаешь?"
+   },
+   {
+    "label": "сколько раз",
+    "card": "adv006c",
+    "en": "I've called her five times.",
+    "marked": "I_'ve called_ her [five times].",
+    "ru": "Я позвонил ей пять раз."
+   },
+   {
+    "label": "повторы",
+    "card": "adv006d",
+    "en": "He's been coughing all night.",
+    "marked": "He_'s been coughing_ [all night].",
+    "ru": "Он кашлял всю ночь."
+   }
+  ],
+  "trap": {
+   "text": "Одно законченное действие — без -ing: He's broken his arm.",
+   "text_marked": "Одно законченное действие — без -ing: He_'s broken_ his arm.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv006.png"
+ },
  "cards": [
   {
    "id": "adv006a",
+   "kind": "card",
+   "topic": "adv006",
    "letter": "A",
    "title": "Вывод и упрёк: You've been fighting!",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You've been fighting again, haven't you?",
-     "ru": "Вы опять дрались, да?"
+     "ru": "Вы опять дрались, да?",
+     "marked": "You_'ve been fighting_ again, _haven't_ you?"
     },
     {
      "en": "Somebody's been using my computer.",
-     "ru": "Кто-то пользовался моим компьютером."
+     "ru": "Кто-то пользовался моим компьютером.",
+     "marked": "Somebody_'s been using_ my computer."
     },
     {
      "en": "Have you been eating my chocolate?",
-     "ru": "Ты ел мой шоколад?"
+     "ru": "Ты ел мой шоколад?",
+     "marked": "_Have_ you _been eating_ my chocolate?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv006b",
+   "kind": "card",
+   "topic": "adv006",
    "letter": "B",
    "title": "live, work, teach: разницы почти нет",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She's taught here since 2010. = She's been teaching here since 2010.",
-     "ru": "Она преподаёт здесь с 2010 года."
+     "ru": "Она преподаёт здесь с 2010 года.",
+     "marked": "She_'s taught_ here [since 2010]. = She_'s been teaching_ here [since 2010]."
     },
     {
      "en": "How long have you worked here? = How long have you been working here?",
-     "ru": "Сколько ты здесь работаешь?"
+     "ru": "Сколько ты здесь работаешь?",
+     "marked": "[How long] _have_ you _worked_ here? = [How long] _have_ you _been working_ here?"
     },
     {
      "en": "I've studied French for years. = I've been studying French for years.",
-     "ru": "Я много лет учу французский."
+     "ru": "Я много лет учу французский.",
+     "marked": "I_'ve studied_ French [for years]. = I_'ve been studying_ French [for years]."
     }
    ],
    "note": null,
@@ -81,6 +136,8 @@
   },
   {
    "id": "adv006c",
+   "kind": "card",
+   "topic": "adv006",
    "letter": "C",
    "title": "Законченные единичные действия — не Continuous",
    "level": "B2",
@@ -89,15 +146,18 @@
    "examples": [
     {
      "en": "I've been calling her all day.",
-     "ru": "Я весь день ей звоню."
+     "ru": "Я весь день ей звоню.",
+     "marked": "I_'ve been calling_ her [all day]."
     },
     {
      "en": "I've called her five times.",
-     "ru": "Я позвонил ей пять раз."
+     "ru": "Я позвонил ей пять раз.",
+     "marked": "I_'ve called_ her [five times]."
     },
     {
      "en": "She's been cleaning the house. / She's cleaned three rooms.",
-     "ru": "Она убирала дом. / Она убрала три комнаты."
+     "ru": "Она убирала дом. / Она убрала три комнаты.",
+     "marked": "She_'s been cleaning_ the house. / She_'s cleaned_ three rooms."
     }
    ],
    "note": null,
@@ -117,6 +177,8 @@
   },
   {
    "id": "adv006d",
+   "kind": "card",
+   "topic": "adv006",
    "letter": "D",
    "title": "Короткие действия-повторы",
    "level": "B2",
@@ -125,15 +187,18 @@
    "examples": [
     {
      "en": "Someone's been knocking at the door for five minutes.",
-     "ru": "Кто-то пять минут стучит в дверь."
+     "ru": "Кто-то пять минут стучит в дверь.",
+     "marked": "Someone_'s been knocking_ at the door [for five minutes]."
     },
     {
      "en": "He's been coughing all night.",
-     "ru": "Он кашлял всю ночь."
+     "ru": "Он кашлял всю ночь.",
+     "marked": "He_'s been coughing_ [all night]."
     },
     {
      "en": "The dog's been barking since morning.",
-     "ru": "Собака лает с утра."
+     "ru": "Собака лает с утра.",
+     "marked": "The dog_'s been barking_ [since morning]."
     }
    ],
    "note": null,

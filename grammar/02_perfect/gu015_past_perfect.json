@@ -6,9 +6,56 @@
  "en": "I had done",
  "section": "perfect",
  "file": "02_perfect/gu015_past_perfect.json",
+ "lesson": {
+  "id": "gu015",
+  "kind": "topic",
+  "title": "Past Perfect: раньше другого прошлого",
+  "form": "had + третья форма",
+  "idea": "Прошлое в прошлом: одно случилось раньше другого.",
+  "rows": [
+   {
+    "label": "уже ушёл",
+    "card": "gu015a",
+    "en": "When I got to the station, the train had left.",
+    "marked": "[When] I _got_ to the station, the train _had left_.",
+    "ru": "Когда я пришёл на вокзал, поезд уже ушёл."
+   },
+   {
+    "label": "до прихода",
+    "card": "gu015c",
+    "en": "When I arrived, the party had started.",
+    "marked": "[When] I _arrived_, the party _had started_.",
+    "ru": "Когда я пришёл, вечеринка уже началась."
+   },
+   {
+    "label": "до тогда",
+    "card": "gu015d",
+    "en": "I'd never flown before, so I was nervous.",
+    "marked": "I_'d_ [never] _flown_ [before], so I _was_ nervous.",
+    "ru": "Я никогда раньше не летал, поэтому нервничал."
+   },
+   {
+    "label": "к тому времени",
+    "card": "gu015f",
+    "en": "By the time we arrived, the shop had closed.",
+    "marked": "[By the time] we _arrived_, the shop _had closed_.",
+    "ru": "Когда мы приехали, магазин уже закрылся."
+   }
+  ],
+  "trap": {
+   "text": "Порядок и так ясен (after, before)? Хватит Past Simple: I called him before I left.",
+   "text_marked": "Порядок и так ясен (after, before)? Хватит Past Simple: I _called_ him [before] I _left_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu015.png"
+ },
  "cards": [
   {
    "id": "gu015a",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "A",
    "title": "Раньше другого события в прошлом",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "When I got to the station, the train had left.",
-     "ru": "Когда я пришёл на вокзал, поезд уже ушёл."
+     "ru": "Когда я пришёл на вокзал, поезд уже ушёл.",
+     "marked": "[When] I _got_ to the station, the train _had left_."
     },
     {
      "en": "She told me she had seen the film.",
-     "ru": "Она сказала, что видела этот фильм."
+     "ru": "Она сказала, что видела этот фильм.",
+     "marked": "She _told_ me she _had seen_ the film."
     },
     {
      "en": "I didn't recognise him — he had changed a lot.",
-     "ru": "Я его не узнал — он сильно изменился."
+     "ru": "Я его не узнал — он сильно изменился.",
+     "marked": "I didn't recognise him — he _had changed_ a lot."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu015b",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "B",
    "title": "Образование",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "They'd already eaten.",
-     "ru": "Они уже поели."
+     "ru": "Они уже поели.",
+     "marked": "They_'d_ [already] _eaten_."
     },
     {
      "en": "I hadn't met her before.",
-     "ru": "Я раньше с ней не встречался."
+     "ru": "Я раньше с ней не встречался.",
+     "marked": "I _hadn't met_ her [before]."
     },
     {
      "en": "Had you ever seen anything like that?",
-     "ru": "Ты когда-нибудь видел что-то подобное?"
+     "ru": "Ты когда-нибудь видел что-то подобное?",
+     "marked": "_Had_ you [ever] _seen_ anything like that?"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu015c",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "C",
    "title": "when + Past Simple или Past Perfect",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "When I arrived, the party started.",
-     "ru": "Когда я пришёл, началась вечеринка."
+     "ru": "Когда я пришёл, началась вечеринка.",
+     "marked": "[When] I _arrived_, the party _started_."
     },
     {
      "en": "When I arrived, the party had started.",
-     "ru": "Когда я пришёл, вечеринка уже началась."
+     "ru": "Когда я пришёл, вечеринка уже началась.",
+     "marked": "[When] I _arrived_, the party _had started_."
     },
     {
      "en": "When we got home, someone had broken the window.",
-     "ru": "Когда мы пришли домой, кто-то уже разбил окно."
+     "ru": "Когда мы пришли домой, кто-то уже разбил окно.",
+     "marked": "[When] we _got_ home, someone _had broken_ the window."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu015d",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "D",
    "title": "Present Perfect, сдвинутый в прошлое",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I've never flown before. I'm nervous.",
-     "ru": "Я никогда раньше не летал. Нервничаю."
+     "ru": "Я никогда раньше не летал. Нервничаю.",
+     "marked": "I_'ve_ [never] _flown_ [before]. I_'m_ nervous."
     },
     {
      "en": "I'd never flown before, so I was nervous.",
-     "ru": "Я никогда раньше не летал, поэтому нервничал."
+     "ru": "Я никогда раньше не летал, поэтому нервничал.",
+     "marked": "I_'d_ [never] _flown_ [before], so I _was_ nervous."
     },
     {
      "en": "It was the first time I'd driven at night.",
-     "ru": "Я впервые ехал ночью."
+     "ru": "Я впервые ехал ночью.",
+     "marked": "It _was_ [the first time] I_'d driven_ at night."
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu015e",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "E",
    "title": "Когда Past Perfect не нужен",
    "level": "B1",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "After she finished work, she went home.",
-     "ru": "Закончив работу, она пошла домой."
+     "ru": "Закончив работу, она пошла домой.",
+     "marked": "[After] she _finished_ work, she _went_ home."
     },
     {
      "en": "I called him before I left.",
-     "ru": "Я позвонил ему перед уходом."
+     "ru": "Я позвонил ему перед уходом.",
+     "marked": "I _called_ him [before] I _left_."
     },
     {
      "en": "He opened the letter and read it.",
-     "ru": "Он открыл письмо и прочитал его."
+     "ru": "Он открыл письмо и прочитал его.",
+     "marked": "He _opened_ the letter and _read_ it."
     }
    ],
    "note": null,
@@ -236,6 +306,8 @@
   },
   {
    "id": "gu015f",
+   "kind": "card",
+   "topic": "gu015",
    "letter": "F",
    "title": "by the time + Past Perfect",
    "level": "B1",
@@ -244,15 +316,18 @@
    "examples": [
     {
      "en": "By the time we arrived, the shop had closed.",
-     "ru": "Когда мы приехали, магазин уже закрылся."
+     "ru": "Когда мы приехали, магазин уже закрылся.",
+     "marked": "[By the time] we _arrived_, the shop _had closed_."
     },
     {
      "en": "By the time I found my keys, everyone had gone.",
-     "ru": "Пока я нашёл ключи, все уже ушли."
+     "ru": "Пока я нашёл ключи, все уже ушли.",
+     "marked": "[By the time] I _found_ my keys, everyone _had gone_."
     },
     {
      "en": "By the time she was 20, she had lived in five countries.",
-     "ru": "К двадцати годам она пожила в пяти странах."
+     "ru": "К двадцати годам она пожила в пяти странах.",
+     "marked": "[By the time] she _was_ 20, she _had lived_ in five countries."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "adding information (2)",
  "section": "relative",
  "file": "12_relative/adv057_noun_phrases_2.json",
+ "lesson": {
+  "id": "adv057",
+  "kind": "topic",
+  "title": "Дополнительная информация к существительному (2)",
+  "form": "a book to read · anyone interested",
+  "idea": "Вместо «который» хватает to, прилагательного или предлога.",
+  "rows": [
+   {
+    "label": "первый, кто",
+    "card": "adv057b",
+    "en": "She was the first to finish.",
+    "marked": "She was the first _to finish_.",
+    "ru": "Она закончила первой."
+   },
+   {
+    "label": "что поесть",
+    "card": "adv057c",
+    "en": "Is there anything to eat?",
+    "marked": "Is there anything _to eat_?",
+    "ru": "Есть что-нибудь поесть?"
+   },
+   {
+    "label": "свободный",
+    "card": "adv057e",
+    "en": "Is there a table available?",
+    "marked": "Is there a table available?",
+    "ru": "Есть свободный столик?"
+   },
+   {
+    "label": "какой дом",
+    "card": "adv057f",
+    "en": "The woman in the red coat is my aunt.",
+    "marked": "The woman in the red coat is my aunt.",
+    "ru": "Женщина в красном пальто — моя тётя."
+   }
+  ],
+  "trap": {
+   "text": "available, possible, present часто идут после слова.",
+   "text_marked": "available, possible, present часто идут после слова.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv057.png"
+ },
  "cards": [
   {
    "id": "adv057a",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "A",
    "title": "Придаточные-причастия с having",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Students who have completed the course get a certificate.",
-     "ru": "Студенты, окончившие курс, получают сертификат."
+     "ru": "Студенты, окончившие курс, получают сертификат.",
+     "marked": "Students [who] have completed the course get a certificate."
     },
     {
      "en": "Anyone having seen the man should call.",
-     "ru": "Всех, кто видел этого человека, просим позвонить."
+     "ru": "Всех, кто видел этого человека, просим позвонить.",
+     "marked": "Anyone _having_ seen the man should call."
     },
     {
      "en": "People who had lost their tickets were refunded.",
-     "ru": "Тем, кто потерял билеты, вернули деньги."
+     "ru": "Тем, кто потерял билеты, вернули деньги.",
+     "marked": "People [who] had lost their tickets were refunded."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv057b",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "B",
    "title": "to-инфинитив вместо придаточного",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She was the first to finish.",
-     "ru": "Она закончила первой."
+     "ru": "Она закончила первой.",
+     "marked": "She was the first _to finish_."
     },
     {
      "en": "He's the only one to know.",
-     "ru": "Он единственный, кто знает."
+     "ru": "Он единственный, кто знает.",
+     "marked": "He's the only one _to know_."
     },
     {
      "en": "The next train to arrive is at 6.",
-     "ru": "Следующий поезд прибывает в шесть."
+     "ru": "Следующий поезд прибывает в шесть.",
+     "marked": "The next train _to arrive_ is at 6."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv057c",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "C",
    "title": "to-инфинитив: что можно сделать",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I have a lot of work to do.",
-     "ru": "У меня много дел."
+     "ru": "У меня много дел.",
+     "marked": "I have a lot of work _to do_."
     },
     {
      "en": "She needs someone to talk to.",
-     "ru": "Ей нужно с кем-то поговорить."
+     "ru": "Ей нужно с кем-то поговорить.",
+     "marked": "She needs someone _to talk_ to."
     },
     {
      "en": "Is there anything to eat?",
-     "ru": "Есть что-нибудь поесть?"
+     "ru": "Есть что-нибудь поесть?",
+     "marked": "Is there anything _to eat_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv057d",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "D",
    "title": "Сокращённое придаточное с прилагательным",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It's a job suitable for students.",
-     "ru": "Это работа, подходящая для студентов."
+     "ru": "Это работа, подходящая для студентов.",
+     "marked": "It's a job suitable for students."
     },
     {
      "en": "People interested in the course should apply.",
-     "ru": "Желающие пройти курс, подавайте заявку."
+     "ru": "Желающие пройти курс, подавайте заявку.",
+     "marked": "People interested in the course should apply."
     },
     {
      "en": "These are the only tickets available.",
-     "ru": "Других билетов нет, только эти."
+     "ru": "Других билетов нет, только эти.",
+     "marked": "These are the only tickets available."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv057e",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "E",
    "title": "available, possible после существительного",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Is there a table available?",
-     "ru": "Есть свободный столик?"
+     "ru": "Есть свободный столик?",
+     "marked": "Is there a table available?"
     },
     {
      "en": "We did everything possible.",
-     "ru": "Мы сделали всё возможное."
+     "ru": "Мы сделали всё возможное.",
+     "marked": "We did everything possible."
     },
     {
      "en": "The people present agreed.",
-     "ru": "Присутствующие согласились."
+     "ru": "Присутствующие согласились.",
+     "marked": "The people present agreed."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv057f",
+   "kind": "card",
+   "topic": "adv057",
    "letter": "F",
    "title": "Предложная фраза после существительного",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "The woman in the red coat is my aunt.",
-     "ru": "Женщина в красном пальто — моя тётя."
+     "ru": "Женщина в красном пальто — моя тётя.",
+     "marked": "The woman in the red coat is my aunt."
     },
     {
      "en": "The house on the corner is for sale.",
-     "ru": "Дом на углу продаётся."
+     "ru": "Дом на углу продаётся.",
+     "marked": "The house on the corner is for sale."
     },
     {
      "en": "A book about dinosaurs",
-     "ru": "книга о динозаврах"
+     "ru": "книга о динозаврах",
+     "marked": "A book about dinosaurs"
     }
    ],
    "note": null,

@@ -6,9 +6,49 @@
  "en": "prepositions in relative clauses",
  "section": "relative",
  "file": "12_relative/adv055_prep_relative.json",
+ "lesson": {
+  "id": "adv055",
+  "kind": "topic",
+  "title": "Предлоги в придаточных",
+  "form": "I live in · in which",
+  "idea": "В речи предлог в конце, на письме перед which и whom.",
+  "rows": [
+   {
+    "label": "в речи",
+    "card": "adv055b",
+    "en": "That's the issue we disagree about.",
+    "marked": "[That]'s the issue we disagree about.",
+    "ru": "Это вопрос, по которому мы расходимся."
+   },
+   {
+    "label": "на письме",
+    "card": "adv055a",
+    "en": "This is the issue about which we disagree.",
+    "marked": "This is the issue [about which] we disagree.",
+    "ru": "Это вопрос, по которому мы расходимся."
+   },
+   {
+    "label": "из них",
+    "card": "adv055d",
+    "en": "We tried several, none of which worked.",
+    "marked": "We tried several, [none of which] worked.",
+    "ru": "Мы попробовали несколько, ни одна не сработала."
+   }
+  ],
+  "trap": {
+   "text": "После предлога не that: не in that.",
+   "text_marked": "После предлога не that: не in that.",
+   "en": "the house in which they live",
+   "marked": "the house [in which] they live",
+   "ru": "дом, где они живут"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv055.png"
+ },
  "cards": [
   {
    "id": "adv055a",
+   "kind": "card",
+   "topic": "adv055",
    "letter": "A",
    "title": "Предлог перед which / whom — официально",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "The town in which I grew up is small.",
-     "ru": "Город, в котором я вырос, маленький."
+     "ru": "Город, в котором я вырос, маленький.",
+     "marked": "The town [in which] I grew up is small."
     },
     {
      "en": "The woman to whom I spoke was helpful.",
-     "ru": "Женщина, с которой я говорил, помогла мне."
+     "ru": "Женщина, с которой я говорил, помогла мне.",
+     "marked": "The woman [to whom] I spoke was helpful."
     },
     {
      "en": "This is the issue about which we disagree.",
-     "ru": "Это вопрос, по которому мы расходимся."
+     "ru": "Это вопрос, по которому мы расходимся.",
+     "marked": "This is the issue [about which] we disagree."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv055b",
+   "kind": "card",
+   "topic": "adv055",
    "letter": "B",
    "title": "Предлог в конце — разговорно",
    "level": "B1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "The town I grew up in is small.",
-     "ru": "Город, где я вырос, маленький."
+     "ru": "Город, где я вырос, маленький.",
+     "marked": "The town I grew up in is small."
     },
     {
      "en": "The woman I spoke to was helpful.",
-     "ru": "Женщина, с которой я говорил, помогла мне."
+     "ru": "Женщина, с которой я говорил, помогла мне.",
+     "marked": "The woman I spoke to was helpful."
     },
     {
      "en": "That's the issue we disagree about.",
-     "ru": "Это вопрос, по которому мы расходимся."
+     "ru": "Это вопрос, по которому мы расходимся.",
+     "marked": "[That]'s the issue we disagree about."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv055c",
+   "kind": "card",
+   "topic": "adv055",
    "letter": "C",
    "title": "После предлога — whom, не who; which, не that",
    "level": "B2",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "the man with whom she works (не with who)",
-     "ru": "мужчина, с которым она работает"
+     "ru": "мужчина, с которым она работает",
+     "marked": "the man [with whom] she works (не with who)"
     },
     {
      "en": "the house in which they live (не in that)",
-     "ru": "дом, в котором они живут"
+     "ru": "дом, в котором они живут",
+     "marked": "the house [in which] they live (не in that)"
     },
     {
      "en": "the people to whom I wrote",
-     "ru": "люди, которым я написал"
+     "ru": "люди, которым я написал",
+     "marked": "the people [to whom] I wrote"
     }
    ],
    "note": null,
@@ -129,6 +182,8 @@
   },
   {
    "id": "adv055d",
+   "kind": "card",
+   "topic": "adv055",
    "letter": "D",
    "title": "of which, of whom: часть группы",
    "level": "C1",
@@ -137,15 +192,18 @@
    "examples": [
     {
      "en": "She has two sons, both of whom are doctors.",
-     "ru": "У неё два сына, оба врачи."
+     "ru": "У неё два сына, оба врачи.",
+     "marked": "She has two sons, [both of whom] are doctors."
     },
     {
      "en": "He wrote ten books, three of which became films.",
-     "ru": "Он написал десять книг, три из них экранизировали."
+     "ru": "Он написал десять книг, три из них экранизировали.",
+     "marked": "He wrote ten books, [three of which] became films."
     },
     {
      "en": "We tried several, none of which worked.",
-     "ru": "Мы попробовали несколько, ни одна не сработала."
+     "ru": "Мы попробовали несколько, ни одна не сработала.",
+     "marked": "We tried several, [none of which] worked."
     }
    ],
    "note": null,

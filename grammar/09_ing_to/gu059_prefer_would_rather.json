@@ -6,9 +6,56 @@
  "en": "prefer / would rather",
  "section": "verbforms",
  "file": "09_ing_to/gu059_prefer_would_rather.json",
+ "lesson": {
+  "id": "gu059",
+  "kind": "topic",
+  "title": "prefer и would rather",
+  "form": "prefer A to B · 'd rather + глагол",
+  "idea": "prefer — вообще. 'd rather — сейчас, и после него нет to.",
+  "rows": [
+   {
+    "label": "вообще",
+    "card": "gu059a",
+    "en": "I prefer tea to coffee.",
+    "marked": "I prefer tea [to] coffee.",
+    "ru": "Я предпочитаю чай кофе."
+   },
+   {
+    "label": "сейчас",
+    "card": "gu059c",
+    "en": "I'd rather stay home tonight.",
+    "marked": "I'_d rather stay_ home tonight.",
+    "ru": "Сегодня я бы лучше остался дома."
+   },
+   {
+    "label": "лучше не",
+    "card": "gu059d",
+    "en": "I'd rather not talk about it.",
+    "marked": "I'_d rather not talk_ about it.",
+    "ru": "Я бы предпочёл об этом не говорить."
+   },
+   {
+    "label": "чтобы ты",
+    "card": "gu059e",
+    "en": "I'd rather you came tomorrow.",
+    "marked": "I'd rather you _came_ tomorrow.",
+    "ru": "Лучше бы ты пришёл завтра."
+   }
+  ],
+  "trap": {
+   "text": "✗ I'd rather to stay.",
+   "text_marked": "✗ I'd rather to stay.",
+   "en": "I'd rather stay home.",
+   "marked": "I'_d rather stay_ home.",
+   "ru": "Я бы лучше остался дома."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu059.png"
+ },
  "cards": [
   {
    "id": "gu059a",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "A",
    "title": "prefer A to B",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I prefer tea to coffee.",
-     "ru": "Я предпочитаю чай кофе."
+     "ru": "Я предпочитаю чай кофе.",
+     "marked": "I prefer tea [to] coffee."
     },
     {
      "en": "I prefer walking to driving.",
-     "ru": "Я предпочитаю ходить пешком, а не ездить."
+     "ru": "Я предпочитаю ходить пешком, а не ездить.",
+     "marked": "I prefer _walking_ [to] _driving_."
     },
     {
      "en": "She prefers summer to winter.",
-     "ru": "Ей лето нравится больше зимы."
+     "ru": "Ей лето нравится больше зимы.",
+     "marked": "She prefers summer to winter."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu059b",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "B",
    "title": "prefer to do rather than do",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I prefer to stay home rather than go out.",
-     "ru": "Я предпочитаю остаться дома, чем куда-то идти."
+     "ru": "Я предпочитаю остаться дома, чем куда-то идти.",
+     "marked": "I prefer _to stay_ home [rather than] go out."
     },
     {
      "en": "She prefers to read rather than watch TV.",
-     "ru": "Она предпочитает читать, а не смотреть телевизор."
+     "ru": "Она предпочитает читать, а не смотреть телевизор.",
+     "marked": "She prefers _to read_ [rather than] watch TV."
     },
     {
      "en": "We prefer to walk rather than take the bus.",
-     "ru": "Мы предпочитаем ходить пешком, а не ездить на автобусе."
+     "ru": "Мы предпочитаем ходить пешком, а не ездить на автобусе.",
+     "marked": "We prefer _to walk_ [rather than] take the bus."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu059c",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "C",
    "title": "would rather + V: я бы лучше",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'd rather stay home tonight.",
-     "ru": "Сегодня я бы лучше остался дома."
+     "ru": "Сегодня я бы лучше остался дома.",
+     "marked": "I'_d rather stay_ home tonight."
     },
     {
      "en": "I'd rather walk than take a taxi.",
-     "ru": "Я бы лучше прошёлся, чем брать такси."
+     "ru": "Я бы лучше прошёлся, чем брать такси.",
+     "marked": "I'_d rather walk_ [than] _take_ a taxi."
     },
     {
      "en": "Would you rather have tea or coffee?",
-     "ru": "Ты бы предпочёл чай или кофе?"
+     "ru": "Ты бы предпочёл чай или кофе?",
+     "marked": "Would you rather have tea or coffee?"
     }
    ],
    "note": "Ошибка: I'd rather to stay.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu059d",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "D",
    "title": "would rather not",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I'd rather not talk about it.",
-     "ru": "Я бы предпочёл об этом не говорить."
+     "ru": "Я бы предпочёл об этом не говорить.",
+     "marked": "I'_d rather not talk_ about it."
     },
     {
      "en": "Can you come? — I'd rather not.",
-     "ru": "Придёшь? — Я бы лучше не пошёл."
+     "ru": "Придёшь? — Я бы лучше не пошёл.",
+     "marked": "Can you come? — I'd rather [not]."
     },
     {
      "en": "She'd rather not drive at night.",
-     "ru": "Она предпочла бы не ездить ночью."
+     "ru": "Она предпочла бы не ездить ночью.",
+     "marked": "She'd rather [not] drive at night."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu059e",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "E",
    "title": "would rather somebody did",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'd rather you didn't smoke here.",
-     "ru": "Я бы предпочёл, чтобы ты здесь не курил."
+     "ru": "Я бы предпочёл, чтобы ты здесь не курил.",
+     "marked": "I'd rather you _didn't smoke_ here."
     },
     {
      "en": "I'd rather you came tomorrow.",
-     "ru": "Лучше бы ты пришёл завтра."
+     "ru": "Лучше бы ты пришёл завтра.",
+     "marked": "I'd rather you _came_ tomorrow."
     },
     {
      "en": "She'd rather we didn't tell anyone.",
-     "ru": "Она бы предпочла, чтобы мы никому не говорили."
+     "ru": "Она бы предпочла, чтобы мы никому не говорили.",
+     "marked": "She'd rather we didn't tell anyone."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu059f",
+   "kind": "card",
+   "topic": "gu059",
    "letter": "F",
    "title": "would prefer: в конкретной ситуации",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Would you prefer tea or coffee?",
-     "ru": "Ты бы предпочёл чай или кофе?"
+     "ru": "Ты бы предпочёл чай или кофе?",
+     "marked": "Would you prefer tea or coffee?"
     },
     {
      "en": "I'd prefer to stay home tonight.",
-     "ru": "Сегодня я бы предпочёл остаться дома."
+     "ru": "Сегодня я бы предпочёл остаться дома.",
+     "marked": "I'd prefer _to stay_ home tonight."
     },
     {
      "en": "I'd prefer not to talk about it.",
-     "ru": "Я бы предпочёл об этом не говорить."
+     "ru": "Я бы предпочёл об этом не говорить.",
+     "marked": "I'd prefer [not] _to talk_ about it."
     }
    ],
    "note": null,

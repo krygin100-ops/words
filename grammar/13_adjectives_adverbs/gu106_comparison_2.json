@@ -6,9 +6,56 @@
  "en": "comparison (2)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu106_comparison_2.json",
+ "lesson": {
+  "id": "gu106",
+  "kind": "topic",
+  "title": "Сравнение (2): much better, the sooner the better",
+  "form": "much better · better and better",
+  "idea": "На сколько, всё больше, чем — тем.",
+  "rows": [
+   {
+    "label": "намного",
+    "card": "gu106a",
+    "en": "It's much cheaper online.",
+    "marked": "It's [much] _cheaper_ online.",
+    "ru": "В интернете намного дешевле."
+   },
+   {
+    "label": "хоть чуть",
+    "card": "gu106b",
+    "en": "It's no cheaper.",
+    "marked": "It's no _cheaper_.",
+    "ru": "Ничуть не дешевле."
+   },
+   {
+    "label": "всё больше",
+    "card": "gu106c",
+    "en": "It's getting colder and colder.",
+    "marked": "It's getting _colder_ and colder.",
+    "ru": "Становится всё холоднее."
+   },
+   {
+    "label": "чем, тем",
+    "card": "gu106d",
+    "en": "The sooner, the better.",
+    "marked": "The _sooner_, the _better_.",
+    "ru": "Чем раньше, тем лучше."
+   }
+  ],
+  "trap": {
+   "text": "very сюда нельзя: ✗ very cheaper.",
+   "text_marked": "very сюда нельзя: ✗ very cheaper.",
+   "en": "much cheaper",
+   "marked": "[much] _cheaper_",
+   "ru": "намного дешевле"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu106.png"
+ },
  "cards": [
   {
    "id": "gu106a",
+   "kind": "card",
+   "topic": "gu106",
    "letter": "A",
    "title": "much / far / a lot / a bit + сравнительная",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's much cheaper online.",
-     "ru": "В интернете намного дешевле."
+     "ru": "В интернете намного дешевле.",
+     "marked": "It's [much] _cheaper_ online."
     },
     {
      "en": "She's a bit older than me.",
-     "ru": "Она чуть старше меня."
+     "ru": "Она чуть старше меня.",
+     "marked": "She's [a bit] _older_ than me."
     },
     {
      "en": "This is far better.",
-     "ru": "Так гораздо лучше."
+     "ru": "Так гораздо лучше.",
+     "marked": "This is [far] _better_."
     }
    ],
    "note": "Нельзя very: very cheaper — ошибка.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu106b",
+   "kind": "card",
+   "topic": "gu106",
    "letter": "B",
    "title": "any / no + сравнительная",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Is it any better?",
-     "ru": "Хоть сколько-нибудь лучше?"
+     "ru": "Хоть сколько-нибудь лучше?",
+     "marked": "Is it _any better_?"
     },
     {
      "en": "It's no cheaper.",
-     "ru": "Ничуть не дешевле."
+     "ru": "Ничуть не дешевле.",
+     "marked": "It's no _cheaper_."
     },
     {
      "en": "I can't walk any faster.",
-     "ru": "Быстрее я идти не могу."
+     "ru": "Быстрее я идти не могу.",
+     "marked": "I can't walk _any faster_."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu106c",
+   "kind": "card",
+   "topic": "gu106",
    "letter": "C",
    "title": "всё больше и больше",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "It's getting colder and colder.",
-     "ru": "Становится всё холоднее."
+     "ru": "Становится всё холоднее.",
+     "marked": "It's getting _colder_ and colder."
     },
     {
      "en": "She's becoming more and more confident.",
-     "ru": "Она становится всё увереннее."
+     "ru": "Она становится всё увереннее.",
+     "marked": "She's becoming [more and more] confident."
     },
     {
      "en": "Prices keep going up and up.",
-     "ru": "Цены всё растут и растут."
+     "ru": "Цены всё растут и растут.",
+     "marked": "Prices keep going up and up."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu106d",
+   "kind": "card",
+   "topic": "gu106",
    "letter": "D",
    "title": "the … the: чем …, тем",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "The sooner, the better.",
-     "ru": "Чем раньше, тем лучше."
+     "ru": "Чем раньше, тем лучше.",
+     "marked": "The _sooner_, the _better_."
     },
     {
      "en": "The more I read, the less I understand.",
-     "ru": "Чем больше читаю, тем меньше понимаю."
+     "ru": "Чем больше читаю, тем меньше понимаю.",
+     "marked": "The _more_ I read, the _less_ I understand."
     },
     {
      "en": "The bigger the car, the more it costs.",
-     "ru": "Чем больше машина, тем она дороже."
+     "ru": "Чем больше машина, тем она дороже.",
+     "marked": "The _bigger_ the car, the _more_ it costs."
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu106e",
+   "kind": "card",
+   "topic": "gu106",
    "letter": "E",
    "title": "older / elder, oldest / eldest",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "My elder brother lives in Ohio.",
-     "ru": "Мой старший брат живёт в Огайо."
+     "ru": "Мой старший брат живёт в Огайо.",
+     "marked": "My _elder_ brother lives in Ohio."
     },
     {
      "en": "She's the eldest of four kids.",
-     "ru": "Она старшая из четырёх детей."
+     "ru": "Она старшая из четырёх детей.",
+     "marked": "She's the _eldest_ of four kids."
     },
     {
      "en": "This is the oldest building in town.",
-     "ru": "Это самое старое здание в городе."
+     "ru": "Это самое старое здание в городе.",
+     "marked": "This is the _oldest_ building in town."
     }
    ],
    "note": "Нельзя: He's elder than me → He's older than me.",

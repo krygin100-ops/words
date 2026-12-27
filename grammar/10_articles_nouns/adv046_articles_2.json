@@ -6,9 +6,56 @@
  "en": "articles (2)",
  "section": "articles",
  "file": "10_articles_nouns/adv046_articles_2.json",
+ "lesson": {
+  "id": "adv046",
+  "kind": "topic",
+  "title": "a / an, the и без артикля (2)",
+  "form": "by bus · head of sales · a Picasso",
+  "idea": "Готовые сочетания и должности часто теряют артикль.",
+  "rows": [
+   {
+    "label": "пары",
+    "card": "adv046a",
+    "en": "They're husband and wife.",
+    "marked": "They're husband and wife.",
+    "ru": "Они муж и жена."
+   },
+   {
+    "label": "by",
+    "card": "adv046b",
+    "en": "We came by car.",
+    "marked": "We came by car.",
+    "ru": "Мы приехали на машине."
+   },
+   {
+    "label": "должность",
+    "card": "adv046c",
+    "en": "She was elected mayor.",
+    "marked": "She was elected mayor.",
+    "ru": "Её избрали мэром."
+   },
+   {
+    "label": "зачин истории",
+    "card": "adv046f",
+    "en": "There was this guy on the bus…",
+    "marked": "There was this guy on [the] bus…",
+    "ru": "Ехал со мной в автобусе один тип…"
+   }
+  ],
+  "trap": {
+   "text": "by car, но in my car.",
+   "text_marked": "by car, но in [my] car.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv046.png"
+ },
  "cards": [
   {
    "id": "adv046a",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "A",
    "title": "Без артикля в парах",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "They worked day and night.",
-     "ru": "Они работали день и ночь."
+     "ru": "Они работали день и ночь.",
+     "marked": "They worked day and night."
     },
     {
      "en": "They're husband and wife.",
-     "ru": "Они муж и жена."
+     "ru": "Они муж и жена.",
+     "marked": "They're husband and wife."
     },
     {
      "en": "We searched the house from top to bottom.",
-     "ru": "Мы обыскали дом сверху донизу."
+     "ru": "Мы обыскали дом сверху донизу.",
+     "marked": "We searched [the] house from top to bottom."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv046b",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "B",
    "title": "Транспорт с by — без артикля",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I go to work by bus.",
-     "ru": "Я езжу на работу на автобусе."
+     "ru": "Я езжу на работу на автобусе.",
+     "marked": "I go to work by bus."
     },
     {
      "en": "We came by car.",
-     "ru": "Мы приехали на машине."
+     "ru": "Мы приехали на машине.",
+     "marked": "We came by car."
     },
     {
      "en": "It's ten minutes on foot.",
-     "ru": "Это десять минут пешком."
+     "ru": "Это десять минут пешком.",
+     "marked": "It's ten minutes on foot."
     }
    ],
    "note": "by car, но in my car / on the bus.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv046c",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "C",
    "title": "Должности без артикля",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She was elected mayor.",
-     "ru": "Её избрали мэром."
+     "ru": "Её избрали мэром.",
+     "marked": "She was elected mayor."
     },
     {
      "en": "He became captain of the team.",
-     "ru": "Он стал капитаном команды."
+     "ru": "Он стал капитаном команды.",
+     "marked": "He became captain of [the] team."
     },
     {
      "en": "Biden was president then.",
-     "ru": "Тогда президентом был Байден."
+     "ru": "Тогда президентом был Байден.",
+     "marked": "Biden was president then."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv046d",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "D",
    "title": "Должность: the / без артикля",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She's the director of the museum.",
-     "ru": "Она директор музея."
+     "ru": "Она директор музея.",
+     "marked": "She's [the] director of [the] museum."
     },
     {
      "en": "He became head of the department.",
-     "ru": "Он стал руководителем отдела."
+     "ru": "Он стал руководителем отдела.",
+     "marked": "He became head of [the] department."
     },
     {
      "en": "He was offered the post of manager.",
-     "ru": "Ему предложили должность менеджера."
+     "ru": "Ему предложили должность менеджера.",
+     "marked": "He was offered [the] post of manager."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv046e",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "E",
    "title": "a + имя: некий",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "A Mr Brown called for you.",
-     "ru": "Тебе звонил некий мистер Браун."
+     "ru": "Тебе звонил некий мистер Браун.",
+     "marked": "[A] Mr Brown called for you."
     },
     {
      "en": "They own a Picasso.",
-     "ru": "У них есть картина Пикассо."
+     "ru": "У них есть картина Пикассо.",
+     "marked": "They own [a] Picasso."
     },
     {
      "en": "She drives a Tesla.",
-     "ru": "Она ездит на «Тесле»."
+     "ru": "Она ездит на «Тесле».",
+     "marked": "She drives [a] Tesla."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv046f",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "F",
    "title": "There was this guy…: зачин истории",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "There was this guy on the bus…",
-     "ru": "Ехал со мной в автобусе один тип…"
+     "ru": "Ехал со мной в автобусе один тип…",
+     "marked": "There was this guy on [the] bus…"
     },
     {
      "en": "So this woman comes up to me…",
-     "ru": "И тут подходит ко мне одна женщина…"
+     "ru": "И тут подходит ко мне одна женщина…",
+     "marked": "So this woman comes up to me…"
     },
     {
      "en": "I had this weird dream.",
-     "ru": "Мне приснился такой странный сон."
+     "ru": "Мне приснился такой странный сон.",
+     "marked": "I had this weird dream."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv046g",
+   "kind": "card",
+   "topic": "adv046",
    "letter": "G",
    "title": "the Tom Hanks: тот самый",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I met Tom Hanks. — The Tom Hanks?",
-     "ru": "Я встретил Тома Хэнкса. — Того самого?"
+     "ru": "Я встретил Тома Хэнкса. — Того самого?",
+     "marked": "I met Tom Hanks. — [The] Tom Hanks?"
     },
     {
      "en": "That's not the Anna I know.",
-     "ru": "Это не та Анна, которую я знаю."
+     "ru": "Это не та Анна, которую я знаю.",
+     "marked": "That's not [the] Anna I know."
     },
     {
      "en": "He's not the man I married.",
-     "ru": "Он уже не тот, за кого я выходила."
+     "ru": "Он уже не тот, за кого я выходила.",
+     "marked": "He's not [the] man I married."
     }
    ],
    "note": null,

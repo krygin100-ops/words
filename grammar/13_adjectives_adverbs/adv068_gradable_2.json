@@ -6,9 +6,56 @@
  "en": "gradable adjectives (2)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv068_gradable_2.json",
+ "lesson": {
+  "id": "adv068",
+  "kind": "topic",
+  "title": "Градуируемые и неградуируемые (2)",
+  "form": "more and more · almost impossible · nice and warm",
+  "idea": "Невозможное не бывает «очень невозможным».",
+  "rows": [
+   {
+    "label": "всё больше",
+    "card": "adv068a",
+    "en": "It's getting colder and colder.",
+    "marked": "It's getting _colder_ and colder.",
+    "ru": "Становится всё холоднее."
+   },
+   {
+    "label": "без very",
+    "card": "adv068b",
+    "en": "This painting is unique.",
+    "marked": "This painting is _unique_.",
+    "ru": "Эта картина уникальна."
+   },
+   {
+    "label": "почти",
+    "card": "adv068c",
+    "en": "It's almost impossible.",
+    "marked": "It's [almost] _impossible_.",
+    "ru": "Это почти невозможно."
+   },
+   {
+    "label": "как надо",
+    "card": "adv068d",
+    "en": "Come nice and early.",
+    "marked": "Come [nice and] _early_.",
+    "ru": "Приходи пораньше."
+   }
+  ],
+  "trap": {
+   "text": "unique, perfect, impossible — без very, но с almost и totally.",
+   "text_marked": "unique, perfect, impossible — без very, но с almost и totally.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv068.png"
+ },
  "cards": [
   {
    "id": "adv068a",
+   "kind": "card",
+   "topic": "adv068",
    "letter": "A",
    "title": "Сравнительные через and: всё более",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's getting colder and colder.",
-     "ru": "Становится всё холоднее."
+     "ru": "Становится всё холоднее.",
+     "marked": "It's getting _colder_ and colder."
     },
     {
      "en": "The film became more and more boring.",
-     "ru": "Фильм становился всё скучнее."
+     "ru": "Фильм становился всё скучнее.",
+     "marked": "The film became [more and more] _boring_."
     },
     {
      "en": "Prices are getting higher and higher.",
-     "ru": "Цены всё растут."
+     "ru": "Цены всё растут.",
+     "marked": "Prices are getting _higher_ and _higher_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv068b",
+   "kind": "card",
+   "topic": "adv068",
    "letter": "B",
    "title": "Неградуируемые: dead, unique, perfect",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The plan is impossible.",
-     "ru": "План невыполним."
+     "ru": "План невыполним.",
+     "marked": "The plan is _impossible_."
     },
     {
      "en": "This painting is unique.",
-     "ru": "Эта картина уникальна."
+     "ru": "Эта картина уникальна.",
+     "marked": "This painting is _unique_."
     },
     {
      "en": "Everything was perfect.",
-     "ru": "Всё было идеально."
+     "ru": "Всё было идеально.",
+     "marked": "Everything was _perfect_."
     }
    ],
    "note": "Не very unique; можно almost / absolutely: almost impossible.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv068c",
+   "kind": "card",
+   "topic": "adv068",
    "letter": "C",
    "title": "Наречия с неградуируемыми",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's almost impossible.",
-     "ru": "Это почти невозможно."
+     "ru": "Это почти невозможно.",
+     "marked": "It's [almost] _impossible_."
     },
     {
      "en": "She's totally exhausted.",
-     "ru": "Она совершенно вымотана."
+     "ru": "Она совершенно вымотана.",
+     "marked": "She's [totally] _exhausted_."
     },
     {
      "en": "The idea is completely ridiculous.",
-     "ru": "Идея совершенно нелепая."
+     "ru": "Идея совершенно нелепая.",
+     "marked": "The idea is [completely] _ridiculous_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv068d",
+   "kind": "card",
+   "topic": "adv068",
    "letter": "D",
    "title": "nice and warm: как следует",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It's nice and warm in here.",
-     "ru": "Тут тепло и хорошо."
+     "ru": "Тут тепло и хорошо.",
+     "marked": "It's [nice and] _warm_ in here."
     },
     {
      "en": "Come nice and early.",
-     "ru": "Приходи пораньше."
+     "ru": "Приходи пораньше.",
+     "marked": "Come [nice and] _early_."
     },
     {
      "en": "I'll go when I'm good and ready.",
-     "ru": "Пойду, когда сам сочту нужным."
+     "ru": "Пойду, когда сам сочту нужным.",
+     "marked": "I'll go when I'm _good_ and _ready_."
     }
    ],
    "note": null,

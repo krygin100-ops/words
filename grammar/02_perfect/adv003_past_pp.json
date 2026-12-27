@@ -6,9 +6,56 @@
  "en": "past simple / present perfect",
  "section": "perfect",
  "file": "02_perfect/adv003_past_pp.json",
+ "lesson": {
+  "id": "adv003",
+  "kind": "topic",
+  "title": "Past Simple и Present Perfect",
+  "form": "have done · did · the minute…",
+  "idea": "Новость вводим в Perfect, детали рассказываем в Past Simple.",
+  "rows": [
+   {
+    "label": "впервые",
+    "card": "adv003b",
+    "en": "It's the first time I've been on TV.",
+    "marked": "It_'s_ [the first time] I_'ve been_ on TV.",
+    "ru": "Я впервые на телевидении."
+   },
+   {
+    "label": "когда кончу",
+    "card": "adv003c",
+    "en": "I'll call you when I've finished.",
+    "marked": "I_'ll call_ you [when] I_'ve finished_.",
+    "ru": "Позвоню, когда закончу."
+   },
+   {
+    "label": "ещё снимает",
+    "card": "adv003d",
+    "en": "The studio has made over 50 films.",
+    "marked": "The studio _has made_ over 50 films.",
+    "ru": "Студия сняла более 50 фильмов."
+   },
+   {
+    "label": "как только",
+    "card": "adv003e",
+    "en": "The moment I saw her, I knew.",
+    "marked": "[The moment] I _saw_ her, I _knew_.",
+    "ru": "Как только я её увидел, я всё понял."
+   }
+  ],
+  "trap": {
+   "text": "Умер или закрылся — Past Simple: Hitchcock made 50 films.",
+   "text_marked": "Умер или закрылся — Past Simple: Hitchcock _made_ 50 films.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv003.png"
+ },
  "cards": [
   {
    "id": "adv003a",
+   "kind": "card",
+   "topic": "adv003",
    "letter": "A",
    "title": "Новости: Perfect в начале",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The company has announced 500 job cuts. The news came on Monday.",
-     "ru": "Компания объявила о сокращении 500 рабочих мест. Новость пришла в понедельник."
+     "ru": "Компания объявила о сокращении 500 рабочих мест. Новость пришла в понедельник.",
+     "marked": "The company _has announced_ 500 job cuts. The news _came_ [on Monday]."
     },
     {
      "en": "Scientists have discovered a new planet. They found it using a space telescope.",
-     "ru": "Учёные открыли новую планету. Её нашли с помощью космического телескопа."
+     "ru": "Учёные открыли новую планету. Её нашли с помощью космического телескопа.",
+     "marked": "Scientists _have discovered_ a new planet. They _found_ it using a space telescope."
     },
     {
      "en": "A fire has destroyed a hotel. It started in the kitchen.",
-     "ru": "Пожар уничтожил гостиницу. Он начался на кухне."
+     "ru": "Пожар уничтожил гостиницу. Он начался на кухне.",
+     "marked": "A fire _has destroyed_ a hotel. It _started_ in the kitchen."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv003b",
+   "kind": "card",
+   "topic": "adv003",
    "letter": "B",
    "title": "It was the first time … had …",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's the first time I've been on TV.",
-     "ru": "Я впервые на телевидении."
+     "ru": "Я впервые на телевидении.",
+     "marked": "It_'s_ [the first time] I_'ve been_ on TV."
     },
     {
      "en": "It was the first time I'd been on TV.",
-     "ru": "Тогда я впервые оказался на телевидении."
+     "ru": "Тогда я впервые оказался на телевидении.",
+     "marked": "It _was_ [the first time] I_'d been_ on TV."
     },
     {
      "en": "It was the third time he'd lost his phone that year.",
-     "ru": "Он уже третий раз за тот год терял телефон."
+     "ru": "Он уже третий раз за тот год терял телефон.",
+     "marked": "It _was_ [the third time] he_'d lost_ his phone [that year]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv003c",
+   "kind": "card",
+   "topic": "adv003",
    "letter": "C",
    "title": "Perfect в придаточных времени о будущем",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll call you when I've finished.",
-     "ru": "Позвоню, когда закончу."
+     "ru": "Позвоню, когда закончу.",
+     "marked": "I_'ll call_ you [when] I_'ve finished_."
     },
     {
      "en": "You can go out after you've done your homework.",
-     "ru": "Пойдёшь гулять, когда сделаешь уроки."
+     "ru": "Пойдёшь гулять, когда сделаешь уроки.",
+     "marked": "You _can go_ out [after] you_'ve done_ your homework."
     },
     {
      "en": "Don't leave until you've signed the papers.",
-     "ru": "Не уходи, пока не подпишешь документы."
+     "ru": "Не уходи, пока не подпишешь документы.",
+     "marked": "_Don't leave_ [until] you_'ve signed_ the papers."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv003d",
+   "kind": "card",
+   "topic": "adv003",
    "letter": "D",
    "title": "Компания существует — Perfect, человек умер — Past",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The studio has made over 50 films.",
-     "ru": "Студия сняла более 50 фильмов."
+     "ru": "Студия сняла более 50 фильмов.",
+     "marked": "The studio _has made_ over 50 films."
     },
     {
      "en": "Hitchcock made over 50 films.",
-     "ru": "Хичкок снял более 50 фильмов."
+     "ru": "Хичкок снял более 50 фильмов.",
+     "marked": "Hitchcock _made_ over 50 films."
     },
     {
      "en": "She's written three novels. (и может написать ещё)",
-     "ru": "Она написала три романа."
+     "ru": "Она написала три романа.",
+     "marked": "She_'s written_ three novels. (и может написать ещё)"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv003e",
+   "kind": "card",
+   "topic": "adv003",
    "letter": "E",
    "title": "the minute, the moment: как только",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Call me the minute you arrive.",
-     "ru": "Позвони мне сразу, как приедешь."
+     "ru": "Позвони мне сразу, как приедешь.",
+     "marked": "_Call_ me [the minute] you _arrive_."
     },
     {
      "en": "I'll tell you the moment I know.",
-     "ru": "Скажу тебе в ту же минуту, как узнаю."
+     "ru": "Скажу тебе в ту же минуту, как узнаю.",
+     "marked": "I_'ll tell_ you [the moment] I _know_."
     },
     {
      "en": "The moment I saw her, I knew.",
-     "ru": "Как только я её увидел, я всё понял."
+     "ru": "Как только я её увидел, я всё понял.",
+     "marked": "[The moment] I _saw_ her, I _knew_."
     }
    ],
    "note": null,

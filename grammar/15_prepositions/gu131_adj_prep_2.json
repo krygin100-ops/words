@@ -6,9 +6,56 @@
  "en": "adjective + preposition (2)",
  "section": "preps",
  "file": "15_prepositions/gu131_adj_prep_2.json",
+ "lesson": {
+  "id": "gu131",
+  "kind": "topic",
+  "title": "Прилагательное + предлог (2)",
+  "form": "afraid of · interested in · married to",
+  "idea": "Ещё пары, которые не переводятся дословно.",
+  "rows": [
+   {
+    "label": "боюсь",
+    "card": "gu131a",
+    "en": "I'm afraid of spiders.",
+    "marked": "I'm afraid [of] spiders.",
+    "ru": "Я боюсь пауков."
+   },
+   {
+    "label": "интересно",
+    "card": "gu131b",
+    "en": "I'm interested in history.",
+    "marked": "I'm interested [in] history.",
+    "ru": "Мне интересна история."
+   },
+   {
+    "label": "похож",
+    "card": "gu131c",
+    "en": "Your bag is similar to mine.",
+    "marked": "Your bag is similar [to] mine.",
+    "ru": "Твоя сумка похожа на мою."
+   },
+   {
+    "label": "замужем",
+    "card": "gu131e",
+    "en": "She's married to a doctor.",
+    "marked": "She's married [to] a doctor.",
+    "ru": "Она замужем за врачом."
+   }
+  ],
+  "trap": {
+   "text": "✗ married with.",
+   "text_marked": "✗ married with.",
+   "en": "married to a doctor",
+   "marked": "married [to] a doctor",
+   "ru": "замужем за врачом"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu131.png"
+ },
  "cards": [
   {
    "id": "gu131a",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "A",
    "title": "afraid of, proud of, tired of",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm afraid of spiders.",
-     "ru": "Я боюсь пауков."
+     "ru": "Я боюсь пауков.",
+     "marked": "I'm afraid [of] spiders."
     },
     {
      "en": "I'm proud of you.",
-     "ru": "Я горжусь тобой."
+     "ru": "Я горжусь тобой.",
+     "marked": "I'm proud [of] you."
     },
     {
      "en": "I'm tired of waiting.",
-     "ru": "Я устал ждать."
+     "ru": "Я устал ждать.",
+     "marked": "I'm tired [of] waiting."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu131b",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "B",
    "title": "interested in, keen on, fond of",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm interested in history.",
-     "ru": "Мне интересна история."
+     "ru": "Мне интересна история.",
+     "marked": "I'm interested [in] history."
     },
     {
      "en": "She's keen on tennis.",
-     "ru": "Она увлекается теннисом."
+     "ru": "Она увлекается теннисом.",
+     "marked": "She's keen [on] tennis."
     },
     {
      "en": "He's crazy about football.",
-     "ru": "Он без ума от футбола."
+     "ru": "Он без ума от футбола.",
+     "marked": "He's crazy [about] football."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu131c",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "C",
    "title": "similar to, different from, famous for",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Your bag is similar to mine.",
-     "ru": "Твоя сумка похожа на мою."
+     "ru": "Твоя сумка похожа на мою.",
+     "marked": "Your bag is similar [to] mine."
     },
     {
      "en": "This is different from what I expected.",
-     "ru": "Это отличается от того, что я ожидал."
+     "ru": "Это отличается от того, что я ожидал.",
+     "marked": "This is different [from] what I expected."
     },
     {
      "en": "The city is famous for its food.",
-     "ru": "Город славится своей едой."
+     "ru": "Город славится своей едой.",
+     "marked": "The city is famous [for] its food."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu131d",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "D",
    "title": "sorry about / for",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I'm sorry about the noise.",
-     "ru": "Простите за шум."
+     "ru": "Простите за шум.",
+     "marked": "I'm sorry [about] the noise."
     },
     {
      "en": "I'm sorry for shouting.",
-     "ru": "Прости, что накричал."
+     "ru": "Прости, что накричал.",
+     "marked": "I'm sorry [for] shouting."
     },
     {
      "en": "I feel sorry for him.",
-     "ru": "Мне его жаль."
+     "ru": "Мне его жаль.",
+     "marked": "I feel sorry [for] him."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu131e",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "E",
    "title": "married to, engaged to",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "She's married to a doctor.",
-     "ru": "Она замужем за врачом."
+     "ru": "Она замужем за врачом.",
+     "marked": "She's married [to] a doctor."
     },
     {
      "en": "He's engaged to my cousin.",
-     "ru": "Он помолвлен с моей двоюродной сестрой."
+     "ru": "Он помолвлен с моей двоюродной сестрой.",
+     "marked": "He's engaged [to] my cousin."
     },
     {
      "en": "Are you related to him?",
-     "ru": "Ты ему родственник?"
+     "ru": "Ты ему родственник?",
+     "marked": "Are you related [to] him?"
     }
    ],
    "note": "married with two kids — «женат, двое детей».",
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu131f",
+   "kind": "card",
+   "topic": "gu131",
    "letter": "F",
    "title": "jealous of, typical of, full of, crowded with",
    "level": "B1",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "Are you jealous of me?",
-     "ru": "Ты мне завидуешь?"
+     "ru": "Ты мне завидуешь?",
+     "marked": "Are you jealous [of] me?"
     },
     {
      "en": "That's typical of him.",
-     "ru": "Это на него похоже."
+     "ru": "Это на него похоже.",
+     "marked": "That's typical [of] him."
     },
     {
      "en": "I'm a bit short of money.",
-     "ru": "У меня туго с деньгами."
+     "ru": "У меня туго с деньгами.",
+     "marked": "I'm a bit short [of] money."
     },
     {
      "en": "The streets were crowded with tourists.",
-     "ru": "Улицы были забиты туристами."
+     "ru": "Улицы были забиты туристами.",
+     "marked": "The streets were crowded [with] tourists."
     }
    ],
    "note": null,

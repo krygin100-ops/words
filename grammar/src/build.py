@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from structure import SECTIONS, GU, ADV
 import timeline
 import icons
+import lessons
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 BASE = 'https://krygin100-ops.github.io/words/grammar/'
@@ -115,7 +116,21 @@ def load_repeats(path):
     return out
 
 
+def load_accents():
+    """{card id: {example: the same example with accents}}. accents_manual.txt overrides accents.txt"""
+    out = {}
+    for fn in ('accents.txt', 'accents_manual.txt'):
+        for line in open(os.path.join(ROOT, 'src', fn), encoding='utf-8'):
+            if ' | ' in line and not line.startswith('//'):
+                cid, m = line.rstrip('\n').split(' | ', 1)
+                out.setdefault(cid, {})[lessons.plain(m)] = m
+    return out
+
+
 def main():
+    accents = load_accents()
+    lesson_src = lessons.load()
+    deck, warnings = [], []
     units = {}
     repeats = load_repeats(os.path.join(ROOT, 'src', 'repeats.txt'))
     manual = load_prompts(os.path.join(ROOT, 'src', 'prompts.txt'))
@@ -133,7 +148,7 @@ def main():
         letters = [c['n'] for c in v]
         assert len(letters) == len(set(letters)), (k, letters)
         v.sort(key=lambda c: c['n'])
-    os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, 'img', 'topics'), exist_ok=True)
     index, rows, total = [], [], 0
     for sid, folder, ru, en, gu, adv in SECTIONS:
         os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
@@ -146,11 +161,13 @@ def main():
                 cards = []
                 for c in units.get((book, u), []):
                     cid = f'{tid}{c["n"].lower()}'
+                    for e in c['examples']:
+                        e['marked'] = accents.get(cid, {}).get(e['en'], e['en'])
                     img = None
                     if c['tl']:
                         timeline.render(c['tl'], os.path.join(ROOT, 'img', cid + '.png'))
                         img = BASE + 'img/' + cid + '.png'
-                    card = dict(id=cid, letter=c['n'], title=c['title'], level=c['level'],
+                    card = dict(id=cid, kind='card', topic=tid, letter=c['n'], title=c['title'], level=c['level'],
                                 form=' · '.join(c['form']) or None, rule=' '.join(c['rule']),
                                 examples=c['examples'], note=' '.join(c['note']) or None, image=img,
                                 prompts=manual.get(cid) or prompts(c['examples']), memory=images.get(cid),
@@ -166,14 +183,22 @@ def main():
                                 ([m['icon'], m['name'], m['text'], m['anchor']['en'], m['anchor']['ru']]
                                  if (m := card['memory']) else [''] * 5))
                 total += len(cards)
+                lesson = lessons.resolve(tid, lesson_src[tid], title, cards)
+                lesson['image'] = BASE + f'img/topics/{tid}.png'
+                warnings += [f'{tid}: {w}' for w in lessons.render(lesson, os.path.join(ROOT, 'img', 'topics', tid + '.png'))]
+                deck.append(dict(lesson, topic=tid, section=sid, position=0))
+                deck += [dict(c, section=sid, position=i) for i, c in enumerate(cards, 1)]
                 topic = dict(id=tid, book=book, unit=u, title=title, en=label, section=sid,
-                             file=rel, cards=cards)
+                             file=rel, lesson=lesson, cards=cards)
                 json.dump(topic, open(os.path.join(ROOT, rel), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-                topics.append(dict(id=tid, book=book, unit=u, title=title, en=label, file=rel, count=len(cards)))
+                topics.append(dict(id=tid, book=book, unit=u, title=title, en=label, file=rel, count=len(cards),
+                                   order=[tid] + [c['id'] for c in cards]))
         index.append(dict(id=sid, folder=folder, title=ru, en=en, count=sum(t['count'] for t in topics), topics=topics))
     assert not (set(repeats) | set(repeats.values())) - used, 'unknown id in repeats.txt'
     json.dump(dict(base=BASE, total=total, sections=index), open(os.path.join(ROOT, 'index.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
+    json.dump(deck, open(os.path.join(ROOT, 'deck.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('\n'.join(warnings))
     with open(os.path.join(ROOT, 'cards.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh)
         w.writerow(['id', 'section', 'topic', 'topic_title', 'letter', 'title', 'level', 'form', 'rule'] +
@@ -189,6 +214,7 @@ def main():
     assert set(images) <= used, set(images) - used
     imgs = {fn for fn in (r[18].rsplit('/', 1)[-1] for r in rows) if fn}
     for fn in os.listdir(os.path.join(ROOT, 'img')):
+        if fn == 'topics': continue
         if fn not in imgs:
             os.remove(os.path.join(ROOT, 'img', fn))
             print('removed img', fn)

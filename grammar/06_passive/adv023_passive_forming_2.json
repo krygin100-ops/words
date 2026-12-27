@@ -6,9 +6,56 @@
  "en": "forming passives (2)",
  "section": "passive",
  "file": "06_passive/adv023_passive_forming_2.json",
+ "lesson": {
+  "id": "adv023",
+  "kind": "topic",
+  "title": "Как строится пассив (2): -ing и to",
+  "form": "be put off · needs doing · be caught doing",
+  "idea": "Частица и предлог в пассиве остаются на месте.",
+  "rows": [
+   {
+    "label": "отложили",
+    "card": "adv023a",
+    "en": "The match was called off.",
+    "marked": "The match _was called_ off.",
+    "ru": "Матч отменили."
+   },
+   {
+    "label": "мне прислали",
+    "card": "adv023b",
+    "en": "I was sent a link.",
+    "marked": "I _was sent_ a link.",
+    "ru": "Мне прислали ссылку."
+   },
+   {
+    "label": "надо сделать",
+    "card": "adv023c",
+    "en": "The grass needs cutting.",
+    "marked": "The grass _needs cutting_.",
+    "ru": "Траву пора подстричь."
+   },
+   {
+    "label": "поймали",
+    "card": "adv023d",
+    "en": "He was caught stealing.",
+    "marked": "He _was caught_ stealing.",
+    "ru": "Его поймали на воровстве."
+   }
+  ],
+  "trap": {
+   "text": "needs washing = needs to be washed, с being не говорят.",
+   "text_marked": "needs washing = needs to be washed, с being не говорят.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv023.png"
+ },
  "cards": [
   {
    "id": "adv023a",
+   "kind": "card",
+   "topic": "adv023",
    "letter": "A",
    "title": "Пассив с фразовыми глаголами",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The offer was turned down.",
-     "ru": "Предложение отклонили."
+     "ru": "Предложение отклонили.",
+     "marked": "The offer _was turned_ down."
     },
     {
      "en": "The match was called off.",
-     "ru": "Матч отменили."
+     "ru": "Матч отменили.",
+     "marked": "The match _was called_ off."
     },
     {
      "en": "The meeting has been put off till Friday.",
-     "ru": "Совещание перенесли на пятницу."
+     "ru": "Совещание перенесли на пятницу.",
+     "marked": "The meeting _has been put_ off till Friday."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv023b",
+   "kind": "card",
+   "topic": "adv023",
    "letter": "B",
    "title": "Пассив с двумя дополнениями: второй вариант",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The prize was given to the youngest player.",
-     "ru": "Приз вручили самому молодому игроку."
+     "ru": "Приз вручили самому молодому игроку.",
+     "marked": "The prize _was given_ to the youngest player."
     },
     {
      "en": "A letter was sent to all members.",
-     "ru": "Всем членам отправили письмо."
+     "ru": "Всем членам отправили письмо.",
+     "marked": "A letter _was sent_ to all members."
     },
     {
      "en": "I was sent a link.",
-     "ru": "Мне прислали ссылку."
+     "ru": "Мне прислали ссылку.",
+     "marked": "I _was sent_ a link."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv023c",
+   "kind": "card",
+   "topic": "adv023",
    "letter": "C",
    "title": "Пассив с need: needs doing",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The car needs washing. = The car needs to be washed.",
-     "ru": "Машину нужно помыть."
+     "ru": "Машину нужно помыть.",
+     "marked": "The car _needs washing_. = The car _needs to be washed_."
     },
     {
      "en": "The grass needs cutting.",
-     "ru": "Траву пора подстричь."
+     "ru": "Траву пора подстричь.",
+     "marked": "The grass _needs cutting_."
     },
     {
      "en": "This form needs to be signed.",
-     "ru": "Эту форму нужно подписать."
+     "ru": "Эту форму нужно подписать.",
+     "marked": "This form _needs to be signed_."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv023d",
+   "kind": "card",
+   "topic": "adv023",
    "letter": "D",
    "title": "He was caught stealing",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "He was caught stealing.",
-     "ru": "Его поймали на воровстве."
+     "ru": "Его поймали на воровстве.",
+     "marked": "He _was caught_ stealing."
     },
     {
      "en": "She was last seen leaving the hotel.",
-     "ru": "В последний раз её видели, когда она выходила из отеля."
+     "ru": "В последний раз её видели, когда она выходила из отеля.",
+     "marked": "She _was_ last _seen_ leaving the hotel."
     },
     {
      "en": "I was left standing in the rain.",
-     "ru": "Меня оставили стоять под дождём."
+     "ru": "Меня оставили стоять под дождём.",
+     "marked": "I _was left_ standing in the rain."
     }
    ],
    "note": null,

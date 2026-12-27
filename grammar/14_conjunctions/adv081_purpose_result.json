@@ -6,9 +6,49 @@
  "en": "purpose and result",
  "section": "conj",
  "file": "14_conjunctions/adv081_purpose_result.json",
+ "lesson": {
+  "id": "adv081",
+  "kind": "topic",
+  "title": "Цель и результат: in order to, so as to",
+  "form": "so that · so as not to · for fear of",
+  "idea": "Чтобы, чтобы не, из страха что.",
+  "rows": [
+   {
+    "label": "чтобы мог",
+    "card": "adv081a",
+    "en": "Save money so that you can travel.",
+    "marked": "Save money [so that] you can travel.",
+    "ru": "Копи деньги, чтобы путешествовать."
+   },
+   {
+    "label": "чтобы не",
+    "card": "adv081d",
+    "en": "I left early so as not to be late.",
+    "marked": "I left early [so as not] to be late.",
+    "ru": "Я вышел рано, чтобы не опоздать."
+   },
+   {
+    "label": "боясь",
+    "card": "adv081c",
+    "en": "I didn't move for fear of waking him.",
+    "marked": "I didn't move [for fear of] waking him.",
+    "ru": "Я не шевелился, чтобы не разбудить его."
+   }
+  ],
+  "trap": {
+   "text": "«Чтобы не» — не просто not to: so as not to be late.",
+   "text_marked": "«Чтобы не» — не просто not to: [so as] not _to be_ late.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv081.png"
+ },
  "cards": [
   {
    "id": "adv081a",
+   "kind": "card",
+   "topic": "adv081",
    "letter": "A",
    "title": "so that: цель с модальным",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "I'll leave the door open so that you can come in.",
-     "ru": "Оставлю дверь открытой, чтобы ты мог войти."
+     "ru": "Оставлю дверь открытой, чтобы ты мог войти.",
+     "marked": "I'll leave the door open [so that] you can come in."
     },
     {
      "en": "She spoke slowly so that we would understand.",
-     "ru": "Она говорила медленно, чтобы мы поняли."
+     "ru": "Она говорила медленно, чтобы мы поняли.",
+     "marked": "She spoke slowly [so that] we would understand."
     },
     {
      "en": "Save money so that you can travel.",
-     "ru": "Копи деньги, чтобы путешествовать."
+     "ru": "Копи деньги, чтобы путешествовать.",
+     "marked": "Save money [so that] you can travel."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv081b",
+   "kind": "card",
+   "topic": "adv081",
    "letter": "B",
    "title": "in order that (официально)",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "We left early in order that we might avoid traffic.",
-     "ru": "Мы выехали рано, чтобы избежать пробок."
+     "ru": "Мы выехали рано, чтобы избежать пробок.",
+     "marked": "We left early [in order that] we might avoid traffic."
     },
     {
      "en": "Rules exist in order that everyone is safe.",
-     "ru": "Правила существуют для безопасности всех."
+     "ru": "Правила существуют для безопасности всех.",
+     "marked": "Rules exist [in order that] everyone is safe."
     },
     {
      "en": "Speak clearly in order that all can hear.",
-     "ru": "Говорите чётко, чтобы все слышали."
+     "ru": "Говорите чётко, чтобы все слышали.",
+     "marked": "Speak clearly [in order that] all can hear."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv081c",
+   "kind": "card",
+   "topic": "adv081",
    "letter": "C",
    "title": "for fear of / for fear that: чтобы не",
    "level": "C1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "She didn't speak for fear of saying something wrong.",
-     "ru": "Она молчала, боясь сказать что-то не то."
+     "ru": "Она молчала, боясь сказать что-то не то.",
+     "marked": "She didn't speak [for fear of] saying something wrong."
     },
     {
      "en": "He hid the letter for fear that she might read it.",
-     "ru": "Он спрятал письмо, боясь, что она прочтёт."
+     "ru": "Он спрятал письмо, боясь, что она прочтёт.",
+     "marked": "He hid the letter [for fear that] she might read it."
     },
     {
      "en": "I didn't move for fear of waking him.",
-     "ru": "Я не шевелился, чтобы не разбудить его."
+     "ru": "Я не шевелился, чтобы не разбудить его.",
+     "marked": "I didn't move [for fear of] waking him."
     }
    ],
    "note": null,
@@ -129,6 +182,8 @@
   },
   {
    "id": "adv081d",
+   "kind": "card",
+   "topic": "adv081",
    "letter": "D",
    "title": "so as not to / in order not to",
    "level": "B2",
@@ -137,15 +192,18 @@
    "examples": [
     {
      "en": "I left early so as not to be late.",
-     "ru": "Я вышел рано, чтобы не опоздать."
+     "ru": "Я вышел рано, чтобы не опоздать.",
+     "marked": "I left early [so as not] to be late."
     },
     {
      "en": "She whispered in order not to wake him.",
-     "ru": "Она шептала, чтобы не разбудить его."
+     "ru": "Она шептала, чтобы не разбудить его.",
+     "marked": "She whispered [in order not] to wake him."
     },
     {
      "en": "I came not to argue but to help.",
-     "ru": "Я пришёл не спорить, а помочь."
+     "ru": "Я пришёл не спорить, а помочь.",
+     "marked": "I came not to argue but to help."
     }
    ],
    "note": null,

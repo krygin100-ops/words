@@ -6,9 +6,56 @@
  "en": "expressions + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu063_expressions_ing.json",
+ "lesson": {
+  "id": "gu063",
+  "kind": "topic",
+  "title": "Выражения + -ing",
+  "form": "worth · no point · go + -ing",
+  "idea": "Готовые выражения, после которых -ing.",
+  "rows": [
+   {
+    "label": "не стоит",
+    "card": "gu063c",
+    "en": "It's not worth fixing.",
+    "marked": "It's not worth _fixing_.",
+    "ru": "Чинить не стоит."
+   },
+   {
+    "label": "нет смысла",
+    "card": "gu063b",
+    "en": "There's no point in arguing.",
+    "marked": "There's no point [in] _arguing_.",
+    "ru": "Нет смысла спорить."
+   },
+   {
+    "label": "трудно",
+    "card": "gu063d",
+    "en": "I have trouble sleeping.",
+    "marked": "I have trouble _sleeping_.",
+    "ru": "У меня проблемы со сном."
+   },
+   {
+    "label": "пойти",
+    "card": "gu063f",
+    "en": "Let's go swimming.",
+    "marked": "Let's go _swimming_.",
+    "ru": "Пойдём поплаваем."
+   }
+  ],
+  "trap": {
+   "text": "✗ I spent an hour to cook.",
+   "text_marked": "✗ I spent an hour to cook.",
+   "en": "I spent an hour cooking.",
+   "marked": "I _spent_ an hour _cooking_.",
+   "ru": "Я час готовил."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu063.png"
+ },
  "cards": [
   {
    "id": "gu063a",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "A",
    "title": "It's no use / It's no good + -ing",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's no use crying.",
-     "ru": "Плакать бесполезно."
+     "ru": "Плакать бесполезно.",
+     "marked": "It's no use _crying_."
     },
     {
      "en": "It's no good talking to him.",
-     "ru": "Говорить с ним бесполезно."
+     "ru": "Говорить с ним бесполезно.",
+     "marked": "It's no good _talking_ to him."
     },
     {
      "en": "It's no use waiting — he won't come.",
-     "ru": "Ждать бесполезно — он не придёт."
+     "ru": "Ждать бесполезно — он не придёт.",
+     "marked": "It's no use _waiting_ — he won't come."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu063b",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "B",
    "title": "There's no point + -ing",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "There's no point in arguing.",
-     "ru": "Нет смысла спорить."
+     "ru": "Нет смысла спорить.",
+     "marked": "There's no point [in] _arguing_."
     },
     {
      "en": "There's no point calling now.",
-     "ru": "Сейчас звонить смысла нет."
+     "ru": "Сейчас звонить смысла нет.",
+     "marked": "There's no point _calling_ now."
     },
     {
      "en": "What's the point of going?",
-     "ru": "Какой смысл идти?"
+     "ru": "Какой смысл идти?",
+     "marked": "What's the point [of] _going_?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu063c",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "C",
    "title": "It's worth + -ing",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The museum is worth visiting.",
-     "ru": "Музей стоит посетить."
+     "ru": "Музей стоит посетить.",
+     "marked": "The museum is worth _visiting_."
     },
     {
      "en": "It's not worth fixing.",
-     "ru": "Чинить не стоит."
+     "ru": "Чинить не стоит.",
+     "marked": "It's not worth _fixing_."
     },
     {
      "en": "Was it worth it?",
-     "ru": "Оно того стоило?"
+     "ru": "Оно того стоило?",
+     "marked": "Was it worth it?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu063d",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "D",
    "title": "have trouble / difficulty + -ing",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I have trouble sleeping.",
-     "ru": "У меня проблемы со сном."
+     "ru": "У меня проблемы со сном.",
+     "marked": "I have trouble _sleeping_."
     },
     {
      "en": "She had difficulty finding a job.",
-     "ru": "Ей было трудно найти работу."
+     "ru": "Ей было трудно найти работу.",
+     "marked": "She had difficulty _finding_ a job."
     },
     {
      "en": "Did you have any problems getting here?",
-     "ru": "Были проблемы, пока добирался?"
+     "ru": "Были проблемы, пока добирался?",
+     "marked": "Did you have any problems _getting_ here?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu063e",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "E",
    "title": "spend / waste time + -ing",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I spent the day cleaning.",
-     "ru": "Я весь день убирался."
+     "ru": "Я весь день убирался.",
+     "marked": "I spent the day cleaning."
     },
     {
      "en": "Don't waste time worrying.",
-     "ru": "Не трать время на переживания."
+     "ru": "Не трать время на переживания.",
+     "marked": "Don't waste time _worrying_."
     },
     {
      "en": "He spends hours playing games.",
-     "ru": "Он часами играет в игры."
+     "ru": "Он часами играет в игры.",
+     "marked": "He spends hours playing games."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu063f",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "F",
    "title": "go + -ing: заниматься",
    "level": "A2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Let's go swimming.",
-     "ru": "Пойдём поплаваем."
+     "ru": "Пойдём поплаваем.",
+     "marked": "Let's go _swimming_."
     },
     {
      "en": "She went shopping yesterday.",
-     "ru": "Вчера она ходила по магазинам."
+     "ru": "Вчера она ходила по магазинам.",
+     "marked": "She went shopping yesterday."
     },
     {
      "en": "We go skiing every winter.",
-     "ru": "Каждую зиму мы ездим кататься на лыжах."
+     "ru": "Каждую зиму мы ездим кататься на лыжах.",
+     "marked": "We go _skiing_ every winter."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu063g",
+   "kind": "card",
+   "topic": "gu063",
    "letter": "G",
    "title": "be busy doing",
    "level": "B1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I'm busy cooking dinner.",
-     "ru": "Я занят — готовлю ужин."
+     "ru": "Я занят — готовлю ужин.",
+     "marked": "I'm busy cooking dinner."
     },
     {
      "en": "She was busy packing.",
-     "ru": "Она была занята сборами."
+     "ru": "Она была занята сборами.",
+     "marked": "She was busy _packing_."
     },
     {
      "en": "They're busy getting ready for the party.",
-     "ru": "Они заняты подготовкой к вечеринке."
+     "ru": "Они заняты подготовкой к вечеринке.",
+     "marked": "They're busy _getting_ ready for the party."
     }
    ],
    "note": null,

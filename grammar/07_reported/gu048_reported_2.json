@@ -6,9 +6,56 @@
  "en": "reported speech (2)",
  "section": "reported",
  "file": "07_reported/gu048_reported_2.json",
+ "lesson": {
+  "id": "gu048",
+  "kind": "topic",
+  "title": "Косвенная речь: когда не сдвигаем, tell и say",
+  "form": "say that · tell somebody",
+  "idea": "Всё ещё правда — сдвигать время не обязательно.",
+  "rows": [
+   {
+    "label": "говорит",
+    "card": "gu048a",
+    "en": "Tom says he'll be late.",
+    "marked": "Tom _says_ he_'ll be_ late.",
+    "ru": "Том говорит, что опоздает."
+   },
+   {
+    "label": "ещё правда",
+    "card": "gu048b",
+    "en": "He told me he has two kids.",
+    "marked": "He [told] me he _has_ two kids.",
+    "ru": "Он сказал, что у него двое детей."
+   },
+   {
+    "label": "tell + кому",
+    "card": "gu048d",
+    "en": "She told me the news.",
+    "marked": "She [told] me the news.",
+    "ru": "Она рассказала мне новость."
+   },
+   {
+    "label": "просьба",
+    "card": "gu048e",
+    "en": "She told me to call her.",
+    "marked": "She [told] me to call her.",
+    "ru": "Она велела мне позвонить ей."
+   }
+  ],
+  "trap": {
+   "text": "✗ She said me.",
+   "text_marked": "✗ She said me.",
+   "en": "She told me the news.",
+   "marked": "She [told] me the news.",
+   "ru": "Она рассказала мне новость."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu048.png"
+ },
  "cards": [
   {
    "id": "gu048a",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "A",
    "title": "Когда сдвиг не нужен",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "\"I'm hungry.\" → He says he's hungry.",
-     "ru": "Он говорит, что голоден."
+     "ru": "Он говорит, что голоден.",
+     "marked": "\"I_'m_ hungry.\" → He _says_ he_'s_ hungry."
     },
     {
      "en": "She's just told me she's leaving.",
-     "ru": "Она только что сказала, что уходит."
+     "ru": "Она только что сказала, что уходит.",
+     "marked": "She_'s_ just [told] me she's leaving."
     },
     {
      "en": "Tom says he'll be late.",
-     "ru": "Том говорит, что опоздает."
+     "ru": "Том говорит, что опоздает.",
+     "marked": "Tom _says_ he_'ll be_ late."
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "gu048b",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "B",
    "title": "Если сказанное до сих пор правда",
    "level": "B1",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "She said she lives in Boston. (живёт и сейчас)",
-     "ru": "Она сказала, что живёт в Бостоне."
+     "ru": "Она сказала, что живёт в Бостоне.",
+     "marked": "She _said_ she _lives_ in Boston. (живёт и сейчас)"
     },
     {
      "en": "He told me he has two kids.",
-     "ru": "Он сказал, что у него двое детей."
+     "ru": "Он сказал, что у него двое детей.",
+     "marked": "He [told] me he _has_ two kids."
     },
     {
      "en": "The teacher said the Earth goes round the Sun.",
-     "ru": "Учитель сказал, что Земля вращается вокруг Солнца."
+     "ru": "Учитель сказал, что Земля вращается вокруг Солнца.",
+     "marked": "The teacher _said_ the Earth _goes_ round the Sun."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu048c",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "C",
    "title": "Если оказалось неправдой — сдвиг",
    "level": "B1",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "You said you were coming! Why aren't you here?",
-     "ru": "Ты же сказал, что придёшь! Почему тебя нет?"
+     "ru": "Ты же сказал, что придёшь! Почему тебя нет?",
+     "marked": "You _said_ you _were coming_! Why _aren't_ you here?"
     },
     {
      "en": "She said she didn't smoke, but she does.",
-     "ru": "Она сказала, что не курит, а сама курит."
+     "ru": "Она сказала, что не курит, а сама курит.",
+     "marked": "She _said_ she _didn't smoke_, but she _does_."
     },
     {
      "en": "I thought you were in London!",
-     "ru": "Я думал, ты в Лондоне!"
+     "ru": "Я думал, ты в Лондоне!",
+     "marked": "I _thought_ you _were_ in London!"
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "gu048d",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "D",
    "title": "say и tell",
    "level": "A2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "She told me the news.",
-     "ru": "Она рассказала мне новость."
+     "ru": "Она рассказала мне новость.",
+     "marked": "She [told] me the news."
     },
     {
      "en": "She said she was busy.",
-     "ru": "Она сказала, что занята."
+     "ru": "Она сказала, что занята.",
+     "marked": "She _said_ she _was_ busy."
     },
     {
      "en": "What did he say to you?",
-     "ru": "Что он тебе сказал?"
+     "ru": "Что он тебе сказал?",
+     "marked": "What _did_ he _say_ to you?"
     }
    ],
    "note": "Ошибка: She said me… / She told that…",
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu048e",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "E",
    "title": "tell / ask somebody to: просьбы и указания",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "\"Please wait.\" → She asked me to wait.",
-     "ru": "«Подожди, пожалуйста». → Она попросила меня подождать."
+     "ru": "«Подожди, пожалуйста». → Она попросила меня подождать.",
+     "marked": "\"Please _wait_.\" → She _asked_ me to wait."
     },
     {
      "en": "\"Don't be late.\" → He told us not to be late.",
-     "ru": "«Не опаздывайте». → Он сказал нам не опаздывать."
+     "ru": "«Не опаздывайте». → Он сказал нам не опаздывать.",
+     "marked": "\"_Don't be_ late.\" → He [told] us not to be late."
     },
     {
      "en": "\"Call me.\" → She told me to call her.",
-     "ru": "«Позвони мне». → Она велела мне позвонить ей."
+     "ru": "«Позвони мне». → Она велела мне позвонить ей.",
+     "marked": "\"_Call_ me.\" → She [told] me to call her."
     }
    ],
    "note": null,
@@ -197,6 +267,8 @@
   },
   {
    "id": "gu048f",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "F",
    "title": "He said not to worry: просьба без адресата",
    "level": "B1",
@@ -205,15 +277,18 @@
    "examples": [
     {
      "en": "She said not to worry.",
-     "ru": "Она сказала не волноваться."
+     "ru": "Она сказала не волноваться.",
+     "marked": "She _said not to worry_."
     },
     {
      "en": "The doctor said to drink more water.",
-     "ru": "Врач сказал пить больше воды."
+     "ru": "Врач сказал пить больше воды.",
+     "marked": "The doctor _said to drink_ more water."
     },
     {
      "en": "He told me not to wait.",
-     "ru": "Он сказал мне не ждать."
+     "ru": "Он сказал мне не ждать.",
+     "marked": "He [told] me not to wait."
     }
    ],
    "note": "Нельзя: He said me to wait. С человеком — told me.",
@@ -237,6 +312,8 @@
   },
   {
    "id": "gu048g",
+   "kind": "card",
+   "topic": "gu048",
    "letter": "G",
    "title": "said goodbye to me: say что-то кому-то",
    "level": "A2",
@@ -245,15 +322,18 @@
    "examples": [
     {
      "en": "He left without saying goodbye to anyone.",
-     "ru": "Он ушёл, ни с кем не попрощавшись."
+     "ru": "Он ушёл, ни с кем не попрощавшись.",
+     "marked": "He _left_ without saying goodbye to anyone."
     },
     {
      "en": "Say hi to your parents.",
-     "ru": "Передавай привет родителям."
+     "ru": "Передавай привет родителям.",
+     "marked": "_Say_ hi to your parents."
     },
     {
      "en": "Say sorry to your sister.",
-     "ru": "Попроси прощения у сестры."
+     "ru": "Попроси прощения у сестры.",
+     "marked": "_Say_ sorry to your sister."
     }
    ],
    "note": null,

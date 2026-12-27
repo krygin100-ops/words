@@ -6,9 +6,56 @@
  "en": "auxiliary verbs",
  "section": "questions",
  "file": "08_questions/gu051_auxiliary_so_neither.json",
+ "lesson": {
+  "id": "gu051",
+  "kind": "topic",
+  "title": "Вспомогательные: I think so, so do I",
+  "form": "Yes, I do · So am I · I think so",
+  "idea": "Вместо целой фразы хватает одного вспомогательного глагола.",
+  "rows": [
+   {
+    "label": "я умею",
+    "card": "gu051a",
+    "en": "She can't swim, but I can.",
+    "marked": "She _can't swim_, but I _can_.",
+    "ru": "Она не умеет плавать, а я умею."
+   },
+   {
+    "label": "я тоже",
+    "card": "gu051b",
+    "en": "I'm hungry. — So am I.",
+    "marked": "I_'m_ hungry. — [So] _am_ I.",
+    "ru": "Я голоден. — Я тоже."
+   },
+   {
+    "label": "думаю, да",
+    "card": "gu051c",
+    "en": "Will it rain? — I hope not.",
+    "marked": "_Will_ it _rain_? — I _hope not_.",
+    "ru": "Пойдёт дождь? — Надеюсь, нет."
+   },
+   {
+    "label": "правда?",
+    "card": "gu051d",
+    "en": "I live in Alaska. — Do you?",
+    "marked": "I _live_ in Alaska. — _Do_ you?",
+    "ru": "Я живу на Аляске. — Да ты что?"
+   }
+  ],
+  "trap": {
+   "text": "Я тоже не: ✗ Me too, а Neither do I.",
+   "text_marked": "Я тоже не: ✗ Me too, а _Neither do_ I.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu051.png"
+ },
  "cards": [
   {
    "id": "gu051a",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "A",
    "title": "Вспомогательный вместо повтора",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Are you tired? — I am.",
-     "ru": "Устал? — Да."
+     "ru": "Устал? — Да.",
+     "marked": "_Are_ you tired? — I _am_."
     },
     {
      "en": "She can't swim, but I can.",
-     "ru": "Она не умеет плавать, а я умею."
+     "ru": "Она не умеет плавать, а я умею.",
+     "marked": "She _can't swim_, but I _can_."
     },
     {
      "en": "I don't like it, but he does.",
-     "ru": "Мне не нравится, а ему нравится."
+     "ru": "Мне не нравится, а ему нравится.",
+     "marked": "I _don't like_ it, but he _does_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu051b",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "B",
    "title": "So do I / Neither do I",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm hungry. — So am I.",
-     "ru": "Я голоден. — Я тоже."
+     "ru": "Я голоден. — Я тоже.",
+     "marked": "I_'m_ hungry. — [So] _am_ I."
     },
     {
      "en": "I don't like coffee. — Neither do I.",
-     "ru": "Я не люблю кофе. — Я тоже."
+     "ru": "Я не люблю кофе. — Я тоже.",
+     "marked": "I _don't like_ coffee. — [Neither] _do_ I."
     },
     {
      "en": "She's been to Peru. — So have I.",
-     "ru": "Она была в Перу. — Я тоже."
+     "ru": "Она была в Перу. — Я тоже.",
+     "marked": "She_'s been_ to Peru. — [So] _have_ I."
     }
    ],
    "note": "В речи часто проще: Me too. / Me neither.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu051c",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "C",
    "title": "I think so / I hope not",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Will it rain? — I hope not.",
-     "ru": "Пойдёт дождь? — Надеюсь, нет."
+     "ru": "Пойдёт дождь? — Надеюсь, нет.",
+     "marked": "_Will_ it _rain_? — I _hope not_."
     },
     {
      "en": "Is he coming? — I think so.",
-     "ru": "Он придёт? — Думаю, да."
+     "ru": "Он придёт? — Думаю, да.",
+     "marked": "_Is_ he _coming_? — I _think_ [so]."
     },
     {
      "en": "Is she married? — I don't think so.",
-     "ru": "Она замужем? — Не думаю."
+     "ru": "Она замужем? — Не думаю.",
+     "marked": "_Is_ she _married_? — I _don't think_ [so]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu051d",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "D",
    "title": "Удивлённая реакция: Do you? Is it?",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I live in Alaska. — Do you?",
-     "ru": "Я живу на Аляске. — Да ты что?"
+     "ru": "Я живу на Аляске. — Да ты что?",
+     "marked": "I _live_ in Alaska. — _Do_ you?"
     },
     {
      "en": "It's my birthday. — Is it? Happy birthday!",
-     "ru": "У меня день рождения. — Правда? С днём рождения!"
+     "ru": "У меня день рождения. — Правда? С днём рождения!",
+     "marked": "It_'s_ my birthday. — _Is_ it? Happy birthday!"
     },
     {
      "en": "I've never been abroad. — Haven't you?",
-     "ru": "Я никогда не был за границей. — Правда?"
+     "ru": "Я никогда не был за границей. — Правда?",
+     "marked": "I_'ve_ never _been_ abroad. — _Haven't_ you?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu051e",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "E",
    "title": "Ударное do: I do like it",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I do like your new haircut.",
-     "ru": "Мне правда нравится твоя новая стрижка."
+     "ru": "Мне правда нравится твоя новая стрижка.",
+     "marked": "I do like your new haircut."
     },
     {
      "en": "She did call — you were out.",
-     "ru": "Она же звонила — тебя не было."
+     "ru": "Она же звонила — тебя не было.",
+     "marked": "She did call — you _were_ out."
     },
     {
      "en": "Do sit down.",
-     "ru": "Садитесь, пожалуйста."
+     "ru": "Садитесь, пожалуйста.",
+     "marked": "_Do sit_ down."
     }
    ],
    "note": null,
@@ -218,6 +288,8 @@
   },
   {
    "id": "gu051f",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "F",
    "title": "Yes, I did! No, I'm not!: спорим одним словом",
    "level": "A2",
@@ -226,15 +298,18 @@
    "examples": [
     {
      "en": "You didn't lock the door. — Yes, I did!",
-     "ru": "Ты не запер дверь. — Запер!"
+     "ru": "Ты не запер дверь. — Запер!",
+     "marked": "You _didn't lock_ the door. — Yes, I _did_!"
     },
     {
      "en": "You're late. — No, I'm not!",
-     "ru": "Ты опоздал. — Нет, не опоздал!"
+     "ru": "Ты опоздал. — Нет, не опоздал!",
+     "marked": "You_'re_ late. — No, I_'m not_!"
     },
     {
      "en": "You don't love me. — Of course I do!",
-     "ru": "Ты меня не любишь. — Конечно, люблю!"
+     "ru": "Ты меня не любишь. — Конечно, люблю!",
+     "marked": "You _don't love_ me. — Of course I _do_!"
     }
    ],
    "note": null,
@@ -258,6 +333,8 @@
   },
   {
    "id": "gu051g",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "G",
    "title": "so did Paul, I don't either",
    "level": "B1",
@@ -266,15 +343,18 @@
    "examples": [
     {
      "en": "I passed the exam and so did Paul.",
-     "ru": "Я сдал экзамен, и Пол тоже."
+     "ru": "Я сдал экзамен, и Пол тоже.",
+     "marked": "I _passed_ the exam and [so] _did_ Paul."
     },
     {
      "en": "She can't swim and neither can her brother.",
-     "ru": "Она не умеет плавать, и её брат тоже."
+     "ru": "Она не умеет плавать, и её брат тоже.",
+     "marked": "She _can't swim_ and [neither] _can_ her brother."
     },
     {
      "en": "I don't know. — I don't either.",
-     "ru": "Я не знаю. — Я тоже."
+     "ru": "Я не знаю. — Я тоже.",
+     "marked": "I _don't know_. — I _do_n't either."
     }
    ],
    "note": "Нельзя: so Paul did.",
@@ -298,6 +378,8 @@
   },
   {
    "id": "gu051h",
+   "kind": "card",
+   "topic": "gu051",
    "letter": "H",
    "title": "I'm afraid so, I suppose so, I guess not",
    "level": "B1",
@@ -306,15 +388,18 @@
    "examples": [
     {
      "en": "Is it broken? — I'm afraid so.",
-     "ru": "Он сломан? — Боюсь, что да."
+     "ru": "Он сломан? — Боюсь, что да.",
+     "marked": "_Is_ it _broken_? — I_'m_ afraid [so]."
     },
     {
      "en": "Can we park here? — I'm afraid not.",
-     "ru": "Тут можно парковаться? — К сожалению, нет."
+     "ru": "Тут можно парковаться? — К сожалению, нет.",
+     "marked": "_Can_ we _park_ here? — I_'m_ afraid not."
     },
     {
      "en": "Can I borrow your car? — I suppose so.",
-     "ru": "Можно взять твою машину? — Ну ладно уж."
+     "ru": "Можно взять твою машину? — Ну ладно уж.",
+     "marked": "_Can_ I _borrow_ your car? — I _suppose_ [so]."
     }
    ],
    "note": null,

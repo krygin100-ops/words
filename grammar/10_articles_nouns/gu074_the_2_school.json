@@ -6,9 +6,56 @@
  "en": "the (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu074_the_2_school.json",
+ "lesson": {
+  "id": "gu074",
+  "kind": "topic",
+  "title": "the (2): school / the school",
+  "form": "at school · at the school",
+  "idea": "Без the — по назначению: учиться, лечиться. С the — просто здание.",
+  "rows": [
+   {
+    "label": "учится",
+    "card": "gu074a",
+    "en": "My son goes to school.",
+    "marked": "My son goes to school.",
+    "ru": "Мой сын ходит в школу (учится)."
+   },
+   {
+    "label": "в здание",
+    "card": "gu074a",
+    "en": "I went to the school to see the teacher.",
+    "marked": "I went to [the] school to see [the] teacher.",
+    "ru": "Я ходил в школу поговорить с учителем."
+   },
+   {
+    "label": "сидит",
+    "card": "gu074b",
+    "en": "He's in prison.",
+    "marked": "He's in prison.",
+    "ru": "Он в тюрьме."
+   },
+   {
+    "label": "на работе",
+    "card": "gu074c",
+    "en": "She's at work.",
+    "marked": "She's at work.",
+    "ru": "Она на работе."
+   }
+  ],
+  "trap": {
+   "text": "home без to и без the.",
+   "text_marked": "home без to и без the.",
+   "en": "I'm going home.",
+   "marked": "I'm going [home].",
+   "ru": "Я иду домой."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu074.png"
+ },
  "cards": [
   {
    "id": "gu074a",
+   "kind": "card",
+   "topic": "gu074",
    "letter": "A",
    "title": "school / the school: зачем идём",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "My son goes to school.",
-     "ru": "Мой сын ходит в школу (учится)."
+     "ru": "Мой сын ходит в школу (учится).",
+     "marked": "My son goes to school."
     },
     {
      "en": "I went to the school to see the teacher.",
-     "ru": "Я ходил в школу поговорить с учителем."
+     "ru": "Я ходил в школу поговорить с учителем.",
+     "marked": "I went to [the] school to see [the] teacher."
     },
     {
      "en": "She's in hospital. / I visited her in the hospital.",
-     "ru": "Она в больнице. / Я навестил её в больнице."
+     "ru": "Она в больнице. / Я навестил её в больнице.",
+     "marked": "She's in hospital. / I visited her in [the] hospital."
     }
    ],
    "note": "В США обычно in the hospital даже о пациенте.",
@@ -54,6 +104,8 @@
   },
   {
    "id": "gu074b",
+   "kind": "card",
+   "topic": "gu074",
    "letter": "B",
    "title": "prison, church, college, university",
    "level": "B1",
@@ -62,15 +114,18 @@
    "examples": [
     {
      "en": "He's in prison.",
-     "ru": "Он в тюрьме."
+     "ru": "Он в тюрьме.",
+     "marked": "He's in prison."
     },
     {
      "en": "They go to church on Sundays.",
-     "ru": "По воскресеньям они ходят в церковь."
+     "ru": "По воскресеньям они ходят в церковь.",
+     "marked": "They go to church on Sundays."
     },
     {
      "en": "She's at college.",
-     "ru": "Она учится в колледже."
+     "ru": "Она учится в колледже.",
+     "marked": "She's at college."
     }
    ],
    "note": null,
@@ -94,6 +149,8 @@
   },
   {
    "id": "gu074c",
+   "kind": "card",
+   "topic": "gu074",
    "letter": "C",
    "title": "home, work, bed — без the",
    "level": "A2",
@@ -102,15 +159,18 @@
    "examples": [
     {
      "en": "I'm going home.",
-     "ru": "Я иду домой."
+     "ru": "Я иду домой.",
+     "marked": "I'm going home."
     },
     {
      "en": "She's at work.",
-     "ru": "Она на работе."
+     "ru": "Она на работе.",
+     "marked": "She's at work."
     },
     {
      "en": "It's time for bed.",
-     "ru": "Пора спать."
+     "ru": "Пора спать.",
+     "marked": "It's time for bed."
     }
    ],
    "note": "Ошибка: go to home.",

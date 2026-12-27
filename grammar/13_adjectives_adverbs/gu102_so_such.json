@@ -6,9 +6,56 @@
  "en": "so / such",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu102_so_such.json",
+ "lesson": {
+  "id": "gu102",
+  "kind": "topic",
+  "title": "so и such",
+  "form": "so hot · such a hot day",
+  "idea": "so перед «какой», such перед «какой + что».",
+  "rows": [
+   {
+    "label": "so",
+    "card": "gu102a",
+    "en": "I'm so tired.",
+    "marked": "I'm [so] tired.",
+    "ru": "Я так устал."
+   },
+   {
+    "label": "such a",
+    "card": "gu102b",
+    "en": "It's such a beautiful day.",
+    "marked": "It's [such a] beautiful day.",
+    "ru": "Такой прекрасный день."
+   },
+   {
+    "label": "так, что",
+    "card": "gu102c",
+    "en": "It was so cold that we stayed in.",
+    "marked": "It was [so] cold that we stayed in.",
+    "ru": "Было так холодно, что мы остались дома."
+   },
+   {
+    "label": "столько",
+    "card": "gu102d",
+    "en": "I have so much work.",
+    "marked": "I have [so much] work.",
+    "ru": "У меня столько работы."
+   }
+  ],
+  "trap": {
+   "text": "✗ so beautiful day.",
+   "text_marked": "✗ so beautiful day.",
+   "en": "such a beautiful day",
+   "marked": "[such a] beautiful day",
+   "ru": "такой прекрасный день"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu102.png"
+ },
  "cards": [
   {
    "id": "gu102a",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "A",
    "title": "so + прилагательное / наречие",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's so hot today.",
-     "ru": "Сегодня так жарко."
+     "ru": "Сегодня так жарко.",
+     "marked": "It's [so] hot today."
     },
     {
      "en": "She speaks so fast.",
-     "ru": "Она так быстро говорит."
+     "ru": "Она так быстро говорит.",
+     "marked": "She speaks [so] fast."
     },
     {
      "en": "I'm so tired.",
-     "ru": "Я так устал."
+     "ru": "Я так устал.",
+     "marked": "I'm [so] tired."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu102b",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "B",
    "title": "such + (a) + прилагательное + сущ.",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's such a beautiful day.",
-     "ru": "Такой прекрасный день."
+     "ru": "Такой прекрасный день.",
+     "marked": "It's [such a] beautiful day."
     },
     {
      "en": "They're such nice people.",
-     "ru": "Они такие милые люди."
+     "ru": "Они такие милые люди.",
+     "marked": "They're [such] nice people."
     },
     {
      "en": "We had such fun.",
-     "ru": "Нам было так весело."
+     "ru": "Нам было так весело.",
+     "marked": "We had [such] fun."
     }
    ],
    "note": "Ошибка: so beautiful day / such beautiful day.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu102c",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "C",
    "title": "so / such … that",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It was so cold that we stayed in.",
-     "ru": "Было так холодно, что мы остались дома."
+     "ru": "Было так холодно, что мы остались дома.",
+     "marked": "It was [so] cold that we stayed in."
     },
     {
      "en": "It was such a good film that I watched it twice.",
-     "ru": "Фильм был таким хорошим, что я посмотрел его дважды."
+     "ru": "Фильм был таким хорошим, что я посмотрел его дважды.",
+     "marked": "It was [such a] good film that I watched it twice."
     },
     {
      "en": "She was so tired she fell asleep.",
-     "ru": "Она так устала, что уснула."
+     "ru": "Она так устала, что уснула.",
+     "marked": "She was [so] tired she fell asleep."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu102d",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "D",
    "title": "so much / so many / such a lot",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "There were so many people.",
-     "ru": "Там было так много людей."
+     "ru": "Там было так много людей.",
+     "marked": "There were [so many] people."
     },
     {
      "en": "I have so much work.",
-     "ru": "У меня столько работы."
+     "ru": "У меня столько работы.",
+     "marked": "I have [so much] work."
     },
     {
      "en": "We spent such a lot of money.",
-     "ru": "Мы потратили кучу денег."
+     "ru": "Мы потратили кучу денег.",
+     "marked": "We spent [such a lot of] money."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu102e",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "E",
    "title": "such = «вот такой» и so long / such a long time",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I didn't know it was such an old house.",
-     "ru": "Я не знал, что это такой старый дом."
+     "ru": "Я не знал, что это такой старый дом.",
+     "marked": "I didn't know it was [such] an old house."
     },
     {
      "en": "I haven't seen her for so long.",
-     "ru": "Я так давно её не видел."
+     "ru": "Я так давно её не видел.",
+     "marked": "I haven't seen her for [so] _long_."
     },
     {
      "en": "It was such a long time ago.",
-     "ru": "Это было так давно."
+     "ru": "Это было так давно.",
+     "marked": "It was [such a] _long_ time ago."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu102f",
+   "kind": "card",
+   "topic": "gu102",
    "letter": "F",
    "title": "There's no such thing",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "There's no such thing as a free lunch.",
-     "ru": "Бесплатный сыр бывает только в мышеловке."
+     "ru": "Бесплатный сыр бывает только в мышеловке.",
+     "marked": "There's [no such] thing [as] a free lunch."
     },
     {
      "en": "There's no such word.",
-     "ru": "Такого слова нет."
+     "ru": "Такого слова нет.",
+     "marked": "There's [no such] word."
     },
     {
      "en": "There's no such thing as ghosts.",
-     "ru": "Привидений не бывает."
+     "ru": "Привидений не бывает.",
+     "marked": "There's [no such] thing [as] ghosts."
     }
    ],
    "note": null,

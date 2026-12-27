@@ -6,9 +6,56 @@
  "en": "adverbs of place and time",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv076_place_time_adverbs.json",
+ "lesson": {
+  "id": "adv076",
+  "kind": "topic",
+  "title": "Наречия места, направления, частоты и времени",
+  "form": "глагол → куда → где → когда",
+  "idea": "Место и время живут в конце фразы.",
+  "rows": [
+   {
+    "label": "где",
+    "card": "adv076a",
+    "en": "We had lunch in the garden.",
+    "marked": "We had lunch in the garden.",
+    "ru": "Мы пообедали в саду."
+   },
+   {
+    "label": "когда",
+    "card": "adv076c",
+    "en": "I'll see you tomorrow.",
+    "marked": "I'll see you tomorrow.",
+    "ru": "Увидимся завтра."
+   },
+   {
+    "label": "куда",
+    "card": "adv076d",
+    "en": "He ran up the stairs.",
+    "marked": "He ran up the stairs.",
+    "ru": "Он взбежал по лестнице."
+   },
+   {
+    "label": "место вперёд",
+    "card": "adv076b",
+    "en": "Here comes the bus.",
+    "marked": "Here comes the bus.",
+    "ru": "Вот и автобус."
+   }
+  ],
+  "trap": {
+   "text": "✗ I tomorrow will go.",
+   "text_marked": "✗ I tomorrow will go.",
+   "en": "I'll go tomorrow.",
+   "marked": "I'll go [tomorrow].",
+   "ru": "Я пойду завтра."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv076.png"
+ },
  "cards": [
   {
    "id": "adv076a",
+   "kind": "card",
+   "topic": "adv076",
    "letter": "A",
    "title": "Наречия места — в конце",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We had lunch in the garden.",
-     "ru": "Мы пообедали в саду."
+     "ru": "Мы пообедали в саду.",
+     "marked": "We had lunch in the garden."
     },
     {
      "en": "I left my keys upstairs.",
-     "ru": "Я оставил ключи наверху."
+     "ru": "Я оставил ключи наверху.",
+     "marked": "I left my keys upstairs."
     },
     {
      "en": "She works abroad.",
-     "ru": "Она работает за границей."
+     "ru": "Она работает за границей.",
+     "marked": "She works abroad."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv076b",
+   "kind": "card",
+   "topic": "adv076",
    "letter": "B",
    "title": "Место в начале + инверсия",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "In the corner stood an old piano.",
-     "ru": "В углу стояло старое пианино."
+     "ru": "В углу стояло старое пианино.",
+     "marked": "In the corner stood an old piano."
     },
     {
      "en": "On the table was a note.",
-     "ru": "На столе лежала записка."
+     "ru": "На столе лежала записка.",
+     "marked": "On the table was a note."
     },
     {
      "en": "Here comes the bus.",
-     "ru": "Вот и автобус."
+     "ru": "Вот и автобус.",
+     "marked": "Here comes the bus."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv076c",
+   "kind": "card",
+   "topic": "adv076",
    "letter": "C",
    "title": "Время: в конце или начале",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll see you tomorrow.",
-     "ru": "Увидимся завтра."
+     "ru": "Увидимся завтра.",
+     "marked": "I'll see you tomorrow."
     },
     {
      "en": "Tomorrow I'm flying to Denver.",
-     "ru": "Завтра я лечу в Денвер."
+     "ru": "Завтра я лечу в Денвер.",
+     "marked": "Tomorrow I'm flying to Denver."
     },
     {
      "en": "We moved here last year.",
-     "ru": "Мы переехали сюда в прошлом году."
+     "ru": "Мы переехали сюда в прошлом году.",
+     "marked": "We moved here last year."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv076d",
+   "kind": "card",
+   "topic": "adv076",
    "letter": "D",
    "title": "Направление перед местом и временем",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She walked to the station in the rain yesterday.",
-     "ru": "Вчера она шла на вокзал под дождём."
+     "ru": "Вчера она шла на вокзал под дождём.",
+     "marked": "She walked to the station in the rain yesterday."
     },
     {
      "en": "We drove home after the party.",
-     "ru": "После вечеринки мы поехали домой."
+     "ru": "После вечеринки мы поехали домой.",
+     "marked": "We drove home after the party."
     },
     {
      "en": "He ran up the stairs.",
-     "ru": "Он взбежал по лестнице."
+     "ru": "Он взбежал по лестнице.",
+     "marked": "He ran up the stairs."
     }
    ],
    "note": null,

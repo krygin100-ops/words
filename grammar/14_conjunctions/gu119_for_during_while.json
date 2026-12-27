@@ -6,9 +6,49 @@
  "en": "for / during / while",
  "section": "conj",
  "file": "14_conjunctions/gu119_for_during_while.json",
+ "lesson": {
+  "id": "gu119",
+  "kind": "topic",
+  "title": "for, during, while",
+  "form": "for · during · while",
+  "idea": "for — сколько. during + слово. while + фраза.",
+  "rows": [
+   {
+    "label": "сколько",
+    "card": "gu119a",
+    "en": "We waited for an hour.",
+    "marked": "We waited [for] an hour.",
+    "ru": "Мы ждали час."
+   },
+   {
+    "label": "во время",
+    "card": "gu119b",
+    "en": "It rained during the night.",
+    "marked": "It rained [during] the night.",
+    "ru": "Ночью шёл дождь."
+   },
+   {
+    "label": "пока",
+    "card": "gu119c",
+    "en": "Don't text while you're driving.",
+    "marked": "Don't text [while] you're driving.",
+    "ru": "Не пиши сообщения за рулём."
+   }
+  ],
+  "trap": {
+   "text": "✗ during two hours.",
+   "text_marked": "✗ during two hours.",
+   "en": "for two hours",
+   "marked": "[for] two hours",
+   "ru": "два часа"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu119.png"
+ },
  "cards": [
   {
    "id": "gu119a",
+   "kind": "card",
+   "topic": "gu119",
    "letter": "A",
    "title": "for + период: как долго",
    "level": "A2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "I lived there for five years.",
-     "ru": "Я жил там пять лет."
+     "ru": "Я жил там пять лет.",
+     "marked": "I lived there [for] five years."
     },
     {
      "en": "We waited for an hour.",
-     "ru": "Мы ждали час."
+     "ru": "Мы ждали час.",
+     "marked": "We waited [for] an hour."
     },
     {
      "en": "She's been here for two weeks.",
-     "ru": "Она здесь уже две недели."
+     "ru": "Она здесь уже две недели.",
+     "marked": "She's been here [for] two weeks."
     }
    ],
    "note": null,
@@ -58,6 +101,8 @@
   },
   {
    "id": "gu119b",
+   "kind": "card",
+   "topic": "gu119",
    "letter": "B",
    "title": "during + сущ.: во время",
    "level": "B1",
@@ -66,15 +111,18 @@
    "examples": [
     {
      "en": "I fell asleep during the film.",
-     "ru": "Я уснул во время фильма."
+     "ru": "Я уснул во время фильма.",
+     "marked": "I fell asleep [during] the film."
     },
     {
      "en": "Nobody spoke during the meal.",
-     "ru": "Во время еды никто не говорил."
+     "ru": "Во время еды никто не говорил.",
+     "marked": "Nobody spoke [during] the meal."
     },
     {
      "en": "It rained during the night.",
-     "ru": "Ночью шёл дождь."
+     "ru": "Ночью шёл дождь.",
+     "marked": "It rained [during] the night."
     }
    ],
    "note": "Ошибка: during two hours → for two hours.",
@@ -107,6 +155,8 @@
   },
   {
    "id": "gu119c",
+   "kind": "card",
+   "topic": "gu119",
    "letter": "C",
    "title": "while + предложение: пока",
    "level": "B1",
@@ -115,15 +165,18 @@
    "examples": [
     {
      "en": "I fell asleep while I was watching the film.",
-     "ru": "Я уснул, пока смотрел фильм."
+     "ru": "Я уснул, пока смотрел фильм.",
+     "marked": "I fell asleep [while] I was watching the film."
     },
     {
      "en": "While you were out, Tom called.",
-     "ru": "Пока тебя не было, звонил Том."
+     "ru": "Пока тебя не было, звонил Том.",
+     "marked": "[While] you were out, Tom called."
     },
     {
      "en": "Don't text while you're driving.",
-     "ru": "Не пиши сообщения за рулём."
+     "ru": "Не пиши сообщения за рулём.",
+     "marked": "Don't text [while] you're driving."
     }
    ],
    "note": null,
@@ -147,6 +200,8 @@
   },
   {
    "id": "gu119d",
+   "kind": "card",
+   "topic": "gu119",
    "letter": "D",
    "title": "during или while",
    "level": "B1",
@@ -155,15 +210,18 @@
    "examples": [
     {
      "en": "during the meeting / while we were meeting",
-     "ru": "во время встречи / пока мы встречались"
+     "ru": "во время встречи / пока мы встречались",
+     "marked": "[during] the meeting / [while] we were meeting"
     },
     {
      "en": "during my holiday / while I was on holiday",
-     "ru": "во время отпуска / пока я был в отпуске"
+     "ru": "во время отпуска / пока я был в отпуске",
+     "marked": "[during] my holiday / [while] I was on holiday"
     },
     {
      "en": "during the night / while everyone was sleeping",
-     "ru": "ночью / пока все спали"
+     "ru": "ночью / пока все спали",
+     "marked": "[during] the night / [while] everyone was sleeping"
     }
    ],
    "note": null,

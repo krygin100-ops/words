@@ -6,9 +6,56 @@
  "en": "negative / echo questions",
  "section": "questions",
  "file": "08_questions/adv027_negative_echo_q.json",
+ "lesson": {
+  "id": "adv027",
+  "kind": "topic",
+  "title": "Отрицательные и эхо-вопросы",
+  "form": "Don't you…? · What do you think…?",
+  "idea": "Вопрос с not ждёт согласия. Отвечаем по факту.",
+  "rows": [
+   {
+    "label": "ведь так?",
+    "card": "adv027a",
+    "en": "Isn't that your brother?",
+    "marked": "_Isn't_ that your brother?",
+    "ru": "Это ведь твой брат?"
+   },
+   {
+    "label": "что-что?",
+    "card": "adv027c",
+    "en": "I quit my job. — You did what?",
+    "marked": "I _quit_ my job. — You _did_ what?",
+    "ru": "Я уволился. — Ты что сделал?"
+   },
+   {
+    "label": "как думаешь",
+    "card": "adv027f",
+    "en": "Where do you think he is?",
+    "marked": "Where _do_ you _think_ he _is_?",
+    "ru": "Где он, по-твоему?"
+   },
+   {
+    "label": "почему бы",
+    "card": "adv027g",
+    "en": "Why not ask her?",
+    "marked": "[Why not] _ask_ her?",
+    "ru": "А почему бы её не спросить?"
+   }
+  ],
+  "trap": {
+   "text": "No значит «нет, не хочу»: Don't you want to come? — No.",
+   "text_marked": "No значит «нет, не хочу»: Don't you want to come? — [No].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv027.png"
+ },
  "cards": [
   {
    "id": "adv027a",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "A",
    "title": "Отрицательный вопрос: ждём «да»",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Didn't we meet last year?",
-     "ru": "Мы ведь встречались в прошлом году?"
+     "ru": "Мы ведь встречались в прошлом году?",
+     "marked": "_Didn't_ we _meet_ last year?"
     },
     {
      "en": "Isn't that your brother?",
-     "ru": "Это ведь твой брат?"
+     "ru": "Это ведь твой брат?",
+     "marked": "_Isn't_ that your brother?"
     },
     {
      "en": "Wasn't it a great party?",
-     "ru": "Классная была вечеринка, да?"
+     "ru": "Классная была вечеринка, да?",
+     "marked": "_Wasn't_ it a great party?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv027b",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "B",
    "title": "Ответ на отрицательный вопрос",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Don't you want to come? — No. (не хочу)",
-     "ru": "Ты не хочешь пойти? — Нет, не хочу."
+     "ru": "Ты не хочешь пойти? — Нет, не хочу.",
+     "marked": "_Don't_ you _want_ to come? — No. (не хочу)"
     },
     {
      "en": "Don't you want to come? — Yes, I do! (хочу)",
-     "ru": "Ты не хочешь пойти? — Хочу!"
+     "ru": "Ты не хочешь пойти? — Хочу!",
+     "marked": "_Don't_ you _want_ to come? — Yes, I _do_! (хочу)"
     },
     {
      "en": "Aren't you hungry? — No, I'm fine.",
-     "ru": "Ты не голоден? — Нет, всё хорошо."
+     "ru": "Ты не голоден? — Нет, всё хорошо.",
+     "marked": "_Aren't_ you hungry? — No, I_'m_ fine."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv027c",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "C",
    "title": "Эхо-вопрос: переспросить",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I quit my job. — You did what?",
-     "ru": "Я уволился. — Ты что сделал?"
+     "ru": "Я уволился. — Ты что сделал?",
+     "marked": "I _quit_ my job. — You _did_ what?"
     },
     {
      "en": "He's moving to Alaska. — He's moving where?",
-     "ru": "Он переезжает на Аляску. — Куда-куда?"
+     "ru": "Он переезжает на Аляску. — Куда-куда?",
+     "marked": "He_'s moving_ to Alaska. — He_'s moving_ where?"
     },
     {
      "en": "It costs $500. — It costs how much?",
-     "ru": "Это стоит 500 долларов. — Сколько-сколько?"
+     "ru": "Это стоит 500 долларов. — Сколько-сколько?",
+     "marked": "It _costs_ $500. — It _costs_ how much?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv027d",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "D",
    "title": "Риторические вопросы",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Who cares what they think?",
-     "ru": "Кого волнует, что они думают?"
+     "ru": "Кого волнует, что они думают?",
+     "marked": "Who _cares_ what they _think_?"
     },
     {
      "en": "How should I know?",
-     "ru": "Откуда мне знать?"
+     "ru": "Откуда мне знать?",
+     "marked": "How _should_ I _know_?"
     },
     {
      "en": "What's the point of waiting?",
-     "ru": "Какой смысл ждать?"
+     "ru": "Какой смысл ждать?",
+     "marked": "What_'s_ the point of _waiting_?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv027e",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "E",
    "title": "Why don't…? и Why didn't…?",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Why don't we go out tonight?",
-     "ru": "Почему бы нам не выйти вечером?"
+     "ru": "Почему бы нам не выйти вечером?",
+     "marked": "Why _don't_ we _go_ out tonight?"
     },
     {
      "en": "Why didn't you tell me?",
-     "ru": "Почему ты мне не сказал?"
+     "ru": "Почему ты мне не сказал?",
+     "marked": "Why _didn't_ you _tell_ me?"
     },
     {
      "en": "Why don't you ask her?",
-     "ru": "Почему бы тебе не спросить её?"
+     "ru": "Почему бы тебе не спросить её?",
+     "marked": "Why _don't_ you _ask_ her?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv027f",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "F",
    "title": "What do you think happened?",
    "level": "B1",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "What do you think happened?",
-     "ru": "Как ты думаешь, что произошло?"
+     "ru": "Как ты думаешь, что произошло?",
+     "marked": "What _do_ you _think happened_?"
     },
     {
      "en": "Where do you think he is?",
-     "ru": "Где он, по-твоему?"
+     "ru": "Где он, по-твоему?",
+     "marked": "Where _do_ you _think_ he _is_?"
     },
     {
      "en": "How long do you think it'll take?",
-     "ru": "Как думаешь, сколько это займёт?"
+     "ru": "Как думаешь, сколько это займёт?",
+     "marked": "How long _do_ you _think_ it_'ll take_?"
     },
     {
      "en": "Who do you think will win?",
-     "ru": "Как ты думаешь, кто победит?"
+     "ru": "Как ты думаешь, кто победит?",
+     "marked": "Who _do_ you _think will win_?"
     }
    ],
    "note": "Нельзя: Do you think where he is? / Where do you think is he?",
@@ -257,6 +333,8 @@
   },
   {
    "id": "adv027g",
+   "kind": "card",
+   "topic": "adv027",
    "letter": "G",
    "title": "Why not ask her?: а почему бы не",
    "level": "B1",
@@ -265,15 +343,18 @@
    "examples": [
     {
      "en": "Why not ask her?",
-     "ru": "А почему бы её не спросить?"
+     "ru": "А почему бы её не спросить?",
+     "marked": "[Why not] _ask_ her?"
     },
     {
      "en": "Why not stay for dinner?",
-     "ru": "Почему бы тебе не остаться на ужин?"
+     "ru": "Почему бы тебе не остаться на ужин?",
+     "marked": "[Why not] _stay_ for dinner?"
     },
     {
      "en": "Shall we go? — Why not?",
-     "ru": "Пойдём? — А почему бы и нет?"
+     "ru": "Пойдём? — А почему бы и нет?",
+     "marked": "_Shall_ we _go_? — [Why not]?"
     }
    ],
    "note": null,

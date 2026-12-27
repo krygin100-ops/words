@@ -6,9 +6,56 @@
  "en": "I was doing",
  "section": "present",
  "file": "01_present/gu006_past_continuous.json",
+ "lesson": {
+  "id": "gu006",
+  "kind": "topic",
+  "title": "Past Continuous: что шло в тот момент",
+  "form": "was / were + -ing",
+  "idea": "Действие уже шло в тот момент и ещё не кончилось.",
+  "rows": [
+   {
+    "label": "в тот момент",
+    "card": "gu006a",
+    "en": "What were you doing at midnight?",
+    "marked": "What _were_ you _doing_ [at midnight]?",
+    "ru": "Что ты делал в полночь?"
+   },
+   {
+    "label": "прервали",
+    "card": "gu006b",
+    "en": "I was cooking when the phone rang.",
+    "marked": "I _was cooking_ [when] the phone rang.",
+    "ru": "Я готовил, когда зазвонил телефон."
+   },
+   {
+    "label": "два сразу",
+    "card": "gu006c",
+    "en": "She was reading and he was watching TV.",
+    "marked": "She _was reading_ and he _was watching_ TV.",
+    "ru": "Она читала, а он смотрел телевизор."
+   },
+   {
+    "label": "фон",
+    "card": "gu006e",
+    "en": "It was getting dark, so we went home.",
+    "marked": "It _was getting_ dark, so we _went_ home.",
+    "ru": "Темнело, поэтому мы пошли домой."
+   }
+  ],
+  "trap": {
+   "text": "Короткое событие, которое прервало, ставим в Past Simple: the phone rang.",
+   "text_marked": "Короткое событие, которое прервало, ставим в Past Simple: the phone _rang_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu006.png"
+ },
  "cards": [
   {
    "id": "gu006a",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "A",
    "title": "Действие в процессе в момент прошлого",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "At 8 o'clock last night I was having dinner.",
-     "ru": "Вчера в восемь вечера я ужинал."
+     "ru": "Вчера в восемь вечера я ужинал.",
+     "marked": "[At 8] o'clock [last night] I _was having_ dinner."
     },
     {
      "en": "What were you doing at midnight?",
-     "ru": "Что ты делал в полночь?"
+     "ru": "Что ты делал в полночь?",
+     "marked": "What _were_ you _doing_ [at midnight]?"
     },
     {
      "en": "This time last year we were living in Turkey.",
-     "ru": "В это время в прошлом году мы жили в Турции."
+     "ru": "В это время в прошлом году мы жили в Турции.",
+     "marked": "[This time] [last year] we _were living_ in Turkey."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu006b",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "B",
    "title": "Длинное действие прервано коротким",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I was cooking when the phone rang.",
-     "ru": "Я готовил, когда зазвонил телефон."
+     "ru": "Я готовил, когда зазвонил телефон.",
+     "marked": "I _was cooking_ [when] the phone rang."
     },
     {
      "en": "She was crossing the road when she saw him.",
-     "ru": "Она переходила дорогу, когда увидела его."
+     "ru": "Она переходила дорогу, когда увидела его.",
+     "marked": "She _was crossing_ the road [when] she _saw_ him."
     },
     {
      "en": "While we were walking, it started to rain.",
-     "ru": "Пока мы гуляли, начался дождь."
+     "ru": "Пока мы гуляли, начался дождь.",
+     "marked": "[While] we were walking, it _started_ to rain."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu006c",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "C",
    "title": "Два действия шли одновременно",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "While I was working, the kids were playing outside.",
-     "ru": "Пока я работал, дети играли на улице."
+     "ru": "Пока я работал, дети играли на улице.",
+     "marked": "[While] I was working, the kids _were playing_ outside."
     },
     {
      "en": "She was reading and he was watching TV.",
-     "ru": "Она читала, а он смотрел телевизор."
+     "ru": "Она читала, а он смотрел телевизор.",
+     "marked": "She _was reading_ and he _was watching_ TV."
     },
     {
      "en": "We were talking while we were waiting.",
-     "ru": "Мы болтали, пока ждали."
+     "ru": "Мы болтали, пока ждали.",
+     "marked": "We _were talking_ [while] we were waiting."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu006d",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "D",
    "title": "Past Simple или Past Continuous после when",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "When she arrived, we had dinner.",
-     "ru": "Когда она пришла, мы поужинали (после её прихода)."
+     "ru": "Когда она пришла, мы поужинали (после её прихода).",
+     "marked": "[When] she _arrived_, we _had_ dinner."
     },
     {
      "en": "When she arrived, we were having dinner.",
-     "ru": "Когда она пришла, мы ужинали (уже сидели за столом)."
+     "ru": "Когда она пришла, мы ужинали (уже сидели за столом).",
+     "marked": "[When] she _arrived_, we _were having_ dinner."
     },
     {
      "en": "When I got home, they left. / they were leaving.",
-     "ru": "Когда я пришёл, они ушли. / они как раз уходили."
+     "ru": "Когда я пришёл, они ушли. / они как раз уходили.",
+     "marked": "[When] I _got_ home, they _left_. / they _were leaving_."
     }
    ],
    "note": null,
@@ -192,6 +257,8 @@
   },
   {
    "id": "gu006e",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "E",
    "title": "Фон в рассказе",
    "level": "B1",
@@ -200,15 +267,18 @@
    "examples": [
     {
      "en": "The sun was shining and birds were singing. Suddenly, a car stopped.",
-     "ru": "Светило солнце, пели птицы. Вдруг остановилась машина."
+     "ru": "Светило солнце, пели птицы. Вдруг остановилась машина.",
+     "marked": "The sun _was shining_ and birds _were singing_. Suddenly, a car _stopped_."
     },
     {
      "en": "People were dancing. Then the music stopped.",
-     "ru": "Люди танцевали. Потом музыка смолкла."
+     "ru": "Люди танцевали. Потом музыка смолкла.",
+     "marked": "People _were dancing_. Then the music _stopped_."
     },
     {
      "en": "It was getting dark, so we went home.",
-     "ru": "Темнело, поэтому мы пошли домой."
+     "ru": "Темнело, поэтому мы пошли домой.",
+     "marked": "It _was getting_ dark, so we _went_ home."
     }
    ],
    "note": null,
@@ -241,6 +311,8 @@
   },
   {
    "id": "gu006f",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "F",
    "title": "Образование и вопросы",
    "level": "A2",
@@ -249,15 +321,18 @@
    "examples": [
     {
      "en": "I wasn't listening, sorry.",
-     "ru": "Извини, я не слушал."
+     "ru": "Извини, я не слушал.",
+     "marked": "I _wasn't listening_, sorry."
     },
     {
      "en": "Were you sleeping when I called?",
-     "ru": "Ты спал, когда я звонил?"
+     "ru": "Ты спал, когда я звонил?",
+     "marked": "_Were_ you _sleeping_ [when] I _called_?"
     },
     {
      "en": "Why was she crying?",
-     "ru": "Почему она плакала?"
+     "ru": "Почему она плакала?",
+     "marked": "Why _was_ she _crying_?"
     }
    ],
    "note": null,
@@ -281,6 +356,8 @@
   },
   {
    "id": "gu006g",
+   "kind": "card",
+   "topic": "gu006",
    "letter": "G",
    "title": "Глаголы состояния — в Past Simple",
    "level": "B1",
@@ -289,15 +366,18 @@
    "examples": [
     {
      "en": "I knew the answer, but I didn't say it.",
-     "ru": "Я знал ответ, но не сказал."
+     "ru": "Я знал ответ, но не сказал.",
+     "marked": "I _knew_ the answer, but I _didn't say_ it."
     },
     {
      "en": "At that moment I wanted to leave.",
-     "ru": "В тот момент мне хотелось уйти."
+     "ru": "В тот момент мне хотелось уйти.",
+     "marked": "At that moment I _wanted_ to leave."
     },
     {
      "en": "She seemed happy.",
-     "ru": "Она казалась счастливой."
+     "ru": "Она казалась счастливой.",
+     "marked": "She _seemed_ happy."
     }
    ],
    "note": null,

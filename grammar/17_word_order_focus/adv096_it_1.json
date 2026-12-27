@@ -6,9 +6,56 @@
  "en": "it (1)",
  "section": "focus",
  "file": "17_word_order_focus/adv096_it_1.json",
+ "lesson": {
+  "id": "adv096",
+  "kind": "topic",
+  "title": "it (1): предварительное подлежащее",
+  "form": "It's important to · I find it hard to",
+  "idea": "it занимает место, а главное стоит в конце.",
+  "rows": [
+   {
+    "label": "важно",
+    "card": "adv096a",
+    "en": "It's important to drink water.",
+    "marked": "[It]_'s_ important to drink water.",
+    "ru": "Важно пить воду."
+   },
+   {
+    "label": "мне трудно",
+    "card": "adv096b",
+    "en": "I find it hard to believe.",
+    "marked": "I _find_ [it] hard to believe.",
+    "ru": "Мне трудно в это поверить."
+   },
+   {
+    "label": "решай ты",
+    "card": "adv096c",
+    "en": "It's up to you.",
+    "marked": "[It]_'s_ up to you.",
+    "ru": "Решать тебе."
+   },
+   {
+    "label": "осенило",
+    "card": "adv096d",
+    "en": "Then it hit me: I'd left the keys inside.",
+    "marked": "Then [it] _hit_ me: I_'d left_ the keys inside.",
+    "ru": "И тут до меня дошло: я оставил ключи внутри."
+   }
+  ],
+  "trap": {
+   "text": "✗ I find hard to believe.",
+   "text_marked": "✗ I find hard to believe.",
+   "en": "I find it hard to believe.",
+   "marked": "I find [it] hard to believe.",
+   "ru": "Мне трудно поверить."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv096.png"
+ },
  "cards": [
   {
    "id": "adv096a",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "A",
    "title": "it как предварительное подлежащее",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's important to drink water.",
-     "ru": "Важно пить воду."
+     "ru": "Важно пить воду.",
+     "marked": "[It]_'s_ important to drink water."
     },
     {
      "en": "It's a shame that you can't come.",
-     "ru": "Жаль, что ты не можешь прийти."
+     "ru": "Жаль, что ты не можешь прийти.",
+     "marked": "[It]_'s_ a shame that you _can't come_."
     },
     {
      "en": "It's no use complaining.",
-     "ru": "Жаловаться бесполезно."
+     "ru": "Жаловаться бесполезно.",
+     "marked": "[It]_'s_ no use _complaining_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv096b",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "B",
    "title": "it как предварительное дополнение",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I find it hard to believe.",
-     "ru": "Мне трудно в это поверить."
+     "ru": "Мне трудно в это поверить.",
+     "marked": "I _find_ [it] hard to believe."
     },
     {
      "en": "She made it clear that she was angry.",
-     "ru": "Она дала понять, что злится."
+     "ru": "Она дала понять, что злится.",
+     "marked": "She _made_ [it] clear that she _was_ angry."
     },
     {
      "en": "I'd appreciate it if you called.",
-     "ru": "Буду благодарен, если позвонишь."
+     "ru": "Буду благодарен, если позвонишь.",
+     "marked": "I_'d appreciate_ [it] if you _called_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv096c",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "C",
    "title": "it в выражениях",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It takes an hour to get there.",
-     "ru": "Добираться туда час."
+     "ru": "Добираться туда час.",
+     "marked": "[It] _takes_ an hour to get there."
     },
     {
      "en": "It doesn't matter.",
-     "ru": "Неважно."
+     "ru": "Неважно.",
+     "marked": "[It] _doesn't matter_."
     },
     {
      "en": "It's up to you.",
-     "ru": "Решать тебе."
+     "ru": "Решать тебе.",
+     "marked": "[It]_'s_ up to you."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv096d",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "D",
    "title": "It occurred to me, It hit me",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It never occurred to me to ask.",
-     "ru": "Мне и в голову не пришло спросить."
+     "ru": "Мне и в голову не пришло спросить.",
+     "marked": "[It] never _occurred_ to me to ask."
     },
     {
      "en": "Then it hit me: I'd left the keys inside.",
-     "ru": "И тут до меня дошло: я оставил ключи внутри."
+     "ru": "И тут до меня дошло: я оставил ключи внутри.",
+     "marked": "Then [it] _hit_ me: I_'d left_ the keys inside."
     },
     {
      "en": "It struck me that nobody was laughing.",
-     "ru": "Меня поразило, что никто не смеялся."
+     "ru": "Меня поразило, что никто не смеялся.",
+     "marked": "[It] _struck_ me that nobody was laughing."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv096e",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "E",
    "title": "It helps to talk, It hurts to laugh",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "It helps to talk about it.",
-     "ru": "Если поговорить об этом, становится легче."
+     "ru": "Если поговорить об этом, становится легче.",
+     "marked": "[It] _helps_ to talk about [it]."
     },
     {
      "en": "It hurts to laugh.",
-     "ru": "Мне больно смеяться."
+     "ru": "Мне больно смеяться.",
+     "marked": "[It] _hurts_ to laugh."
     },
     {
      "en": "It breaks my heart to see that.",
-     "ru": "У меня сердце разрывается, когда я это вижу."
+     "ru": "У меня сердце разрывается, когда я это вижу.",
+     "marked": "[It] _breaks_ my heart to see that."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv096f",
+   "kind": "card",
+   "topic": "adv096",
    "letter": "F",
    "title": "It's good, this cake: уточнение в хвосте",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "It's really good, this cake.",
-     "ru": "Очень вкусно, торт этот."
+     "ru": "Очень вкусно, торт этот.",
+     "marked": "It_'s_ really good, this cake."
     },
     {
      "en": "He's a nice guy, your brother.",
-     "ru": "Хороший он парень, твой брат."
+     "ru": "Хороший он парень, твой брат.",
+     "marked": "He_'s_ a nice guy, your brother."
     },
     {
      "en": "They're expensive, those shoes.",
-     "ru": "Дорогие они, эти туфли."
+     "ru": "Дорогие они, эти туфли.",
+     "marked": "They_'re_ expensive, those shoes."
     }
    ],
    "note": null,

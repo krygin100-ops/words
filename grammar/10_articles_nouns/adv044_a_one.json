@@ -6,9 +6,56 @@
  "en": "a / one",
  "section": "articles",
  "file": "10_articles_nouns/adv044_a_one.json",
+ "lesson": {
+  "id": "adv044",
+  "kind": "topic",
+  "title": "a или one; a в значении «в»",
+  "form": "a · an · one",
+  "idea": "one — именно один. a — просто какой-то.",
+  "rows": [
+   {
+    "label": "именно один",
+    "card": "adv044a",
+    "en": "I have one brother and two sisters.",
+    "marked": "I have [one] brother and [two] sisters.",
+    "ru": "У меня один брат и две сестры."
+   },
+   {
+    "label": "однажды",
+    "card": "adv044b",
+    "en": "One day I'll be rich.",
+    "marked": "[One] day I'll be rich.",
+    "ru": "Однажды я разбогатею."
+   },
+   {
+    "label": "по звуку",
+    "card": "adv044d",
+    "en": "She's got an MBA.",
+    "marked": "She's got [an] MBA.",
+    "ru": "У неё диплом MBA."
+   },
+   {
+    "label": "примерно",
+    "card": "adv044e",
+    "en": "It takes an hour or so.",
+    "marked": "It takes [an] hour or so.",
+    "ru": "Это занимает час или около того."
+   }
+  ],
+  "trap": {
+   "text": "an перед звуком, а не буквой: an hour, a university.",
+   "text_marked": "an перед звуком, а не буквой: [an] hour, [a] university.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv044.png"
+ },
  "cards": [
   {
    "id": "adv044a",
+   "kind": "card",
+   "topic": "adv044",
    "letter": "A",
    "title": "a или one",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I have a brother.",
-     "ru": "У меня есть брат."
+     "ru": "У меня есть брат.",
+     "marked": "I have [a] brother."
     },
     {
      "en": "I have one brother and two sisters.",
-     "ru": "У меня один брат и две сестры."
+     "ru": "У меня один брат и две сестры.",
+     "marked": "I have [one] brother and [two] sisters."
     },
     {
      "en": "Just one coffee, please.",
-     "ru": "Только один кофе, пожалуйста."
+     "ru": "Только один кофе, пожалуйста.",
+     "marked": "Just [one] coffee, please."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv044b",
+   "kind": "card",
+   "topic": "adv044",
    "letter": "B",
    "title": "one в выражениях времени",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "One day I'll be rich.",
-     "ru": "Однажды я разбогатею."
+     "ru": "Однажды я разбогатею.",
+     "marked": "[One] day I'll be rich."
     },
     {
      "en": "One night we heard a noise.",
-     "ru": "Однажды ночью мы услышали шум."
+     "ru": "Однажды ночью мы услышали шум.",
+     "marked": "[One] night we heard [a] noise."
     },
     {
      "en": "Let's meet one of these days.",
-     "ru": "Давай как-нибудь встретимся."
+     "ru": "Давай как-нибудь встретимся.",
+     "marked": "Let's meet [one] of these days."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv044c",
+   "kind": "card",
+   "topic": "adv044",
    "letter": "C",
    "title": "a в значении «в, за»",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I go to the gym twice a week.",
-     "ru": "Я хожу в зал два раза в неделю."
+     "ru": "Я хожу в зал два раза в неделю.",
+     "marked": "I go to [the] gym twice [a] week."
     },
     {
      "en": "She earns $30 an hour.",
-     "ru": "Она зарабатывает 30 долларов в час."
+     "ru": "Она зарабатывает 30 долларов в час.",
+     "marked": "She earns $30 [an] hour."
     },
     {
      "en": "The speed limit is 65 miles an hour.",
-     "ru": "Ограничение скорости — 65 миль в час."
+     "ru": "Ограничение скорости — 65 миль в час.",
+     "marked": "[The] speed limit is 65 miles [an] hour."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv044d",
+   "kind": "card",
+   "topic": "adv044",
    "letter": "D",
    "title": "an MBA, a one-way ticket: слушаем звук",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I need an X-ray.",
-     "ru": "Мне нужен рентген."
+     "ru": "Мне нужен рентген.",
+     "marked": "I need [an] X-ray."
     },
     {
      "en": "I'd like a one-way ticket.",
-     "ru": "Мне билет в один конец."
+     "ru": "Мне билет в один конец.",
+     "marked": "I'd like [a] [one]-way ticket."
     },
     {
      "en": "She's got an MBA.",
-     "ru": "У неё диплом MBA."
+     "ru": "У неё диплом MBA.",
+     "marked": "She's got [an] MBA."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv044e",
+   "kind": "card",
+   "topic": "adv044",
    "letter": "E",
    "title": "an hour or so, a week or two",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "It takes an hour or so.",
-     "ru": "Это занимает час или около того."
+     "ru": "Это занимает час или около того.",
+     "marked": "It takes [an] hour or so."
     },
     {
      "en": "I'll be back in a day or two.",
-     "ru": "Вернусь через день-другой."
+     "ru": "Вернусь через день-другой.",
+     "marked": "I'll be back in [a] day or [two]."
     },
     {
      "en": "Give me a couple of minutes.",
-     "ru": "Дай мне пару минут."
+     "ru": "Дай мне пару минут.",
+     "marked": "Give me [a] couple of minutes."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "should (2)",
  "section": "modals",
  "file": "04_modals/gu034_should_2.json",
+ "lesson": {
+  "id": "gu034",
+  "kind": "topic",
+  "title": "should после suggest, important и т. п.",
+  "form": "suggest that he go",
+  "idea": "После suggest, insist, important глагол в начальной форме, даже с he.",
+  "rows": [
+   {
+    "label": "без should",
+    "card": "gu034b",
+    "en": "I suggest that he see a doctor.",
+    "marked": "I _suggest_ that he _see_ a doctor.",
+    "ru": "Я предлагаю ему сходить к врачу."
+   },
+   {
+    "label": "предлагаю",
+    "card": "gu034c",
+    "en": "I suggest going by train.",
+    "marked": "I _suggest_ going by train.",
+    "ru": "Предлагаю поехать поездом."
+   },
+   {
+    "label": "важно",
+    "card": "gu034d",
+    "en": "It's vital that nobody find out.",
+    "marked": "It_'s_ vital that nobody find out.",
+    "ru": "Крайне важно, чтобы никто не узнал."
+   },
+   {
+    "label": "если вдруг",
+    "card": "gu034e",
+    "en": "If anything should happen, call me.",
+    "marked": "If anything _should happen_, _call_ me.",
+    "ru": "Если что-то случится, звони."
+   }
+  ],
+  "trap": {
+   "text": "✗ She suggested me to go.",
+   "text_marked": "✗ She suggested me to go.",
+   "en": "She suggested (that) I go.",
+   "marked": "She _suggested_ (that) I _go_.",
+   "ru": "Она предложила мне пойти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu034.png"
+ },
  "cards": [
   {
    "id": "gu034a",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "A",
    "title": "suggest / insist / recommend + should",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The doctor suggested that I should rest.",
-     "ru": "Врач посоветовал мне отдохнуть."
+     "ru": "Врач посоветовал мне отдохнуть.",
+     "marked": "The doctor _suggested_ that I _should rest_."
     },
     {
      "en": "They insisted that we should stay.",
-     "ru": "Они настояли, чтобы мы остались."
+     "ru": "Они настояли, чтобы мы остались.",
+     "marked": "They _insisted_ that we _should stay_."
     },
     {
      "en": "I recommend that you should book early.",
-     "ru": "Рекомендую бронировать заранее."
+     "ru": "Рекомендую бронировать заранее.",
+     "marked": "I _recommend_ that you _should book_ early."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu034b",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "B",
    "title": "Без should: insist that he be",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I suggest that he see a doctor.",
-     "ru": "Я предлагаю ему сходить к врачу."
+     "ru": "Я предлагаю ему сходить к врачу.",
+     "marked": "I _suggest_ that he _see_ a doctor."
     },
     {
      "en": "They demanded that she leave.",
-     "ru": "Они потребовали, чтобы она ушла."
+     "ru": "Они потребовали, чтобы она ушла.",
+     "marked": "They _demanded_ that she _leave_."
     },
     {
      "en": "It's important that everyone be on time.",
-     "ru": "Важно, чтобы все пришли вовремя."
+     "ru": "Важно, чтобы все пришли вовремя.",
+     "marked": "It_'s_ important that everyone be on time."
     }
    ],
    "note": "Не he sees / she leaves — именно начальная форма.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu034c",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "C",
    "title": "suggest + -ing, а не suggest to",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I suggest going by train.",
-     "ru": "Предлагаю поехать поездом."
+     "ru": "Предлагаю поехать поездом.",
+     "marked": "I _suggest_ going by train."
     },
     {
      "en": "She suggested that we meet later.",
-     "ru": "Она предложила встретиться позже."
+     "ru": "Она предложила встретиться позже.",
+     "marked": "She _suggested_ that we _meet_ later."
     },
     {
      "en": "What do you suggest?",
-     "ru": "Что предлагаешь?"
+     "ru": "Что предлагаешь?",
+     "marked": "What _do_ you _suggest_?"
     }
    ],
    "note": "Ошибка: She suggested me to go. Правильно: She suggested (that) I go.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu034d",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "D",
    "title": "important / essential / strange + should",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It's essential that you should arrive on time.",
-     "ru": "Очень важно, чтобы ты пришёл вовремя."
+     "ru": "Очень важно, чтобы ты пришёл вовремя.",
+     "marked": "It_'s_ essential that you _should arrive_ on time."
     },
     {
      "en": "It's vital that nobody find out.",
-     "ru": "Крайне важно, чтобы никто не узнал."
+     "ru": "Крайне важно, чтобы никто не узнал.",
+     "marked": "It_'s_ vital that nobody find out."
     },
     {
      "en": "It's strange that she should say that.",
-     "ru": "Странно, что она так сказала."
+     "ru": "Странно, что она так сказала.",
+     "marked": "It_'s_ strange that she _should say_ that."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu034e",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "E",
    "title": "If … should: если вдруг",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "If you should see Tom, tell him to call me.",
-     "ru": "Если вдруг увидишь Тома, пусть позвонит мне."
+     "ru": "Если вдруг увидишь Тома, пусть позвонит мне.",
+     "marked": "If you _should see_ Tom, _tell_ him to call me."
     },
     {
      "en": "If anything should happen, call me.",
-     "ru": "Если что-то случится, звони."
+     "ru": "Если что-то случится, звони.",
+     "marked": "If anything _should happen_, _call_ me."
     },
     {
      "en": "If it should rain, the party will be inside.",
-     "ru": "Если вдруг пойдёт дождь, вечеринка будет в помещении."
+     "ru": "Если вдруг пойдёт дождь, вечеринка будет в помещении.",
+     "marked": "If it _should rain_, the party _will be_ inside."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu034f",
+   "kind": "card",
+   "topic": "gu034",
    "letter": "F",
    "title": "I should… = я бы на твоём месте",
    "level": "C1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Shall I leave now? — I should wait a bit.",
-     "ru": "Мне уйти сейчас? — Я бы подождал немного."
+     "ru": "Мне уйти сейчас? — Я бы подождал немного.",
+     "marked": "_Shall_ I _leave_ now? — I _should wait_ a bit."
     },
     {
      "en": "I shouldn't worry about it.",
-     "ru": "Я бы не переживал."
+     "ru": "Я бы не переживал.",
+     "marked": "I _shouldn't worry_ about it."
     },
     {
      "en": "I should take an umbrella.",
-     "ru": "Я бы взял зонт."
+     "ru": "Я бы взял зонт.",
+     "marked": "I _should take_ an umbrella."
     }
    ],
    "note": null,

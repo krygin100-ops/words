@@ -6,9 +6,56 @@
  "en": "if I were you",
  "section": "if",
  "file": "05_if_wish/adv085_if_were.json",
+ "lesson": {
+  "id": "adv085",
+  "kind": "topic",
+  "title": "If I were you; imagine he were to win",
+  "form": "If I were · were to · suppose",
+  "idea": "Представим, чего нет: глагол в прошедшем.",
+  "rows": [
+   {
+    "label": "совет",
+    "card": "adv085a",
+    "en": "If I were you, I'd talk to her.",
+    "marked": "[If] I _were_ you, I_'d talk_ to her.",
+    "ru": "На твоём месте я бы с ней поговорил."
+   },
+   {
+    "label": "а вдруг",
+    "card": "adv085b",
+    "en": "If you were to win, what would you do?",
+    "marked": "[If] you _were_ to win, what _would_ you _do_?",
+    "ru": "А если бы ты вдруг выиграл, что бы сделал?"
+   },
+   {
+    "label": "а если бы",
+    "card": "adv085c",
+    "en": "What if we had stayed?",
+    "marked": "What [if] we _had stayed_?",
+    "ru": "А что, если бы мы остались?"
+   },
+   {
+    "label": "будто",
+    "card": "adv085d",
+    "en": "He talks as if he knew everything.",
+    "marked": "He _talks_ [as if] he _knew_ everything.",
+    "ru": "Он говорит так, будто всё знает."
+   }
+  ],
+  "trap": {
+   "text": "Suppose you lost your job — это о будущем, а не о прошлом.",
+   "text_marked": "Suppose you _lost_ your job — это о будущем, а не о прошлом.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv085.png"
+ },
  "cards": [
   {
    "id": "adv085a",
+   "kind": "card",
+   "topic": "adv085",
    "letter": "A",
    "title": "If I were you: совет",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "If I were you, I'd talk to her.",
-     "ru": "На твоём месте я бы с ней поговорил."
+     "ru": "На твоём месте я бы с ней поговорил.",
+     "marked": "[If] I _were_ you, I_'d talk_ to her."
     },
     {
      "en": "I wouldn't worry if I were you.",
-     "ru": "Я бы на твоём месте не переживал."
+     "ru": "Я бы на твоём месте не переживал.",
+     "marked": "I _wouldn't worry_ [if] I _were_ you."
     },
     {
      "en": "If I were you, I'd take the train.",
-     "ru": "На твоём месте я бы поехал поездом."
+     "ru": "На твоём месте я бы поехал поездом.",
+     "marked": "[If] I _were_ you, I_'d take_ the train."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv085b",
+   "kind": "card",
+   "topic": "adv085",
    "letter": "B",
    "title": "were to: маловероятное будущее",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "If you were to win, what would you do?",
-     "ru": "А если бы ты вдруг выиграл, что бы сделал?"
+     "ru": "А если бы ты вдруг выиграл, что бы сделал?",
+     "marked": "[If] you _were_ to win, what _would_ you _do_?"
     },
     {
      "en": "If he were to leave, we'd be in trouble.",
-     "ru": "Если бы он вдруг ушёл, у нас были бы проблемы."
+     "ru": "Если бы он вдруг ушёл, у нас были бы проблемы.",
+     "marked": "[If] he _were_ to leave, we_'d be_ in trouble."
     },
     {
      "en": "Were it to rain, the event would be cancelled.",
-     "ru": "Если пойдёт дождь, мероприятие отменят."
+     "ru": "Если пойдёт дождь, мероприятие отменят.",
+     "marked": "_Were_ it to rain, the event _would be cancelled_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv085c",
+   "kind": "card",
+   "topic": "adv085",
    "letter": "C",
    "title": "imagine / suppose / what if",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Imagine you lived on a desert island.",
-     "ru": "Представь, что ты живёшь на необитаемом острове."
+     "ru": "Представь, что ты живёшь на необитаемом острове.",
+     "marked": "[Imagine] you _lived_ on a desert island."
     },
     {
      "en": "Suppose you lost your job — what would you do?",
-     "ru": "Допустим, ты потерял работу — что будешь делать?"
+     "ru": "Допустим, ты потерял работу — что будешь делать?",
+     "marked": "[Suppose] you _lost_ your job — what _would_ you _do_?"
     },
     {
      "en": "What if we had stayed?",
-     "ru": "А что, если бы мы остались?"
+     "ru": "А что, если бы мы остались?",
+     "marked": "What [if] we _had stayed_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv085d",
+   "kind": "card",
+   "topic": "adv085",
    "letter": "D",
    "title": "as if / as though + прошедшее",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He talks as if he knew everything.",
-     "ru": "Он говорит так, будто всё знает."
+     "ru": "Он говорит так, будто всё знает.",
+     "marked": "He _talks_ [as if] he _knew_ everything."
     },
     {
      "en": "She looked as if she had seen a ghost.",
-     "ru": "Она выглядела так, будто увидела привидение."
+     "ru": "Она выглядела так, будто увидела привидение.",
+     "marked": "She _looked_ [as if] she _had seen_ a ghost."
     },
     {
      "en": "Don't treat me as if I were a child.",
-     "ru": "Не обращайся со мной как с ребёнком."
+     "ru": "Не обращайся со мной как с ребёнком.",
+     "marked": "_Don't treat_ me [as if] I _were_ a child."
     }
    ],
    "note": null,

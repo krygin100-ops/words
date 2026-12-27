@@ -6,9 +6,56 @@
  "en": "time clauses",
  "section": "conj",
  "file": "14_conjunctions/adv079_time_clauses.json",
+ "lesson": {
+  "id": "adv079",
+  "kind": "topic",
+  "title": "Придаточные времени",
+  "form": "once · as soon as · while",
+  "idea": "Когда именно: сразу после, пока, каждый раз.",
+  "rows": [
+   {
+    "label": "как только",
+    "card": "adv079a",
+    "en": "Once you've finished, you can go.",
+    "marked": "[Once] you've finished, you can go.",
+    "ru": "Как только закончишь, можешь идти."
+   },
+   {
+    "label": "пока",
+    "card": "adv079b",
+    "en": "While I was cooking, the kids played.",
+    "marked": "[While] I was cooking, the kids played.",
+    "ru": "Пока я готовил, дети играли."
+   },
+   {
+    "label": "каждый раз",
+    "card": "adv079d",
+    "en": "When I eat cheese, I get a headache.",
+    "marked": "[When] I eat cheese, I get a headache.",
+    "ru": "Каждый раз, когда ем сыр, болит голова."
+   },
+   {
+    "label": "едва",
+    "card": "adv079c",
+    "en": "Hardly had I sat down when the phone rang.",
+    "marked": "[Hardly] had I sat down [when] the phone rang.",
+    "ru": "Едва я сел, как зазвонил телефон."
+   }
+  ],
+  "trap": {
+   "text": "После них о будущем нет will: Once you've finished…",
+   "text_marked": "После них о будущем нет will: [Once] you_'ve finished_…",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv079.png"
+ },
  "cards": [
   {
    "id": "adv079a",
+   "kind": "card",
+   "topic": "adv079",
    "letter": "A",
    "title": "Союзы времени: after, before, once",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Once you've finished, you can go.",
-     "ru": "Как только закончишь, можешь идти."
+     "ru": "Как только закончишь, можешь идти.",
+     "marked": "[Once] you've finished, you can go."
     },
     {
      "en": "Call me as soon as you land.",
-     "ru": "Позвони, как только приземлишься."
+     "ru": "Позвони, как только приземлишься.",
+     "marked": "Call me [as soon as] you land."
     },
     {
      "en": "Before you leave, turn off the lights.",
-     "ru": "Перед уходом выключи свет."
+     "ru": "Перед уходом выключи свет.",
+     "marked": "[Before] you leave, turn off the lights."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv079b",
+   "kind": "card",
+   "topic": "adv079",
    "letter": "B",
    "title": "When и while: короткое и длинное",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "When the alarm went off, I got up.",
-     "ru": "Когда прозвенел будильник, я встал."
+     "ru": "Когда прозвенел будильник, я встал.",
+     "marked": "[When] the alarm went off, I got up."
     },
     {
      "en": "While I was cooking, the kids played.",
-     "ru": "Пока я готовил, дети играли."
+     "ru": "Пока я готовил, дети играли.",
+     "marked": "[While] I was cooking, the kids played."
     },
     {
      "en": "When I was young, I lived in Ohio.",
-     "ru": "Когда я был молод, я жил в Огайо."
+     "ru": "Когда я был молод, я жил в Огайо.",
+     "marked": "[When] I was young, I lived in Ohio."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv079c",
+   "kind": "card",
+   "topic": "adv079",
    "letter": "C",
    "title": "no sooner / hardly … when",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Hardly had I sat down when the phone rang.",
-     "ru": "Едва я сел, как зазвонил телефон."
+     "ru": "Едва я сел, как зазвонил телефон.",
+     "marked": "[Hardly] had I sat down [when] the phone rang."
     },
     {
      "en": "No sooner had we left than it started raining.",
-     "ru": "Не успели мы выйти, как пошёл дождь."
+     "ru": "Не успели мы выйти, как пошёл дождь.",
+     "marked": "[No sooner] had we left [than] it started raining."
     },
     {
      "en": "I had hardly closed my eyes when he called.",
-     "ru": "Я только закрыл глаза, как он позвонил."
+     "ru": "Я только закрыл глаза, как он позвонил.",
+     "marked": "I had [hardly] closed my eyes [when] he called."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv079d",
+   "kind": "card",
+   "topic": "adv079",
    "letter": "D",
    "title": "when: каждый раз; о периоде жизни",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "When I eat cheese, I get a headache.",
-     "ru": "Каждый раз, когда ем сыр, болит голова."
+     "ru": "Каждый раз, когда ем сыр, болит голова.",
+     "marked": "[When] I eat cheese, I get a headache."
     },
     {
      "en": "When I was a kid, I lived in Ohio.",
-     "ru": "Когда я был ребёнком, я жил в Огайо."
+     "ru": "Когда я был ребёнком, я жил в Огайо.",
+     "marked": "[When] I was a kid, I lived in Ohio."
     },
     {
      "en": "As / When / While I was walking, I saw a fox.",
-     "ru": "Когда я шёл, увидел лису."
+     "ru": "Когда я шёл, увидел лису.",
+     "marked": "[As] / [When] / While I was walking, I saw a fox."
     }
    ],
    "note": null,

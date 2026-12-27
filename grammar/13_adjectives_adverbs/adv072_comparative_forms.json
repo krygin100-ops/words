@@ -6,9 +6,56 @@
  "en": "comparative / superlative forms",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv072_comparative_forms.json",
+ "lesson": {
+  "id": "adv072",
+  "kind": "topic",
+  "title": "Сравнительная и превосходная: формы",
+  "form": "way better · by far the best · more fun",
+  "idea": "Насколько лучше и что берёт more.",
+  "rows": [
+   {
+    "label": "гораздо",
+    "card": "adv072a",
+    "en": "This one is way better.",
+    "marked": "This one is [way] _better_.",
+    "ru": "Этот в разы лучше."
+   },
+   {
+    "label": "безусловно",
+    "card": "adv072d",
+    "en": "She's by far the best player.",
+    "marked": "She's [by far] the _best_ player.",
+    "ru": "Она, безусловно, лучший игрок."
+   },
+   {
+    "label": "второй по…",
+    "card": "adv072e",
+    "en": "It's the second most popular app.",
+    "marked": "It's the _second most_ popular app.",
+    "ru": "Это второе по популярности приложение."
+   },
+   {
+    "label": "more fun",
+    "card": "adv072i",
+    "en": "This is more fun.",
+    "marked": "This is _more_ fun.",
+    "ru": "Так веселее."
+   }
+  ],
+  "trap": {
+   "text": "✗ funner.",
+   "text_marked": "✗ funner.",
+   "en": "It's more fun.",
+   "marked": "It's [more] fun.",
+   "ru": "Так веселее."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv072.png"
+ },
  "cards": [
   {
    "id": "adv072a",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "A",
    "title": "Сравнение: усилители",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "This one is way better.",
-     "ru": "Этот в разы лучше."
+     "ru": "Этот в разы лучше.",
+     "marked": "This one is [way] _better_."
     },
     {
      "en": "It's a lot cheaper.",
-     "ru": "Это намного дешевле."
+     "ru": "Это намного дешевле.",
+     "marked": "It's [a lot] _cheaper_."
     },
     {
      "en": "She's far more experienced.",
-     "ru": "У неё гораздо больше опыта."
+     "ru": "У неё гораздо больше опыта.",
+     "marked": "She's [far] _more_ experienced."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv072b",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "B",
    "title": "more / less + существительное",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I have more time than you.",
-     "ru": "У меня больше времени, чем у тебя."
+     "ru": "У меня больше времени, чем у тебя.",
+     "marked": "I have _more_ time [than] you."
     },
     {
      "en": "We use less water now.",
-     "ru": "Сейчас мы тратим меньше воды."
+     "ru": "Сейчас мы тратим меньше воды.",
+     "marked": "We use _less_ water now."
     },
     {
      "en": "There are fewer cars on Sunday.",
-     "ru": "В воскресенье машин меньше."
+     "ru": "В воскресенье машин меньше.",
+     "marked": "There are _fewer_ cars on Sunday."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv072c",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "C",
    "title": "Сравнение наречий",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Drive more carefully.",
-     "ru": "Езжай осторожнее."
+     "ru": "Езжай осторожнее.",
+     "marked": "Drive _more carefully_."
     },
     {
      "en": "She works harder than anyone.",
-     "ru": "Она работает усерднее всех."
+     "ru": "Она работает усерднее всех.",
+     "marked": "She works _harder_ than anyone."
     },
     {
      "en": "Can you come earlier?",
-     "ru": "Можешь прийти пораньше?"
+     "ru": "Можешь прийти пораньше?",
+     "marked": "Can you come _earlier_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv072d",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "D",
    "title": "Превосходная: усилители",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She's by far the best player.",
-     "ru": "Она, безусловно, лучший игрок."
+     "ru": "Она, безусловно, лучший игрок.",
+     "marked": "She's [by far] the _best_ player."
     },
     {
      "en": "It's easily the biggest mall in the city.",
-     "ru": "Это без сомнения самый большой торговый центр в городе."
+     "ru": "Это без сомнения самый большой торговый центр в городе.",
+     "marked": "It's [easily] the _biggest_ mall in the city."
     },
     {
      "en": "That's much the best option.",
-     "ru": "Это однозначно лучший вариант."
+     "ru": "Это однозначно лучший вариант.",
+     "marked": "That's [much] the _best_ option."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv072e",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "E",
    "title": "the second / third + превосходная",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "It's the second largest city in the US.",
-     "ru": "Это второй по величине город США."
+     "ru": "Это второй по величине город США.",
+     "marked": "It's the _second largest_ city in the US."
     },
     {
      "en": "He's the third richest man in the world.",
-     "ru": "Он третий по богатству человек в мире."
+     "ru": "Он третий по богатству человек в мире.",
+     "marked": "He's the _third richest_ man in the world."
     },
     {
      "en": "It's the second most popular app.",
-     "ru": "Это второе по популярности приложение."
+     "ru": "Это второе по популярности приложение.",
+     "marked": "It's the _second most_ popular app."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv072f",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "F",
    "title": "most без the: очень",
    "level": "C1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "It was a most interesting talk.",
-     "ru": "Это был чрезвычайно интересный доклад."
+     "ru": "Это был чрезвычайно интересный доклад.",
+     "marked": "It was a _most_ interesting talk."
     },
     {
      "en": "You've been most helpful.",
-     "ru": "Вы очень помогли."
+     "ru": "Вы очень помогли.",
+     "marked": "You've been _most_ helpful."
     },
     {
      "en": "That's most kind of you.",
-     "ru": "Это очень любезно с вашей стороны."
+     "ru": "Это очень любезно с вашей стороны.",
+     "marked": "That's _most_ kind of you."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv072g",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "G",
    "title": "Двусложные: -er или more",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "The road got narrower.",
-     "ru": "Дорога стала уже."
+     "ru": "Дорога стала уже.",
+     "marked": "The road got _narrower_."
     },
     {
      "en": "She's cleverer than she looks.",
-     "ru": "Она умнее, чем кажется."
+     "ru": "Она умнее, чем кажется.",
+     "marked": "She's cleverer than she looks."
     },
     {
      "en": "Can you be more quiet? (или quieter)",
-     "ru": "Можешь вести себя потише?"
+     "ru": "Можешь вести себя потише?",
+     "marked": "Can you be _more_ quiet? (или quieter)"
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv072h",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "H",
    "title": "not so much … as",
    "level": "C1",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "He wasn't so much angry as disappointed.",
-     "ru": "Он был не столько зол, сколько разочарован."
+     "ru": "Он был не столько зол, сколько разочарован.",
+     "marked": "He wasn't [so much] angry [as] disappointed."
     },
     {
      "en": "It's not so much a job as a hobby.",
-     "ru": "Это скорее хобби, чем работа."
+     "ru": "Это скорее хобби, чем работа.",
+     "marked": "It's not [so much] a job [as] a hobby."
     },
     {
      "en": "She's not so much shy as quiet.",
-     "ru": "Она не столько застенчивая, сколько тихая."
+     "ru": "Она не столько застенчивая, сколько тихая.",
+     "marked": "She's not [so much] shy [as] quiet."
     }
    ],
    "note": null,
@@ -329,6 +414,8 @@
   },
   {
    "id": "adv072i",
+   "kind": "card",
+   "topic": "adv072",
    "letter": "I",
    "title": "more fun, more tired: не всё короткое берёт -er",
    "level": "B2",
@@ -337,15 +424,18 @@
    "examples": [
     {
      "en": "This is more fun.",
-     "ru": "Так веселее."
+     "ru": "Так веселее.",
+     "marked": "This is _more_ fun."
     },
     {
      "en": "I'm more tired than yesterday.",
-     "ru": "Я устал сильнее, чем вчера."
+     "ru": "Я устал сильнее, чем вчера.",
+     "marked": "I'm _more tired_ than yesterday."
     },
     {
      "en": "You couldn't be more wrong.",
-     "ru": "Ты глубоко ошибаешься."
+     "ru": "Ты глубоко ошибаешься.",
+     "marked": "You couldn't be _more_ wrong."
     }
    ],
    "note": "Нельзя: funner, tireder.",

@@ -6,9 +6,56 @@
  "en": "there / it",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu084_there_it.json",
+ "lesson": {
+  "id": "gu084",
+  "kind": "topic",
+  "title": "there и it",
+  "form": "There is… · It is…",
+  "idea": "There вводит новое: «есть, имеется». It — о том, что уже знаем.",
+  "rows": [
+   {
+    "label": "есть",
+    "card": "gu084a",
+    "en": "There's a café on the corner.",
+    "marked": "[There's] a café on the corner.",
+    "ru": "На углу есть кафе."
+   },
+   {
+    "label": "было",
+    "card": "gu084b",
+    "en": "There was a lot of traffic.",
+    "marked": "[There] was a lot of traffic.",
+    "ru": "Было много машин."
+   },
+   {
+    "label": "время, погода",
+    "card": "gu084c",
+    "en": "It's ten o'clock.",
+    "marked": "[It's] ten o'clock.",
+    "ru": "Сейчас десять часов."
+   },
+   {
+    "label": "сколько",
+    "card": "gu084f",
+    "en": "It takes me an hour to get to work.",
+    "marked": "[It takes] me an hour to get to work.",
+    "ru": "Дорога до работы занимает у меня час."
+   }
+  ],
+  "trap": {
+   "text": "✗ It's a problem here, если сообщаешь впервые.",
+   "text_marked": "✗ It's a problem here, если сообщаешь впервые.",
+   "en": "There's a problem.",
+   "marked": "[There's] a problem.",
+   "ru": "Есть проблема."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu084.png"
+ },
  "cards": [
   {
    "id": "gu084a",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "A",
    "title": "there is: что-то есть где-то",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "There's a café on the corner.",
-     "ru": "На углу есть кафе."
+     "ru": "На углу есть кафе.",
+     "marked": "[There's] a café on the corner."
     },
     {
      "en": "There are two bedrooms.",
-     "ru": "Здесь две спальни."
+     "ru": "Здесь две спальни.",
+     "marked": "[There] are two bedrooms."
     },
     {
      "en": "Is there a bank near here?",
-     "ru": "Здесь есть поблизости банк?"
+     "ru": "Здесь есть поблизости банк?",
+     "marked": "Is [there] a bank near here?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu084b",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "B",
    "title": "there во всех временах",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "There was a lot of traffic.",
-     "ru": "Было много машин."
+     "ru": "Было много машин.",
+     "marked": "[There] was a lot of traffic."
     },
     {
      "en": "There will be a meeting tomorrow.",
-     "ru": "Завтра будет совещание."
+     "ru": "Завтра будет совещание.",
+     "marked": "[There] will be a meeting tomorrow."
     },
     {
      "en": "There's been an accident.",
-     "ru": "Произошла авария."
+     "ru": "Произошла авария.",
+     "marked": "[There's] been an accident."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu084c",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "C",
    "title": "it: оценка, время, погода",
    "level": "A1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's cold today.",
-     "ru": "Сегодня холодно."
+     "ru": "Сегодня холодно.",
+     "marked": "[It's] cold today."
     },
     {
      "en": "It's ten o'clock.",
-     "ru": "Сейчас десять часов."
+     "ru": "Сейчас десять часов.",
+     "marked": "[It's] ten o'clock."
     },
     {
      "en": "It's nice to meet you.",
-     "ru": "Приятно познакомиться."
+     "ru": "Приятно познакомиться.",
+     "marked": "[It's] nice to meet you."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu084d",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "D",
    "title": "there is или it is",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "There's a new restaurant in town. It's very good.",
-     "ru": "В городе открылся новый ресторан. Он очень хороший."
+     "ru": "В городе открылся новый ресторан. Он очень хороший.",
+     "marked": "[There's] a new restaurant in town. [It's] very good."
     },
     {
      "en": "There's a letter for you. It's from Mom.",
-     "ru": "Тебе письмо. От мамы."
+     "ru": "Тебе письмо. От мамы.",
+     "marked": "[There's] a letter for you. [It's] from Mom."
     },
     {
      "en": "It's a long way to the airport.",
-     "ru": "До аэропорта далеко."
+     "ru": "До аэропорта далеко.",
+     "marked": "[It's] a long way to the airport."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu084e",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "E",
    "title": "there is supposed to / there seems to be",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "There seems to be a problem.",
-     "ru": "Похоже, возникла проблема."
+     "ru": "Похоже, возникла проблема.",
+     "marked": "[There] seems to be a problem."
     },
     {
      "en": "There used to be a park here.",
-     "ru": "Раньше здесь был парк."
+     "ru": "Раньше здесь был парк.",
+     "marked": "[There] used to be a park here."
     },
     {
      "en": "There's bound to be traffic.",
-     "ru": "Пробки будут наверняка."
+     "ru": "Пробки будут наверняка.",
+     "marked": "[There's] bound to be traffic."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu084f",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "F",
    "title": "It takes an hour: сколько времени уходит",
    "level": "A2",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "It takes me an hour to get to work.",
-     "ru": "Дорога до работы занимает у меня час."
+     "ru": "Дорога до работы занимает у меня час.",
+     "marked": "[It takes] me an hour to get to work."
     },
     {
      "en": "How long does it take?",
-     "ru": "Сколько времени это занимает?"
+     "ru": "Сколько времени это занимает?",
+     "marked": "How long does it take?"
     },
     {
      "en": "It took us all day to clean the house.",
-     "ru": "Мы весь день убирали дом."
+     "ru": "Мы весь день убирали дом.",
+     "marked": "[It took] us all day to clean the house."
     },
     {
      "en": "It won't take long.",
-     "ru": "Это недолго."
+     "ru": "Это недолго.",
+     "marked": "[It won't take] long."
     }
    ],
    "note": null,
@@ -257,6 +333,8 @@
   },
   {
    "id": "gu084g",
+   "kind": "card",
+   "topic": "gu084",
    "letter": "G",
    "title": "It's a pity, It's a shame, It's no wonder",
    "level": "B1",
@@ -265,15 +343,18 @@
    "examples": [
     {
      "en": "It's a shame you can't come.",
-     "ru": "Жаль, что ты не можешь прийти."
+     "ru": "Жаль, что ты не можешь прийти.",
+     "marked": "[It's] a shame you can't come."
     },
     {
      "en": "It's no wonder you're tired.",
-     "ru": "Неудивительно, что ты устал."
+     "ru": "Неудивительно, что ты устал.",
+     "marked": "[It's] [no] wonder you're tired."
     },
     {
      "en": "It's a good thing you called.",
-     "ru": "Хорошо, что ты позвонил."
+     "ru": "Хорошо, что ты позвонил.",
+     "marked": "[It's] a good thing you called."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "no / none / any",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu086_no_none_any.json",
+ "lesson": {
+  "id": "gu086",
+  "kind": "topic",
+  "title": "no, none, any; nothing, nobody",
+  "form": "no · none · nobody · nothing",
+  "idea": "По-английски одно «не» на фразу.",
+  "rows": [
+   {
+    "label": "никакого",
+    "card": "gu086a",
+    "en": "No problem!",
+    "marked": "[No] problem!",
+    "ru": "Без проблем!"
+   },
+   {
+    "label": "никто из",
+    "card": "gu086b",
+    "en": "None of my friends came.",
+    "marked": "[None] of my friends came.",
+    "ru": "Никто из моих друзей не пришёл."
+   },
+   {
+    "label": "ничего",
+    "card": "gu086c",
+    "en": "I said nothing.",
+    "marked": "I said [nothing].",
+    "ru": "Я ничего не сказал."
+   },
+   {
+    "label": "ответ",
+    "card": "gu086e",
+    "en": "What's wrong? — Nothing.",
+    "marked": "What's wrong? — [Nothing].",
+    "ru": "Что случилось? — Ничего."
+   }
+  ],
+  "trap": {
+   "text": "✗ I didn't say nothing.",
+   "text_marked": "✗ I didn't say nothing.",
+   "en": "I said nothing.",
+   "marked": "I _said_ [nothing].",
+   "ru": "Я ничего не сказал."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu086.png"
+ },
  "cards": [
   {
    "id": "gu086a",
+   "kind": "card",
+   "topic": "gu086",
    "letter": "A",
    "title": "no = not any",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I have no money. = I don't have any money.",
-     "ru": "У меня нет денег."
+     "ru": "У меня нет денег.",
+     "marked": "I have [no] money. = I don't have [any] money."
     },
     {
      "en": "There's no milk left.",
-     "ru": "Молока не осталось."
+     "ru": "Молока не осталось.",
+     "marked": "There's [no] milk left."
     },
     {
      "en": "No problem!",
-     "ru": "Без проблем!"
+     "ru": "Без проблем!",
+     "marked": "[No] problem!"
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "gu086b",
+   "kind": "card",
+   "topic": "gu086",
    "letter": "B",
    "title": "none: без существительного",
    "level": "B1",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "How many tickets are left? — None.",
-     "ru": "Сколько билетов осталось? — Ни одного."
+     "ru": "Сколько билетов осталось? — Ни одного.",
+     "marked": "How many tickets are left? — [None]."
     },
     {
      "en": "None of my friends came.",
-     "ru": "Никто из моих друзей не пришёл."
+     "ru": "Никто из моих друзей не пришёл.",
+     "marked": "[None] of my friends came."
     },
     {
      "en": "I wanted some cake, but there was none left.",
-     "ru": "Я хотел торта, но его не осталось."
+     "ru": "Я хотел торта, но его не осталось.",
+     "marked": "I wanted some cake, but there was [none] left."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu086c",
+   "kind": "card",
+   "topic": "gu086",
    "letter": "C",
    "title": "nobody, nothing, nowhere",
    "level": "A2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "Nobody knows.",
-     "ru": "Никто не знает."
+     "ru": "Никто не знает.",
+     "marked": "[Nobody] knows."
     },
     {
      "en": "I said nothing. = I didn't say anything.",
-     "ru": "Я ничего не сказал."
+     "ru": "Я ничего не сказал.",
+     "marked": "I said [nothing]. = I didn't say anything."
     },
     {
      "en": "There's nowhere to sit.",
-     "ru": "Сесть негде."
+     "ru": "Сесть негде.",
+     "marked": "There's [nowhere] to sit."
     }
    ],
    "note": "Ошибка: I didn't say nothing. Nobody doesn't know.",
@@ -121,6 +181,8 @@
   },
   {
    "id": "gu086d",
+   "kind": "card",
+   "topic": "gu086",
    "letter": "D",
    "title": "any в значении «вообще»",
    "level": "B1",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "I can't wait any longer.",
-     "ru": "Я больше не могу ждать."
+     "ru": "Я больше не могу ждать.",
+     "marked": "I can't wait [any longer]."
     },
     {
      "en": "Is she any better today?",
-     "ru": "Ей сегодня хоть немного лучше?"
+     "ru": "Ей сегодня хоть немного лучше?",
+     "marked": "Is she [any] better today?"
     },
     {
      "en": "It's not any cheaper online.",
-     "ru": "В интернете ничуть не дешевле."
+     "ru": "В интернете ничуть не дешевле.",
+     "marked": "It's not [any] cheaper online."
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "gu086e",
+   "kind": "card",
+   "topic": "gu086",
    "letter": "E",
    "title": "nobody, nothing — отдельным ответом",
    "level": "A2",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "Who called? — Nobody.",
-     "ru": "Кто звонил? — Никто."
+     "ru": "Кто звонил? — Никто.",
+     "marked": "Who called? — [Nobody]."
     },
     {
      "en": "What's wrong? — Nothing.",
-     "ru": "Что случилось? — Ничего."
+     "ru": "Что случилось? — Ничего.",
+     "marked": "What's wrong? — [Nothing]."
     },
     {
      "en": "Nobody is perfect, are they?",
-     "ru": "Никто не идеален, правда?"
+     "ru": "Никто не идеален, правда?",
+     "marked": "[Nobody] is perfect, are they?"
     }
    ],
    "note": null,

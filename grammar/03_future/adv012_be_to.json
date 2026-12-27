@@ -6,9 +6,56 @@
  "en": "be to / be about to",
  "section": "future",
  "file": "03_future/adv012_be_to.json",
+ "lesson": {
+  "id": "adv012",
+  "kind": "topic",
+  "title": "be to и be about to",
+  "form": "be to · be about to",
+  "idea": "be to — так решено или приказано. about to — вот-вот.",
+  "rows": [
+   {
+    "label": "по плану",
+    "card": "adv012a",
+    "en": "The bridge is to be closed for repairs.",
+    "marked": "The bridge _is to be closed_ for repairs.",
+    "ru": "Мост закроют на ремонт."
+   },
+   {
+    "label": "приказ",
+    "card": "adv012b",
+    "en": "Nobody is to leave the building.",
+    "marked": "Nobody _is to leave_ the building.",
+    "ru": "Никто не должен покидать здание."
+   },
+   {
+    "label": "вот-вот",
+    "card": "adv012d",
+    "en": "The plane is about to land.",
+    "marked": "The plane _is about to land_.",
+    "ru": "Самолёт вот-вот приземлится."
+   },
+   {
+    "label": "и не думаю",
+    "card": "adv012g",
+    "en": "I'm not about to apologise.",
+    "marked": "I_'m not about to apologise_.",
+    "ru": "Извиняться я не собираюсь."
+   }
+  ],
+  "trap": {
+   "text": "В обычной речи вместо be to говорят supposed to.",
+   "text_marked": "В обычной речи вместо be to говорят supposed to.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv012.png"
+ },
  "cards": [
   {
    "id": "adv012a",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "A",
    "title": "be to: официальные планы",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The President is to visit China next month.",
-     "ru": "В следующем месяце президент посетит Китай."
+     "ru": "В следующем месяце президент посетит Китай.",
+     "marked": "The President _is_ to visit China [next month]."
     },
     {
      "en": "Two hundred workers are to lose their jobs.",
-     "ru": "Двести работников потеряют работу."
+     "ru": "Двести работников потеряют работу.",
+     "marked": "Two hundred workers _are_ to lose their jobs."
     },
     {
      "en": "The bridge is to be closed for repairs.",
-     "ru": "Мост закроют на ремонт."
+     "ru": "Мост закроют на ремонт.",
+     "marked": "The bridge _is to be closed_ for repairs."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv012b",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "B",
    "title": "be to: приказ и инструкция",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You are to stay in your room.",
-     "ru": "Ты должен оставаться в своей комнате."
+     "ru": "Ты должен оставаться в своей комнате.",
+     "marked": "You _are to stay_ in your room."
     },
     {
      "en": "Nobody is to leave the building.",
-     "ru": "Никто не должен покидать здание."
+     "ru": "Никто не должен покидать здание.",
+     "marked": "Nobody _is to leave_ the building."
     },
     {
      "en": "You're not to tell anyone.",
-     "ru": "Никому не говори."
+     "ru": "Никому не говори.",
+     "marked": "You_'re not to tell_ anyone."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv012c",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "C",
    "title": "was to: так было суждено",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He left in 1990. He was never to see his family again.",
-     "ru": "Он уехал в 1990-м. Больше он своей семьи так и не увидел."
+     "ru": "Он уехал в 1990-м. Больше он своей семьи так и не увидел.",
+     "marked": "He _left_ [in 1990]. He _was_ [never] to see his family again."
     },
     {
      "en": "It was a decision that was to change her life.",
-     "ru": "Этому решению предстояло изменить её жизнь."
+     "ru": "Этому решению предстояло изменить её жизнь.",
+     "marked": "It _was_ a decision that _was_ to change her life."
     },
     {
      "en": "They didn't know they were to meet again.",
-     "ru": "Они не знали, что им суждено встретиться снова."
+     "ru": "Они не знали, что им суждено встретиться снова.",
+     "marked": "They _didn't know_ they _were_ to meet again."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv012d",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "D",
    "title": "be about to: вот-вот",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Hurry up! The film's about to start.",
-     "ru": "Быстрее! Фильм вот-вот начнётся."
+     "ru": "Быстрее! Фильм вот-вот начнётся.",
+     "marked": "_Hurry_ up! The film's _about to start_."
     },
     {
      "en": "I was about to call you.",
-     "ru": "Я как раз собирался тебе позвонить."
+     "ru": "Я как раз собирался тебе позвонить.",
+     "marked": "I _was about to call_ you."
     },
     {
      "en": "The plane is about to land.",
-     "ru": "Самолёт вот-вот приземлится."
+     "ru": "Самолёт вот-вот приземлится.",
+     "marked": "The plane _is about to land_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv012e",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "E",
    "title": "be on the point of / be on the verge of",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "She was on the point of leaving when he called.",
-     "ru": "Она уже совсем собралась уходить, когда он позвонил."
+     "ru": "Она уже совсем собралась уходить, когда он позвонил.",
+     "marked": "She _was_ on the point of leaving [when] he _called_."
     },
     {
      "en": "The company is on the verge of collapse.",
-     "ru": "Компания на грани краха."
+     "ru": "Компания на грани краха.",
+     "marked": "The company _is_ on the verge of collapse."
     },
     {
      "en": "I was on the verge of tears.",
-     "ru": "Я был на грани слёз."
+     "ru": "Я был на грани слёз.",
+     "marked": "I _was_ on the verge of tears."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv012f",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "F",
    "title": "If … be to: если хотим, чтобы",
    "level": "C1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "If we are to win, we must train harder.",
-     "ru": "Если мы хотим победить, надо тренироваться больше."
+     "ru": "Если мы хотим победить, надо тренироваться больше.",
+     "marked": "[If] we _are_ to win, we _must train_ harder."
     },
     {
      "en": "If the plan is to work, everyone has to help.",
-     "ru": "Чтобы план сработал, все должны помочь."
+     "ru": "Чтобы план сработал, все должны помочь.",
+     "marked": "[If] the plan _is_ to work, everyone _has to help_."
     },
     {
      "en": "If you're to pass, start studying now.",
-     "ru": "Если хочешь сдать, начинай заниматься сейчас."
+     "ru": "Если хочешь сдать, начинай заниматься сейчас.",
+     "marked": "[If] you_'re_ to pass, _start_ studying [now]."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv012g",
+   "kind": "card",
+   "topic": "adv012",
    "letter": "G",
    "title": "I'm not about to…: и не подумаю",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I'm not about to apologise.",
-     "ru": "Извиняться я не собираюсь."
+     "ru": "Извиняться я не собираюсь.",
+     "marked": "I_'m not about to apologise_."
     },
     {
      "en": "She's not about to give up now.",
-     "ru": "Сейчас она точно не сдастся."
+     "ru": "Сейчас она точно не сдастся.",
+     "marked": "She_'s not about to give_ up [now]."
     },
     {
      "en": "I'm not about to pay for that.",
-     "ru": "Я за это платить не стану."
+     "ru": "Я за это платить не стану.",
+     "marked": "I_'m not about to pay_ for that."
     }
    ],
    "note": null,

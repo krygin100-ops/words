@@ -6,9 +6,56 @@
  "en": "phrasal verbs (9)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu145_phrasal_9_away_back.json",
+ "lesson": {
+  "id": "gu145",
+  "kind": "topic",
+  "title": "Фразовые: away / back",
+  "form": "away: прочь · back: обратно",
+  "idea": "away уходит, back возвращается.",
+  "rows": [
+   {
+    "label": "прочь",
+    "card": "gu145a",
+    "en": "Go away!",
+    "marked": "_Go_ [away]!",
+    "ru": "Уходи!"
+   },
+   {
+    "label": "обратно",
+    "card": "gu145c",
+    "en": "Can you call me back?",
+    "marked": "Can you _call_ me [back]?",
+    "ru": "Перезвонишь мне?"
+   },
+   {
+    "label": "сойдёт",
+    "card": "gu145f",
+    "en": "She got away with cheating.",
+    "marked": "She _got_ [away with] cheating.",
+    "ru": "Она списала, и ей ничего за это не было."
+   },
+   {
+    "label": "отвечу",
+    "card": "gu145g",
+    "en": "I'll get back to you tomorrow.",
+    "marked": "I'll _get_ [back] to you tomorrow.",
+    "ru": "Я вернусь к вам с ответом завтра."
+   }
+  ],
+  "trap": {
+   "text": "back up — поддержать или сделать копию, а не «назад вверх».",
+   "text_marked": "back up — поддержать или сделать копию, а не «назад вверх».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu145.png"
+ },
  "cards": [
   {
    "id": "gu145a",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "A",
    "title": "away: прочь",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Go away!",
-     "ru": "Уходи!"
+     "ru": "Уходи!",
+     "marked": "_Go_ [away]!"
     },
     {
      "en": "Don't throw that away.",
-     "ru": "Не выбрасывай это."
+     "ru": "Не выбрасывай это.",
+     "marked": "Don't _throw_ that [away]."
     },
     {
      "en": "Put your toys away.",
-     "ru": "Убери свои игрушки."
+     "ru": "Убери свои игрушки.",
+     "marked": "_Put_ your toys [away]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu145b",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "B",
    "title": "away: продолжать (не останавливаясь)",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She was typing away all night.",
-     "ru": "Она всю ночь стучала по клавиатуре."
+     "ru": "Она всю ночь стучала по клавиатуре.",
+     "marked": "She was _typing_ [away] all night."
     },
     {
      "en": "They were chatting away.",
-     "ru": "Они болтали без умолку."
+     "ru": "Они болтали без умолку.",
+     "marked": "They were _chatting_ [away]."
     },
     {
      "en": "He's working away in the garage.",
-     "ru": "Он вовсю работает в гараже."
+     "ru": "Он вовсю работает в гараже.",
+     "marked": "He's _working_ [away in] the garage."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu145c",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "C",
    "title": "back: обратно",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll be back in five minutes.",
-     "ru": "Вернусь через пять минут."
+     "ru": "Вернусь через пять минут.",
+     "marked": "I'll be [back in] five minutes."
     },
     {
      "en": "Can you call me back?",
-     "ru": "Перезвонишь мне?"
+     "ru": "Перезвонишь мне?",
+     "marked": "Can you _call_ me [back]?"
     },
     {
      "en": "I'll pay you back tomorrow.",
-     "ru": "Верну тебе завтра."
+     "ru": "Верну тебе завтра.",
+     "marked": "I'll _pay_ you [back] tomorrow."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu145d",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "D",
    "title": "back: ответить тем же, отступить",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Don't let him push you — fight back.",
-     "ru": "Не давай себя толкать — дай отпор."
+     "ru": "Не давай себя толкать — дай отпор.",
+     "marked": "Don't let him push you — _fight_ [back]."
     },
     {
      "en": "She refused to back down.",
-     "ru": "Она отказалась отступать."
+     "ru": "Она отказалась отступать.",
+     "marked": "She refused to _back_ [down]."
     },
     {
      "en": "Back up your files.",
-     "ru": "Сделай резервную копию файлов."
+     "ru": "Сделай резервную копию файлов.",
+     "marked": "Back up your files."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu145e",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "E",
    "title": "give away / get away / put back",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "They're giving away free samples.",
-     "ru": "Раздают бесплатные пробники."
+     "ru": "Раздают бесплатные пробники.",
+     "marked": "They're _giving_ [away] free samples."
     },
     {
      "en": "The thief got away.",
-     "ru": "Вор сбежал."
+     "ru": "Вор сбежал.",
+     "marked": "The thief _got_ [away]."
     },
     {
      "en": "Put it back where you found it.",
-     "ru": "Положи туда, где взял."
+     "ru": "Положи туда, где взял.",
+     "marked": "_Put_ it [back] where you found it."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu145f",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "F",
    "title": "get away with: сойти с рук",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "You won't get away with this!",
-     "ru": "Это тебе с рук не сойдёт!"
+     "ru": "Это тебе с рук не сойдёт!",
+     "marked": "You won't _get_ [away with] this!"
     },
     {
      "en": "He gets away with everything.",
-     "ru": "Ему всё сходит с рук."
+     "ru": "Ему всё сходит с рук.",
+     "marked": "He _gets_ [away with] everything."
     },
     {
      "en": "She got away with cheating.",
-     "ru": "Она списала, и ей ничего за это не было."
+     "ru": "Она списала, и ей ничего за это не было.",
+     "marked": "She _got_ [away with] cheating."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu145g",
+   "kind": "card",
+   "topic": "gu145",
    "letter": "G",
    "title": "get back to, look back, take back",
    "level": "B1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I'll get back to you tomorrow.",
-     "ru": "Я вернусь к вам с ответом завтра."
+     "ru": "Я вернусь к вам с ответом завтра.",
+     "marked": "I'll _get_ [back] to you tomorrow."
     },
     {
      "en": "Looking back, I was wrong.",
-     "ru": "Оглядываясь назад, я был неправ."
+     "ru": "Оглядываясь назад, я был неправ.",
+     "marked": "_Looking_ [back], I was wrong."
     },
     {
      "en": "I take it back.",
-     "ru": "Беру свои слова назад."
+     "ru": "Беру свои слова назад.",
+     "marked": "I _take_ it [back]."
     }
    ],
    "note": null,

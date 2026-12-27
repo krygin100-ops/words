@@ -6,9 +6,56 @@
  "en": "verb + preposition (2)",
  "section": "preps",
  "file": "15_prepositions/gu133_verb_prep_2.json",
+ "lesson": {
+  "id": "gu133",
+  "kind": "topic",
+  "title": "Глагол + предлог (2): about, for, of, after",
+  "form": "wait for · talk about · look after",
+  "idea": "for — чего хотим. about — о чём.",
+  "rows": [
+   {
+    "label": "о чём",
+    "card": "gu133a",
+    "en": "Don't worry about it.",
+    "marked": "Don't worry [about] it.",
+    "ru": "Не беспокойся об этом."
+   },
+   {
+    "label": "чего ждём",
+    "card": "gu133b",
+    "en": "I'm waiting for the bus.",
+    "marked": "I'm waiting [for] the bus.",
+    "ru": "Я жду автобус."
+   },
+   {
+    "label": "присмотреть",
+    "card": "gu133d",
+    "en": "Can you look after my cat?",
+    "marked": "Can you look [after] my cat?",
+    "ru": "Присмотришь за моей кошкой?"
+   },
+   {
+    "label": "принять меры",
+    "card": "gu133f",
+    "en": "We have to do something about it.",
+    "marked": "We have to do something [about] it.",
+    "ru": "С этим надо что-то делать."
+   }
+  ],
+  "trap": {
+   "text": "✗ wait the bus.",
+   "text_marked": "✗ wait the bus.",
+   "en": "wait for the bus",
+   "marked": "wait [for] the bus",
+   "ru": "ждать автобус"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu133.png"
+ },
  "cards": [
   {
    "id": "gu133a",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "A",
    "title": "about: говорить, думать, беспокоиться",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "What are you thinking about?",
-     "ru": "О чём ты думаешь?"
+     "ru": "О чём ты думаешь?",
+     "marked": "What are you thinking [about]?"
     },
     {
      "en": "Don't worry about it.",
-     "ru": "Не беспокойся об этом."
+     "ru": "Не беспокойся об этом.",
+     "marked": "Don't worry [about] it."
     },
     {
      "en": "Did you hear about Tom?",
-     "ru": "Ты слышал про Тома?"
+     "ru": "Ты слышал про Тома?",
+     "marked": "Did you hear [about] Tom?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu133b",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "B",
    "title": "for: ждать, искать, просить, платить",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm waiting for the bus.",
-     "ru": "Я жду автобус."
+     "ru": "Я жду автобус.",
+     "marked": "I'm waiting [for] the bus."
     },
     {
      "en": "I'm looking for my keys.",
-     "ru": "Я ищу ключи."
+     "ru": "Я ищу ключи.",
+     "marked": "I'm looking [for] my keys."
     },
     {
      "en": "We asked for the bill.",
-     "ru": "Мы попросили счёт."
+     "ru": "Мы попросили счёт.",
+     "marked": "We asked [for] the bill."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu133c",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "C",
    "title": "ask for / ask somebody",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She asked for a glass of water.",
-     "ru": "Она попросила стакан воды."
+     "ru": "Она попросила стакан воды.",
+     "marked": "She asked [for] a glass of water."
     },
     {
      "en": "Ask your teacher.",
-     "ru": "Спроси учителя."
+     "ru": "Спроси учителя.",
+     "marked": "Ask your teacher."
     },
     {
      "en": "He asked me for help.",
-     "ru": "Он попросил у меня помощи."
+     "ru": "Он попросил у меня помощи.",
+     "marked": "He asked me [for] help."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu133d",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "D",
    "title": "look after / look for / look at",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Can you look after my cat?",
-     "ru": "Присмотришь за моей кошкой?"
+     "ru": "Присмотришь за моей кошкой?",
+     "marked": "Can you look [after] my cat?"
     },
     {
      "en": "I'm looking for a job.",
-     "ru": "Я ищу работу."
+     "ru": "Я ищу работу.",
+     "marked": "I'm looking [for] a job."
     },
     {
      "en": "Look at the sky!",
-     "ru": "Посмотри на небо!"
+     "ru": "Посмотри на небо!",
+     "marked": "Look [at] the sky!"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu133e",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "E",
    "title": "care about / care for / take care of",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "He doesn't care about anyone.",
-     "ru": "Ему ни до кого нет дела."
+     "ru": "Ему ни до кого нет дела.",
+     "marked": "He doesn't care [about] anyone."
     },
     {
      "en": "She cares for her sick mother.",
-     "ru": "Она ухаживает за больной мамой."
+     "ru": "Она ухаживает за больной мамой.",
+     "marked": "She cares [for] her sick mother."
     },
     {
      "en": "Who's taking care of the dog?",
-     "ru": "Кто присматривает за собакой?"
+     "ru": "Кто присматривает за собакой?",
+     "marked": "Who's taking care [of] the dog?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu133f",
+   "kind": "card",
+   "topic": "gu133",
    "letter": "F",
    "title": "do something about it, leave for",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "We have to do something about it.",
-     "ru": "С этим надо что-то делать."
+     "ru": "С этим надо что-то делать.",
+     "marked": "We have to do something [about] it."
     },
     {
      "en": "There's nothing I can do about it.",
-     "ru": "Я ничего не могу с этим поделать."
+     "ru": "Я ничего не могу с этим поделать.",
+     "marked": "There's nothing I can do [about] it."
     },
     {
      "en": "She left for Paris this morning.",
-     "ru": "Она сегодня утром уехала в Париж."
+     "ru": "Она сегодня утром уехала в Париж.",
+     "marked": "She left [for] Paris this morning."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "for / since",
  "section": "perfect",
  "file": "02_perfect/gu012_for_since.json",
+ "lesson": {
+  "id": "gu012",
+  "kind": "topic",
+  "title": "for и since, when и how long",
+  "form": "for + период · since + начало",
+  "idea": "for отвечает «сколько», since — «с какого момента».",
+  "rows": [
+   {
+    "label": "сколько",
+    "card": "gu012a",
+    "en": "I've lived here for ten years.",
+    "marked": "I_'ve lived_ here [for ten years].",
+    "ru": "Я живу здесь десять лет."
+   },
+   {
+    "label": "с каких пор",
+    "card": "gu012a",
+    "en": "I've lived here since 2015.",
+    "marked": "I_'ve lived_ here [since 2015].",
+    "ru": "Я живу здесь с 2015 года."
+   },
+   {
+    "label": "с тех пор как",
+    "card": "gu012b",
+    "en": "I've known him since we were kids.",
+    "marked": "I_'ve known_ him [since] we _were_ kids.",
+    "ru": "Я знаю его с детства."
+   },
+   {
+    "label": "когда",
+    "card": "gu012c",
+    "en": "When did you start working here?",
+    "marked": "[When] _did_ you _start_ working here?",
+    "ru": "Когда ты начал здесь работать?"
+   }
+  ],
+  "trap": {
+   "text": "После since прошлое, до него Perfect.",
+   "text_marked": "После since прошлое, до него Perfect.",
+   "en": "I've known him since we were kids.",
+   "marked": "I_'ve known_ him [since] we _were_ kids.",
+   "ru": "Я знаю его с детства."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu012.png"
+ },
  "cards": [
   {
    "id": "gu012a",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "A",
    "title": "for: период · since: начальная точка",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've lived here for ten years.",
-     "ru": "Я живу здесь десять лет."
+     "ru": "Я живу здесь десять лет.",
+     "marked": "I_'ve lived_ here [for ten years]."
     },
     {
      "en": "I've lived here since 2015.",
-     "ru": "Я живу здесь с 2015 года."
+     "ru": "Я живу здесь с 2015 года.",
+     "marked": "I_'ve lived_ here [since 2015]."
     },
     {
      "en": "She's been ill since last week.",
-     "ru": "Она болеет с прошлой недели."
+     "ru": "Она болеет с прошлой недели.",
+     "marked": "She_'s been_ ill [since last week]."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu012b",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "B",
    "title": "since + Past Simple",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I've known him since we were kids.",
-     "ru": "Я знаю его с детства."
+     "ru": "Я знаю его с детства.",
+     "marked": "I_'ve known_ him [since] we _were_ kids."
     },
     {
      "en": "She's changed a lot since she moved to London.",
-     "ru": "Она сильно изменилась после переезда в Лондон."
+     "ru": "Она сильно изменилась после переезда в Лондон.",
+     "marked": "She_'s changed_ a lot [since] she _moved_ to London."
     },
     {
      "en": "What have you been doing since I last saw you?",
-     "ru": "Чем ты занимался с нашей последней встречи?"
+     "ru": "Чем ты занимался с нашей последней встречи?",
+     "marked": "What _have_ you _been doing_ [since] I last _saw_ you?"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu012c",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "C",
    "title": "When…? и How long…?",
    "level": "A2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "When did you start working here?",
-     "ru": "Когда ты начал здесь работать?"
+     "ru": "Когда ты начал здесь работать?",
+     "marked": "[When] _did_ you _start_ working here?"
     },
     {
      "en": "How long have you worked here?",
-     "ru": "Сколько ты здесь работаешь?"
+     "ru": "Сколько ты здесь работаешь?",
+     "marked": "[How long] _have_ you _worked_ here?"
     },
     {
      "en": "When did they get married? — Ten years ago.",
-     "ru": "Когда они поженились? — Десять лет назад."
+     "ru": "Когда они поженились? — Десять лет назад.",
+     "marked": "[When] _did_ they _get married_? — [Ten years ago]."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu012d",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "D",
    "title": "It's (been) two years since…",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "It's two years since I last saw her.",
-     "ru": "Прошло два года с тех пор, как я видел её в последний раз."
+     "ru": "Прошло два года с тех пор, как я видел её в последний раз.",
+     "marked": "It_'s_ two years [since] I last _saw_ her."
     },
     {
      "en": "It's been ages since we went out.",
-     "ru": "Мы сто лет никуда не выбирались."
+     "ru": "Мы сто лет никуда не выбирались.",
+     "marked": "It_'s been_ ages [since] we _went_ out."
     },
     {
      "en": "How long has it been since you quit?",
-     "ru": "Сколько прошло с тех пор, как ты бросил?"
+     "ru": "Сколько прошло с тех пор, как ты бросил?",
+     "marked": "[How long] _has_ it _been_ [since] you _quit_?"
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu012e",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "E",
    "title": "for без for: all day, all my life",
    "level": "B1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "I've been working all day.",
-     "ru": "Я работаю весь день."
+     "ru": "Я работаю весь день.",
+     "marked": "I_'ve been working_ [all day]."
     },
     {
      "en": "She's lived here all her life.",
-     "ru": "Она живёт здесь всю жизнь."
+     "ru": "Она живёт здесь всю жизнь.",
+     "marked": "She_'s lived_ here [all her life]."
     },
     {
      "en": "We've been here (for) an hour.",
-     "ru": "Мы здесь уже час."
+     "ru": "Мы здесь уже час.",
+     "marked": "We_'ve been_ here (for) an hour."
     }
    ],
    "note": null,
@@ -218,6 +288,8 @@
   },
   {
    "id": "gu012f",
+   "kind": "card",
+   "topic": "gu012",
    "letter": "F",
    "title": "I haven't eaten in two days: in вместо for",
    "level": "B1",
@@ -226,15 +298,18 @@
    "examples": [
     {
      "en": "I haven't seen her in years.",
-     "ru": "Я не видел её много лет."
+     "ru": "Я не видел её много лет.",
+     "marked": "I _haven't seen_ her in years."
     },
     {
      "en": "He hasn't slept in two days.",
-     "ru": "Он не спал двое суток."
+     "ru": "Он не спал двое суток.",
+     "marked": "He _hasn't slept_ [in two days]."
     },
     {
      "en": "I haven't been there for ages.",
-     "ru": "Я сто лет там не был."
+     "ru": "Я сто лет там не был.",
+     "marked": "I _haven't been_ there [for ages]."
     }
    ],
    "note": "Утверждение: I've lived here for ten years (не in ten years).",

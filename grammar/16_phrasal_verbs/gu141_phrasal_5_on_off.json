@@ -6,9 +6,56 @@
  "en": "phrasal verbs (5)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu141_phrasal_5_on_off.json",
+ "lesson": {
+  "id": "gu141",
+  "kind": "topic",
+  "title": "Фразовые: on / off (2)",
+  "form": "on: дальше · off: прочь, отложить",
+  "idea": "on — продолжать. off — отодвинуть, оторвать.",
+  "rows": [
+   {
+    "label": "дальше",
+    "card": "gu141a",
+    "en": "Carry on working.",
+    "marked": "_Carry_ [on] working.",
+    "ru": "Продолжайте работать."
+   },
+   {
+    "label": "происходит",
+    "card": "gu141b",
+    "en": "What's going on here?",
+    "marked": "What's _going_ [on] here?",
+    "ru": "Что здесь происходит?"
+   },
+   {
+    "label": "отложить",
+    "card": "gu141c",
+    "en": "Don't put it off until tomorrow.",
+    "marked": "Don't _put_ it [off until] tomorrow.",
+    "ru": "Не откладывай на завтра."
+   },
+   {
+    "label": "сработать",
+    "card": "gu141f",
+    "en": "My alarm didn't go off.",
+    "marked": "My alarm didn't _go_ [off].",
+    "ru": "У меня не сработал будильник."
+   }
+  ],
+  "trap": {
+   "text": "put it off — отложить, put me off — отбить охоту.",
+   "text_marked": "put it off — отложить, put me off — отбить охоту.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu141.png"
+ },
  "cards": [
   {
    "id": "gu141a",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "A",
    "title": "go on / carry on: продолжать",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Go on, I'm listening.",
-     "ru": "Продолжай, я слушаю."
+     "ru": "Продолжай, я слушаю.",
+     "marked": "_Go_ [on], I'm listening."
     },
     {
      "en": "Carry on working.",
-     "ru": "Продолжайте работать."
+     "ru": "Продолжайте работать.",
+     "marked": "_Carry_ [on] working."
     },
     {
      "en": "She kept on talking.",
-     "ru": "Она всё говорила и говорила."
+     "ru": "Она всё говорила и говорила.",
+     "marked": "She _kept_ [on] talking."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu141b",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "B",
    "title": "go on: происходить",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "What's going on here?",
-     "ru": "Что здесь происходит?"
+     "ru": "Что здесь происходит?",
+     "marked": "What's _going_ [on] here?"
     },
     {
      "en": "Something strange is going on.",
-     "ru": "Происходит что-то странное."
+     "ru": "Происходит что-то странное.",
+     "marked": "Something strange is _going_ [on]."
     },
     {
      "en": "There's a lot going on at work.",
-     "ru": "На работе много всего."
+     "ru": "На работе много всего.",
+     "marked": "There's a lot _going_ [on at] work."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu141c",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "C",
    "title": "call off / put off: отменить, отложить",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The game was called off.",
-     "ru": "Игру отменили."
+     "ru": "Игру отменили.",
+     "marked": "The game was _called_ [off]."
     },
     {
      "en": "Don't put it off until tomorrow.",
-     "ru": "Не откладывай на завтра."
+     "ru": "Не откладывай на завтра.",
+     "marked": "Don't _put_ it [off until] tomorrow."
     },
     {
      "en": "They put off the wedding.",
-     "ru": "Они перенесли свадьбу."
+     "ru": "Они перенесли свадьбу.",
+     "marked": "They _put_ [off] the wedding."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu141d",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "D",
    "title": "show off, tell off, set off",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Stop showing off!",
-     "ru": "Хватит выпендриваться!"
+     "ru": "Хватит выпендриваться!",
+     "marked": "Stop _showing_ [off]!"
     },
     {
      "en": "My mom told me off.",
-     "ru": "Мама меня отругала."
+     "ru": "Мама меня отругала.",
+     "marked": "My mom _told_ me [off]."
     },
     {
      "en": "We set off early.",
-     "ru": "Мы выехали рано."
+     "ru": "Мы выехали рано.",
+     "marked": "We _set_ [off] early."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu141e",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "E",
    "title": "get on with: ладить, продолжать",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I get on well with my boss.",
-     "ru": "Я хорошо лажу с начальником."
+     "ru": "Я хорошо лажу с начальником.",
+     "marked": "I _get_ [on] well [with] my boss."
     },
     {
      "en": "Let's get on with the meeting.",
-     "ru": "Давайте продолжим совещание."
+     "ru": "Давайте продолжим совещание.",
+     "marked": "Let's _get_ [on with] the meeting."
     },
     {
      "en": "How are you getting on?",
-     "ru": "Как успехи?"
+     "ru": "Как успехи?",
+     "marked": "How are you _getting_ [on]?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu141f",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "F",
    "title": "go off, doze off, rip off",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "My alarm didn't go off.",
-     "ru": "У меня не сработал будильник."
+     "ru": "У меня не сработал будильник.",
+     "marked": "My alarm didn't _go_ [off]."
     },
     {
      "en": "I dozed off in front of the TV.",
-     "ru": "Я задремал перед телевизором."
+     "ru": "Я задремал перед телевизором.",
+     "marked": "I _dozed_ [off in] front of the TV."
     },
     {
      "en": "Fifty dollars? What a rip-off!",
-     "ru": "Пятьдесят долларов? Обдираловка!"
+     "ru": "Пятьдесят долларов? Обдираловка!",
+     "marked": "Fifty dollars? What a _rip_-[off]!"
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu141g",
+   "kind": "card",
+   "topic": "gu141",
    "letter": "G",
    "title": "put somebody off: отбить желание",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "Don't let the price put you off.",
-     "ru": "Пусть тебя не пугает цена."
+     "ru": "Пусть тебя не пугает цена.",
+     "marked": "Don't let the price _put_ you [off]."
     },
     {
      "en": "The smell put me off my food.",
-     "ru": "Запах отбил у меня аппетит."
+     "ru": "Запах отбил у меня аппетит.",
+     "marked": "The smell _put_ me [off] my food."
     },
     {
      "en": "His jokes put me off going again.",
-     "ru": "Из-за его шуток мне расхотелось идти туда снова."
+     "ru": "Из-за его шуток мне расхотелось идти туда снова.",
+     "marked": "His jokes _put_ me [off] going again."
     }
    ],
    "note": null,

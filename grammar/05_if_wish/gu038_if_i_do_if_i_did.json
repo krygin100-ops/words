@@ -6,9 +6,56 @@
  "en": "if I do / if I did",
  "section": "if",
  "file": "05_if_wish/gu038_if_i_do_if_i_did.json",
+ "lesson": {
+  "id": "gu038",
+  "kind": "topic",
+  "title": "if I do и if I did",
+  "form": "If I do, I will · If I did, I would",
+  "idea": "Реально — настоящее. Фантазия — прошедшее.",
+  "rows": [
+   {
+    "label": "всегда так",
+    "card": "gu038a",
+    "en": "If you heat ice, it melts.",
+    "marked": "[If] you _heat_ ice, it _melts_.",
+    "ru": "Если нагреть лёд, он тает."
+   },
+   {
+    "label": "возможно",
+    "card": "gu038b",
+    "en": "I'll call you if I have time.",
+    "marked": "I_'ll call_ you [if] I _have_ time.",
+    "ru": "Я позвоню, если будет время."
+   },
+   {
+    "label": "фантазия",
+    "card": "gu038c",
+    "en": "If I knew her number, I'd call her.",
+    "marked": "[If] I _knew_ her number, I_'d call_ her.",
+    "ru": "Если бы я знал её номер, я бы позвонил."
+   },
+   {
+    "label": "вряд ли",
+    "card": "gu038d",
+    "en": "If I got the job, I'd move to Boston.",
+    "marked": "[If] I _got_ the job, I_'d move_ to Boston.",
+    "ru": "Если бы я получил эту работу, переехал бы в Бостон."
+   }
+  ],
+  "trap": {
+   "text": "После if нет will и would.",
+   "text_marked": "После if нет will и would.",
+   "en": "If it rains, we'll stay.",
+   "marked": "[If] it _rains_, we_'ll stay_.",
+   "ru": "Если пойдёт дождь, останемся."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu038.png"
+ },
  "cards": [
   {
    "id": "gu038a",
+   "kind": "card",
+   "topic": "gu038",
    "letter": "A",
    "title": "Нулевой тип: так бывает всегда",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "If you heat ice, it melts.",
-     "ru": "Если нагреть лёд, он тает."
+     "ru": "Если нагреть лёд, он тает.",
+     "marked": "[If] you _heat_ ice, it _melts_."
     },
     {
      "en": "If I drink coffee late, I can't sleep.",
-     "ru": "Если я пью кофе поздно, то не могу уснуть."
+     "ru": "Если я пью кофе поздно, то не могу уснуть.",
+     "marked": "[If] I _drink_ coffee late, I _can't sleep_."
     },
     {
      "en": "Plants die if they don't get water.",
-     "ru": "Растения погибают без воды."
+     "ru": "Растения погибают без воды.",
+     "marked": "Plants _die_ [if] they don't get water."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu038b",
+   "kind": "card",
+   "topic": "gu038",
    "letter": "B",
    "title": "Первый тип: реальное будущее",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "If it rains, we'll stay at home.",
-     "ru": "Если пойдёт дождь, мы останемся дома."
+     "ru": "Если пойдёт дождь, мы останемся дома.",
+     "marked": "[If] it _rains_, we_'ll stay_ at home."
     },
     {
      "en": "If you hurry, you'll catch the bus.",
-     "ru": "Если поторопишься, успеешь на автобус."
+     "ru": "Если поторопишься, успеешь на автобус.",
+     "marked": "[If] you _hurry_, you_'ll catch_ the bus."
     },
     {
      "en": "I'll call you if I have time.",
-     "ru": "Я позвоню, если будет время."
+     "ru": "Я позвоню, если будет время.",
+     "marked": "I_'ll call_ you [if] I _have_ time."
     }
    ],
    "note": "Ошибка: If it will rain… Правильно: If it rains…",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu038c",
+   "kind": "card",
+   "topic": "gu038",
    "letter": "C",
    "title": "Второй тип: нереально сейчас",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "If I had more money, I would travel.",
-     "ru": "Если бы у меня было больше денег, я бы путешествовал."
+     "ru": "Если бы у меня было больше денег, я бы путешествовал.",
+     "marked": "[If] I _had_ more money, I _would travel_."
     },
     {
      "en": "If I knew her number, I'd call her.",
-     "ru": "Если бы я знал её номер, я бы позвонил."
+     "ru": "Если бы я знал её номер, я бы позвонил.",
+     "marked": "[If] I _knew_ her number, I_'d call_ her."
     },
     {
      "en": "What would you do if you won the lottery?",
-     "ru": "Что бы ты сделал, если бы выиграл в лотерею?"
+     "ru": "Что бы ты сделал, если бы выиграл в лотерею?",
+     "marked": "What _would_ you _do_ [if] you _won_ the lottery?"
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu038d",
+   "kind": "card",
+   "topic": "gu038",
    "letter": "D",
    "title": "Первый или второй: насколько реально",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "If I get the job, I'll move to Boston.",
-     "ru": "Если получу эту работу, перееду в Бостон (шанс есть)."
+     "ru": "Если получу эту работу, перееду в Бостон (шанс есть).",
+     "marked": "[If] I _get_ the job, I_'ll move_ to Boston."
     },
     {
      "en": "If I got the job, I'd move to Boston.",
-     "ru": "Если бы я получил эту работу, переехал бы в Бостон (вряд ли)."
+     "ru": "Если бы я получил эту работу, переехал бы в Бостон (вряд ли).",
+     "marked": "[If] I _got_ the job, I_'d move_ to Boston."
     },
     {
      "en": "If you come, we'll be happy. / If you came, we'd be happy.",
-     "ru": "Если придёшь, мы обрадуемся. / Если бы ты пришёл, мы бы обрадовались."
+     "ru": "Если придёшь, мы обрадуемся. / Если бы ты пришёл, мы бы обрадовались.",
+     "marked": "[If] you _come_, we_'ll be_ happy. / [If] you _came_, we_'d be_ happy."
     }
    ],
    "note": null,
@@ -201,6 +266,8 @@
   },
   {
    "id": "gu038e",
+   "kind": "card",
+   "topic": "gu038",
    "letter": "E",
    "title": "Порядок частей",
    "level": "A2",
@@ -209,15 +276,18 @@
    "examples": [
     {
      "en": "If you're tired, go to bed.",
-     "ru": "Если устал, ложись спать."
+     "ru": "Если устал, ложись спать.",
+     "marked": "[If] you_'re_ tired, _go_ to bed."
     },
     {
      "en": "Go to bed if you're tired.",
-     "ru": "Ложись спать, если устал."
+     "ru": "Ложись спать, если устал.",
+     "marked": "_Go_ to bed [if] you_'re_ tired."
     },
     {
      "en": "We'd go out if it weren't so cold.",
-     "ru": "Мы бы вышли, если бы не было так холодно."
+     "ru": "Мы бы вышли, если бы не было так холодно.",
+     "marked": "We_'d go_ out [if] it _weren't_ so cold."
     }
    ],
    "note": null,

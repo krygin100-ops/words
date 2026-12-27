@@ -6,9 +6,56 @@
  "en": "leaving out words",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv064_ellipsis.json",
+ "lesson": {
+  "id": "adv064",
+  "kind": "topic",
+  "title": "Пропуск слов в предложении",
+  "form": "Got a minute? · He might be",
+  "idea": "В разговоре выбрасываем всё, что и так понятно.",
+  "rows": [
+   {
+    "label": "начало",
+    "card": "adv064c",
+    "en": "Sounds good.",
+    "marked": "Sounds good.",
+    "ru": "Звучит неплохо."
+   },
+   {
+    "label": "хвост",
+    "card": "adv064b",
+    "en": "I can't swim, but my sister can.",
+    "marked": "I can't swim, but my sister can.",
+    "ru": "Я не умею плавать, а сестра умеет."
+   },
+   {
+    "label": "второй раз",
+    "card": "adv064a",
+    "en": "I've washed and dried the dishes.",
+    "marked": "I've washed and dried the dishes.",
+    "ru": "Я помыл и вытер посуду."
+   },
+   {
+    "label": "может быть",
+    "card": "adv064d",
+    "en": "Is he at home? — He might be.",
+    "marked": "Is he at home? — He might be.",
+    "ru": "Он дома? — Может быть."
+   }
+  ],
+  "trap": {
+   "text": "Не хватает уверенности — говори полностью, ошибки не будет.",
+   "text_marked": "Не хватает уверенности — говори полностью, ошибки не будет.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv064.png"
+ },
  "cards": [
   {
    "id": "adv064a",
+   "kind": "card",
+   "topic": "adv064",
    "letter": "A",
    "title": "Пропуск слов после and / but",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've washed and dried the dishes.",
-     "ru": "Я помыл и вытер посуду."
+     "ru": "Я помыл и вытер посуду.",
+     "marked": "I've washed and dried the dishes."
     },
     {
      "en": "She can sing but can't dance.",
-     "ru": "Она умеет петь, но не умеет танцевать."
+     "ru": "Она умеет петь, но не умеет танцевать.",
+     "marked": "She can sing but can't dance."
     },
     {
      "en": "We'll go out or stay in.",
-     "ru": "Мы выйдем или останемся дома."
+     "ru": "Мы выйдем или останемся дома.",
+     "marked": "We'll go out or stay in."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv064b",
+   "kind": "card",
+   "topic": "adv064",
    "letter": "B",
    "title": "Пропуск после вспомогательного",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I can't swim, but my sister can.",
-     "ru": "Я не умею плавать, а сестра умеет."
+     "ru": "Я не умею плавать, а сестра умеет.",
+     "marked": "I can't swim, but my sister can."
     },
     {
      "en": "Have you finished? — Yes, I have.",
-     "ru": "Ты закончил? — Да."
+     "ru": "Ты закончил? — Да.",
+     "marked": "Have you finished? — Yes, I have."
     },
     {
      "en": "He said he'd come, and he did.",
-     "ru": "Он сказал, что придёт, и пришёл."
+     "ru": "Он сказал, что придёт, и пришёл.",
+     "marked": "He said he'd come, and he did."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv064c",
+   "kind": "card",
+   "topic": "adv064",
    "letter": "C",
    "title": "Разговорный пропуск начала фразы",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Got a pen?",
-     "ru": "Есть ручка?"
+     "ru": "Есть ручка?",
+     "marked": "Got a pen?"
     },
     {
      "en": "Sounds good.",
-     "ru": "Звучит неплохо."
+     "ru": "Звучит неплохо.",
+     "marked": "Sounds good."
     },
     {
      "en": "Want some coffee?",
-     "ru": "Хочешь кофе?"
+     "ru": "Хочешь кофе?",
+     "marked": "Want some coffee?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv064d",
+   "kind": "card",
+   "topic": "adv064",
    "letter": "D",
    "title": "He might be, You should have: хвост из двух",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Is he at home? — He might be.",
-     "ru": "Он дома? — Может быть."
+     "ru": "Он дома? — Может быть.",
+     "marked": "Is he at home? — He might be."
     },
     {
      "en": "I didn't tell her. — You should have.",
-     "ru": "Я ей не сказал. — А надо было."
+     "ru": "Я ей не сказал. — А надо было.",
+     "marked": "I didn't tell her. — You should have."
     },
     {
      "en": "Did she forget? — She must have.",
-     "ru": "Она забыла? — Наверняка."
+     "ru": "Она забыла? — Наверняка.",
+     "marked": "Did she forget? — She must have."
     }
    ],
    "note": null,

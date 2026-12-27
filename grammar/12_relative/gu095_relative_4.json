@@ -6,9 +6,56 @@
  "en": "relative clauses (4)",
  "section": "relative",
  "file": "12_relative/gu095_relative_4.json",
+ "lesson": {
+  "id": "gu095",
+  "kind": "topic",
+  "title": "Придаточные с запятыми (1)",
+  "form": "…, who / which …, …",
+  "idea": "Запятые: просто добавил сведения. Без них понятно, о ком речь.",
+  "rows": [
+   {
+    "label": "добавил",
+    "card": "gu095a",
+    "en": "We visited Boston, which is a great city.",
+    "marked": "We visited Boston, [which] is a great city.",
+    "ru": "Мы побывали в Бостоне — это замечательный город."
+   },
+   {
+    "label": "не that",
+    "card": "gu095b",
+    "en": "My mom, who is 70, still works.",
+    "marked": "My mom, [who] is 70, still works.",
+    "ru": "Моя мама, которой 70, всё ещё работает."
+   },
+   {
+    "label": "не убираем",
+    "card": "gu095c",
+    "en": "Rome, which we visited in May, was hot.",
+    "marked": "Rome, [which] we visited in May, was hot.",
+    "ru": "В Риме, куда мы ездили в мае, было жарко."
+   },
+   {
+    "label": "какая именно",
+    "card": "gu095d",
+    "en": "My sister who lives in LA is a doctor.",
+    "marked": "My sister [who] lives in LA is a doctor.",
+    "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач."
+   }
+  ],
+  "trap": {
+   "text": "После запятой не that.",
+   "text_marked": "После запятой не that.",
+   "en": "My mom, who is 70, works.",
+   "marked": "My mom, [who] is 70, works.",
+   "ru": "Моя мама, ей 70, работает."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu095.png"
+ },
  "cards": [
   {
    "id": "gu095a",
+   "kind": "card",
+   "topic": "gu095",
    "letter": "A",
    "title": "Придаточное с запятыми: доп. информация",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "My brother, who lives in Ohio, is a nurse.",
-     "ru": "Мой брат, который живёт в Огайо, медбрат."
+     "ru": "Мой брат, который живёт в Огайо, медбрат.",
+     "marked": "My brother, [who] lives in Ohio, is a nurse."
     },
     {
      "en": "We visited Boston, which is a great city.",
-     "ru": "Мы побывали в Бостоне — это замечательный город."
+     "ru": "Мы побывали в Бостоне — это замечательный город.",
+     "marked": "We visited Boston, [which] is a great city."
     },
     {
      "en": "Ms. Lee, who teaches maths, is retiring.",
-     "ru": "Мисс Ли, которая преподаёт математику, уходит на пенсию."
+     "ru": "Мисс Ли, которая преподаёт математику, уходит на пенсию.",
+     "marked": "Ms. Lee, [who] teaches maths, is retiring."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu095b",
+   "kind": "card",
+   "topic": "gu095",
    "letter": "B",
    "title": "С запятыми — нельзя that",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Paris, which is the capital of France, is beautiful.",
-     "ru": "Париж, столица Франции, прекрасен."
+     "ru": "Париж, столица Франции, прекрасен.",
+     "marked": "Paris, [which] is the capital of France, is beautiful."
     },
     {
      "en": "My mom, who is 70, still works.",
-     "ru": "Моя мама, которой 70, всё ещё работает."
+     "ru": "Моя мама, которой 70, всё ещё работает.",
+     "marked": "My mom, [who] is 70, still works."
     },
     {
      "en": "Tom, who you met yesterday, is my boss.",
-     "ru": "Том, с которым ты вчера познакомился, мой начальник."
+     "ru": "Том, с которым ты вчера познакомился, мой начальник.",
+     "marked": "Tom, [who] you met yesterday, is my boss."
     }
    ],
    "note": "Ошибка: My mom, that is 70, …",
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu095c",
+   "kind": "card",
+   "topic": "gu095",
    "letter": "C",
    "title": "С запятыми — нельзя опустить связку",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "This car, which I bought last year, is great.",
-     "ru": "Эта машина, которую я купил в прошлом году, отличная."
+     "ru": "Эта машина, которую я купил в прошлом году, отличная.",
+     "marked": "This car, [which] I bought last year, is great."
     },
     {
      "en": "Our teacher, who everyone loves, is leaving.",
-     "ru": "Наш учитель, которого все любят, уходит."
+     "ru": "Наш учитель, которого все любят, уходит.",
+     "marked": "Our teacher, [who] everyone loves, is leaving."
     },
     {
      "en": "Rome, which we visited in May, was hot.",
-     "ru": "В Риме, куда мы ездили в мае, было жарко."
+     "ru": "В Риме, куда мы ездили в мае, было жарко.",
+     "marked": "Rome, [which] we visited in May, was hot."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu095d",
+   "kind": "card",
+   "topic": "gu095",
    "letter": "D",
    "title": "С запятыми или без: разный смысл",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "My sister who lives in LA is a doctor.",
-     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (у меня несколько сестёр)."
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (у меня несколько сестёр).",
+     "marked": "My sister [who] lives in LA is a doctor."
     },
     {
      "en": "My sister, who lives in LA, is a doctor.",
-     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (сестра одна)."
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (сестра одна).",
+     "marked": "My sister, [who] lives in LA, is a doctor."
     },
     {
      "en": "The students who passed got a prize. / The students, who passed, got a prize.",
-     "ru": "Студенты, которые сдали, получили приз (не все). / Студенты (все сдали) получили приз."
+     "ru": "Студенты, которые сдали, получили приз (не все). / Студенты (все сдали) получили приз.",
+     "marked": "The students [who] passed got a prize. / The students, [who] passed, got a prize."
     }
    ],
    "note": null,

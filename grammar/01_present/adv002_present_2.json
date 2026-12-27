@@ -6,9 +6,56 @@
  "en": "present continuous / simple (2)",
  "section": "present",
  "file": "01_present/adv002_present_2.json",
+ "lesson": {
+  "id": "adv002",
+  "kind": "topic",
+  "title": "Present Continuous и Simple (2): рассказы, содержание книг",
+  "form": "Present вместо прошедшего",
+  "idea": "Настоящим рассказываем истории, кино и анекдоты: слушатель будто видит это сам.",
+  "rows": [
+   {
+    "label": "история",
+    "card": "adv002b",
+    "en": "She opens the box and there's nothing inside!",
+    "marked": "She _opens_ the box and there_'s_ nothing inside!",
+    "ru": "Она открывает коробку, а там ничего!"
+   },
+   {
+    "label": "сюжет",
+    "card": "adv002f",
+    "en": "At the end, they get married.",
+    "marked": "At the end, they _get married_.",
+    "ru": "В конце они женятся."
+   },
+   {
+    "label": "тренд",
+    "card": "adv002d",
+    "en": "Young people are reading less.",
+    "marked": "Young people _are reading_ less.",
+    "ru": "Молодёжь читает меньше."
+   },
+   {
+    "label": "раздражает",
+    "card": "adv002g",
+    "en": "My phone is constantly dying.",
+    "marked": "My phone _is_ [constantly] _dying_.",
+    "ru": "У меня телефон постоянно садится."
+   }
+  ],
+  "trap": {
+   "text": "Начал историю в настоящем, веди её в настоящем до конца.",
+   "text_marked": "Начал историю в настоящем, веди её в настоящем до конца.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv002.png"
+ },
  "cards": [
   {
    "id": "adv002a",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "A",
    "title": "Present Simple в репортаже и инструкциях",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "He passes to Silva, Silva shoots — and scores!",
-     "ru": "Он пасует Силве, Силва бьёт — гол!"
+     "ru": "Он пасует Силве, Силва бьёт — гол!",
+     "marked": "He _passes_ to Silva, Silva shoots — and scores!"
     },
     {
      "en": "First you cut the onion, then you fry it for two minutes.",
-     "ru": "Сначала режешь лук, потом жаришь две минуты."
+     "ru": "Сначала режешь лук, потом жаришь две минуты.",
+     "marked": "First you _cut_ the onion, then you _fry_ it [for two minutes]."
     },
     {
      "en": "You go straight on and take the second left.",
-     "ru": "Идёшь прямо и поворачиваешь на второй налево."
+     "ru": "Идёшь прямо и поворачиваешь на второй налево.",
+     "marked": "You _go_ straight on and _take_ the second left."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv002b",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "B",
    "title": "Present Simple в живом рассказе",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "So I walk into the bar and this guy looks at me and says…",
-     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…"
+     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…",
+     "marked": "So I _walk_ into the bar and this guy _looks_ at me and _says_…"
     },
     {
      "en": "She opens the box and there's nothing inside!",
-     "ru": "Она открывает коробку, а там ничего!"
+     "ru": "Она открывает коробку, а там ничего!",
+     "marked": "She _opens_ the box and there_'s_ nothing inside!"
     },
     {
      "en": "A man goes to the doctor and says…",
-     "ru": "Приходит мужик к врачу и говорит…"
+     "ru": "Приходит мужик к врачу и говорит…",
+     "marked": "A man _goes_ to the doctor and _says_…"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv002c",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "C",
    "title": "Заголовки и подписи",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Storm hits coast, thousands lose power.",
-     "ru": "Шторм обрушился на побережье, тысячи остались без света."
+     "ru": "Шторм обрушился на побережье, тысячи остались без света.",
+     "marked": "Storm _hits_ coast, thousands _lose_ power."
     },
     {
      "en": "President visits flood zone.",
-     "ru": "Президент посетил зону наводнения."
+     "ru": "Президент посетил зону наводнения.",
+     "marked": "President _visits_ flood zone."
     },
     {
      "en": "Local girl wins national prize.",
-     "ru": "Местная девочка выиграла национальную премию."
+     "ru": "Местная девочка выиграла национальную премию.",
+     "marked": "Local girl _wins_ national prize."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv002d",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "D",
    "title": "Тенденции вокруг сейчас",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "More and more people are working from home.",
-     "ru": "Всё больше людей работают из дома."
+     "ru": "Всё больше людей работают из дома.",
+     "marked": "More and more people _are working_ from home."
     },
     {
      "en": "Young people are reading less.",
-     "ru": "Молодёжь читает меньше."
+     "ru": "Молодёжь читает меньше.",
+     "marked": "Young people _are reading_ less."
     },
     {
      "en": "Cities are becoming more expensive.",
-     "ru": "Города становятся дороже."
+     "ru": "Города становятся дороже.",
+     "marked": "Cities _are becoming_ more expensive."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv002e",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "E",
    "title": "Continuous о том, что обычно делаем в это время",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "At eight I'm usually driving to work.",
-     "ru": "В восемь я обычно еду на работу."
+     "ru": "В восемь я обычно еду на работу.",
+     "marked": "[At eight] I_'m_ [usually] _driving_ to work."
     },
     {
      "en": "Don't call at noon — I'm always having lunch then.",
-     "ru": "Не звони в полдень — я в это время всегда обедаю."
+     "ru": "Не звони в полдень — я в это время всегда обедаю.",
+     "marked": "_Don't call_ [at noon] — I_'m_ [always] _having_ lunch then."
     },
     {
      "en": "On Sundays we're usually sleeping till ten.",
-     "ru": "По воскресеньям мы обычно спим до десяти."
+     "ru": "По воскресеньям мы обычно спим до десяти.",
+     "marked": "[On Sundays] we_'re_ [usually] _sleeping_ till ten."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv002f",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "F",
    "title": "In the film, he plays…: пересказ фильма и книги",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "In the film, he plays a detective.",
-     "ru": "В фильме он играет детектива."
+     "ru": "В фильме он играет детектива.",
+     "marked": "In the film, he _plays_ a detective."
     },
     {
      "en": "It's about a girl who loses her memory.",
-     "ru": "Это о девушке, которая теряет память."
+     "ru": "Это о девушке, которая теряет память.",
+     "marked": "It_'s_ about a girl who _loses_ her memory."
     },
     {
      "en": "At the end, they get married.",
-     "ru": "В конце они женятся."
+     "ru": "В конце они женятся.",
+     "marked": "At the end, they _get married_."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv002g",
+   "kind": "card",
+   "topic": "adv002",
    "letter": "G",
    "title": "constantly, forever + -ing",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "You're constantly changing your mind.",
-     "ru": "Ты постоянно меняешь решение."
+     "ru": "Ты постоянно меняешь решение.",
+     "marked": "You_'re_ [constantly] _changing_ your mind."
     },
     {
      "en": "He's forever losing things.",
-     "ru": "Он вечно всё теряет."
+     "ru": "Он вечно всё теряет.",
+     "marked": "He_'s_ [forever] _losing_ things."
     },
     {
      "en": "My phone is constantly dying.",
-     "ru": "У меня телефон постоянно садится."
+     "ru": "У меня телефон постоянно садится.",
+     "marked": "My phone _is_ [constantly] _dying_."
     }
    ],
    "note": null,

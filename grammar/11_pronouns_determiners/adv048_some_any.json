@@ -6,9 +6,56 @@
  "en": "some / any",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv048_some_any.json",
+ "lesson": {
+  "id": "adv048",
+  "kind": "topic",
+  "title": "some и any",
+  "form": "some guy · some 200 people",
+  "idea": "some — не только «несколько», но и «какой-то» и «примерно».",
+  "rows": [
+   {
+    "label": "не все",
+    "card": "adv048a",
+    "en": "Some of the answers were correct.",
+    "marked": "[Some] of the answers were correct.",
+    "ru": "Некоторые ответы были правильными."
+   },
+   {
+    "label": "какой-то",
+    "card": "adv048b",
+    "en": "Some guy called for you.",
+    "marked": "[Some] guy called for you.",
+    "ru": "Тебе звонил какой-то парень."
+   },
+   {
+    "label": "примерно",
+    "card": "adv048c",
+    "en": "Some 200 people attended.",
+    "marked": "[Some] 200 people attended.",
+    "ru": "Пришло около 200 человек."
+   },
+   {
+    "label": "неважно кто",
+    "card": "adv048d",
+    "en": "Some idiot or other parked in my spot.",
+    "marked": "[Some] idiot or other parked in my spot.",
+    "ru": "Какой-то идиот занял моё место."
+   }
+  ],
+  "trap": {
+   "text": "some guy с холодком: «какой-то тип».",
+   "text_marked": "some guy с холодком: «какой-то тип».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv048.png"
+ },
  "cards": [
   {
    "id": "adv048a",
+   "kind": "card",
+   "topic": "adv048",
    "letter": "A",
    "title": "some — с ударением: некоторые, но не все",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Some people like it, others don't.",
-     "ru": "Кому-то нравится, кому-то нет."
+     "ru": "Кому-то нравится, кому-то нет.",
+     "marked": "[Some] people like it, others don't."
     },
     {
      "en": "Some of the answers were correct.",
-     "ru": "Некоторые ответы были правильными."
+     "ru": "Некоторые ответы были правильными.",
+     "marked": "[Some] of the answers were correct."
     },
     {
      "en": "Some days are better than others.",
-     "ru": "Бывают дни лучше, бывают хуже."
+     "ru": "Бывают дни лучше, бывают хуже.",
+     "marked": "[Some] days are better than others."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv048b",
+   "kind": "card",
+   "topic": "adv048",
    "letter": "B",
    "title": "some + ед. ч.: какой-то",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Some guy called for you.",
-     "ru": "Тебе звонил какой-то парень."
+     "ru": "Тебе звонил какой-то парень.",
+     "marked": "[Some] guy called for you."
     },
     {
      "en": "She's living in some village.",
-     "ru": "Она живёт в какой-то деревне."
+     "ru": "Она живёт в какой-то деревне.",
+     "marked": "She's living in [some] village."
     },
     {
      "en": "I read it in some magazine.",
-     "ru": "Я прочитал это в каком-то журнале."
+     "ru": "Я прочитал это в каком-то журнале.",
+     "marked": "I read it in [some] magazine."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv048c",
+   "kind": "card",
+   "topic": "adv048",
    "letter": "C",
    "title": "some + число: примерно",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Some 200 people attended.",
-     "ru": "Пришло около 200 человек."
+     "ru": "Пришло около 200 человек.",
+     "marked": "[Some] 200 people attended."
     },
     {
      "en": "It happened some ten years ago.",
-     "ru": "Это случилось лет десять назад."
+     "ru": "Это случилось лет десять назад.",
+     "marked": "It happened [some] ten years ago."
     },
     {
      "en": "The town is some 30 miles away.",
-     "ru": "Город примерно в 30 милях."
+     "ru": "Город примерно в 30 милях.",
+     "marked": "The town is [some] 30 miles away."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv048d",
+   "kind": "card",
+   "topic": "adv048",
    "letter": "D",
    "title": "some … or other: какой-то",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He's working for some company or other.",
-     "ru": "Он работает в какой-то компании."
+     "ru": "Он работает в какой-то компании.",
+     "marked": "He's working for [some] company or other."
     },
     {
      "en": "Some idiot or other parked in my spot.",
-     "ru": "Какой-то идиот занял моё место."
+     "ru": "Какой-то идиот занял моё место.",
+     "marked": "[Some] idiot or other parked in my spot."
     },
     {
      "en": "We'll find a solution somehow or other.",
-     "ru": "Так или иначе найдём решение."
+     "ru": "Так или иначе найдём решение.",
+     "marked": "We'll find a solution somehow or other."
     }
    ],
    "note": null,

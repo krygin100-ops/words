@@ -6,9 +6,56 @@
  "en": "I am doing",
  "section": "present",
  "file": "01_present/gu001_present_continuous.json",
+ "lesson": {
+  "id": "gu001",
+  "kind": "topic",
+  "title": "Present Continuous: что происходит сейчас",
+  "form": "am / is / are + -ing",
+  "idea": "Действие в процессе: прямо сейчас или в эти дни.",
+  "rows": [
+   {
+    "label": "сейчас",
+    "card": "gu001a",
+    "en": "Be quiet, the baby is sleeping.",
+    "marked": "Be quiet, the baby _is sleeping_.",
+    "ru": "Тише, ребёнок спит."
+   },
+   {
+    "label": "в эти дни",
+    "card": "gu001b",
+    "en": "We're looking for a new flat.",
+    "marked": "We_'re looking_ for a new flat.",
+    "ru": "Мы ищем новую квартиру."
+   },
+   {
+    "label": "меняется",
+    "card": "gu001c",
+    "en": "Prices are rising again.",
+    "marked": "Prices _are rising_ again.",
+    "ru": "Цены снова растут."
+   },
+   {
+    "label": "вопрос",
+    "card": "gu001d",
+    "en": "What are you doing?",
+    "marked": "What _are_ you _doing_?",
+    "ru": "Что ты делаешь?"
+   }
+  ],
+  "trap": {
+   "text": "Без am / is / are формы нет: ✗ I working.",
+   "text_marked": "Без am / is / are формы нет: ✗ I working.",
+   "en": "I'm working.",
+   "marked": "I_'m working_.",
+   "ru": "Я работаю."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu001.png"
+ },
  "cards": [
   {
    "id": "gu001a",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "A",
    "title": "Действие идёт прямо сейчас",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Be quiet, the baby is sleeping.",
-     "ru": "Тише, ребёнок спит."
+     "ru": "Тише, ребёнок спит.",
+     "marked": "Be quiet, the baby _is sleeping_."
     },
     {
      "en": "I can't talk now — I'm driving.",
-     "ru": "Не могу сейчас говорить, я за рулём."
+     "ru": "Не могу сейчас говорить, я за рулём.",
+     "marked": "I _can't talk_ [now] — I_'m driving_."
     },
     {
      "en": "Look! It's snowing.",
-     "ru": "Смотри! Идёт снег."
+     "ru": "Смотри! Идёт снег.",
+     "marked": "_Look_! It_'s snowing_."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu001b",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "B",
    "title": "Временное действие «в эти дни»",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I'm reading a great book this week.",
-     "ru": "На этой неделе я читаю отличную книгу."
+     "ru": "На этой неделе я читаю отличную книгу.",
+     "marked": "I_'m reading_ a great book [this week]."
     },
     {
      "en": "She's working from home these days.",
-     "ru": "Сейчас она работает из дома."
+     "ru": "Сейчас она работает из дома.",
+     "marked": "She_'s working_ from home [these days]."
     },
     {
      "en": "We're looking for a new flat.",
-     "ru": "Мы ищем новую квартиру."
+     "ru": "Мы ищем новую квартиру.",
+     "marked": "We_'re looking_ for a new flat."
     }
    ],
    "note": "Даже если сейчас ты не читаешь, а пьёшь чай, всё равно I'm reading a book.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu001c",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "C",
    "title": "Изменения, которые происходят сейчас",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "Your English is getting better.",
-     "ru": "Твой английский становится лучше."
+     "ru": "Твой английский становится лучше.",
+     "marked": "Your English _is getting better_."
     },
     {
      "en": "Prices are rising again.",
-     "ru": "Цены снова растут."
+     "ru": "Цены снова растут.",
+     "marked": "Prices _are rising_ again."
     },
     {
      "en": "The days are getting shorter.",
-     "ru": "Дни становятся короче."
+     "ru": "Дни становятся короче.",
+     "marked": "The days _are getting_ shorter."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu001d",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "D",
    "title": "Утверждение, отрицание, вопрос",
    "level": "A1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "She isn't listening to me.",
-     "ru": "Она меня не слушает."
+     "ru": "Она меня не слушает.",
+     "marked": "She _isn't listening_ to me."
     },
     {
      "en": "Are you waiting for someone?",
-     "ru": "Ты кого-то ждёшь?"
+     "ru": "Ты кого-то ждёшь?",
+     "marked": "_Are_ you _waiting_ for someone?"
     },
     {
      "en": "What are you doing?",
-     "ru": "Что ты делаешь?"
+     "ru": "Что ты делаешь?",
+     "marked": "What _are_ you _doing_?"
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu001e",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "E",
    "title": "Краткие ответы",
    "level": "A1",
@@ -204,11 +271,13 @@
    "examples": [
     {
      "en": "Are you coming? — Yes, I am.",
-     "ru": "Ты идёшь? — Да."
+     "ru": "Ты идёшь? — Да.",
+     "marked": "_Are_ you _coming_? — Yes, I _am_."
     },
     {
      "en": "Is it raining? — No, it isn't.",
-     "ru": "Дождь идёт? — Нет."
+     "ru": "Дождь идёт? — Нет.",
+     "marked": "_Is_ it _raining_? — No, it _isn't_."
     }
    ],
    "note": "В утвердительном кратком ответе не сокращаем: Yes, I am (не Yes, I'm).",
@@ -228,6 +297,8 @@
   },
   {
    "id": "gu001f",
+   "kind": "card",
+   "topic": "gu001",
    "letter": "F",
    "title": "Правописание -ing",
    "level": "A1",
@@ -236,15 +307,18 @@
    "examples": [
     {
      "en": "She's writing an email.",
-     "ru": "Она пишет письмо."
+     "ru": "Она пишет письмо.",
+     "marked": "She_'s writing_ an email."
     },
     {
      "en": "Why are you running?",
-     "ru": "Почему ты бежишь?"
+     "ru": "Почему ты бежишь?",
+     "marked": "Why _are_ you _running_?"
     },
     {
      "en": "He's lying to us.",
-     "ru": "Он нам врёт."
+     "ru": "Он нам врёт.",
+     "marked": "He_'s lying_ to us."
     }
    ],
    "note": "Не удваиваем, если ударение не на последний слог: visit → visiting, open → opening. -ee остаётся: see → seeing.",

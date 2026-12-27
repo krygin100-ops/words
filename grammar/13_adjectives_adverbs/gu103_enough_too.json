@@ -6,9 +6,56 @@
  "en": "enough / too",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu103_enough_too.json",
+ "lesson": {
+  "id": "gu103",
+  "kind": "topic",
+  "title": "enough и too",
+  "form": "too hot · warm enough",
+  "idea": "too — слишком, мешает. enough — хватает.",
+  "rows": [
+   {
+    "label": "хватает",
+    "card": "gu103a",
+    "en": "Is it warm enough?",
+    "marked": "Is it warm [enough]?",
+    "ru": "Достаточно тепло?"
+   },
+   {
+    "label": "слишком",
+    "card": "gu103b",
+    "en": "You drive too fast.",
+    "marked": "You drive [too] fast.",
+    "ru": "Ты слишком быстро ездишь."
+   },
+   {
+    "label": "чтобы",
+    "card": "gu103c",
+    "en": "It's too cold to swim.",
+    "marked": "It's [too] cold to swim.",
+    "ru": "Слишком холодно, чтобы купаться."
+   },
+   {
+    "label": "без it",
+    "card": "gu103e",
+    "en": "This box is too heavy to carry.",
+    "marked": "This box is [too] heavy to carry.",
+    "ru": "Эта коробка слишком тяжёлая, чтобы её нести."
+   }
+  ],
+  "trap": {
+   "text": "enough после «какой»: не enough warm.",
+   "text_marked": "enough после «какой»: не enough warm.",
+   "en": "warm enough",
+   "marked": "_warm_ [enough]",
+   "ru": "достаточно тепло"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu103.png"
+ },
  "cards": [
   {
    "id": "gu103a",
+   "kind": "card",
+   "topic": "gu103",
    "letter": "A",
    "title": "enough: достаточно",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Is it warm enough?",
-     "ru": "Достаточно тепло?"
+     "ru": "Достаточно тепло?",
+     "marked": "Is it warm [enough]?"
     },
     {
      "en": "We don't have enough time.",
-     "ru": "У нас недостаточно времени."
+     "ru": "У нас недостаточно времени.",
+     "marked": "We don't have [enough] time."
     },
     {
      "en": "She didn't run fast enough.",
-     "ru": "Она бежала недостаточно быстро."
+     "ru": "Она бежала недостаточно быстро.",
+     "marked": "She didn't run fast [enough]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu103b",
+   "kind": "card",
+   "topic": "gu103",
    "letter": "B",
    "title": "too: слишком",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "This coffee is too hot.",
-     "ru": "Этот кофе слишком горячий."
+     "ru": "Этот кофе слишком горячий.",
+     "marked": "This coffee is [too] hot."
     },
     {
      "en": "You drive too fast.",
-     "ru": "Ты слишком быстро ездишь."
+     "ru": "Ты слишком быстро ездишь.",
+     "marked": "You drive [too] fast."
     },
     {
      "en": "There are too many cars.",
-     "ru": "Слишком много машин."
+     "ru": "Слишком много машин.",
+     "marked": "There are [too] _many_ cars."
     }
    ],
    "note": "too ≠ very: It's very hot — очень; It's too hot — слишком (нельзя пить).",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu103c",
+   "kind": "card",
+   "topic": "gu103",
    "letter": "C",
    "title": "too / enough + to V",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He's too young to drive.",
-     "ru": "Он слишком молод, чтобы водить."
+     "ru": "Он слишком молод, чтобы водить.",
+     "marked": "He's [too] young to drive."
     },
     {
      "en": "She's old enough to vote.",
-     "ru": "Она достаточно взрослая, чтобы голосовать."
+     "ru": "Она достаточно взрослая, чтобы голосовать.",
+     "marked": "She's old [enough] to vote."
     },
     {
      "en": "It's too cold to swim.",
-     "ru": "Слишком холодно, чтобы купаться."
+     "ru": "Слишком холодно, чтобы купаться.",
+     "marked": "It's [too] cold to swim."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu103d",
+   "kind": "card",
+   "topic": "gu103",
    "letter": "D",
    "title": "too … for + кто-то",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "This box is too heavy for me.",
-     "ru": "Эта коробка слишком тяжёлая для меня."
+     "ru": "Эта коробка слишком тяжёлая для меня.",
+     "marked": "This box is [too] heavy for me."
     },
     {
      "en": "The text is easy enough for kids to read.",
-     "ru": "Текст достаточно лёгкий, чтобы его прочитали дети."
+     "ru": "Текст достаточно лёгкий, чтобы его прочитали дети.",
+     "marked": "The text is easy [enough] for kids to read."
     },
     {
      "en": "It's too late for that.",
-     "ru": "Для этого уже слишком поздно."
+     "ru": "Для этого уже слишком поздно.",
+     "marked": "It's [too] late for that."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu103e",
+   "kind": "card",
+   "topic": "gu103",
    "letter": "E",
    "title": "too hot to eat — без it",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "The soup was too hot to eat.",
-     "ru": "Суп был слишком горячий, чтобы его есть."
+     "ru": "Суп был слишком горячий, чтобы его есть.",
+     "marked": "The soup was [too] _hot_ to _eat_."
     },
     {
      "en": "This box is too heavy to carry.",
-     "ru": "Эта коробка слишком тяжёлая, чтобы её нести."
+     "ru": "Эта коробка слишком тяжёлая, чтобы её нести.",
+     "marked": "This box is [too] heavy to carry."
     },
     {
      "en": "The question was easy enough to answer.",
-     "ru": "Вопрос был достаточно лёгким, чтобы на него ответить."
+     "ru": "Вопрос был достаточно лёгким, чтобы на него ответить.",
+     "marked": "The question was easy enough to answer."
     }
    ],
    "note": "Ошибка: too hot to eat it.",

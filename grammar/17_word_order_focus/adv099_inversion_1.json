@@ -6,9 +6,56 @@
  "en": "inversion (1)",
  "section": "focus",
  "file": "17_word_order_focus/adv099_inversion_1.json",
+ "lesson": {
+  "id": "adv099",
+  "kind": "topic",
+  "title": "Инверсия (1)",
+  "form": "Here comes the bus · Here he comes",
+  "idea": "Место вперёд — глагол перескакивает через подлежащее.",
+  "rows": [
+   {
+    "label": "вот и",
+    "card": "adv099a",
+    "en": "Here comes the bus.",
+    "marked": "Here _comes_ the bus.",
+    "ru": "Вот и автобус."
+   },
+   {
+    "label": "держи",
+    "card": "adv099b",
+    "en": "Here are the keys.",
+    "marked": "[Here] _are_ the keys.",
+    "ru": "Вот ключи."
+   },
+   {
+    "label": "где стоял",
+    "card": "adv099a",
+    "en": "On the hill stood an old castle.",
+    "marked": "On the hill _stood_ an old castle.",
+    "ru": "На холме стоял старый замок."
+   },
+   {
+    "label": "с he: прямо",
+    "card": "adv099d",
+    "en": "Here he comes!",
+    "marked": "[Here] he _comes_!",
+    "ru": "А вот и он!"
+   }
+  ],
+  "trap": {
+   "text": "С he, she, it глагол остаётся на месте: Here he comes.",
+   "text_marked": "С he, she, it глагол остаётся на месте: Here _he comes_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv099.png"
+ },
  "cards": [
   {
    "id": "adv099a",
+   "kind": "card",
+   "topic": "adv099",
    "letter": "A",
    "title": "Инверсия после места",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Here comes the bus.",
-     "ru": "Вот и автобус."
+     "ru": "Вот и автобус.",
+     "marked": "Here _comes_ the bus."
     },
     {
      "en": "On the hill stood an old castle.",
-     "ru": "На холме стоял старый замок."
+     "ru": "На холме стоял старый замок.",
+     "marked": "On the hill _stood_ an old castle."
     },
     {
      "en": "In walked Tom.",
-     "ru": "И тут вошёл Том."
+     "ru": "И тут вошёл Том.",
+     "marked": "In _walked_ Tom."
     }
    ],
    "note": "С местоимением порядок прямой: Here it comes. There she is.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv099b",
+   "kind": "card",
+   "topic": "adv099",
    "letter": "B",
    "title": "Here / There + be",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Here's your coffee.",
-     "ru": "Вот твой кофе."
+     "ru": "Вот твой кофе.",
+     "marked": "[Here]_'s_ your coffee."
     },
     {
      "en": "Here are the keys.",
-     "ru": "Вот ключи."
+     "ru": "Вот ключи.",
+     "marked": "[Here] _are_ the keys."
     },
     {
      "en": "There goes my bus!",
-     "ru": "Вот и уехал мой автобус!"
+     "ru": "Вот и уехал мой автобус!",
+     "marked": "[There] _goes_ my bus!"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv099c",
+   "kind": "card",
+   "topic": "adv099",
    "letter": "C",
    "title": "Инверсия в сравнениях",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She was nervous, as was everyone else.",
-     "ru": "Она нервничала, как и все."
+     "ru": "Она нервничала, как и все.",
+     "marked": "She _was_ nervous, as _was_ everyone else."
     },
     {
      "en": "He works harder than does his brother.",
-     "ru": "Он работает усерднее брата."
+     "ru": "Он работает усерднее брата.",
+     "marked": "He _works_ harder than _does_ his brother."
     },
     {
      "en": "Prices rose, as did salaries.",
-     "ru": "Цены выросли, как и зарплаты."
+     "ru": "Цены выросли, как и зарплаты.",
+     "marked": "Prices _rose_, as [did] salaries."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv099d",
+   "kind": "card",
+   "topic": "adv099",
    "letter": "D",
    "title": "Here you are, There you go, Off we go",
    "level": "A2",
@@ -137,19 +199,23 @@
    "examples": [
     {
      "en": "Here you are.",
-     "ru": "Вот, держи."
+     "ru": "Вот, держи.",
+     "marked": "[Here] you _are_."
     },
     {
      "en": "Here he comes!",
-     "ru": "А вот и он!"
+     "ru": "А вот и он!",
+     "marked": "[Here] he _comes_!"
     },
     {
      "en": "There you go!",
-     "ru": "Ну вот, видишь! / Держи!"
+     "ru": "Ну вот, видишь! / Держи!",
+     "marked": "[There] you _go_!"
     },
     {
      "en": "Here we go again.",
-     "ru": "Ну вот, опять началось."
+     "ru": "Ну вот, опять началось.",
+     "marked": "[Here] we _go_ again."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "will be doing / will have done",
  "section": "future",
  "file": "03_future/gu024_will_be_doing_will_have_done.json",
+ "lesson": {
+  "id": "gu024",
+  "kind": "topic",
+  "title": "will be doing и will have done",
+  "form": "will be doing · will have done",
+  "idea": "be doing — будет в процессе. have done — уже будет готово.",
+  "rows": [
+   {
+    "label": "в процессе",
+    "card": "gu024a",
+    "en": "At 10 a.m. I'll be flying over the Atlantic.",
+    "marked": "[At 10] a.m. I_'ll be flying_ over the Atlantic.",
+    "ru": "В 10 утра я буду лететь над Атлантикой."
+   },
+   {
+    "label": "какие планы",
+    "card": "gu024b",
+    "en": "Will you be staying for dinner?",
+    "marked": "_Will_ you _be staying_ for dinner?",
+    "ru": "Ты останешься на ужин?"
+   },
+   {
+    "label": "к шести",
+    "card": "gu024c",
+    "en": "I'll have finished the report by six.",
+    "marked": "I_'ll have finished_ the report [by six].",
+    "ru": "К шести я уже закончу отчёт."
+   },
+   {
+    "label": "сколько лет",
+    "card": "gu024d",
+    "en": "In June I'll have been working here for ten years.",
+    "marked": "[In June] I_'ll have been working_ here [for ten years].",
+    "ru": "В июне будет десять лет, как я здесь работаю."
+   }
+  ],
+  "trap": {
+   "text": "by six — к шести уже готово: I'll have finished by six.",
+   "text_marked": "by six — к шести уже готово: I_'ll have finished_ [by six].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu024.png"
+ },
  "cards": [
   {
    "id": "gu024a",
+   "kind": "card",
+   "topic": "gu024",
    "letter": "A",
    "title": "will be V-ing: будет в процессе",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "This time tomorrow I'll be lying on the beach.",
-     "ru": "Завтра в это время я буду лежать на пляже."
+     "ru": "Завтра в это время я буду лежать на пляже.",
+     "marked": "[This time] [tomorrow] I_'ll be lying_ on the beach."
     },
     {
      "en": "Don't call at eight — we'll be having dinner.",
-     "ru": "Не звони в восемь — мы будем ужинать."
+     "ru": "Не звони в восемь — мы будем ужинать.",
+     "marked": "_Don't call_ [at eight] — we_'ll be having_ dinner."
     },
     {
      "en": "At 10 a.m. I'll be flying over the Atlantic.",
-     "ru": "В 10 утра я буду лететь над Атлантикой."
+     "ru": "В 10 утра я буду лететь над Атлантикой.",
+     "marked": "[At 10] a.m. I_'ll be flying_ over the Atlantic."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu024b",
+   "kind": "card",
+   "topic": "gu024",
    "letter": "B",
    "title": "will be V-ing: и так будет по ходу дела",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Will you be using the car tonight?",
-     "ru": "Ты будешь сегодня пользоваться машиной?"
+     "ru": "Ты будешь сегодня пользоваться машиной?",
+     "marked": "_Will_ you _be using_ the car [tonight]?"
     },
     {
      "en": "I'll be passing the post office — I can post it.",
-     "ru": "Я буду проходить мимо почты — могу отправить."
+     "ru": "Я буду проходить мимо почты — могу отправить.",
+     "marked": "I_'ll be passing_ the post office — I _can post_ it."
     },
     {
      "en": "Will you be staying for dinner?",
-     "ru": "Ты останешься на ужин?"
+     "ru": "Ты останешься на ужин?",
+     "marked": "_Will_ you _be staying_ for dinner?"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu024c",
+   "kind": "card",
+   "topic": "gu024",
    "letter": "C",
    "title": "will have V3: к моменту уже сделано",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "I'll have finished the report by six.",
-     "ru": "К шести я уже закончу отчёт."
+     "ru": "К шести я уже закончу отчёт.",
+     "marked": "I_'ll have finished_ the report [by six]."
     },
     {
      "en": "By next year they'll have built the bridge.",
-     "ru": "К следующему году мост уже построят."
+     "ru": "К следующему году мост уже построят.",
+     "marked": "[By next year] they_'ll have built_ the bridge."
     },
     {
      "en": "Call me at 9 — the kids will have gone to bed.",
-     "ru": "Позвони в девять — дети уже лягут."
+     "ru": "Позвони в девять — дети уже лягут.",
+     "marked": "_Call_ me [at 9] — the kids _will have gone_ to bed."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu024d",
+   "kind": "card",
+   "topic": "gu024",
    "letter": "D",
    "title": "will have been V-ing: к моменту будет длиться",
    "level": "B2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "In June I'll have been working here for ten years.",
-     "ru": "В июне будет десять лет, как я здесь работаю."
+     "ru": "В июне будет десять лет, как я здесь работаю.",
+     "marked": "[In June] I_'ll have been working_ here [for ten years]."
     },
     {
      "en": "By the time he arrives, I'll have been waiting for two hours.",
-     "ru": "Когда он приедет, я буду ждать уже два часа."
+     "ru": "Когда он приедет, я буду ждать уже два часа.",
+     "marked": "[By the time] he _arrives_, I_'ll have been waiting_ [for two hours]."
     },
     {
      "en": "Next month we'll have been living here for a year.",
-     "ru": "В следующем месяце будет год, как мы здесь живём."
+     "ru": "В следующем месяце будет год, как мы здесь живём.",
+     "marked": "[Next month] we_'ll have been living_ here [for a year]."
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu024e",
+   "kind": "card",
+   "topic": "gu024",
    "letter": "E",
    "title": "will be V-ing о запланированном",
    "level": "B2",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "The president will be speaking at 9 p.m.",
-     "ru": "Президент выступит в 9 вечера."
+     "ru": "Президент выступит в 9 вечера.",
+     "marked": "The president _will be speaking_ [at 9] p.m."
     },
     {
      "en": "We'll be landing in about 20 minutes.",
-     "ru": "Мы приземлимся примерно через 20 минут."
+     "ru": "Мы приземлимся примерно через 20 минут.",
+     "marked": "We_'ll be landing_ in about 20 minutes."
     },
     {
      "en": "I'll be seeing Kate tomorrow.",
-     "ru": "Завтра я увижусь с Кейт."
+     "ru": "Завтра я увижусь с Кейт.",
+     "marked": "I_'ll be seeing_ Kate [tomorrow]."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "passive (1)",
  "section": "passive",
  "file": "06_passive/gu042_passive_1.json",
+ "lesson": {
+  "id": "gu042",
+  "kind": "topic",
+  "title": "Пассив: основы",
+  "form": "am / is / was + третья форма",
+  "idea": "Важно, что сделали с предметом, а не кто это сделал.",
+  "rows": [
+   {
+    "label": "обычно",
+    "card": "gu042c",
+    "en": "Is breakfast included?",
+    "marked": "_Is_ breakfast _included_?",
+    "ru": "Завтрак включён?"
+   },
+   {
+    "label": "в прошлом",
+    "card": "gu042d",
+    "en": "The meeting was cancelled.",
+    "marked": "The meeting _was cancelled_.",
+    "ru": "Встречу отменили."
+   },
+   {
+    "label": "кем",
+    "card": "gu042b",
+    "en": "We were invited by the mayor.",
+    "marked": "We _were invited_ [by] the mayor.",
+    "ru": "Нас пригласил мэр."
+   },
+   {
+    "label": "кто-то",
+    "card": "gu042a",
+    "en": "My bike was stolen.",
+    "marked": "My bike _was stolen_.",
+    "ru": "У меня украли велосипед."
+   }
+  ],
+  "trap": {
+   "text": "Без be пассива нет: ✗ My car stolen.",
+   "text_marked": "Без be пассива нет: ✗ My car stolen.",
+   "en": "My car was stolen.",
+   "marked": "My car _was stolen_.",
+   "ru": "У меня угнали машину."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu042.png"
+ },
  "cards": [
   {
    "id": "gu042a",
+   "kind": "card",
+   "topic": "gu042",
    "letter": "A",
    "title": "Пассив: важно действие, а не кто делает",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "This house was built in 1920.",
-     "ru": "Этот дом построили в 1920 году."
+     "ru": "Этот дом построили в 1920 году.",
+     "marked": "This house _was built_ in 1920."
     },
     {
      "en": "English is spoken all over the world.",
-     "ru": "На английском говорят по всему миру."
+     "ru": "На английском говорят по всему миру.",
+     "marked": "English _is spoken_ all over the world."
     },
     {
      "en": "My bike was stolen.",
-     "ru": "У меня украли велосипед."
+     "ru": "У меня украли велосипед.",
+     "marked": "My bike _was stolen_."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu042b",
+   "kind": "card",
+   "topic": "gu042",
    "letter": "B",
    "title": "by: кто сделал",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The book was written by a teenager.",
-     "ru": "Эту книгу написал подросток."
+     "ru": "Эту книгу написал подросток.",
+     "marked": "The book _was written_ [by] a teenager."
     },
     {
      "en": "The window was broken by the kids next door.",
-     "ru": "Окно разбили соседские дети."
+     "ru": "Окно разбили соседские дети.",
+     "marked": "The window _was broken_ [by] the kids next door."
     },
     {
      "en": "We were invited by the mayor.",
-     "ru": "Нас пригласил мэр."
+     "ru": "Нас пригласил мэр.",
+     "marked": "We _were invited_ [by] the mayor."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu042c",
+   "kind": "card",
+   "topic": "gu042",
    "letter": "C",
    "title": "Present Simple Passive",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "The rooms are cleaned every day.",
-     "ru": "Номера убирают каждый день."
+     "ru": "Номера убирают каждый день.",
+     "marked": "The rooms _are cleaned_ every day."
     },
     {
      "en": "Is breakfast included?",
-     "ru": "Завтрак включён?"
+     "ru": "Завтрак включён?",
+     "marked": "_Is_ breakfast _included_?"
     },
     {
      "en": "How is this word pronounced?",
-     "ru": "Как произносится это слово?"
+     "ru": "Как произносится это слово?",
+     "marked": "How _is_ this word _pronounced_?"
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu042d",
+   "kind": "card",
+   "topic": "gu042",
    "letter": "D",
    "title": "Past Simple Passive",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "The letter was sent yesterday.",
-     "ru": "Письмо отправили вчера."
+     "ru": "Письмо отправили вчера.",
+     "marked": "The letter _was sent_ yesterday."
     },
     {
      "en": "Where were you born?",
-     "ru": "Где ты родился?"
+     "ru": "Где ты родился?",
+     "marked": "Where _were_ you _born_?"
     },
     {
      "en": "The meeting was cancelled.",
-     "ru": "Встречу отменили."
+     "ru": "Встречу отменили.",
+     "marked": "The meeting _was cancelled_."
     }
    ],
    "note": "be born — всегда пассив: I was born in 1995 (не I born).",
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu042e",
+   "kind": "card",
+   "topic": "gu042",
    "letter": "E",
    "title": "Активное или пассивное: что в центре",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "Someone stole my car. → My car was stolen.",
-     "ru": "Кто-то угнал мою машину. → Мою машину угнали."
+     "ru": "Кто-то угнал мою машину. → Мою машину угнали.",
+     "marked": "Someone _stole_ my car. → My car _was stolen_."
     },
     {
      "en": "They make these phones in China. → These phones are made in China.",
-     "ru": "Эти телефоны делают в Китае."
+     "ru": "Эти телефоны делают в Китае.",
+     "marked": "They _make_ these phones in China. → These phones _are made_ in China."
     },
     {
      "en": "People use this road a lot. → This road is used a lot.",
-     "ru": "Этой дорогой много пользуются."
+     "ru": "Этой дорогой много пользуются.",
+     "marked": "People _use_ this road a lot. → This road _is used_ a lot."
     }
    ],
    "note": null,

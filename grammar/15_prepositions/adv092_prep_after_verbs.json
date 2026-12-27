@@ -6,9 +6,56 @@
  "en": "prepositions after verbs",
  "section": "preps",
  "file": "15_prepositions/adv092_prep_after_verbs.json",
+ "lesson": {
+  "id": "adv092",
+  "kind": "topic",
+  "title": "Предлоги после глаголов",
+  "form": "agree with / on / to · good at / for",
+  "idea": "Один глагол, разные предлоги — разный смысл.",
+  "rows": [
+   {
+    "label": "с кем",
+    "card": "adv092a",
+    "en": "I agree with you.",
+    "marked": "I agree [with] you.",
+    "ru": "Я с тобой согласен."
+   },
+   {
+    "label": "о чём",
+    "card": "adv092a",
+    "en": "We agreed on a price.",
+    "marked": "We agreed [on] a price.",
+    "ru": "Мы договорились о цене."
+   },
+   {
+    "label": "полезно",
+    "card": "adv092b",
+    "en": "Exercise is good for you.",
+    "marked": "Exercise is good [for] you.",
+    "ru": "Спорт полезен."
+   },
+   {
+    "label": "без предлога",
+    "card": "adv092c",
+    "en": "She married a doctor.",
+    "marked": "She married a doctor.",
+    "ru": "Она вышла замуж за врача."
+   }
+  ],
+  "trap": {
+   "text": "✗ discuss about.",
+   "text_marked": "✗ discuss about.",
+   "en": "discuss the plan",
+   "marked": "_discuss_ the plan",
+   "ru": "обсудить план"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv092.png"
+ },
  "cards": [
   {
    "id": "adv092a",
+   "kind": "card",
+   "topic": "adv092",
    "letter": "A",
    "title": "Один глагол — разные предлоги",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I agree with you.",
-     "ru": "Я с тобой согласен."
+     "ru": "Я с тобой согласен.",
+     "marked": "I agree [with] you."
     },
     {
      "en": "We agreed on a price.",
-     "ru": "Мы договорились о цене."
+     "ru": "Мы договорились о цене.",
+     "marked": "We agreed [on] a price."
     },
     {
      "en": "He agreed to the plan.",
-     "ru": "Он согласился на план."
+     "ru": "Он согласился на план.",
+     "marked": "He agreed [to] the plan."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv092b",
+   "kind": "card",
+   "topic": "adv092",
    "letter": "B",
    "title": "Прилагательное — разные предлоги",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She's good at drawing.",
-     "ru": "Она хорошо рисует."
+     "ru": "Она хорошо рисует.",
+     "marked": "She's good [at] drawing."
     },
     {
      "en": "Exercise is good for you.",
-     "ru": "Спорт полезен."
+     "ru": "Спорт полезен.",
+     "marked": "Exercise is good [for] you."
     },
     {
      "en": "He's always been good to me.",
-     "ru": "Он всегда был ко мне добр."
+     "ru": "Он всегда был ко мне добр.",
+     "marked": "He's always been good [to] me."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv092c",
+   "kind": "card",
+   "topic": "adv092",
    "letter": "C",
    "title": "Без предлога: в отличие от русского",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "We discussed the plan.",
-     "ru": "Мы обсудили план (не discuss about)."
+     "ru": "Мы обсудили план (не discuss about).",
+     "marked": "We discussed the plan."
     },
     {
      "en": "She married a doctor.",
-     "ru": "Она вышла замуж за врача."
+     "ru": "Она вышла замуж за врача.",
+     "marked": "She married a doctor."
     },
     {
      "en": "Please answer the question.",
-     "ru": "Пожалуйста, ответьте на вопрос."
+     "ru": "Пожалуйста, ответьте на вопрос.",
+     "marked": "Please answer the question."
     }
    ],
    "note": "Ошибка: discuss about, marry with, enter into the room.",

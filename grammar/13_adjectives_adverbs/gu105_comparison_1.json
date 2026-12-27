@@ -6,9 +6,56 @@
  "en": "comparison (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu105_comparison_1.json",
+ "lesson": {
+  "id": "gu105",
+  "kind": "topic",
+  "title": "Сравнительная степень (1)",
+  "form": "cheaper · more expensive · better",
+  "idea": "Короткое слово + -er. Длинное с more.",
+  "rows": [
+   {
+    "label": "короткое",
+    "card": "gu105a",
+    "en": "My car is older than yours.",
+    "marked": "My car is _older_ [than] yours.",
+    "ru": "Моя машина старше твоей."
+   },
+   {
+    "label": "менее",
+    "card": "gu105e",
+    "en": "This one is less expensive.",
+    "marked": "This one is _less_ expensive.",
+    "ru": "Этот подешевле."
+   },
+   {
+    "label": "особые",
+    "card": "gu105c",
+    "en": "Your English is better than mine.",
+    "marked": "Your English is _better_ than mine.",
+    "ru": "Твой английский лучше моего."
+   },
+   {
+    "label": "чем",
+    "card": "gu105d",
+    "en": "She's taller than me.",
+    "marked": "She's _taller_ [than] me.",
+    "ru": "Она выше меня."
+   }
+  ],
+  "trap": {
+   "text": "✗ more easier: только что-то одно.",
+   "text_marked": "✗ more easier: только что-то одно.",
+   "en": "It's easier.",
+   "marked": "It's _easier_.",
+   "ru": "Так проще."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu105.png"
+ },
  "cards": [
   {
    "id": "gu105a",
+   "kind": "card",
+   "topic": "gu105",
    "letter": "A",
    "title": "Сравнительная: -er или more",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "My car is older than yours.",
-     "ru": "Моя машина старше твоей."
+     "ru": "Моя машина старше твоей.",
+     "marked": "My car is _older_ [than] yours."
     },
     {
      "en": "This is easier.",
-     "ru": "Так проще."
+     "ru": "Так проще.",
+     "marked": "This is _easier_."
     },
     {
      "en": "It's more expensive than I thought.",
-     "ru": "Это дороже, чем я думал."
+     "ru": "Это дороже, чем я думал.",
+     "marked": "It's _more_ expensive than I thought."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu105b",
+   "kind": "card",
+   "topic": "gu105",
    "letter": "B",
    "title": "Правописание -er",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The new room is bigger.",
-     "ru": "Новая комната больше."
+     "ru": "Новая комната больше.",
+     "marked": "The new room is _bigger_."
     },
     {
      "en": "She's happier now.",
-     "ru": "Сейчас она счастливее."
+     "ru": "Сейчас она счастливее.",
+     "marked": "She's _happier_ now."
     },
     {
      "en": "It's hotter today.",
-     "ru": "Сегодня жарче."
+     "ru": "Сегодня жарче.",
+     "marked": "It's hotter today."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu105c",
+   "kind": "card",
+   "topic": "gu105",
    "letter": "C",
    "title": "Неправильные формы",
    "level": "A2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "Your English is better than mine.",
-     "ru": "Твой английский лучше моего."
+     "ru": "Твой английский лучше моего.",
+     "marked": "Your English is _better_ than mine."
     },
     {
      "en": "The weather is getting worse.",
-     "ru": "Погода становится хуже."
+     "ru": "Погода становится хуже.",
+     "marked": "The weather is getting _worse_."
     },
     {
      "en": "How much further is it?",
-     "ru": "Ещё далеко?"
+     "ru": "Ещё далеко?",
+     "marked": "How much _further_ is it?"
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu105d",
+   "kind": "card",
+   "topic": "gu105",
    "letter": "D",
    "title": "than: чем",
    "level": "A2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "She's taller than me.",
-     "ru": "Она выше меня."
+     "ru": "Она выше меня.",
+     "marked": "She's _taller_ [than] me."
     },
     {
      "en": "He's older than I am.",
-     "ru": "Он старше меня."
+     "ru": "Он старше меня.",
+     "marked": "He's _older_ [than] I am."
     },
     {
      "en": "It's cheaper than it looks.",
-     "ru": "Это дешевле, чем выглядит."
+     "ru": "Это дешевле, чем выглядит.",
+     "marked": "It's _cheaper_ [than] it looks."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu105e",
+   "kind": "card",
+   "topic": "gu105",
    "letter": "E",
    "title": "less: менее",
    "level": "B1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "This one is less expensive.",
-     "ru": "Этот подешевле."
+     "ru": "Этот подешевле.",
+     "marked": "This one is _less_ expensive."
     },
     {
      "en": "I eat less meat now.",
-     "ru": "Сейчас я ем меньше мяса."
+     "ru": "Сейчас я ем меньше мяса.",
+     "marked": "I eat _less_ meat now."
     },
     {
      "en": "Fewer people came this year.",
-     "ru": "В этом году пришло меньше людей."
+     "ru": "В этом году пришло меньше людей.",
+     "marked": "_Fewer_ people came this year."
     }
    ],
    "note": null,

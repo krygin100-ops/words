@@ -6,9 +6,56 @@
  "en": "I have done (1)",
  "section": "perfect",
  "file": "02_perfect/gu007_present_perfect_1.json",
+ "lesson": {
+  "id": "gu007",
+  "kind": "topic",
+  "title": "Present Perfect: результат сейчас",
+  "form": "have / has + третья форма",
+  "idea": "Случилось раньше, а важно сейчас: виден результат.",
+  "rows": [
+   {
+    "label": "результат",
+    "card": "gu007a",
+    "en": "She's broken her leg.",
+    "marked": "She_'s broken_ her leg.",
+    "ru": "Она сломала ногу."
+   },
+   {
+    "label": "только что",
+    "card": "gu007c",
+    "en": "She's just left.",
+    "marked": "She_'s_ [just] _left_.",
+    "ru": "Она только что ушла."
+   },
+   {
+    "label": "уже",
+    "card": "gu007d",
+    "en": "I've already paid.",
+    "marked": "I_'ve_ [already] _paid_.",
+    "ru": "Я уже заплатил."
+   },
+   {
+    "label": "ещё не",
+    "card": "gu007e",
+    "en": "I haven't decided yet.",
+    "marked": "I _haven't decided_ [yet].",
+    "ru": "Я ещё не решил."
+   }
+  ],
+  "trap": {
+   "text": "Названо время в прошлом? Тогда Past Simple.",
+   "text_marked": "Названо время в прошлом? Тогда Past Simple.",
+   "en": "I saw him yesterday.",
+   "marked": "I _saw_ him [yesterday].",
+   "ru": "Я видел его вчера."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu007.png"
+ },
  "cards": [
   {
    "id": "gu007a",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "A",
    "title": "Прошлое действие → результат сейчас",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've lost my keys. (= сейчас ключей нет)",
-     "ru": "Я потерял ключи."
+     "ru": "Я потерял ключи.",
+     "marked": "I_'ve lost_ my keys. (= сейчас ключей нет)"
     },
     {
      "en": "She's broken her leg.",
-     "ru": "Она сломала ногу."
+     "ru": "Она сломала ногу.",
+     "marked": "She_'s broken_ her leg."
     },
     {
      "en": "They've bought a new car.",
-     "ru": "Они купили новую машину."
+     "ru": "Они купили новую машину.",
+     "marked": "They_'ve bought_ a new car."
     }
    ],
    "note": null,
@@ -54,6 +104,8 @@
   },
   {
    "id": "gu007b",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "B",
    "title": "Образование: have / has + третья форма",
    "level": "A2",
@@ -62,15 +114,18 @@
    "examples": [
     {
      "en": "We've finished.",
-     "ru": "Мы закончили."
+     "ru": "Мы закончили.",
+     "marked": "We_'ve finished_."
     },
     {
      "en": "He hasn't called yet.",
-     "ru": "Он ещё не позвонил."
+     "ru": "Он ещё не позвонил.",
+     "marked": "He _hasn't called_ [yet]."
     },
     {
      "en": "Have you seen my phone?",
-     "ru": "Ты не видел мой телефон?"
+     "ru": "Ты не видел мой телефон?",
+     "marked": "_Have_ you _seen_ my phone?"
     }
    ],
    "note": "he's может значить he is и he has: He's gone (has), He's going (is).",
@@ -94,6 +149,8 @@
   },
   {
    "id": "gu007c",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "C",
    "title": "just: только что",
    "level": "A2",
@@ -102,15 +159,18 @@
    "examples": [
     {
      "en": "I've just had lunch.",
-     "ru": "Я только что пообедал."
+     "ru": "Я только что пообедал.",
+     "marked": "I_'ve_ [just] _had_ lunch."
     },
     {
      "en": "She's just left.",
-     "ru": "Она только что ушла."
+     "ru": "Она только что ушла.",
+     "marked": "She_'s_ [just] _left_."
     },
     {
      "en": "The film has just started.",
-     "ru": "Фильм только что начался."
+     "ru": "Фильм только что начался.",
+     "marked": "The film _has_ [just] _started_."
     }
    ],
    "note": null,
@@ -143,6 +203,8 @@
   },
   {
    "id": "gu007d",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "D",
    "title": "already: уже (раньше, чем ждали)",
    "level": "A2",
@@ -151,15 +213,18 @@
    "examples": [
     {
      "en": "I've already paid.",
-     "ru": "Я уже заплатил."
+     "ru": "Я уже заплатил.",
+     "marked": "I_'ve_ [already] _paid_."
     },
     {
      "en": "Has he already gone?",
-     "ru": "Он что, уже ушёл?"
+     "ru": "Он что, уже ушёл?",
+     "marked": "_Has_ he [already] _gone_?"
     },
     {
      "en": "We've done it already!",
-     "ru": "Мы это уже сделали!"
+     "ru": "Мы это уже сделали!",
+     "marked": "We_'ve done_ it [already]!"
     }
    ],
    "note": null,
@@ -192,6 +257,8 @@
   },
   {
    "id": "gu007e",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "E",
    "title": "yet: ещё не / уже?",
    "level": "A2",
@@ -200,15 +267,18 @@
    "examples": [
     {
      "en": "I haven't decided yet.",
-     "ru": "Я ещё не решил."
+     "ru": "Я ещё не решил.",
+     "marked": "I _haven't decided_ [yet]."
     },
     {
      "en": "Have you finished yet?",
-     "ru": "Ты уже закончил?"
+     "ru": "Ты уже закончил?",
+     "marked": "_Have_ you _finished_ [yet]?"
     },
     {
      "en": "The results haven't come yet.",
-     "ru": "Результаты ещё не пришли."
+     "ru": "Результаты ещё не пришли.",
+     "marked": "The results _haven't come_ [yet]."
     }
    ],
    "note": "В утвердительном предложении yet не ставим: I've already done it (не I've done it yet).",
@@ -241,6 +311,8 @@
   },
   {
    "id": "gu007f",
+   "kind": "card",
+   "topic": "gu007",
    "letter": "F",
    "title": "been или gone",
    "level": "A2",
@@ -249,15 +321,18 @@
    "examples": [
     {
      "en": "Anna has gone to Paris. (она сейчас в Париже)",
-     "ru": "Анна уехала в Париж."
+     "ru": "Анна уехала в Париж.",
+     "marked": "Anna _has gone_ to Paris. (она сейчас в Париже)"
     },
     {
      "en": "Anna has been to Paris twice. (была и вернулась)",
-     "ru": "Анна дважды была в Париже."
+     "ru": "Анна дважды была в Париже.",
+     "marked": "Anna _has been_ to Paris [twice]. (была и вернулась)"
     },
     {
      "en": "Where have you been? I was looking for you.",
-     "ru": "Где ты был? Я тебя искал."
+     "ru": "Где ты был? Я тебя искал.",
+     "marked": "Where _have_ you _been_? I _was looking_ for you."
     }
    ],
    "note": null,

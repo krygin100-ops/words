@@ -6,9 +6,56 @@
  "en": "I do",
  "section": "present",
  "file": "01_present/gu002_present_simple.json",
+ "lesson": {
+  "id": "gu002",
+  "kind": "topic",
+  "title": "Present Simple: факты и привычки",
+  "form": "I work · he works · do / does в вопросе",
+  "idea": "То, что верно вообще или повторяется, а не идёт сейчас.",
+  "rows": [
+   {
+    "label": "факт",
+    "card": "gu002a",
+    "en": "Cats don't like water.",
+    "marked": "Cats _don't like_ water.",
+    "ru": "Кошки не любят воду."
+   },
+   {
+    "label": "привычка",
+    "card": "gu002b",
+    "en": "He usually gets up at seven.",
+    "marked": "He [usually] _gets_ up [at seven].",
+    "ru": "Он обычно встаёт в семь."
+   },
+   {
+    "label": "he, she + -s",
+    "card": "gu002c",
+    "en": "The baby cries at night.",
+    "marked": "The baby _cries_ at night.",
+    "ru": "Малыш плачет по ночам."
+   },
+   {
+    "label": "вопрос, не",
+    "card": "gu002d",
+    "en": "Where do you live?",
+    "marked": "Where _do_ you _live_?",
+    "ru": "Где ты живёшь?"
+   }
+  ],
+  "trap": {
+   "text": "does забирает -s себе: ✗ Does he likes?",
+   "text_marked": "does забирает -s себе: ✗ Does he likes?",
+   "en": "Does he like it?",
+   "marked": "_Does_ he _like_ it?",
+   "ru": "Ему нравится?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu002.png"
+ },
  "cards": [
   {
    "id": "gu002a",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "A",
    "title": "Факты и общие истины",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Water boils at 100 degrees.",
-     "ru": "Вода кипит при 100 градусах."
+     "ru": "Вода кипит при 100 градусах.",
+     "marked": "Water _boils_ [at 100] degrees."
     },
     {
      "en": "Cats don't like water.",
-     "ru": "Кошки не любят воду."
+     "ru": "Кошки не любят воду.",
+     "marked": "Cats _don't like_ water."
     },
     {
      "en": "The sun rises in the east.",
-     "ru": "Солнце встаёт на востоке."
+     "ru": "Солнце встаёт на востоке.",
+     "marked": "The sun _rises_ in the east."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu002b",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "B",
    "title": "Привычки и регулярные действия",
    "level": "A1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I go to the gym twice a week.",
-     "ru": "Я хожу в зал два раза в неделю."
+     "ru": "Я хожу в зал два раза в неделю.",
+     "marked": "I _go_ to the gym [twice a week]."
     },
     {
      "en": "He usually gets up at seven.",
-     "ru": "Он обычно встаёт в семь."
+     "ru": "Он обычно встаёт в семь.",
+     "marked": "He [usually] _gets_ up [at seven]."
     },
     {
      "en": "We often eat out on Fridays.",
-     "ru": "Мы часто ужинаем в кафе по пятницам."
+     "ru": "Мы часто ужинаем в кафе по пятницам.",
+     "marked": "We [often] _eat_ out [on Fridays]."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu002c",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "C",
    "title": "Окончание -s у he / she / it",
    "level": "A1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "She watches a lot of films.",
-     "ru": "Она смотрит много фильмов."
+     "ru": "Она смотрит много фильмов.",
+     "marked": "She _watches_ a lot of films."
     },
     {
      "en": "My dad fixes everything himself.",
-     "ru": "Папа сам всё чинит."
+     "ru": "Папа сам всё чинит.",
+     "marked": "My dad _fixes_ everything himself."
     },
     {
      "en": "The baby cries at night.",
-     "ru": "Малыш плачет по ночам."
+     "ru": "Малыш плачет по ночам.",
+     "marked": "The baby _cries_ at night."
     }
    ],
    "note": "Гласная + y — просто -s: play → plays, buy → buys.",
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu002d",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "D",
    "title": "Отрицание и вопрос: do / does",
    "level": "A1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "He doesn't eat meat.",
-     "ru": "Он не ест мясо."
+     "ru": "Он не ест мясо.",
+     "marked": "He _doesn't eat_ meat."
     },
     {
      "en": "Does she speak French?",
-     "ru": "Она говорит по-французски?"
+     "ru": "Она говорит по-французски?",
+     "marked": "_Does_ she _speak_ French?"
     },
     {
      "en": "Where do you live?",
-     "ru": "Где ты живёшь?"
+     "ru": "Где ты живёшь?",
+     "marked": "Where _do_ you _live_?"
     }
    ],
    "note": "Ошибка: Does he likes…? / He doesn't likes… Правильно: Does he like…? He doesn't like…",
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu002e",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "E",
    "title": "Краткие ответы с do / does",
    "level": "A1",
@@ -195,11 +262,13 @@
    "examples": [
     {
      "en": "Do you like coffee? — Yes, I do.",
-     "ru": "Ты любишь кофе? — Да."
+     "ru": "Ты любишь кофе? — Да.",
+     "marked": "Do you like coffee? — Yes, I _do_."
     },
     {
      "en": "Does it work? — No, it doesn't.",
-     "ru": "Это работает? — Нет."
+     "ru": "Это работает? — Нет.",
+     "marked": "_Does_ it _work_? — No, it _doesn't_."
     }
    ],
    "note": null,
@@ -219,6 +288,8 @@
   },
   {
    "id": "gu002f",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "F",
    "title": "Наречия частоты и их место",
    "level": "A2",
@@ -227,15 +298,18 @@
    "examples": [
     {
      "en": "I always forget his name.",
-     "ru": "Я всегда забываю его имя."
+     "ru": "Я всегда забываю его имя.",
+     "marked": "I [always] _forget_ his name."
     },
     {
      "en": "She's never late.",
-     "ru": "Она никогда не опаздывает."
+     "ru": "Она никогда не опаздывает.",
+     "marked": "She_'s_ [never] late."
     },
     {
      "en": "Sometimes we walk to work.",
-     "ru": "Иногда мы ходим на работу пешком."
+     "ru": "Иногда мы ходим на работу пешком.",
+     "marked": "[Sometimes] we _walk_ to work."
     }
    ],
    "note": "never уже отрицание: I never drink coffee (не I don't never…).",
@@ -259,6 +333,8 @@
   },
   {
    "id": "gu002g",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "G",
    "title": "How often…? и выражения частоты",
    "level": "A2",
@@ -267,15 +343,18 @@
    "examples": [
     {
      "en": "How often do you see your parents?",
-     "ru": "Как часто ты видишься с родителями?"
+     "ru": "Как часто ты видишься с родителями?",
+     "marked": "[How often] _do_ you _see_ your parents?"
     },
     {
      "en": "I call her every evening.",
-     "ru": "Я звоню ей каждый вечер."
+     "ru": "Я звоню ей каждый вечер.",
+     "marked": "I _call_ her [every evening]."
     },
     {
      "en": "We go skiing once a year.",
-     "ru": "Мы ездим кататься на лыжах раз в год."
+     "ru": "Мы ездим кататься на лыжах раз в год.",
+     "marked": "We _go skiing_ [once a year]."
     }
    ],
    "note": null,
@@ -299,6 +378,8 @@
   },
   {
    "id": "gu002h",
+   "kind": "card",
+   "topic": "gu002",
    "letter": "H",
    "title": "I promise, I suggest: слово и есть действие",
    "level": "B1",
@@ -307,15 +388,18 @@
    "examples": [
     {
      "en": "I promise I'll call you tonight.",
-     "ru": "Обещаю, что позвоню тебе вечером."
+     "ru": "Обещаю, что позвоню тебе вечером.",
+     "marked": "I _promise_ I_'ll call_ you [tonight]."
     },
     {
      "en": "I suggest we take a taxi.",
-     "ru": "Предлагаю взять такси."
+     "ru": "Предлагаю взять такси.",
+     "marked": "I _suggest_ we _take_ a taxi."
     },
     {
      "en": "I apologise for the delay.",
-     "ru": "Прошу прощения за задержку."
+     "ru": "Прошу прощения за задержку.",
+     "marked": "I _apologise_ for the delay."
     }
    ],
    "note": null,

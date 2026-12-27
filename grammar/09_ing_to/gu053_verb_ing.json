@@ -6,9 +6,56 @@
  "en": "verb + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu053_verb_ing.json",
+ "lesson": {
+  "id": "gu053",
+  "kind": "topic",
+  "title": "Глагол + -ing",
+  "form": "enjoy · mind · finish · keep + -ing",
+  "idea": "После этих глаголов второй глагол всегда с -ing.",
+  "rows": [
+   {
+    "label": "люблю",
+    "card": "gu053a",
+    "en": "I enjoy cooking.",
+    "marked": "I enjoy _cooking_.",
+    "ru": "Мне нравится готовить."
+   },
+   {
+    "label": "бросил",
+    "card": "gu053c",
+    "en": "He gave up smoking.",
+    "marked": "He gave up _smoking_.",
+    "ru": "Он бросил курить."
+   },
+   {
+    "label": "как он",
+    "card": "gu053f",
+    "en": "I can't imagine him dancing.",
+    "marked": "I can't imagine him _dancing_.",
+    "ru": "Не могу представить, как он танцует."
+   },
+   {
+    "label": "терпеть не могу",
+    "card": "gu053g",
+    "en": "I can't stand waiting.",
+    "marked": "I can't stand _waiting_.",
+    "ru": "Терпеть не могу ждать."
+   }
+  ],
+  "trap": {
+   "text": "✗ I enjoy to cook.",
+   "text_marked": "✗ I enjoy to cook.",
+   "en": "I enjoy cooking.",
+   "marked": "I _enjoy cooking_.",
+   "ru": "Мне нравится готовить."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu053.png"
+ },
  "cards": [
   {
    "id": "gu053a",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "A",
    "title": "Глаголы, после которых -ing",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I enjoy cooking.",
-     "ru": "Мне нравится готовить."
+     "ru": "Мне нравится готовить.",
+     "marked": "I enjoy _cooking_."
     },
     {
      "en": "Have you finished eating?",
-     "ru": "Ты доел?"
+     "ru": "Ты доел?",
+     "marked": "Have you finished _eating_?"
     },
     {
      "en": "She keeps calling me.",
-     "ru": "Она всё время мне звонит."
+     "ru": "Она всё время мне звонит.",
+     "marked": "She keeps _calling_ me."
     }
    ],
    "note": "Ошибка: I enjoy to cook.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu053b",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "B",
    "title": "Отрицание: not + V-ing",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I enjoy not working on Sundays.",
-     "ru": "Мне нравится не работать по воскресеньям."
+     "ru": "Мне нравится не работать по воскресеньям.",
+     "marked": "I enjoy [not] working on Sundays."
     },
     {
      "en": "Imagine not having to work.",
-     "ru": "Представь, что не нужно работать."
+     "ru": "Представь, что не нужно работать.",
+     "marked": "Imagine [not] _having to work_."
     },
     {
      "en": "I suggest not telling her.",
-     "ru": "Предлагаю ей не говорить."
+     "ru": "Предлагаю ей не говорить.",
+     "marked": "I suggest [not] telling her."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu053c",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "C",
    "title": "Фразовые глаголы + -ing",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He gave up smoking.",
-     "ru": "Он бросил курить."
+     "ru": "Он бросил курить.",
+     "marked": "He gave up _smoking_."
     },
     {
      "en": "Don't put off calling the doctor.",
-     "ru": "Не откладывай звонок врачу."
+     "ru": "Не откладывай звонок врачу.",
+     "marked": "Don't put [off] _calling_ the doctor."
     },
     {
      "en": "We ended up staying at home.",
-     "ru": "В итоге мы остались дома."
+     "ru": "В итоге мы остались дома.",
+     "marked": "We ended [up] _staying_ at home."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu053d",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "D",
    "title": "Перфектное -ing: having done",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He denied having lied. = He denied lying.",
-     "ru": "Он отрицал, что солгал."
+     "ru": "Он отрицал, что солгал.",
+     "marked": "He denied _having_ lied. = He denied _lying_."
     },
     {
      "en": "She admitted having taken the money.",
-     "ru": "Она призналась, что взяла деньги."
+     "ru": "Она призналась, что взяла деньги.",
+     "marked": "She admitted _having_ taken the money."
     },
     {
      "en": "I don't remember having seen him.",
-     "ru": "Не помню, чтобы видел его."
+     "ru": "Не помню, чтобы видел его.",
+     "marked": "I don't remember _having_ seen him."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu053e",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "E",
    "title": "-ing или that-придаточное",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "She suggested going out. = She suggested (that) we go out.",
-     "ru": "Она предложила выйти."
+     "ru": "Она предложила выйти.",
+     "marked": "She suggested _going_ out. = She suggested (that) we go out."
     },
     {
      "en": "He admitted making a mistake. = He admitted (that) he'd made a mistake.",
-     "ru": "Он признал ошибку."
+     "ru": "Он признал ошибку.",
+     "marked": "He admitted _making_ a mistake. = He admitted (that) he'd [made] a mistake."
     },
     {
      "en": "I denied taking it. = I denied (that) I had taken it.",
-     "ru": "Я отрицал, что взял это."
+     "ru": "Я отрицал, что взял это.",
+     "marked": "I denied _taking_ it. = I denied (that) I had taken it."
     }
    ],
    "note": null,
@@ -197,6 +267,8 @@
   },
   {
    "id": "gu053f",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "F",
    "title": "verb + кто-то + -ing",
    "level": "B1",
@@ -205,15 +277,18 @@
    "examples": [
     {
      "en": "I can't imagine him dancing.",
-     "ru": "Не могу представить, как он танцует."
+     "ru": "Не могу представить, как он танцует.",
+     "marked": "I can't imagine him _dancing_."
     },
     {
      "en": "You can't stop me going.",
-     "ru": "Ты не можешь помешать мне пойти."
+     "ru": "Ты не можешь помешать мне пойти.",
+     "marked": "You can't stop me _going_."
     },
     {
      "en": "I don't remember her saying that.",
-     "ru": "Не помню, чтобы она это говорила."
+     "ru": "Не помню, чтобы она это говорила.",
+     "marked": "I don't remember her _saying_ that."
     }
    ],
    "note": null,
@@ -237,6 +312,8 @@
   },
   {
    "id": "gu053g",
+   "kind": "card",
+   "topic": "gu053",
    "letter": "G",
    "title": "Ещё глаголы с -ing: risk, admit, deny, fancy",
    "level": "B1",
@@ -245,19 +322,23 @@
    "examples": [
     {
      "en": "I can't stand waiting.",
-     "ru": "Терпеть не могу ждать."
+     "ru": "Терпеть не могу ждать.",
+     "marked": "I can't stand _waiting_."
     },
     {
      "en": "Don't risk losing your job.",
-     "ru": "Не рискуй потерять работу."
+     "ru": "Не рискуй потерять работу.",
+     "marked": "Don't risk _losing_ your job."
     },
     {
      "en": "My job involves talking to people.",
-     "ru": "Моя работа связана с общением с людьми."
+     "ru": "Моя работа связана с общением с людьми.",
+     "marked": "My job involves _talking_ to people."
     },
     {
      "en": "Do you fancy going out tonight?",
-     "ru": "Не хочешь сходить куда-нибудь сегодня? (брит.)"
+     "ru": "Не хочешь сходить куда-нибудь сегодня? (брит.)",
+     "marked": "Do you fancy _going_ out tonight?"
     }
    ],
    "note": null,

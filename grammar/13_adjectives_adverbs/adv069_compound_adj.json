@@ -6,9 +6,56 @@
  "en": "participle / compound adjectives",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv069_compound_adj.json",
+ "lesson": {
+  "id": "adv069",
+  "kind": "topic",
+  "title": "Причастные и сложные прилагательные",
+  "form": "a two-hour drive · hard-working",
+  "idea": "Два слова через дефис — одно прилагательное.",
+  "rows": [
+   {
+    "label": "какой",
+    "card": "adv069a",
+    "en": "He's very good-looking.",
+    "marked": "He's _very good_-_looking_.",
+    "ru": "Он очень симпатичный."
+   },
+   {
+    "label": "с числом",
+    "card": "adv069b",
+    "en": "It's a two-hour drive.",
+    "marked": "It's a two-hour drive.",
+    "ru": "Это два часа езды."
+   },
+   {
+    "label": "с -ing",
+    "card": "adv069c",
+    "en": "She's very hard-working.",
+    "marked": "She's _very hard_-_working_.",
+    "ru": "Она очень трудолюбивая."
+   },
+   {
+    "label": "частые",
+    "card": "adv069d",
+    "en": "It's home-made.",
+    "marked": "It's home-_made_.",
+    "ru": "Это домашнее."
+   }
+  ],
+  "trap": {
+   "text": "С числом без -s: a three-year-old son.",
+   "text_marked": "С числом без -s: a three-[year]-old son.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv069.png"
+ },
  "cards": [
   {
    "id": "adv069a",
+   "kind": "card",
+   "topic": "adv069",
    "letter": "A",
    "title": "Сложные прилагательные",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She's a well-known actress.",
-     "ru": "Она известная актриса."
+     "ru": "Она известная актриса.",
+     "marked": "She's a _well_-_known_ actress."
     },
     {
      "en": "He's very good-looking.",
-     "ru": "Он очень симпатичный."
+     "ru": "Он очень симпатичный.",
+     "marked": "He's _very good_-_looking_."
     },
     {
      "en": "That's so old-fashioned.",
-     "ru": "Это так старомодно."
+     "ru": "Это так старомодно.",
+     "marked": "That's so _old_-_fashioned_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv069b",
+   "kind": "card",
+   "topic": "adv069",
    "letter": "B",
    "title": "Число + сущ. как прилагательное",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "We took a ten-minute break.",
-     "ru": "Мы сделали десятиминутный перерыв."
+     "ru": "Мы сделали десятиминутный перерыв.",
+     "marked": "We took a ten-minute break."
     },
     {
      "en": "They have a three-year-old son.",
-     "ru": "У них трёхлетний сын."
+     "ru": "У них трёхлетний сын.",
+     "marked": "They have a three-year-_old_ son."
     },
     {
      "en": "It's a two-hour drive.",
-     "ru": "Это два часа езды."
+     "ru": "Это два часа езды.",
+     "marked": "It's a two-hour drive."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv069c",
+   "kind": "card",
+   "topic": "adv069",
    "letter": "C",
    "title": "Сложные с причастием",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She's very hard-working.",
-     "ru": "Она очень трудолюбивая."
+     "ru": "Она очень трудолюбивая.",
+     "marked": "She's _very hard_-_working_."
     },
     {
      "en": "It's a time-consuming task.",
-     "ru": "Это трудоёмкая задача."
+     "ru": "Это трудоёмкая задача.",
+     "marked": "It's a time-_consuming_ task."
     },
     {
      "en": "He's a well-paid lawyer.",
-     "ru": "Он хорошо оплачиваемый юрист."
+     "ru": "Он хорошо оплачиваемый юрист.",
+     "marked": "He's a _well_-paid lawyer."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv069d",
+   "kind": "card",
+   "topic": "adv069",
    "letter": "D",
    "title": "easy-going, home-made, last-minute",
    "level": "B2",
@@ -137,19 +199,23 @@
    "examples": [
     {
      "en": "She's very easy-going.",
-     "ru": "С ней очень легко."
+     "ru": "С ней очень легко.",
+     "marked": "She's _very easy_-_going_."
     },
     {
      "en": "It's home-made.",
-     "ru": "Это домашнее."
+     "ru": "Это домашнее.",
+     "marked": "It's home-_made_."
     },
     {
      "en": "We got a last-minute deal.",
-     "ru": "Мы взяли горящую путёвку."
+     "ru": "Мы взяли горящую путёвку.",
+     "marked": "We got a _last_-minute deal."
     },
     {
      "en": "I bought it second-hand.",
-     "ru": "Я купил это с рук."
+     "ru": "Я купил это с рук.",
+     "marked": "I bought it _second_-hand."
     }
    ],
    "note": null,

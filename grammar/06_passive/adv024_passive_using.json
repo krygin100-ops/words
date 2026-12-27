@@ -6,9 +6,56 @@
  "en": "using passives",
  "section": "passive",
  "file": "06_passive/adv024_passive_using.json",
+ "lesson": {
+  "id": "adv024",
+  "kind": "topic",
+  "title": "Зачем и где нужен пассив",
+  "form": "is done · they do",
+  "idea": "Пассив для новостей и инструкций, в разговоре чаще they и you.",
+  "rows": [
+   {
+    "label": "новое в конце",
+    "card": "adv024a",
+    "en": "This app was created by two students.",
+    "marked": "This app _was created_ by two students.",
+    "ru": "Это приложение создали два студента."
+   },
+   {
+    "label": "официально",
+    "card": "adv024b",
+    "en": "Mistakes were made.",
+    "marked": "Mistakes _were made_.",
+    "ru": "Были допущены ошибки."
+   },
+   {
+    "label": "в разговоре",
+    "card": "adv024c",
+    "en": "You can't smoke here.",
+    "marked": "You _can't smoke_ here.",
+    "ru": "Здесь нельзя курить."
+   },
+   {
+    "label": "решено",
+    "card": "adv024d",
+    "en": "It has been decided that the shop will close.",
+    "marked": "It _has been decided_ that the shop _will close_.",
+    "ru": "Решено закрыть магазин."
+   }
+  ],
+  "trap": {
+   "text": "В речи проще: They're building a new mall.",
+   "text_marked": "В речи проще: They_'re building_ a new mall.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv024.png"
+ },
  "cards": [
   {
    "id": "adv024a",
+   "kind": "card",
+   "topic": "adv024",
    "letter": "A",
    "title": "Зачем пассив: новая информация в конце",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The Mona Lisa was painted by Leonardo.",
-     "ru": "«Мону Лизу» написал Леонардо."
+     "ru": "«Мону Лизу» написал Леонардо.",
+     "marked": "The Mona Lisa _was painted_ by Leonardo."
     },
     {
      "en": "This app was created by two students.",
-     "ru": "Это приложение создали два студента."
+     "ru": "Это приложение создали два студента.",
+     "marked": "This app _was created_ by two students."
     },
     {
      "en": "The song was recorded in 1975.",
-     "ru": "Песню записали в 1975 году."
+     "ru": "Песню записали в 1975 году.",
+     "marked": "The song _was recorded_ in 1975."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv024b",
+   "kind": "card",
+   "topic": "adv024",
    "letter": "B",
    "title": "Пассив в официальных и научных текстах",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The samples were tested in a lab.",
-     "ru": "Образцы проверили в лаборатории."
+     "ru": "Образцы проверили в лаборатории.",
+     "marked": "The samples _were tested_ in a lab."
     },
     {
      "en": "Applicants are required to send a CV.",
-     "ru": "Кандидаты должны прислать резюме."
+     "ru": "Кандидаты должны прислать резюме.",
+     "marked": "Applicants _are required_ to send a CV."
     },
     {
      "en": "Mistakes were made.",
-     "ru": "Были допущены ошибки."
+     "ru": "Были допущены ошибки.",
+     "marked": "Mistakes _were made_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv024c",
+   "kind": "card",
+   "topic": "adv024",
    "letter": "C",
    "title": "Избегаем пассива в живой речи",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "They're building a new mall.",
-     "ru": "Строят новый торговый центр."
+     "ru": "Строят новый торговый центр.",
+     "marked": "They_'re building_ a new mall."
     },
     {
      "en": "You can't smoke here.",
-     "ru": "Здесь нельзя курить."
+     "ru": "Здесь нельзя курить.",
+     "marked": "You _can't smoke_ here."
     },
     {
      "en": "Someone took my umbrella.",
-     "ru": "Кто-то взял мой зонт."
+     "ru": "Кто-то взял мой зонт.",
+     "marked": "Someone _took_ my umbrella."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv024d",
+   "kind": "card",
+   "topic": "adv024",
    "letter": "D",
    "title": "It + пассив + that вместо длинного подлежащего",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It was agreed that we would meet again.",
-     "ru": "Договорились встретиться снова."
+     "ru": "Договорились встретиться снова.",
+     "marked": "It _was agreed_ that we _would meet_ again."
     },
     {
      "en": "It has been decided that the shop will close.",
-     "ru": "Решено закрыть магазин."
+     "ru": "Решено закрыть магазин.",
+     "marked": "It _has been decided_ that the shop _will close_."
     },
     {
      "en": "It is expected that prices will rise.",
-     "ru": "Ожидается рост цен."
+     "ru": "Ожидается рост цен.",
+     "marked": "It _is expected_ that prices _will rise_."
     }
    ],
    "note": null,

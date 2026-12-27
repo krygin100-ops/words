@@ -6,9 +6,56 @@
  "en": "past perfect / past simple",
  "section": "perfect",
  "file": "02_perfect/adv005_past_perfect.json",
+ "lesson": {
+  "id": "adv005",
+  "kind": "topic",
+  "title": "Past Perfect и Past Simple",
+  "form": "had + третья форма",
+  "idea": "Шаг назад в рассказе: сначала сюжет, потом то, что было раньше.",
+  "rows": [
+   {
+    "label": "понял, что",
+    "card": "adv005a",
+    "en": "I knew I'd seen him somewhere.",
+    "marked": "I _knew_ I_'d seen_ him somewhere.",
+    "ru": "Я знал, что где-то его видел."
+   },
+   {
+    "label": "не сбылось",
+    "card": "adv005b",
+    "en": "We had meant to call you.",
+    "marked": "We _had meant to call_ you.",
+    "ru": "Мы собирались тебе позвонить."
+   },
+   {
+    "label": "отступление",
+    "card": "adv005c",
+    "en": "I met Tom. We'd been at school together.",
+    "marked": "I _met_ Tom. We_'d been_ at school together.",
+    "ru": "Я встретил Тома. Мы вместе учились в школе."
+   },
+   {
+    "label": "можно без had",
+    "card": "adv005d",
+    "en": "As soon as she (had) paid, she left.",
+    "marked": "[As soon as] she (_had_) _paid_, she _left_.",
+    "ru": "Как только она заплатила, ушла."
+   }
+  ],
+  "trap": {
+   "text": "Предысторию начни с had, дальше можно вернуться в Past Simple.",
+   "text_marked": "Предысторию начни с had, дальше можно вернуться в Past Simple.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv005.png"
+ },
  "cards": [
   {
    "id": "adv005a",
+   "kind": "card",
+   "topic": "adv005",
    "letter": "A",
    "title": "Понял, что уже…",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I realised I had left my phone at home.",
-     "ru": "Я понял, что оставил телефон дома."
+     "ru": "Я понял, что оставил телефон дома.",
+     "marked": "I _realised_ I _had left_ my phone at home."
     },
     {
      "en": "She found out that he had lied.",
-     "ru": "Она узнала, что он солгал."
+     "ru": "Она узнала, что он солгал.",
+     "marked": "She _found_ out that he _had lied_."
     },
     {
      "en": "I knew I'd seen him somewhere.",
-     "ru": "Я знал, что где-то его видел."
+     "ru": "Я знал, что где-то его видел.",
+     "marked": "I _knew_ I_'d seen_ him somewhere."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv005b",
+   "kind": "card",
+   "topic": "adv005",
    "letter": "B",
    "title": "Несбывшиеся надежды",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I had hoped to finish by Friday.",
-     "ru": "Я надеялся закончить к пятнице (но не успел)."
+     "ru": "Я надеялся закончить к пятнице (но не успел).",
+     "marked": "I _had hoped_ to finish [by Friday]."
     },
     {
      "en": "We had meant to call you.",
-     "ru": "Мы собирались тебе позвонить."
+     "ru": "Мы собирались тебе позвонить.",
+     "marked": "We _had meant to call_ you."
     },
     {
      "en": "She had intended to stay longer.",
-     "ru": "Она планировала остаться подольше."
+     "ru": "Она планировала остаться подольше.",
+     "marked": "She _had intended_ to stay longer."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv005c",
+   "kind": "card",
+   "topic": "adv005",
    "letter": "C",
    "title": "Past Perfect в рассказе для отступления",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He looked at the house. He had grown up there. He had been happy there.",
-     "ru": "Он посмотрел на дом. Он вырос здесь. Здесь он был счастлив."
+     "ru": "Он посмотрел на дом. Он вырос здесь. Здесь он был счастлив.",
+     "marked": "He _looked_ at the house. He _had grown_ up there. He _had been_ happy there."
     },
     {
      "en": "She opened the letter. Her father had written it years ago.",
-     "ru": "Она открыла письмо. Отец написал его много лет назад."
+     "ru": "Она открыла письмо. Отец написал его много лет назад.",
+     "marked": "She _opened_ the letter. Her father _had written_ it years [ago]."
     },
     {
      "en": "I met Tom. We'd been at school together.",
-     "ru": "Я встретил Тома. Мы вместе учились в школе."
+     "ru": "Я встретил Тома. Мы вместе учились в школе.",
+     "marked": "I _met_ Tom. We_'d been_ at school together."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv005d",
+   "kind": "card",
+   "topic": "adv005",
    "letter": "D",
    "title": "Past Perfect можно не ставить, если ясно",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "After he (had) left, I felt better.",
-     "ru": "После его ухода мне стало легче."
+     "ru": "После его ухода мне стало легче.",
+     "marked": "[After] he (_had_) _left_, I _felt better_."
     },
     {
      "en": "As soon as she (had) paid, she left.",
-     "ru": "Как только она заплатила, ушла."
+     "ru": "Как только она заплатила, ушла.",
+     "marked": "[As soon as] she (_had_) _paid_, she _left_."
     },
     {
      "en": "Before I (had) finished, he interrupted.",
-     "ru": "Не успел я закончить, как он перебил."
+     "ru": "Не успел я закончить, как он перебил.",
+     "marked": "[Before] I (_had_) _finished_, he _interrupted_."
     }
    ],
    "note": null,

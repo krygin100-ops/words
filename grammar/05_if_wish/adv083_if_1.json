@@ -6,9 +6,56 @@
  "en": "if (1)",
  "section": "if",
  "file": "05_if_wish/adv083_if_1.json",
+ "lesson": {
+  "id": "adv083",
+  "kind": "topic",
+  "title": "if (1)",
+  "form": "if + will · if you're going to",
+  "idea": "Когда после if всё-таки бывает will и как ещё строят условие.",
+  "rows": [
+   {
+    "label": "если поможет",
+    "card": "adv083a",
+    "en": "I'll pay if it'll help.",
+    "marked": "I_'ll pay_ [if] it_'ll help_.",
+    "ru": "Я заплачу, если это поможет."
+   },
+   {
+    "label": "а то",
+    "card": "adv083b",
+    "en": "Hurry up, or you'll be late.",
+    "marked": "_Hurry_ up, or you_'ll be_ late.",
+    "ru": "Поторопись, а то опоздаешь."
+   },
+   {
+    "label": "раз уж",
+    "card": "adv083d",
+    "en": "If you knew, why didn't you tell me?",
+    "marked": "[If] you _knew_, why _didn't_ you _tell_ me?",
+    "ru": "Раз ты знал, почему не сказал?"
+   },
+   {
+    "label": "собрался",
+    "card": "adv083e",
+    "en": "If it's going to rain, take a coat.",
+    "marked": "[If] it's _going to rain_, _take_ a coat.",
+    "ru": "Если будет дождь, возьми пальто."
+   }
+  ],
+  "trap": {
+   "text": "will после if — только «если согласен» или «если это поможет».",
+   "text_marked": "will после if — только «если согласен» или «если это поможет».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv083.png"
+ },
  "cards": [
   {
    "id": "adv083a",
+   "kind": "card",
+   "topic": "adv083",
    "letter": "A",
    "title": "if + will: исключения",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "If you'll wait a moment, I'll get the manager.",
-     "ru": "Если вы подождёте минутку, я позову менеджера."
+     "ru": "Если вы подождёте минутку, я позову менеджера.",
+     "marked": "[If] you_'ll wait_ a moment, I_'ll get_ the manager."
     },
     {
      "en": "If it will make you happy, I'll do it.",
-     "ru": "Если это тебя порадует, я сделаю."
+     "ru": "Если это тебя порадует, я сделаю.",
+     "marked": "[If] it _will make_ you happy, I_'ll do_ it."
     },
     {
      "en": "I'll pay if it'll help.",
-     "ru": "Я заплачу, если это поможет."
+     "ru": "Я заплачу, если это поможет.",
+     "marked": "I_'ll pay_ [if] it_'ll help_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv083b",
+   "kind": "card",
+   "topic": "adv083",
    "letter": "B",
    "title": "Условие с повелительным",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "If you see Ann, tell her to call me.",
-     "ru": "Увидишь Анну — передай, чтобы позвонила."
+     "ru": "Увидишь Анну — передай, чтобы позвонила.",
+     "marked": "[If] you _see_ Ann, _tell_ her to call me."
     },
     {
      "en": "Hurry up, or you'll be late.",
-     "ru": "Поторопись, а то опоздаешь."
+     "ru": "Поторопись, а то опоздаешь.",
+     "marked": "_Hurry_ up, or you_'ll be_ late."
     },
     {
      "en": "Work hard and you'll succeed.",
-     "ru": "Трудись — и всё получится."
+     "ru": "Трудись — и всё получится.",
+     "marked": "_Work_ hard and you_'ll succeed_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv083c",
+   "kind": "card",
+   "topic": "adv083",
    "letter": "C",
    "title": "if + can / may / should в главной части",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "If you're hungry, you can have my sandwich.",
-     "ru": "Если голоден, можешь взять мой бутерброд."
+     "ru": "Если голоден, можешь взять мой бутерброд.",
+     "marked": "[If] you_'re_ hungry, you _can have_ my sandwich."
     },
     {
      "en": "If you feel sick, you should go home.",
-     "ru": "Если плохо себя чувствуешь, иди домой."
+     "ru": "Если плохо себя чувствуешь, иди домой.",
+     "marked": "[If] you _feel_ sick, you _should go_ home."
     },
     {
      "en": "If it's ready, we might leave early.",
-     "ru": "Если будет готово, может, уйдём пораньше."
+     "ru": "Если будет готово, может, уйдём пораньше.",
+     "marked": "[If] it_'s_ ready, we _might leave_ early."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv083d",
+   "kind": "card",
+   "topic": "adv083",
    "letter": "D",
    "title": "if = раз уж, если правда",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "If you're so clever, you do it!",
-     "ru": "Раз ты такой умный, сделай сам!"
+     "ru": "Раз ты такой умный, сделай сам!",
+     "marked": "[If] you_'re_ so clever, you _do_ it!"
     },
     {
      "en": "If you knew, why didn't you tell me?",
-     "ru": "Раз ты знал, почему не сказал?"
+     "ru": "Раз ты знал, почему не сказал?",
+     "marked": "[If] you _knew_, why _didn't_ you _tell_ me?"
     },
     {
      "en": "If that's what you want, fine.",
-     "ru": "Раз ты так хочешь — пожалуйста."
+     "ru": "Раз ты так хочешь — пожалуйста.",
+     "marked": "[If] that_'s_ what you _want_, fine."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv083e",
+   "kind": "card",
+   "topic": "adv083",
    "letter": "E",
    "title": "if + going to в условии",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "If you're going to drive, don't drink.",
-     "ru": "Если собираешься за руль, не пей."
+     "ru": "Если собираешься за руль, не пей.",
+     "marked": "[If] you're _going to drive_, _don't drink_."
     },
     {
      "en": "We'll need more chairs if we're going to invite everyone.",
-     "ru": "Если собираемся пригласить всех, понадобится больше стульев."
+     "ru": "Если собираемся пригласить всех, понадобится больше стульев.",
+     "marked": "We_'ll need_ more chairs [if] we_'re going to invite_ everyone."
     },
     {
      "en": "If it's going to rain, take a coat.",
-     "ru": "Если будет дождь, возьми пальто."
+     "ru": "Если будет дождь, возьми пальто.",
+     "marked": "[If] it's _going to rain_, _take_ a coat."
     }
    ],
    "note": null,

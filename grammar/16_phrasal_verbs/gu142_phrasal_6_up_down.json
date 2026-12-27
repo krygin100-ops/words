@@ -6,9 +6,56 @@
  "en": "phrasal verbs (6)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu142_phrasal_6_up_down.json",
+ "lesson": {
+  "id": "gu142",
+  "kind": "topic",
+  "title": "Фразовые: up / down",
+  "form": "up: выше, больше · down: ниже, меньше",
+  "idea": "Не только вверх и вниз, но и громче, тише, медленнее.",
+  "rows": [
+   {
+    "label": "сесть",
+    "card": "gu142a",
+    "en": "Please sit down.",
+    "marked": "Please _sit_ [down].",
+    "ru": "Садитесь, пожалуйста."
+   },
+   {
+    "label": "тише",
+    "card": "gu142b",
+    "en": "Slow down!",
+    "marked": "_Slow_ [down]!",
+    "ru": "Помедленнее!"
+   },
+   {
+    "label": "записать",
+    "card": "gu142c",
+    "en": "Write it down.",
+    "marked": "_Write_ it [down].",
+    "ru": "Запиши."
+   },
+   {
+    "label": "сгореть",
+    "card": "gu142e",
+    "en": "The house burned down.",
+    "marked": "The house _burned_ [down].",
+    "ru": "Дом сгорел дотла."
+   }
+  ],
+  "trap": {
+   "text": "turn down — и сделать тише, и отказать.",
+   "text_marked": "turn down — и сделать тише, и отказать.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu142.png"
+ },
  "cards": [
   {
    "id": "gu142a",
+   "kind": "card",
+   "topic": "gu142",
    "letter": "A",
    "title": "up / down: вверх и вниз",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Please sit down.",
-     "ru": "Садитесь, пожалуйста."
+     "ru": "Садитесь, пожалуйста.",
+     "marked": "Please _sit_ [down]."
     },
     {
      "en": "Pick up your toys.",
-     "ru": "Подними игрушки."
+     "ru": "Подними игрушки.",
+     "marked": "_Pick_ [up] your toys."
     },
     {
      "en": "Put the box down.",
-     "ru": "Поставь коробку."
+     "ru": "Поставь коробку.",
+     "marked": "_Put_ the box [down]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu142b",
+   "kind": "card",
+   "topic": "gu142",
    "letter": "B",
    "title": "down: уменьшить, ослабить",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Turn the music down.",
-     "ru": "Сделай музыку тише."
+     "ru": "Сделай музыку тише.",
+     "marked": "_Turn_ the music [down]."
     },
     {
      "en": "Slow down!",
-     "ru": "Помедленнее!"
+     "ru": "Помедленнее!",
+     "marked": "_Slow_ [down]!"
     },
     {
      "en": "I'm trying to cut down on sugar.",
-     "ru": "Я стараюсь есть меньше сахара."
+     "ru": "Я стараюсь есть меньше сахара.",
+     "marked": "I'm trying to _cut_ [down on] sugar."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu142c",
+   "kind": "card",
+   "topic": "gu142",
    "letter": "C",
    "title": "down: записать, сломаться, отказать",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Write it down.",
-     "ru": "Запиши."
+     "ru": "Запиши.",
+     "marked": "_Write_ it [down]."
     },
     {
      "en": "The car broke down.",
-     "ru": "Машина сломалась."
+     "ru": "Машина сломалась.",
+     "marked": "The car _broke_ [down]."
     },
     {
      "en": "She turned down the job offer.",
-     "ru": "Она отклонила предложение о работе."
+     "ru": "Она отклонила предложение о работе.",
+     "marked": "She _turned_ [down] the job offer."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu142d",
+   "kind": "card",
+   "topic": "gu142",
    "letter": "D",
    "title": "up / down: громкость",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Can you turn it up?",
-     "ru": "Можешь сделать погромче?"
+     "ru": "Можешь сделать погромче?",
+     "marked": "Can you _turn_ it [up]?"
     },
     {
      "en": "Turn the TV down.",
-     "ru": "Сделай телевизор потише."
+     "ru": "Сделай телевизор потише.",
+     "marked": "_Turn_ the TV [down]."
     },
     {
      "en": "Turn up the heat.",
-     "ru": "Сделай потеплее."
+     "ru": "Сделай потеплее.",
+     "marked": "_Turn_ [up] the heat."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu142e",
+   "kind": "card",
+   "topic": "gu142",
    "letter": "E",
    "title": "knock down, burn down, put up, take down",
    "level": "B1",
@@ -177,19 +244,23 @@
    "examples": [
     {
      "en": "They knocked down the old cinema.",
-     "ru": "Старый кинотеатр снесли."
+     "ru": "Старый кинотеатр снесли.",
+     "marked": "They _knocked_ [down] the old cinema."
     },
     {
      "en": "The house burned down.",
-     "ru": "Дом сгорел дотла."
+     "ru": "Дом сгорел дотла.",
+     "marked": "The house _burned_ [down]."
     },
     {
      "en": "Help me put up this picture.",
-     "ru": "Помоги мне повесить эту картину."
+     "ru": "Помоги мне повесить эту картину.",
+     "marked": "Help me _put_ [up] this picture."
     },
     {
      "en": "Take that poster down.",
-     "ru": "Сними этот плакат."
+     "ru": "Сними этот плакат.",
+     "marked": "_Take_ that poster [down]."
     }
    ],
    "note": null,

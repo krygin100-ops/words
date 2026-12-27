@@ -6,9 +6,56 @@
  "en": "must / can't",
  "section": "modals",
  "file": "04_modals/gu028_must_cant.json",
+ "lesson": {
+  "id": "gu028",
+  "kind": "topic",
+  "title": "must и can't: уверенный вывод",
+  "form": "must be · can't be",
+  "idea": "Делаю вывод. Уверен, что да, — must. Уверен, что нет, — can't.",
+  "rows": [
+   {
+    "label": "точно да",
+    "card": "gu028a",
+    "en": "This must be the place.",
+    "marked": "This _must be_ the place.",
+    "ru": "Наверное, это здесь."
+   },
+   {
+    "label": "точно нет",
+    "card": "gu028b",
+    "en": "That can't be true.",
+    "marked": "That _can't be_ true.",
+    "ru": "Этого не может быть."
+   },
+   {
+    "label": "сейчас",
+    "card": "gu028c",
+    "en": "You must be joking!",
+    "marked": "You _must be joking_!",
+    "ru": "Ты, должно быть, шутишь!"
+   },
+   {
+    "label": "было раньше",
+    "card": "gu028d",
+    "en": "She must have been very tired.",
+    "marked": "She _must have been_ very tired.",
+    "ru": "Она, должно быть, очень устала."
+   }
+  ],
+  "trap": {
+   "text": "«Не может быть» — не mustn't.",
+   "text_marked": "«Не может быть» — не mustn't.",
+   "en": "That can't be true.",
+   "marked": "That _can't be_ true.",
+   "ru": "Этого не может быть."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu028.png"
+ },
  "cards": [
   {
    "id": "gu028a",
+   "kind": "card",
+   "topic": "gu028",
    "letter": "A",
    "title": "must: я уверен, что это так",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You've been travelling all day. You must be tired.",
-     "ru": "Ты весь день в пути. Ты, должно быть, устал."
+     "ru": "Ты весь день в пути. Ты, должно быть, устал.",
+     "marked": "You_'ve been travelling_ all day. You _must be_ tired."
     },
     {
      "en": "She must be at home — her car is outside.",
-     "ru": "Она, должно быть, дома — её машина у дома."
+     "ru": "Она, должно быть, дома — её машина у дома.",
+     "marked": "She _must be_ at home — her car _is_ outside."
     },
     {
      "en": "This must be the place.",
-     "ru": "Наверное, это здесь."
+     "ru": "Наверное, это здесь.",
+     "marked": "This _must be_ the place."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu028b",
+   "kind": "card",
+   "topic": "gu028",
    "letter": "B",
    "title": "can't: я уверен, что это не так",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "That can't be true.",
-     "ru": "Этого не может быть."
+     "ru": "Этого не может быть.",
+     "marked": "That _can't be_ true."
     },
     {
      "en": "She can't be hungry — she's just eaten.",
-     "ru": "Она не может быть голодна — только что поела."
+     "ru": "Она не может быть голодна — только что поела.",
+     "marked": "She _can't be_ hungry — she_'s_ just _eaten_."
     },
     {
      "en": "You can't be serious!",
-     "ru": "Ты шутишь!"
+     "ru": "Ты шутишь!",
+     "marked": "You _can't be_ serious!"
     }
    ],
    "note": "Ошибка: That mustn't be true. mustn't — это запрет, а не вывод.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu028c",
+   "kind": "card",
+   "topic": "gu028",
    "letter": "C",
    "title": "must be V-ing: наверняка сейчас делает",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "He's not answering. He must be driving.",
-     "ru": "Не отвечает. Наверное, за рулём."
+     "ru": "Не отвечает. Наверное, за рулём.",
+     "marked": "He_'s not answering_. He _must be driving_."
     },
     {
      "en": "The lights are off. They can't be working.",
-     "ru": "Свет выключен. Не может быть, что они работают."
+     "ru": "Свет выключен. Не может быть, что они работают.",
+     "marked": "The lights _are_ off. They _can't be working_."
     },
     {
      "en": "You must be joking!",
-     "ru": "Ты, должно быть, шутишь!"
+     "ru": "Ты, должно быть, шутишь!",
+     "marked": "You _must be joking_!"
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu028d",
+   "kind": "card",
+   "topic": "gu028",
    "letter": "D",
    "title": "must have done: наверняка сделал",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "The ground is wet. It must have rained.",
-     "ru": "Земля мокрая. Наверное, был дождь."
+     "ru": "Земля мокрая. Наверное, был дождь.",
+     "marked": "The ground _is_ wet. It _must have rained_."
     },
     {
      "en": "I can't find my keys. I must have dropped them.",
-     "ru": "Не могу найти ключи. Видимо, обронил."
+     "ru": "Не могу найти ключи. Видимо, обронил.",
+     "marked": "I _can't find_ my keys. I _must have dropped_ them."
     },
     {
      "en": "She must have been very tired.",
-     "ru": "Она, должно быть, очень устала."
+     "ru": "Она, должно быть, очень устала.",
+     "marked": "She _must have been_ very tired."
     }
    ],
    "note": null,
@@ -205,6 +270,8 @@
   },
   {
    "id": "gu028e",
+   "kind": "card",
+   "topic": "gu028",
    "letter": "E",
    "title": "can't have done: не мог сделать",
    "level": "B1",
@@ -213,15 +280,18 @@
    "examples": [
     {
      "en": "He can't have left — his coat is still here.",
-     "ru": "Он не мог уйти — его пальто здесь."
+     "ru": "Он не мог уйти — его пальто здесь.",
+     "marked": "He _can't have left_ — his coat _is_ still here."
     },
     {
      "en": "She couldn't have seen us.",
-     "ru": "Она не могла нас видеть."
+     "ru": "Она не могла нас видеть.",
+     "marked": "She _couldn't have seen_ us."
     },
     {
      "en": "You can't have finished already!",
-     "ru": "Не может быть, что ты уже закончил!"
+     "ru": "Не может быть, что ты уже закончил!",
+     "marked": "You _can't have finished_ already!"
     }
    ],
    "note": null,

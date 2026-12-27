@@ -6,9 +6,56 @@
  "en": "prepositions of position and movement",
  "section": "preps",
  "file": "15_prepositions/adv088_prep_position_movement.json",
+ "lesson": {
+  "id": "adv088",
+  "kind": "topic",
+  "title": "Предлоги места и движения",
+  "form": "across · through · over · along",
+  "idea": "Как движешься: поперёк, сквозь, поверх, вдоль.",
+  "rows": [
+   {
+    "label": "поперёк",
+    "card": "adv088d",
+    "en": "We walked across the street.",
+    "marked": "We walked [across] the street.",
+    "ru": "Мы перешли улицу."
+   },
+   {
+    "label": "сквозь",
+    "card": "adv088d",
+    "en": "The train went through a tunnel.",
+    "marked": "The train went [through] a tunnel.",
+    "ru": "Поезд прошёл через туннель."
+   },
+   {
+    "label": "поверх",
+    "card": "adv088e",
+    "en": "He jumped over the fence.",
+    "marked": "He jumped [over] the fence.",
+    "ru": "Он перепрыгнул через забор."
+   },
+   {
+    "label": "вдоль",
+    "card": "adv088d",
+    "en": "They walked along the beach.",
+    "marked": "They walked [along] the beach.",
+    "ru": "Они шли вдоль пляжа."
+   }
+  ],
+  "trap": {
+   "text": "Повсюду — all over: all over the world.",
+   "text_marked": "Повсюду — all over: [all over] the world.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv088.png"
+ },
  "cards": [
   {
    "id": "adv088a",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "A",
    "title": "above / below — выше / ниже уровня",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The temperature is above zero.",
-     "ru": "Температура выше нуля."
+     "ru": "Температура выше нуля.",
+     "marked": "The temperature is [above] zero."
     },
     {
      "en": "Our flat is below theirs.",
-     "ru": "Наша квартира под их квартирой."
+     "ru": "Наша квартира под их квартирой.",
+     "marked": "Our flat is [below] theirs."
     },
     {
      "en": "Sign your name below.",
-     "ru": "Подпишитесь ниже."
+     "ru": "Подпишитесь ниже.",
+     "marked": "Sign your name [below]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv088b",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "B",
    "title": "over / under — прямо над / под",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "There's a bridge over the river.",
-     "ru": "Над рекой мост."
+     "ru": "Над рекой мост.",
+     "marked": "There's a bridge [over] the river."
     },
     {
      "en": "The cat is under the bed.",
-     "ru": "Кошка под кроватью."
+     "ru": "Кошка под кроватью.",
+     "marked": "The cat is [under] the bed."
     },
     {
      "en": "Put a blanket over him.",
-     "ru": "Укрой его одеялом."
+     "ru": "Укрой его одеялом.",
+     "marked": "Put a blanket [over] him."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv088c",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "C",
    "title": "over / under с числами",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You must be over 18.",
-     "ru": "Вам должно быть больше 18 лет."
+     "ru": "Вам должно быть больше 18 лет.",
+     "marked": "You must be [over] 18."
     },
     {
      "en": "It costs under $50.",
-     "ru": "Это стоит меньше 50 долларов."
+     "ru": "Это стоит меньше 50 долларов.",
+     "marked": "It costs [under] $50."
     },
     {
      "en": "Over 100 people came.",
-     "ru": "Пришло более 100 человек."
+     "ru": "Пришло более 100 человек.",
+     "marked": "[Over] 100 people came."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv088d",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "D",
    "title": "across / through / along",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "We walked across the street.",
-     "ru": "Мы перешли улицу."
+     "ru": "Мы перешли улицу.",
+     "marked": "We walked [across] the street."
     },
     {
      "en": "The train went through a tunnel.",
-     "ru": "Поезд прошёл через туннель."
+     "ru": "Поезд прошёл через туннель.",
+     "marked": "The train went [through] a tunnel."
     },
     {
      "en": "They walked along the beach.",
-     "ru": "Они шли вдоль пляжа."
+     "ru": "Они шли вдоль пляжа.",
+     "marked": "They walked [along] the beach."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv088e",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "E",
    "title": "past / over / round",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "We drove past your house.",
-     "ru": "Мы проехали мимо твоего дома."
+     "ru": "Мы проехали мимо твоего дома.",
+     "marked": "We drove [past] your house."
     },
     {
      "en": "He jumped over the fence.",
-     "ru": "Он перепрыгнул через забор."
+     "ru": "Он перепрыгнул через забор.",
+     "marked": "He jumped [over] the fence."
     },
     {
      "en": "We walked around the lake.",
-     "ru": "Мы обошли озеро."
+     "ru": "Мы обошли озеро.",
+     "marked": "We walked [around] the lake."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv088f",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "F",
    "title": "towards / up / down",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "She ran towards me.",
-     "ru": "Она побежала ко мне."
+     "ru": "Она побежала ко мне.",
+     "marked": "She ran [towards] me."
     },
     {
      "en": "Go up the stairs.",
-     "ru": "Поднимись по лестнице."
+     "ru": "Поднимись по лестнице.",
+     "marked": "Go [up] the stairs."
     },
     {
      "en": "Walk down the street.",
-     "ru": "Иди по улице."
+     "ru": "Иди по улице.",
+     "marked": "Walk [down] the street."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv088g",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "G",
    "title": "Сложные предлоги",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "Park in front of the house.",
-     "ru": "Припаркуйся перед домом."
+     "ru": "Припаркуйся перед домом.",
+     "marked": "Park [in] front [of] the house."
     },
     {
      "en": "She sat next to me.",
-     "ru": "Она села рядом со мной."
+     "ru": "Она села рядом со мной.",
+     "marked": "She sat [next to] me."
     },
     {
      "en": "I'll have tea instead of coffee.",
-     "ru": "Я буду чай вместо кофе."
+     "ru": "Я буду чай вместо кофе.",
+     "marked": "I'll have tea instead [of] coffee."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv088h",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "H",
    "title": "Предлог в конце вопроса и придаточного",
    "level": "B2",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "What are you waiting for?",
-     "ru": "Чего ты ждёшь?"
+     "ru": "Чего ты ждёшь?",
+     "marked": "What are you waiting for?"
     },
     {
      "en": "Who did you go with?",
-     "ru": "С кем ты ходил?"
+     "ru": "С кем ты ходил?",
+     "marked": "Who did you go with?"
     },
     {
      "en": "That's the girl I told you about.",
-     "ru": "Это та девушка, о которой я тебе рассказывал."
+     "ru": "Это та девушка, о которой я тебе рассказывал.",
+     "marked": "That's the girl I told you about."
     }
    ],
    "note": null,
@@ -329,6 +414,8 @@
   },
   {
    "id": "adv088i",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "I",
    "title": "Предлог после пассива и инфинитива",
    "level": "B2",
@@ -337,15 +424,18 @@
    "examples": [
     {
      "en": "The kids are well looked after.",
-     "ru": "О детях хорошо заботятся."
+     "ru": "О детях хорошо заботятся.",
+     "marked": "The kids are well looked [after]."
     },
     {
      "en": "I need something to write with.",
-     "ru": "Мне нужно чем-нибудь писать."
+     "ru": "Мне нужно чем-нибудь писать.",
+     "marked": "I need something to write [with]."
     },
     {
      "en": "She has nobody to talk to.",
-     "ru": "Ей не с кем поговорить."
+     "ru": "Ей не с кем поговорить.",
+     "marked": "She has nobody to talk [to]."
     }
    ],
    "note": null,
@@ -369,6 +459,8 @@
   },
   {
    "id": "adv088j",
+   "kind": "card",
+   "topic": "adv088",
    "letter": "J",
    "title": "across или over",
    "level": "B2",
@@ -377,15 +469,18 @@
    "examples": [
     {
      "en": "We climbed over the wall.",
-     "ru": "Мы перелезли через стену."
+     "ru": "Мы перелезли через стену.",
+     "marked": "We climbed [over] the wall."
     },
     {
      "en": "They walked across the field.",
-     "ru": "Они прошли через поле."
+     "ru": "Они прошли через поле.",
+     "marked": "They walked [across] the field."
     },
     {
      "en": "She's travelled all over the world.",
-     "ru": "Она объездила весь мир."
+     "ru": "Она объездила весь мир.",
+     "marked": "She's travelled all [over] the world."
     }
    ],
    "note": null,

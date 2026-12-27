@@ -6,9 +6,56 @@
  "en": "passive (3)",
  "section": "passive",
  "file": "06_passive/gu044_passive_3.json",
+ "lesson": {
+  "id": "gu044",
+  "kind": "topic",
+  "title": "Пассив: два дополнения, get",
+  "form": "I was given · get + третья форма",
+  "idea": "«Мне дали», «мне сказали»: начинаем с человека, глагол в пассиве.",
+  "rows": [
+   {
+    "label": "мне дали",
+    "card": "gu044a",
+    "en": "I was given a present.",
+    "marked": "I _was given_ a present.",
+    "ru": "Мне сделали подарок."
+   },
+   {
+    "label": "в разговоре",
+    "card": "gu044b",
+    "en": "Did anyone get hurt?",
+    "marked": "_Did_ anyone _get hurt_?",
+    "ru": "Кто-нибудь пострадал?"
+   },
+   {
+    "label": "устойчивое",
+    "card": "gu044c",
+    "en": "They got married in May.",
+    "marked": "They _got married_ in May.",
+    "ru": "Они поженились в мае."
+   },
+   {
+    "label": "с предлогом",
+    "card": "gu044d",
+    "en": "I don't like being laughed at.",
+    "marked": "I _don't like being laughed_ at.",
+    "ru": "Я не люблю, когда надо мной смеются."
+   }
+  ],
+  "trap": {
+   "text": "✗ To me was told.",
+   "text_marked": "✗ To me was told.",
+   "en": "I was told to wait.",
+   "marked": "I _was told_ to wait.",
+   "ru": "Мне сказали подождать."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu044.png"
+ },
  "cards": [
   {
    "id": "gu044a",
+   "kind": "card",
+   "topic": "gu044",
    "letter": "A",
    "title": "Пассив с двумя дополнениями",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I was given a present.",
-     "ru": "Мне сделали подарок."
+     "ru": "Мне сделали подарок.",
+     "marked": "I _was given_ a present."
     },
     {
      "en": "She was offered a job.",
-     "ru": "Ей предложили работу."
+     "ru": "Ей предложили работу.",
+     "marked": "She _was offered_ a job."
     },
     {
      "en": "We were told to wait.",
-     "ru": "Нам сказали подождать."
+     "ru": "Нам сказали подождать.",
+     "marked": "We _were told_ to wait."
     }
    ],
    "note": "По-русски «мне сказали», по-английски I was told (не It was told to me).",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu044b",
+   "kind": "card",
+   "topic": "gu044",
    "letter": "B",
    "title": "get вместо be: разговорный пассив",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He got fired last week.",
-     "ru": "Его уволили на прошлой неделе."
+     "ru": "Его уволили на прошлой неделе.",
+     "marked": "He _got fired_ last week."
     },
     {
      "en": "I get paid on Fridays.",
-     "ru": "Мне платят по пятницам."
+     "ru": "Мне платят по пятницам.",
+     "marked": "I _get paid_ on Fridays."
     },
     {
      "en": "Did anyone get hurt?",
-     "ru": "Кто-нибудь пострадал?"
+     "ru": "Кто-нибудь пострадал?",
+     "marked": "_Did_ anyone _get hurt_?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu044c",
+   "kind": "card",
+   "topic": "gu044",
    "letter": "C",
    "title": "get married / dressed / lost",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "They got married in May.",
-     "ru": "Они поженились в мае."
+     "ru": "Они поженились в мае.",
+     "marked": "They _got married_ in May."
     },
     {
      "en": "Get dressed, we're late!",
-     "ru": "Одевайся, мы опаздываем!"
+     "ru": "Одевайся, мы опаздываем!",
+     "marked": "Get _dressed_, we_'re_ late!"
     },
     {
      "en": "We got lost in the old town.",
-     "ru": "Мы заблудились в старом городе."
+     "ru": "Мы заблудились в старом городе.",
+     "marked": "We _got lost_ in the old town."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu044d",
+   "kind": "card",
+   "topic": "gu044",
    "letter": "D",
    "title": "Пассив с глаголами + предлог",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The kids are looked after by their grandma.",
-     "ru": "За детьми присматривает бабушка."
+     "ru": "За детьми присматривает бабушка.",
+     "marked": "The kids _are looked_ after by their grandma."
     },
     {
      "en": "I don't like being laughed at.",
-     "ru": "Я не люблю, когда надо мной смеются."
+     "ru": "Я не люблю, когда надо мной смеются.",
+     "marked": "I _don't like being laughed_ at."
     },
     {
      "en": "This problem must be dealt with.",
-     "ru": "С этой проблемой нужно разобраться."
+     "ru": "С этой проблемой нужно разобраться.",
+     "marked": "This problem _must be dealt_ with."
     }
    ],
    "note": null,

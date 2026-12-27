@@ -6,9 +6,56 @@
  "en": "phrasal verbs (8)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu144_phrasal_8_up.json",
+ "lesson": {
+  "id": "gu144",
+  "kind": "topic",
+  "title": "Фразовые: up (2)",
+  "form": "up: бросить, выдумать, вырасти",
+  "idea": "Самая загруженная частица: учи по одной фразе.",
+  "rows": [
+   {
+    "label": "сдаться",
+    "card": "gu144a",
+    "en": "Don't give up!",
+    "marked": "Don't _give_ [up]!",
+    "ru": "Не сдавайся!"
+   },
+   {
+    "label": "выдумать",
+    "card": "gu144b",
+    "en": "He made up an excuse.",
+    "marked": "He _made_ [up] an excuse.",
+    "ru": "Он выдумал отговорку."
+   },
+   {
+    "label": "в итоге",
+    "card": "gu144c",
+    "en": "We ended up staying home.",
+    "marked": "We _ended_ [up] staying home.",
+    "ru": "В итоге мы остались дома."
+   },
+   {
+    "label": "придумать",
+    "card": "gu144e",
+    "en": "Who came up with this idea?",
+    "marked": "Who _came_ [up with] this idea?",
+    "ru": "Кто это придумал?"
+   }
+  ],
+  "trap": {
+   "text": "make up — и выдумать, и помириться.",
+   "text_marked": "make up — и выдумать, и помириться.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu144.png"
+ },
  "cards": [
   {
    "id": "gu144a",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "A",
    "title": "give up: бросить, сдаться",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Don't give up!",
-     "ru": "Не сдавайся!"
+     "ru": "Не сдавайся!",
+     "marked": "Don't _give_ [up]!"
     },
     {
      "en": "He gave up smoking.",
-     "ru": "Он бросил курить."
+     "ru": "Он бросил курить.",
+     "marked": "He _gave_ [up] smoking."
     },
     {
      "en": "I give up — what's the answer?",
-     "ru": "Сдаюсь — какой ответ?"
+     "ru": "Сдаюсь — какой ответ?",
+     "marked": "I _give_ [up] — what's the answer?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu144b",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "B",
    "title": "make up: выдумать, помириться, восполнить",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He made up an excuse.",
-     "ru": "Он выдумал отговорку."
+     "ru": "Он выдумал отговорку.",
+     "marked": "He _made_ [up] an excuse."
     },
     {
      "en": "They had a fight but made up.",
-     "ru": "Они поссорились, но помирились."
+     "ru": "Они поссорились, но помирились.",
+     "marked": "They had a fight but _made_ [up]."
     },
     {
      "en": "How can I make up for it?",
-     "ru": "Как мне это загладить?"
+     "ru": "Как мне это загладить?",
+     "marked": "How can I _make_ [up for] it?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu144c",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "C",
    "title": "end up / grow up / mix up",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "We ended up staying home.",
-     "ru": "В итоге мы остались дома."
+     "ru": "В итоге мы остались дома.",
+     "marked": "We _ended_ [up] staying home."
     },
     {
      "en": "Where did you grow up?",
-     "ru": "Где ты вырос?"
+     "ru": "Где ты вырос?",
+     "marked": "Where did you _grow_ [up]?"
     },
     {
      "en": "I always mix up their names.",
-     "ru": "Я вечно путаю их имена."
+     "ru": "Я вечно путаю их имена.",
+     "marked": "I always _mix_ [up] their names."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu144d",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "D",
    "title": "look up / put up / keep up",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Look it up online.",
-     "ru": "Посмотри в интернете."
+     "ru": "Посмотри в интернете.",
+     "marked": "_Look_ it [up] online."
     },
     {
      "en": "I can't put up with him.",
-     "ru": "Я его не выношу."
+     "ru": "Я его не выношу.",
+     "marked": "I can't _put_ [up with] him."
     },
     {
      "en": "Slow down, I can't keep up!",
-     "ru": "Помедленнее, я не успеваю!"
+     "ru": "Помедленнее, я не успеваю!",
+     "marked": "_Slow_ [down], I can't _keep_ [up]!"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu144e",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "E",
    "title": "come up with: придумать",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I can't come up with anything.",
-     "ru": "Ничего не могу придумать."
+     "ru": "Ничего не могу придумать.",
+     "marked": "I can't _come_ [up with] anything."
     },
     {
      "en": "Who came up with this idea?",
-     "ru": "Кто это придумал?"
+     "ru": "Кто это придумал?",
+     "marked": "Who _came_ [up with] this idea?"
     },
     {
      "en": "We need to come up with a plan.",
-     "ru": "Нам нужно придумать план."
+     "ru": "Нам нужно придумать план.",
+     "marked": "We need to _come_ [up with] a plan."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu144f",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "F",
    "title": "cheer up, break up, save up, hold up",
    "level": "B1",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "Cheer up! It's not so bad.",
-     "ru": "Не грусти! Всё не так плохо."
+     "ru": "Не грусти! Всё не так плохо.",
+     "marked": "_Cheer_ [up]! It's not so bad."
     },
     {
      "en": "They broke up last month.",
-     "ru": "Они расстались в прошлом месяце."
+     "ru": "Они расстались в прошлом месяце.",
+     "marked": "They _broke_ [up] last month."
     },
     {
      "en": "I'm saving up for a new laptop.",
-     "ru": "Я коплю на новый ноутбук."
+     "ru": "Я коплю на новый ноутбук.",
+     "marked": "I'm _saving_ [up for] a new laptop."
     },
     {
      "en": "Sorry, I was held up at work.",
-     "ru": "Извини, меня задержали на работе."
+     "ru": "Извини, меня задержали на работе.",
+     "marked": "Sorry, I was _held_ [up at] work."
     }
    ],
    "note": null,
@@ -257,6 +333,8 @@
   },
   {
    "id": "gu144g",
+   "kind": "card",
+   "topic": "gu144",
    "letter": "G",
    "title": "tear up, blow up, beat up, do up",
    "level": "B2",
@@ -265,19 +343,23 @@
    "examples": [
     {
      "en": "She tore up the letter.",
-     "ru": "Она порвала письмо."
+     "ru": "Она порвала письмо.",
+     "marked": "She _tore_ [up] the letter."
     },
     {
      "en": "The car blew up.",
-     "ru": "Машина взорвалась."
+     "ru": "Машина взорвалась.",
+     "marked": "The car _blew_ [up]."
     },
     {
      "en": "Do up your coat.",
-     "ru": "Застегни пальто. (брит.)"
+     "ru": "Застегни пальто. (брит.)",
+     "marked": "_Do_ [up] your coat."
     },
     {
      "en": "Help me blow up the balloons.",
-     "ru": "Помоги мне надуть шарики."
+     "ru": "Помоги мне надуть шарики.",
+     "marked": "Help me _blow_ [up] the balloons."
     }
    ],
    "note": null,

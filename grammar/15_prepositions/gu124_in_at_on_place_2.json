@@ -6,9 +6,56 @@
  "en": "in / at / on (2)",
  "section": "preps",
  "file": "15_prepositions/gu124_in_at_on_place_2.json",
+ "lesson": {
+  "id": "gu124",
+  "kind": "topic",
+  "title": "in / at / on: место (2)",
+  "form": "at work · in bed · on Main Street",
+  "idea": "at — чем занят в этом месте. in — внутри стен.",
+  "rows": [
+   {
+    "label": "событие",
+    "card": "gu124a",
+    "en": "I met her at a party.",
+    "marked": "I met her [at] a party.",
+    "ru": "Я познакомился с ней на вечеринке."
+   },
+   {
+    "label": "внутри",
+    "card": "gu124b",
+    "en": "It was cold in the cinema.",
+    "marked": "It was cold [in] the cinema.",
+    "ru": "В кинотеатре было холодно."
+   },
+   {
+    "label": "устойчивое",
+    "card": "gu124c",
+    "en": "He's still in bed.",
+    "marked": "He's still [in] bed.",
+    "ru": "Он ещё в постели."
+   },
+   {
+    "label": "улица",
+    "card": "gu124d",
+    "en": "We live at 25 Oak Road.",
+    "marked": "We live [at] 25 Oak Road.",
+    "ru": "Мы живём на Оук-роуд, 25."
+   }
+  ],
+  "trap": {
+   "text": "at the cinema — смотрю фильм, in the cinema — внутри здания.",
+   "text_marked": "at the cinema — смотрю фильм, in the cinema — внутри здания.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu124.png"
+ },
  "cards": [
   {
    "id": "gu124a",
+   "kind": "card",
+   "topic": "gu124",
    "letter": "A",
    "title": "at — у мероприятий и мест работы",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I met her at a party.",
-     "ru": "Я познакомился с ней на вечеринке."
+     "ru": "Я познакомился с ней на вечеринке.",
+     "marked": "I met her [at] a party."
     },
     {
      "en": "She's at work.",
-     "ru": "Она на работе."
+     "ru": "Она на работе.",
+     "marked": "She's [at] work."
     },
     {
      "en": "We were at the airport for hours.",
-     "ru": "Мы провели в аэропорту несколько часов."
+     "ru": "Мы провели в аэропорту несколько часов.",
+     "marked": "We were [at] the airport for hours."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu124b",
+   "kind": "card",
+   "topic": "gu124",
    "letter": "B",
    "title": "in / at со зданием",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "We were at the cinema last night.",
-     "ru": "Вчера вечером мы были в кино."
+     "ru": "Вчера вечером мы были в кино.",
+     "marked": "We were [at] the cinema last night."
     },
     {
      "en": "It was cold in the cinema.",
-     "ru": "В кинотеатре было холодно."
+     "ru": "В кинотеатре было холодно.",
+     "marked": "It was cold [in] the cinema."
     },
     {
      "en": "I'm at the bank. / There were ten people in the bank.",
-     "ru": "Я в банке. / В банке было десять человек."
+     "ru": "Я в банке. / В банке было десять человек.",
+     "marked": "I'm [at] the bank. / There were ten people [in] the bank."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu124c",
+   "kind": "card",
+   "topic": "gu124",
    "letter": "C",
    "title": "at home, at sea, in bed, in hospital",
    "level": "A2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "Stay at home.",
-     "ru": "Оставайся дома."
+     "ru": "Оставайся дома.",
+     "marked": "Stay [at] home."
     },
     {
      "en": "He's still in bed.",
-     "ru": "Он ещё в постели."
+     "ru": "Он ещё в постели.",
+     "marked": "He's still [in] bed."
     },
     {
      "en": "They were at sea for a month.",
-     "ru": "Они месяц были в море."
+     "ru": "Они месяц были в море.",
+     "marked": "They were [at] sea for a month."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "gu124d",
+   "kind": "card",
+   "topic": "gu124",
    "letter": "D",
    "title": "at / in с адресом",
    "level": "B1",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "She lives on Main Street.",
-     "ru": "Она живёт на Мейн-стрит."
+     "ru": "Она живёт на Мейн-стрит.",
+     "marked": "She lives [on] Main Street."
     },
     {
      "en": "We live at 25 Oak Road.",
-     "ru": "Мы живём на Оук-роуд, 25."
+     "ru": "Мы живём на Оук-роуд, 25.",
+     "marked": "We live [at] 25 Oak Road."
     },
     {
      "en": "The shop is on Fifth Avenue.",
-     "ru": "Магазин на Пятой авеню."
+     "ru": "Магазин на Пятой авеню.",
+     "marked": "The shop is [on] Fifth Avenue."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu124e",
+   "kind": "card",
+   "topic": "gu124",
    "letter": "E",
    "title": "in a line, in the sky, in the country",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "We waited in line for an hour.",
-     "ru": "Мы час стояли в очереди."
+     "ru": "Мы час стояли в очереди.",
+     "marked": "We waited [in] line for an hour."
     },
     {
      "en": "There wasn't a cloud in the sky.",
-     "ru": "На небе не было ни облачка."
+     "ru": "На небе не было ни облачка.",
+     "marked": "There wasn't a cloud [in] the sky."
     },
     {
      "en": "They live in the country.",
-     "ru": "Они живут за городом."
+     "ru": "Они живут за городом.",
+     "marked": "They live [in] the country."
     }
    ],
    "note": null,

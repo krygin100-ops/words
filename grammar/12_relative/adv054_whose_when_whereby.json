@@ -6,9 +6,56 @@
  "en": "whose / when / whereby",
  "section": "relative",
  "file": "12_relative/adv054_whose_when_whereby.json",
+ "lesson": {
+  "id": "adv054",
+  "kind": "topic",
+  "title": "whose, when, whereby и другие",
+  "form": "whose · the reason · where",
+  "idea": "where или предлог в конце, но не оба сразу.",
+  "rows": [
+   {
+    "label": "с предлогом",
+    "card": "adv054d",
+    "en": "This is the house I grew up in.",
+    "marked": "This is the house I grew up in.",
+    "ru": "Это дом, в котором я вырос."
+   },
+   {
+    "label": "с where",
+    "card": "adv054d",
+    "en": "This is the house where I grew up.",
+    "marked": "This is the house [where] I grew up.",
+    "ru": "Это дом, где я вырос."
+   },
+   {
+    "label": "день",
+    "card": "adv054c",
+    "en": "The day (that) I left was cold.",
+    "marked": "[The day] ([that]) I left was cold.",
+    "ru": "День, когда я уехал, был холодным."
+   },
+   {
+    "label": "чьи",
+    "card": "adv054a",
+    "en": "A tree whose leaves turn red.",
+    "marked": "A tree [whose] leaves turn red.",
+    "ru": "Дерево, листья которого краснеют."
+   }
+  ],
+  "trap": {
+   "text": "✗ where I grew up in.",
+   "text_marked": "✗ where I grew up in.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv054.png"
+ },
  "cards": [
   {
    "id": "adv054a",
+   "kind": "card",
+   "topic": "adv054",
    "letter": "A",
    "title": "whose о предметах",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's a company whose products are sold worldwide.",
-     "ru": "Это компания, чья продукция продаётся по всему миру."
+     "ru": "Это компания, чья продукция продаётся по всему миру.",
+     "marked": "It's a company [whose] products are sold worldwide."
     },
     {
      "en": "The house whose roof was damaged is for sale.",
-     "ru": "Дом с повреждённой крышей продаётся."
+     "ru": "Дом с повреждённой крышей продаётся.",
+     "marked": "The house [whose] roof was damaged is for sale."
     },
     {
      "en": "A tree whose leaves turn red.",
-     "ru": "Дерево, листья которого краснеют."
+     "ru": "Дерево, листья которого краснеют.",
+     "marked": "A tree [whose] leaves turn red."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv054b",
+   "kind": "card",
+   "topic": "adv054",
    "letter": "B",
    "title": "of which вместо whose",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The house, the roof of which was damaged, is for sale.",
-     "ru": "Дом, крыша которого повреждена, продаётся."
+     "ru": "Дом, крыша которого повреждена, продаётся.",
+     "marked": "The house, the roof [of which] was damaged, is for sale."
     },
     {
      "en": "A book, the title of which I forget, …",
-     "ru": "Книга, название которой я забыл…"
+     "ru": "Книга, название которой я забыл…",
+     "marked": "A book, the title [of which] I forget, …"
     },
     {
      "en": "The project, the aim of which is clear, …",
-     "ru": "Проект, цель которого ясна…"
+     "ru": "Проект, цель которого ясна…",
+     "marked": "The project, the aim [of which] is clear, …"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv054c",
+   "kind": "card",
+   "topic": "adv054",
    "letter": "C",
    "title": "Придаточное с where / when / why — без связки",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "That's the place (that) we met.",
-     "ru": "Это то место, где мы познакомились."
+     "ru": "Это то место, где мы познакомились.",
+     "marked": "[That]'s the place ([that]) we met."
     },
     {
      "en": "The day (that) I left was cold.",
-     "ru": "День, когда я уехал, был холодным."
+     "ru": "День, когда я уехал, был холодным.",
+     "marked": "[The day] ([that]) I left was cold."
     },
     {
      "en": "The reason (that) I called is…",
-     "ru": "Я звоню вот почему…"
+     "ru": "Я звоню вот почему…",
+     "marked": "[The reason] ([that]) I called is…"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv054d",
+   "kind": "card",
+   "topic": "adv054",
    "letter": "D",
    "title": "where + предлог — ошибка",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "This is the house where I grew up.",
-     "ru": "Это дом, где я вырос."
+     "ru": "Это дом, где я вырос.",
+     "marked": "This is the house [where] I grew up."
     },
     {
      "en": "This is the house I grew up in.",
-     "ru": "То же."
+     "ru": "Это дом, в котором я вырос.",
+     "marked": "This is the house I grew up in."
     },
     {
      "en": "✗ the house where I grew up in",
-     "ru": "ошибка"
+     "ru": "ошибка",
+     "marked": "✗ the house where I grew up in"
     }
    ],
    "note": null,
@@ -154,6 +219,10 @@
     {
      "ru": "Это дом, где я вырос.",
      "en": "This is the house where I grew up."
+    },
+    {
+     "ru": "Это дом, в котором я вырос.",
+     "en": "This is the house I grew up in."
     }
    ],
    "memory": null,
@@ -161,6 +230,8 @@
   },
   {
    "id": "adv054e",
+   "kind": "card",
+   "topic": "adv054",
    "letter": "E",
    "title": "whereby, in which",
    "level": "C1",
@@ -169,15 +240,18 @@
    "examples": [
     {
      "en": "A system whereby workers share profits.",
-     "ru": "Система, при которой работники делят прибыль."
+     "ru": "Система, при которой работники делят прибыль.",
+     "marked": "A system whereby workers share profits."
     },
     {
      "en": "The way in which he spoke was rude.",
-     "ru": "То, как он говорил, было грубо."
+     "ru": "То, как он говорил, было грубо.",
+     "marked": "[The way] [in which] he spoke was rude."
     },
     {
      "en": "A situation in which nobody wins.",
-     "ru": "Ситуация, в которой никто не выигрывает."
+     "ru": "Ситуация, в которой никто не выигрывает.",
+     "marked": "A situation [in which] nobody wins."
     }
    ],
    "note": null,

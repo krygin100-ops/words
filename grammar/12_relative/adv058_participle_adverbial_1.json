@@ -6,9 +6,49 @@
  "en": "participle clauses (1)",
  "section": "relative",
  "file": "12_relative/adv058_participle_adverbial_1.json",
+ "lesson": {
+  "id": "adv058",
+  "kind": "topic",
+  "title": "Причастные обороты вместо придаточных (1)",
+  "form": "Feeling ill, … · Seen from above, …",
+  "idea": "-ing — сам делает. Третья форма — с ним делают.",
+  "rows": [
+   {
+    "label": "с ним",
+    "card": "adv058a",
+    "en": "Seen from above, the city looks tiny.",
+    "marked": "Seen from above, the city looks tiny.",
+    "ru": "Сверху город выглядит крошечным."
+   },
+   {
+    "label": "сам",
+    "card": "adv058b",
+    "en": "Arriving late, we missed the start.",
+    "marked": "_Arriving_ late, we missed the start.",
+    "ru": "Опоздав, мы пропустили начало."
+   },
+   {
+    "label": "потому что",
+    "card": "adv058c",
+    "en": "Feeling ill, she stayed home.",
+    "marked": "_Feeling_ ill, she stayed home.",
+    "ru": "Чувствуя себя плохо, она осталась дома."
+   }
+  ],
+  "trap": {
+   "text": "Человек в обеих частях один и тот же.",
+   "text_marked": "Человек в обеих частях один и тот же.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv058.png"
+ },
  "cards": [
   {
    "id": "adv058a",
+   "kind": "card",
+   "topic": "adv058",
    "letter": "A",
    "title": "Причастный оборот вместо if / because",
    "level": "C1",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Looked after well, the plant will live for years.",
-     "ru": "При хорошем уходе растение проживёт годы."
+     "ru": "При хорошем уходе растение проживёт годы.",
+     "marked": "Looked after well, the plant will live for years."
     },
     {
      "en": "Knowing him, he'll be late.",
-     "ru": "Насколько я его знаю, он опоздает."
+     "ru": "Насколько я его знаю, он опоздает.",
+     "marked": "_Knowing_ him, he'll be late."
     },
     {
      "en": "Seen from above, the city looks tiny.",
-     "ru": "Сверху город выглядит крошечным."
+     "ru": "Сверху город выглядит крошечным.",
+     "marked": "Seen from above, the city looks tiny."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv058b",
+   "kind": "card",
+   "topic": "adv058",
    "letter": "B",
    "title": "Подлежащее оборота = подлежащее предложения",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "Arriving late, we missed the start.",
-     "ru": "Опоздав, мы пропустили начало."
+     "ru": "Опоздав, мы пропустили начало.",
+     "marked": "_Arriving_ late, we missed the start."
     },
     {
      "en": "Driving to work, I heard the news.",
-     "ru": "По дороге на работу, за рулём, я услышал новость."
+     "ru": "По дороге на работу, за рулём, я услышал новость.",
+     "marked": "_Driving_ to work, I heard the news."
     },
     {
      "en": "✗ Driving to work, the news came on.",
-     "ru": "ошибка: новость не вела машину"
+     "ru": "ошибка: новость не вела машину",
+     "marked": "✗ Driving to work, the news came on."
     }
    ],
    "note": null,
@@ -85,6 +133,8 @@
   },
   {
    "id": "adv058c",
+   "kind": "card",
+   "topic": "adv058",
    "letter": "C",
    "title": "-ing или having V3",
    "level": "C1",
@@ -93,15 +143,18 @@
    "examples": [
     {
      "en": "Feeling ill, she stayed home.",
-     "ru": "Чувствуя себя плохо, она осталась дома."
+     "ru": "Чувствуя себя плохо, она осталась дома.",
+     "marked": "_Feeling_ ill, she stayed home."
     },
     {
      "en": "Having finished the report, she went home.",
-     "ru": "Закончив отчёт, она пошла домой."
+     "ru": "Закончив отчёт, она пошла домой.",
+     "marked": "_Having_ finished the report, she went home."
     },
     {
      "en": "Having seen the film, I didn't want to read the book.",
-     "ru": "Посмотрев фильм, я не захотел читать книгу."
+     "ru": "Посмотрев фильм, я не захотел читать книгу.",
+     "marked": "_Having_ seen the film, I didn't want _to read_ the book."
     }
    ],
    "note": null,

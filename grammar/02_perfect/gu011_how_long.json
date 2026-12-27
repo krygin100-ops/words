@@ -6,9 +6,56 @@
  "en": "How long …?",
  "section": "perfect",
  "file": "02_perfect/gu011_how_long.json",
+ "lesson": {
+  "id": "gu011",
+  "kind": "topic",
+  "title": "How long have you (been)…?",
+  "form": "How long + have you (been)…?",
+  "idea": "«Уже сколько» по-английски Perfect, хотя по-русски настоящее время.",
+  "rows": [
+   {
+    "label": "уже 2 часа",
+    "card": "gu011a",
+    "en": "We've been talking for ages.",
+    "marked": "We_'ve been talking_ [for ages].",
+    "ru": "Мы болтаем целую вечность."
+   },
+   {
+    "label": "знакомы",
+    "card": "gu011b",
+    "en": "How long have you known each other?",
+    "marked": "[How long] _have_ you _known_ each other?",
+    "ru": "Сколько вы уже знакомы?"
+   },
+   {
+    "label": "давно не",
+    "card": "gu011c",
+    "en": "I haven't seen him for ages.",
+    "marked": "I _haven't seen_ him [for ages].",
+    "ru": "Я сто лет его не видел."
+   },
+   {
+    "label": "жил раньше",
+    "card": "gu011d",
+    "en": "How long did you live in Moscow?",
+    "marked": "[How long] _did_ you _live_ in Moscow?",
+    "ru": "Сколько ты прожил в Москве (раньше)?"
+   }
+  ],
+  "trap": {
+   "text": "✗ I'm here for two hours.",
+   "text_marked": "✗ I'm here for two hours.",
+   "en": "I've been here for two hours.",
+   "marked": "I_'ve been_ here [for two hours].",
+   "ru": "Я здесь уже два часа."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu011.png"
+ },
  "cards": [
   {
    "id": "gu011a",
+   "kind": "card",
+   "topic": "gu011",
    "letter": "A",
    "title": "Как долго: «уже» = Present Perfect",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've been here for two hours.",
-     "ru": "Я здесь уже два часа."
+     "ru": "Я здесь уже два часа.",
+     "marked": "I_'ve been_ here [for two hours]."
     },
     {
      "en": "How long have you been married?",
-     "ru": "Сколько вы уже женаты?"
+     "ru": "Сколько вы уже женаты?",
+     "marked": "[How long] _have_ you _been married_?"
     },
     {
      "en": "We've been talking for ages.",
-     "ru": "Мы болтаем целую вечность."
+     "ru": "Мы болтаем целую вечность.",
+     "marked": "We_'ve been talking_ [for ages]."
     }
    ],
    "note": "Ошибка: I'm here for two hours / I know her for years.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu011b",
+   "kind": "card",
+   "topic": "gu011",
    "letter": "B",
    "title": "How long have you known…?",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "How long have you known each other?",
-     "ru": "Сколько вы уже знакомы?"
+     "ru": "Сколько вы уже знакомы?",
+     "marked": "[How long] _have_ you _known_ each other?"
     },
     {
      "en": "How long have you had this cough?",
-     "ru": "Сколько у тебя этот кашель?"
+     "ru": "Сколько у тебя этот кашель?",
+     "marked": "[How long] _have_ you _had_ this cough?"
     },
     {
      "en": "I've had this jacket since school.",
-     "ru": "Эта куртка у меня со школы."
+     "ru": "Эта куртка у меня со школы.",
+     "marked": "I_'ve had_ this jacket [since school]."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu011c",
+   "kind": "card",
+   "topic": "gu011",
    "letter": "C",
    "title": "Не делал уже давно",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I haven't seen him for ages.",
-     "ru": "Я сто лет его не видел."
+     "ru": "Я сто лет его не видел.",
+     "marked": "I _haven't seen_ him [for ages]."
     },
     {
      "en": "She hasn't called since Monday.",
-     "ru": "Она не звонила с понедельника."
+     "ru": "Она не звонила с понедельника.",
+     "marked": "She _hasn't called_ [since Monday]."
     },
     {
      "en": "We haven't had a holiday for two years.",
-     "ru": "У нас два года не было отпуска."
+     "ru": "У нас два года не было отпуска.",
+     "marked": "We _haven't had_ a holiday [for two years]."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu011d",
+   "kind": "card",
+   "topic": "gu011",
    "letter": "D",
    "title": "How long … ? в прошлом",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "How long have you lived in Moscow?",
-     "ru": "Сколько ты живёшь в Москве?"
+     "ru": "Сколько ты живёшь в Москве?",
+     "marked": "[How long] _have_ you _lived_ in Moscow?"
     },
     {
      "en": "How long did you live in Moscow?",
-     "ru": "Сколько ты прожил в Москве (раньше)?"
+     "ru": "Сколько ты прожил в Москве (раньше)?",
+     "marked": "[How long] _did_ you _live_ in Moscow?"
     },
     {
      "en": "I worked there for three years, then left.",
-     "ru": "Я проработал там три года, потом ушёл."
+     "ru": "Я проработал там три года, потом ушёл.",
+     "marked": "I _worked_ there [for three years], then _left_."
     }
    ],
    "note": null,

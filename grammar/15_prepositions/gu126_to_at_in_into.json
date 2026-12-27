@@ -6,9 +6,56 @@
  "en": "to / at / in / into",
  "section": "preps",
  "file": "15_prepositions/gu126_to_at_in_into.json",
+ "lesson": {
+  "id": "gu126",
+  "kind": "topic",
+  "title": "to, at, in, into",
+  "form": "to · home · arrive in / at",
+  "idea": "Куда — to. Кроме home: оно само по себе «домой».",
+  "rows": [
+   {
+    "label": "куда",
+    "card": "gu126a",
+    "en": "We flew to Miami.",
+    "marked": "We flew [to] Miami.",
+    "ru": "Мы полетели в Майами."
+   },
+   {
+    "label": "домой",
+    "card": "gu126b",
+    "en": "I'm going home.",
+    "marked": "I'm going [home].",
+    "ru": "Я иду домой."
+   },
+   {
+    "label": "arrive",
+    "card": "gu126c",
+    "en": "We arrived in London at night.",
+    "marked": "We arrived [in] London [at] night.",
+    "ru": "Мы прибыли в Лондон ночью."
+   },
+   {
+    "label": "бывал",
+    "card": "gu126f",
+    "en": "Welcome to Moscow!",
+    "marked": "Welcome [to] Moscow!",
+    "ru": "Добро пожаловать в Москву!"
+   }
+  ],
+  "trap": {
+   "text": "✗ arrive to.",
+   "text_marked": "✗ arrive to.",
+   "en": "arrive in London, at the hotel",
+   "marked": "arrive [in] London, [at] the hotel",
+   "ru": "приехать в Лондон, в отель"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu126.png"
+ },
  "cards": [
   {
    "id": "gu126a",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "A",
    "title": "to — направление",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm going to the gym.",
-     "ru": "Я иду в зал."
+     "ru": "Я иду в зал.",
+     "marked": "I'm going [to] the gym."
     },
     {
      "en": "We flew to Miami.",
-     "ru": "Мы полетели в Майами."
+     "ru": "Мы полетели в Майами.",
+     "marked": "We flew [to] Miami."
     },
     {
      "en": "When did you move to Texas?",
-     "ru": "Когда ты переехал в Техас?"
+     "ru": "Когда ты переехал в Техас?",
+     "marked": "When did you move [to] Texas?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu126b",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "B",
    "title": "home — без to",
    "level": "A1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm going home.",
-     "ru": "Я иду домой."
+     "ru": "Я иду домой.",
+     "marked": "I'm going [home]."
     },
     {
      "en": "What time did you get home?",
-     "ru": "Во сколько ты пришёл домой?"
+     "ru": "Во сколько ты пришёл домой?",
+     "marked": "What time did you get [home]?"
     },
     {
      "en": "Come home early.",
-     "ru": "Приходи домой пораньше."
+     "ru": "Приходи домой пораньше.",
+     "marked": "Come [home] early."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu126c",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "C",
    "title": "arrive in / at — не to",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "We arrived in London at night.",
-     "ru": "Мы прибыли в Лондон ночью."
+     "ru": "Мы прибыли в Лондон ночью.",
+     "marked": "We arrived [in] London [at] night."
     },
     {
      "en": "She arrived at the hotel late.",
-     "ru": "Она приехала в отель поздно."
+     "ru": "Она приехала в отель поздно.",
+     "marked": "She arrived [at] the hotel late."
     },
     {
      "en": "What time did you arrive at work?",
-     "ru": "Во сколько ты пришёл на работу?"
+     "ru": "Во сколько ты пришёл на работу?",
+     "marked": "What time did you arrive [at] work?"
     }
    ],
    "note": "Ошибка: arrive to London.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu126d",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "D",
    "title": "into / out of — внутрь / наружу",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She went into the shop.",
-     "ru": "Она зашла в магазин."
+     "ru": "Она зашла в магазин.",
+     "marked": "She went [into] the shop."
     },
     {
      "en": "Get into the car.",
-     "ru": "Садись в машину."
+     "ru": "Садись в машину.",
+     "marked": "Get [into] the car."
     },
     {
      "en": "He jumped out of the window.",
-     "ru": "Он выпрыгнул из окна."
+     "ru": "Он выпрыгнул из окна.",
+     "marked": "He jumped [out of] the window."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu126e",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "E",
    "title": "get on / off, get in / out",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Get off the bus at the next stop.",
-     "ru": "Выходи из автобуса на следующей остановке."
+     "ru": "Выходи из автобуса на следующей остановке.",
+     "marked": "Get [off] the bus at the next stop."
     },
     {
      "en": "She got out of the taxi.",
-     "ru": "Она вышла из такси."
+     "ru": "Она вышла из такси.",
+     "marked": "She got [out of] the taxi."
     },
     {
      "en": "We got on the plane.",
-     "ru": "Мы сели в самолёт."
+     "ru": "Мы сели в самолёт.",
+     "marked": "We got [on] the plane."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu126f",
+   "kind": "card",
+   "topic": "gu126",
    "letter": "F",
    "title": "been to, a trip to, welcome to",
    "level": "A2",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "Have you ever been to London?",
-     "ru": "Ты когда-нибудь был в Лондоне?"
+     "ru": "Ты когда-нибудь был в Лондоне?",
+     "marked": "Have you ever been [to] London?"
     },
     {
      "en": "Welcome to Moscow!",
-     "ru": "Добро пожаловать в Москву!"
+     "ru": "Добро пожаловать в Москву!",
+     "marked": "Welcome [to] Moscow!"
     },
     {
      "en": "How was your trip to Italy?",
-     "ru": "Как прошла поездка в Италию?"
+     "ru": "Как прошла поездка в Италию?",
+     "marked": "How was your trip [to] Italy?"
     },
     {
      "en": "How do I get to the station?",
-     "ru": "Как мне добраться до вокзала?"
+     "ru": "Как мне добраться до вокзала?",
+     "marked": "How do I get [to] the station?"
     }
    ],
    "note": "Нельзя: I've been in London (= «я жил там какое-то время»). Welcome in — ошибка.",

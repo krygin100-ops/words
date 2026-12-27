@@ -6,9 +6,56 @@
  "en": "it is said / he is said to",
  "section": "passive",
  "file": "06_passive/gu045_it_is_said.json",
+ "lesson": {
+  "id": "gu045",
+  "kind": "topic",
+  "title": "It is said that… / He is said to…",
+  "form": "It is said that · He is said to",
+  "idea": "Говорят, считается: кто именно, неважно.",
+  "rows": [
+   {
+    "label": "говорят",
+    "card": "gu045b",
+    "en": "He is said to be very rich.",
+    "marked": "He _is said to be_ very rich.",
+    "ru": "Говорят, он очень богат."
+   },
+   {
+    "label": "о прошлом",
+    "card": "gu045c",
+    "en": "He is said to have left the country.",
+    "marked": "He _is said to have left_ the country.",
+    "ru": "Говорят, он покинул страну."
+   },
+   {
+    "label": "должен был",
+    "card": "gu045d",
+    "en": "You were supposed to call me!",
+    "marked": "You _were supposed to call_ me!",
+    "ru": "Ты должен был мне позвонить!"
+   },
+   {
+    "label": "нельзя",
+    "card": "gu045e",
+    "en": "I'm not supposed to tell anyone.",
+    "marked": "I_'m not supposed to tell_ anyone.",
+    "ru": "Мне нельзя никому рассказывать."
+   }
+  ],
+  "trap": {
+   "text": "supposed to — «по идее должен», а на деле часто нет.",
+   "text_marked": "supposed to — «по идее должен», а на деле часто нет.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu045.png"
+ },
  "cards": [
   {
    "id": "gu045a",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "A",
    "title": "It is said that…: говорят, что",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It is said that the house is haunted.",
-     "ru": "Говорят, в доме водятся привидения."
+     "ru": "Говорят, в доме водятся привидения.",
+     "marked": "It _is said_ that the house _is haunted_."
     },
     {
      "en": "It is believed that he left the country.",
-     "ru": "Считается, что он покинул страну."
+     "ru": "Считается, что он покинул страну.",
+     "marked": "It _is believed_ that he _left_ the country."
     },
     {
      "en": "It was reported that two people were injured.",
-     "ru": "Сообщалось, что пострадали два человека."
+     "ru": "Сообщалось, что пострадали два человека.",
+     "marked": "It _was reported_ that two people _were injured_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu045b",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "B",
    "title": "He is said to…: о нём говорят, что",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He is said to be very rich.",
-     "ru": "Говорят, он очень богат."
+     "ru": "Говорят, он очень богат.",
+     "marked": "He _is said to be_ very rich."
     },
     {
      "en": "The bridge is thought to be unsafe.",
-     "ru": "Мост считается небезопасным."
+     "ru": "Мост считается небезопасным.",
+     "marked": "The bridge _is thought to be_ unsafe."
     },
     {
      "en": "She is believed to live in Paris.",
-     "ru": "Считается, что она живёт в Париже."
+     "ru": "Считается, что она живёт в Париже.",
+     "marked": "She _is believed to live_ in Paris."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu045c",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "C",
    "title": "is said to have done: о прошлом",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He is said to have left the country.",
-     "ru": "Говорят, он покинул страну."
+     "ru": "Говорят, он покинул страну.",
+     "marked": "He _is said to have left_ the country."
     },
     {
      "en": "The fire is thought to have started in the kitchen.",
-     "ru": "Считается, что пожар начался на кухне."
+     "ru": "Считается, что пожар начался на кухне.",
+     "marked": "The fire _is thought to have started_ in the kitchen."
     },
     {
      "en": "She is believed to have won millions.",
-     "ru": "Считается, что она выиграла миллионы."
+     "ru": "Считается, что она выиграла миллионы.",
+     "marked": "She _is believed to have won_ millions."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu045d",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "D",
    "title": "be supposed to: якобы / должен",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "This restaurant is supposed to be very good.",
-     "ru": "Говорят, этот ресторан очень хороший."
+     "ru": "Говорят, этот ресторан очень хороший.",
+     "marked": "This restaurant _is supposed to be_ very good."
     },
     {
      "en": "You were supposed to call me!",
-     "ru": "Ты должен был мне позвонить!"
+     "ru": "Ты должен был мне позвонить!",
+     "marked": "You _were supposed to call_ me!"
     },
     {
      "en": "What am I supposed to do now?",
-     "ru": "И что мне теперь делать?"
+     "ru": "И что мне теперь делать?",
+     "marked": "What _am_ I _supposed to do_ now?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu045e",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "E",
    "title": "not supposed to: вообще-то нельзя",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "You're not supposed to park here.",
-     "ru": "Здесь вообще-то нельзя парковаться."
+     "ru": "Здесь вообще-то нельзя парковаться.",
+     "marked": "You_'re not supposed to park_ here."
     },
     {
      "en": "I'm not supposed to tell anyone.",
-     "ru": "Мне нельзя никому рассказывать."
+     "ru": "Мне нельзя никому рассказывать.",
+     "marked": "I_'m not supposed to tell_ anyone."
     },
     {
      "en": "You weren't supposed to see that.",
-     "ru": "Ты не должен был это увидеть."
+     "ru": "Ты не должен был это увидеть.",
+     "marked": "You _weren't supposed to see_ that."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu045f",
+   "kind": "card",
+   "topic": "gu045",
    "letter": "F",
    "title": "supposed to be doing: а должен бы сейчас",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I'm supposed to be working.",
-     "ru": "Я вообще-то сейчас работать должен."
+     "ru": "Я вообще-то сейчас работать должен.",
+     "marked": "I_'m supposed to be working_."
     },
     {
      "en": "Aren't you supposed to be sleeping?",
-     "ru": "Разве ты не должен сейчас спать?"
+     "ru": "Разве ты не должен сейчас спать?",
+     "marked": "_Aren't_ you _supposed to be sleeping_?"
     },
     {
      "en": "I'm supposed to be meeting Anna in ten minutes.",
-     "ru": "Через десять минут я должен встретиться с Анной."
+     "ru": "Через десять минут я должен встретиться с Анной.",
+     "marked": "I_'m supposed to be meeting_ Anna in ten minutes."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "singular / plural",
  "section": "articles",
  "file": "10_articles_nouns/gu079_singular_plural.json",
+ "lesson": {
+  "id": "gu079",
+  "kind": "topic",
+  "title": "Единственное и множественное число",
+  "form": "jeans are · news is · people are",
+  "idea": "Вид слова обманывает: смотри, is или are.",
+  "rows": [
+   {
+    "label": "мн. ч.",
+    "card": "gu079a",
+    "en": "My jeans are too tight.",
+    "marked": "My jeans [are] too tight.",
+    "ru": "Мои джинсы слишком тесные."
+   },
+   {
+    "label": "ед. ч.",
+    "card": "gu079b",
+    "en": "The news is good.",
+    "marked": "The news [is] good.",
+    "ru": "Новости хорошие."
+   },
+   {
+    "label": "всегда are",
+    "card": "gu079c",
+    "en": "The police are looking for him.",
+    "marked": "The police [are] looking for him.",
+    "ru": "Полиция его ищет."
+   },
+   {
+    "label": "сумма",
+    "card": "gu079d",
+    "en": "Twenty dollars is too much.",
+    "marked": "Twenty dollars [is] too much.",
+    "ru": "Двадцать долларов — это слишком."
+   }
+  ],
+  "trap": {
+   "text": "✗ The news are.",
+   "text_marked": "✗ The news are.",
+   "en": "The news is good.",
+   "marked": "The news [is] good.",
+   "ru": "Новости хорошие."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu079.png"
+ },
  "cards": [
   {
    "id": "gu079a",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "A",
    "title": "Слова только во мн. ч.",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "My jeans are too tight.",
-     "ru": "Мои джинсы слишком тесные."
+     "ru": "Мои джинсы слишком тесные.",
+     "marked": "My jeans [are] too tight."
     },
     {
      "en": "I need a new pair of glasses.",
-     "ru": "Мне нужны новые очки."
+     "ru": "Мне нужны новые очки.",
+     "marked": "I need a new pair of glasses."
     },
     {
      "en": "Where are the scissors?",
-     "ru": "Где ножницы?"
+     "ru": "Где ножницы?",
+     "marked": "Where [are] the scissors?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu079b",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "B",
    "title": "Слова на -s, но ед. ч.",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The news is good.",
-     "ru": "Новости хорошие."
+     "ru": "Новости хорошие.",
+     "marked": "The news [is] good."
     },
     {
      "en": "Physics is my favourite subject.",
-     "ru": "Физика — мой любимый предмет."
+     "ru": "Физика — мой любимый предмет.",
+     "marked": "Physics [is] my favourite subject."
     },
     {
      "en": "Economics is hard.",
-     "ru": "Экономика — сложный предмет."
+     "ru": "Экономика — сложный предмет.",
+     "marked": "Economics [is] hard."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu079c",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "C",
    "title": "police, people — всегда мн. ч.",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The police are looking for him.",
-     "ru": "Полиция его ищет."
+     "ru": "Полиция его ищет.",
+     "marked": "The police [are] looking for him."
     },
     {
      "en": "People are friendly here.",
-     "ru": "Люди здесь дружелюбные."
+     "ru": "Люди здесь дружелюбные.",
+     "marked": "People [are] friendly here."
     },
     {
      "en": "Cattle are grazing.",
-     "ru": "Пасётся скот."
+     "ru": "Пасётся скот.",
+     "marked": "Cattle [are] grazing."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu079d",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "D",
    "title": "Сумма как одно целое",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Twenty dollars is too much.",
-     "ru": "Двадцать долларов — это слишком."
+     "ru": "Двадцать долларов — это слишком.",
+     "marked": "Twenty dollars [is] too much."
     },
     {
      "en": "Three hours is a long time.",
-     "ru": "Три часа — это долго."
+     "ru": "Три часа — это долго.",
+     "marked": "Three hours [is] a long time."
     },
     {
      "en": "Ten miles is a long way to walk.",
-     "ru": "Десять миль — далеко для пешей прогулки."
+     "ru": "Десять миль — далеко для пешей прогулки.",
+     "marked": "Ten miles [is] a long way to walk."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu079e",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "E",
    "title": "team, family: и так, и так",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "The team is playing well.",
-     "ru": "Команда хорошо играет."
+     "ru": "Команда хорошо играет.",
+     "marked": "The team [is] playing well."
     },
     {
      "en": "My family is huge.",
-     "ru": "У меня огромная семья."
+     "ru": "У меня огромная семья.",
+     "marked": "My family [is] huge."
     },
     {
      "en": "The government has decided…",
-     "ru": "Правительство решило…"
+     "ru": "Правительство решило…",
+     "marked": "The government [has] decided…"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu079f",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "F",
    "title": "person — people",
    "level": "A2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "She's a nice person.",
-     "ru": "Она приятный человек."
+     "ru": "Она приятный человек.",
+     "marked": "She's a nice person."
     },
     {
      "en": "They're nice people.",
-     "ru": "Они приятные люди."
+     "ru": "Они приятные люди.",
+     "marked": "They're nice people."
     },
     {
      "en": "How many people were there?",
-     "ru": "Сколько там было людей?"
+     "ru": "Сколько там было людей?",
+     "marked": "How many people [were] there?"
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu079g",
+   "kind": "card",
+   "topic": "gu079",
    "letter": "G",
    "title": "a series, a means, a species: форма одна",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "It's a great TV series.",
-     "ru": "Это отличный сериал."
+     "ru": "Это отличный сериал.",
+     "marked": "It's a great TV series."
     },
     {
      "en": "There are two new series on Netflix.",
-     "ru": "На Netflix вышло два новых сериала."
+     "ru": "На Netflix вышло два новых сериала.",
+     "marked": "There [are] two new series on Netflix."
     },
     {
      "en": "A bike is a cheap means of transport.",
-     "ru": "Велосипед — дешёвое средство передвижения."
+     "ru": "Велосипед — дешёвое средство передвижения.",
+     "marked": "A bike [is] a cheap means of transport."
     }
    ],
    "note": null,

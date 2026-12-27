@@ -6,9 +6,56 @@
  "en": "Can you…? Would you…?",
  "section": "modals",
  "file": "04_modals/gu037_requests_offers.json",
+ "lesson": {
+  "id": "gu037",
+  "kind": "topic",
+  "title": "Просьбы, предложения, разрешение",
+  "form": "Can I…? · Could you…? · Would you like…?",
+  "idea": "Чем дальше глагол от can, тем вежливее.",
+  "rows": [
+   {
+    "label": "сделай",
+    "card": "gu037a",
+    "en": "Can you pass me the salt?",
+    "marked": "_Can_ you _pass_ me the salt?",
+    "ru": "Передай мне соль."
+   },
+   {
+    "label": "дайте мне",
+    "card": "gu037b",
+    "en": "May I have your name?",
+    "marked": "_May_ I _have_ your name?",
+    "ru": "Позвольте узнать ваше имя."
+   },
+   {
+    "label": "можно?",
+    "card": "gu037c",
+    "en": "May I come in?",
+    "marked": "_May_ I _come_ in?",
+    "ru": "Можно войти?"
+   },
+   {
+    "label": "предлагаю",
+    "card": "gu037d",
+    "en": "Would you like some tea?",
+    "marked": "_Would_ you _like_ some tea?",
+    "ru": "Хотите чаю?"
+   }
+  ],
+  "trap": {
+   "text": "Угощаешь — ✗ Do you like tea?",
+   "text_marked": "Угощаешь — ✗ Do you like tea?",
+   "en": "Would you like some tea?",
+   "marked": "_Would_ you _like_ some tea?",
+   "ru": "Хочешь чаю?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu037.png"
+ },
  "cards": [
   {
    "id": "gu037a",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "A",
    "title": "Просьбы: Can / Could / Would you…?",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Could you open the window, please?",
-     "ru": "Не могли бы вы открыть окно?"
+     "ru": "Не могли бы вы открыть окно?",
+     "marked": "_Could_ you _open_ the window, please?"
     },
     {
      "en": "Can you pass me the salt?",
-     "ru": "Передай мне соль."
+     "ru": "Передай мне соль.",
+     "marked": "_Can_ you _pass_ me the salt?"
     },
     {
      "en": "Would you mind waiting a minute?",
-     "ru": "Не могли бы вы подождать минутку?"
+     "ru": "Не могли бы вы подождать минутку?",
+     "marked": "_Would_ you _mind_ waiting a minute?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu037b",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "B",
    "title": "Просим что-то для себя",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Can I have the bill, please?",
-     "ru": "Можно счёт, пожалуйста?"
+     "ru": "Можно счёт, пожалуйста?",
+     "marked": "_Can_ I _have_ the bill, please?"
     },
     {
      "en": "Could I have a glass of water?",
-     "ru": "Можно мне стакан воды?"
+     "ru": "Можно мне стакан воды?",
+     "marked": "_Could_ I _have_ a glass of water?"
     },
     {
      "en": "May I have your name?",
-     "ru": "Позвольте узнать ваше имя."
+     "ru": "Позвольте узнать ваше имя.",
+     "marked": "_May_ I _have_ your name?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu037c",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "C",
    "title": "Разрешение: Can I…? May I…?",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Can I use your phone?",
-     "ru": "Можно воспользоваться твоим телефоном?"
+     "ru": "Можно воспользоваться твоим телефоном?",
+     "marked": "_Can_ I _use_ your phone?"
     },
     {
      "en": "May I come in?",
-     "ru": "Можно войти?"
+     "ru": "Можно войти?",
+     "marked": "_May_ I _come_ in?"
     },
     {
      "en": "Do you mind if I open the window?",
-     "ru": "Вы не против, если я открою окно?"
+     "ru": "Вы не против, если я открою окно?",
+     "marked": "_Do_ you _mind_ if I _open_ the window?"
     }
    ],
    "note": "Ответ на Do you mind…? «Да, можно» — No, not at all / Go ahead (буквально «нет, не против»).",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu037d",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "D",
    "title": "Предложения: Can I…? Would you like…?",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Can I help you?",
-     "ru": "Вам помочь?"
+     "ru": "Вам помочь?",
+     "marked": "_Can_ I _help_ you?"
     },
     {
      "en": "Would you like some tea?",
-     "ru": "Хотите чаю?"
+     "ru": "Хотите чаю?",
+     "marked": "_Would_ you _like_ some tea?"
     },
     {
      "en": "Would you like to join us?",
-     "ru": "Хотите присоединиться к нам?"
+     "ru": "Хотите присоединиться к нам?",
+     "marked": "_Would_ you _like_ to join us?"
     }
    ],
    "note": "Не Do you like some tea? — это «любишь ли ты чай».",
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu037e",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "E",
    "title": "Приглашения",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Would you like to have dinner with us?",
-     "ru": "Хотите поужинать с нами?"
+     "ru": "Хотите поужинать с нами?",
+     "marked": "_Would_ you _like_ to have dinner with us?"
     },
     {
      "en": "Do you want to see a movie?",
-     "ru": "Хочешь сходить в кино?"
+     "ru": "Хочешь сходить в кино?",
+     "marked": "_Do_ you _want_ to see a movie?"
     },
     {
      "en": "How about going for a walk?",
-     "ru": "Как насчёт прогулки?"
+     "ru": "Как насчёт прогулки?",
+     "marked": "How about _going_ for a walk?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu037f",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "F",
    "title": "Do you think you could…? Is it OK if…?",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Do you think you could help me?",
-     "ru": "Ты не мог бы мне помочь?"
+     "ru": "Ты не мог бы мне помочь?",
+     "marked": "_Do_ you _think_ you _could help_ me?"
     },
     {
      "en": "Is it OK if I sit here?",
-     "ru": "Ничего, если я тут сяду?"
+     "ru": "Ничего, если я тут сяду?",
+     "marked": "_Is_ it OK if I _sit_ here?"
     },
     {
      "en": "Is it all right if I leave early?",
-     "ru": "Можно я уйду пораньше?"
+     "ru": "Можно я уйду пораньше?",
+     "marked": "_Is_ it all right if I _leave_ early?"
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu037g",
+   "kind": "card",
+   "topic": "gu037",
    "letter": "G",
    "title": "Do you mind if I open… · Would you mind if I opened…",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "Do you mind if I smoke?",
-     "ru": "Вы не против, если я закурю?"
+     "ru": "Вы не против, если я закурю?",
+     "marked": "_Do_ you _mind_ if I _smoke_?"
     },
     {
      "en": "Would you mind if I used your phone?",
-     "ru": "Вы не возражаете, если я воспользуюсь вашим телефоном?"
+     "ru": "Вы не возражаете, если я воспользуюсь вашим телефоном?",
+     "marked": "_Would_ you _mind_ if I _used_ your phone?"
     },
     {
      "en": "Would you mind if I left a bit early?",
-     "ru": "Вы не будете против, если я уйду чуть раньше?"
+     "ru": "Вы не будете против, если я уйду чуть раньше?",
+     "marked": "_Would_ you _mind_ if I _left_ a bit early?"
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "position of adjectives",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv066_adj_position.json",
+ "lesson": {
+  "id": "adv066",
+  "kind": "topic",
+  "title": "Место прилагательных",
+  "form": "asleep · main · present",
+  "idea": "Одни прилагательные только после be, другие только перед словом.",
+  "rows": [
+   {
+    "label": "после be",
+    "card": "adv066a",
+    "en": "I'm afraid.",
+    "marked": "I'm _afraid_.",
+    "ru": "Мне страшно."
+   },
+   {
+    "label": "перед словом",
+    "card": "adv066b",
+    "en": "She's my elder sister.",
+    "marked": "She's my _elder_ sister.",
+    "ru": "Она моя старшая сестра."
+   },
+   {
+    "label": "после слова",
+    "card": "adv066c",
+    "en": "Talk to the person responsible.",
+    "marked": "Talk to the person _responsible_.",
+    "ru": "Поговори с ответственным человеком."
+   },
+   {
+    "label": "усилить",
+    "card": "adv066d",
+    "en": "It was a total disaster.",
+    "marked": "It was a _total_ disaster.",
+    "ru": "Это был полный провал."
+   }
+  ],
+  "trap": {
+   "text": "✗ an asleep baby.",
+   "text_marked": "✗ an asleep baby.",
+   "en": "a sleeping baby",
+   "marked": "a [sleeping] baby",
+   "ru": "спящий малыш"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv066.png"
+ },
  "cards": [
   {
    "id": "adv066a",
+   "kind": "card",
+   "topic": "adv066",
    "letter": "A",
    "title": "Прилагательные только после be",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The baby is asleep.",
-     "ru": "Малыш спит."
+     "ru": "Малыш спит.",
+     "marked": "The baby is _asleep_."
     },
     {
      "en": "She was alone.",
-     "ru": "Она была одна."
+     "ru": "Она была одна.",
+     "marked": "She was _alone_."
     },
     {
      "en": "I'm afraid.",
-     "ru": "Мне страшно."
+     "ru": "Мне страшно.",
+     "marked": "I'm _afraid_."
     }
    ],
    "note": "Нельзя an asleep baby → a sleeping baby. An alone woman → a woman on her own.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv066b",
+   "kind": "card",
+   "topic": "adv066",
    "letter": "B",
    "title": "Прилагательные только перед существительным",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The main problem is money.",
-     "ru": "Главная проблема — деньги."
+     "ru": "Главная проблема — деньги.",
+     "marked": "The _main_ problem is money."
     },
     {
      "en": "She's my elder sister.",
-     "ru": "Она моя старшая сестра."
+     "ru": "Она моя старшая сестра.",
+     "marked": "She's my _elder_ sister."
     },
     {
      "en": "He's a former teacher.",
-     "ru": "Он бывший учитель."
+     "ru": "Он бывший учитель.",
+     "marked": "He's a _former_ teacher."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv066c",
+   "kind": "card",
+   "topic": "adv066",
    "letter": "C",
    "title": "Разный смысл до и после",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The people present voted.",
-     "ru": "Присутствующие проголосовали."
+     "ru": "Присутствующие проголосовали.",
+     "marked": "The people present voted."
     },
     {
      "en": "The present situation is bad.",
-     "ru": "Нынешняя ситуация плохая."
+     "ru": "Нынешняя ситуация плохая.",
+     "marked": "The _present_ situation is _bad_."
     },
     {
      "en": "Talk to the person responsible.",
-     "ru": "Поговори с ответственным человеком."
+     "ru": "Поговори с ответственным человеком.",
+     "marked": "Talk to the person _responsible_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv066d",
+   "kind": "card",
+   "topic": "adv066",
    "letter": "D",
    "title": "a complete idiot, a total mess",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I felt like a complete idiot.",
-     "ru": "Я чувствовал себя полным идиотом."
+     "ru": "Я чувствовал себя полным идиотом.",
+     "marked": "I felt like a _complete_ idiot."
     },
     {
      "en": "It was a total disaster.",
-     "ru": "Это был полный провал."
+     "ru": "Это был полный провал.",
+     "marked": "It was a _total_ disaster."
     },
     {
      "en": "He's a real friend.",
-     "ru": "Он настоящий друг."
+     "ru": "Он настоящий друг.",
+     "marked": "He's a _real_ friend."
     }
    ],
    "note": null,

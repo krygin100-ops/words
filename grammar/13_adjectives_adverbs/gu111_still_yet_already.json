@@ -6,9 +6,56 @@
  "en": "still / yet / already",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu111_still_yet_already.json",
+ "lesson": {
+  "id": "gu111",
+  "kind": "topic",
+  "title": "still, yet, already; any more, no longer",
+  "form": "still · yet · already · any more",
+  "idea": "still — всё ещё. yet — пока не. already — уже.",
+  "rows": [
+   {
+    "label": "всё ещё",
+    "card": "gu111a",
+    "en": "It's still raining.",
+    "marked": "It's [still] raining.",
+    "ru": "Всё ещё идёт дождь."
+   },
+   {
+    "label": "пока не",
+    "card": "gu111c",
+    "en": "It hasn't started yet.",
+    "marked": "It hasn't started [yet].",
+    "ru": "Он ещё не начался."
+   },
+   {
+    "label": "уже",
+    "card": "gu111c",
+    "en": "It's already started.",
+    "marked": "It's [already] started.",
+    "ru": "Он уже начался."
+   },
+   {
+    "label": "больше не",
+    "card": "gu111d",
+    "en": "She no longer works here.",
+    "marked": "She [no longer] works here.",
+    "ru": "Она здесь больше не работает."
+   }
+  ],
+  "trap": {
+   "text": "До сих пор не: He still hasn't called.",
+   "text_marked": "До сих пор не: He [still] _hasn't_ called.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu111.png"
+ },
  "cards": [
   {
    "id": "gu111a",
+   "kind": "card",
+   "topic": "gu111",
    "letter": "A",
    "title": "still: всё ещё",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's still raining.",
-     "ru": "Всё ещё идёт дождь."
+     "ru": "Всё ещё идёт дождь.",
+     "marked": "It's [still] raining."
     },
     {
      "en": "She still lives with her parents.",
-     "ru": "Она всё ещё живёт с родителями."
+     "ru": "Она всё ещё живёт с родителями.",
+     "marked": "She [still] lives with her parents."
     },
     {
      "en": "Are you still here?",
-     "ru": "Ты всё ещё здесь?"
+     "ru": "Ты всё ещё здесь?",
+     "marked": "Are you [still] here?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu111b",
+   "kind": "card",
+   "topic": "gu111",
    "letter": "B",
    "title": "still в отрицании: до сих пор не",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I still don't understand.",
-     "ru": "Я до сих пор не понимаю."
+     "ru": "Я до сих пор не понимаю.",
+     "marked": "I [still] don't understand."
     },
     {
      "en": "He still hasn't called.",
-     "ru": "Он до сих пор не позвонил."
+     "ru": "Он до сих пор не позвонил.",
+     "marked": "He [still] hasn't called."
     },
     {
      "en": "She still can't drive.",
-     "ru": "Она всё ещё не умеет водить."
+     "ru": "Она всё ещё не умеет водить.",
+     "marked": "She [still] can't drive."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu111c",
+   "kind": "card",
+   "topic": "gu111",
    "letter": "C",
    "title": "yet и already",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Has the film started yet?",
-     "ru": "Фильм уже начался?"
+     "ru": "Фильм уже начался?",
+     "marked": "Has the film started [yet]?"
     },
     {
      "en": "It's already started.",
-     "ru": "Он уже начался."
+     "ru": "Он уже начался.",
+     "marked": "It's [already] started."
     },
     {
      "en": "It hasn't started yet.",
-     "ru": "Он ещё не начался."
+     "ru": "Он ещё не начался.",
+     "marked": "It hasn't started [yet]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu111d",
+   "kind": "card",
+   "topic": "gu111",
    "letter": "D",
    "title": "any more / no longer: больше не",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I don't live there any more.",
-     "ru": "Я там больше не живу."
+     "ru": "Я там больше не живу.",
+     "marked": "I don't live there [any more]."
     },
     {
      "en": "She no longer works here.",
-     "ru": "Она здесь больше не работает."
+     "ru": "Она здесь больше не работает.",
+     "marked": "She [no longer] works here."
     },
     {
      "en": "We can't wait any longer.",
-     "ru": "Мы больше не можем ждать."
+     "ru": "Мы больше не можем ждать.",
+     "marked": "We can't wait [any longer]."
     }
    ],
    "note": null,

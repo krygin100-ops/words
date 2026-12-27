@@ -6,9 +6,56 @@
  "en": "to / for / so that",
  "section": "verbforms",
  "file": "09_ing_to/gu064_to_for_so_that.json",
+ "lesson": {
+  "id": "gu064",
+  "kind": "topic",
+  "title": "Цель: to, for, so that",
+  "form": "to + глагол · for + слово · so that",
+  "idea": "«Чтобы» — просто to, без for.",
+  "rows": [
+   {
+    "label": "чтобы",
+    "card": "gu064a",
+    "en": "I called to say sorry.",
+    "marked": "I called _to say_ sorry.",
+    "ru": "Я позвонил извиниться."
+   },
+   {
+    "label": "за чем",
+    "card": "gu064b",
+    "en": "We stopped for lunch.",
+    "marked": "We stopped [for] lunch.",
+    "ru": "Мы остановились пообедать."
+   },
+   {
+    "label": "чтобы не",
+    "card": "gu064c",
+    "en": "I'll write it down so that I don't forget.",
+    "marked": "I'll write it down [so that] I don't forget.",
+    "ru": "Запишу, чтобы не забыть."
+   },
+   {
+    "label": "зачем",
+    "card": "gu064g",
+    "en": "What did you do that for?",
+    "marked": "What did you do that [for]?",
+    "ru": "Зачем ты это сделал?"
+   }
+  ],
+  "trap": {
+   "text": "✗ I came for see you.",
+   "text_marked": "✗ I came for see you.",
+   "en": "I came to see you.",
+   "marked": "I came [to] _see_ you.",
+   "ru": "Я пришёл тебя повидать."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu064.png"
+ },
  "cards": [
   {
    "id": "gu064a",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "A",
    "title": "to + V: цель",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I went to the shop to buy milk.",
-     "ru": "Я пошёл в магазин купить молоко."
+     "ru": "Я пошёл в магазин купить молоко.",
+     "marked": "I went to the shop _to buy_ milk."
     },
     {
      "en": "She's saving money to buy a car.",
-     "ru": "Она копит деньги на машину."
+     "ru": "Она копит деньги на машину.",
+     "marked": "She's saving money _to buy_ a car."
     },
     {
      "en": "I called to say sorry.",
-     "ru": "Я позвонил извиниться."
+     "ru": "Я позвонил извиниться.",
+     "marked": "I called _to say_ sorry."
     }
    ],
    "note": "Ошибка: I went for buy milk.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu064b",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "B",
    "title": "for + сущ.: цель-предмет",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I went out for a walk.",
-     "ru": "Я вышел прогуляться."
+     "ru": "Я вышел прогуляться.",
+     "marked": "I went out [for] a walk."
     },
     {
      "en": "We stopped for lunch.",
-     "ru": "Мы остановились пообедать."
+     "ru": "Мы остановились пообедать.",
+     "marked": "We stopped [for] lunch."
     },
     {
      "en": "This knife is for cutting bread.",
-     "ru": "Этот нож для хлеба."
+     "ru": "Этот нож для хлеба.",
+     "marked": "This knife is [for] _cutting_ bread."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu064c",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "C",
    "title": "so that: чтобы кто-то мог",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "I'll write it down so that I don't forget.",
-     "ru": "Запишу, чтобы не забыть."
+     "ru": "Запишу, чтобы не забыть.",
+     "marked": "I'll write it down [so that] I don't forget."
     },
     {
      "en": "Speak louder so that everyone can hear.",
-     "ru": "Говори громче, чтобы все слышали."
+     "ru": "Говори громче, чтобы все слышали.",
+     "marked": "Speak louder [so that] everyone can hear."
     },
     {
      "en": "She left early so she wouldn't miss the bus.",
-     "ru": "Она вышла рано, чтобы не опоздать на автобус."
+     "ru": "Она вышла рано, чтобы не опоздать на автобус.",
+     "marked": "She left early so she wouldn't miss the bus."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu064d",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "D",
    "title": "in order to / so as to",
    "level": "B2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "We left early in order to avoid traffic.",
-     "ru": "Мы выехали рано, чтобы избежать пробок."
+     "ru": "Мы выехали рано, чтобы избежать пробок.",
+     "marked": "We left early in order _to avoid_ traffic."
     },
     {
      "en": "She whispered so as not to wake the baby.",
-     "ru": "Она шептала, чтобы не разбудить ребёнка."
+     "ru": "Она шептала, чтобы не разбудить ребёнка.",
+     "marked": "She whispered so as [not] _to wake_ the baby."
     },
     {
      "en": "In order to apply, fill in this form.",
-     "ru": "Чтобы подать заявку, заполните эту форму."
+     "ru": "Чтобы подать заявку, заполните эту форму.",
+     "marked": "In order _to apply_, fill in this form."
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu064e",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "E",
    "title": "something to do: что сделать",
    "level": "A2",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "I need something to eat.",
-     "ru": "Мне нужно что-нибудь поесть."
+     "ru": "Мне нужно что-нибудь поесть.",
+     "marked": "I need something _to eat_."
     },
     {
      "en": "Give me a pen to write with.",
-     "ru": "Дай мне ручку, чтобы писать."
+     "ru": "Дай мне ручку, чтобы писать.",
+     "marked": "Give me a pen _to write_ with."
     },
     {
      "en": "There's nothing to do here.",
-     "ru": "Здесь нечем заняться."
+     "ru": "Здесь нечем заняться.",
+     "marked": "There's nothing _to do_ here."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu064f",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "F",
    "title": "for somebody to do",
    "level": "B2",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "I left the door open for the cat to come in.",
-     "ru": "Я оставил дверь открытой, чтобы кошка могла войти."
+     "ru": "Я оставил дверь открытой, чтобы кошка могла войти.",
+     "marked": "I left the door open for the cat _to come_ in."
     },
     {
      "en": "Here's some money for you to buy lunch.",
-     "ru": "Вот деньги, купи себе обед."
+     "ru": "Вот деньги, купи себе обед.",
+     "marked": "Here's some money for you _to buy_ lunch."
     },
     {
      "en": "It's time for us to leave.",
-     "ru": "Нам пора уходить."
+     "ru": "Нам пора уходить.",
+     "marked": "It's time for us _to leave_."
     }
    ],
    "note": null,
@@ -267,6 +342,8 @@
   },
   {
    "id": "gu064g",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "G",
    "title": "What … for?: зачем",
    "level": "A2",
@@ -275,15 +352,18 @@
    "examples": [
     {
      "en": "What's this button for?",
-     "ru": "Для чего эта кнопка?"
+     "ru": "Для чего эта кнопка?",
+     "marked": "What's this button [for]?"
     },
     {
      "en": "What did you do that for?",
-     "ru": "Зачем ты это сделал?"
+     "ru": "Зачем ты это сделал?",
+     "marked": "What did you do that [for]?"
     },
     {
      "en": "I need twenty dollars. — What for?",
-     "ru": "Мне нужно двадцать долларов. — Зачем?"
+     "ru": "Мне нужно двадцать долларов. — Зачем?",
+     "marked": "I need twenty dollars. — What for?"
     }
    ],
    "note": null,
@@ -307,6 +387,8 @@
   },
   {
    "id": "gu064h",
+   "kind": "card",
+   "topic": "gu064",
    "letter": "H",
    "title": "time to eat, a chance to talk",
    "level": "A2",
@@ -315,15 +397,18 @@
    "examples": [
     {
      "en": "I didn't have time to eat.",
-     "ru": "Мне некогда было поесть."
+     "ru": "Мне некогда было поесть.",
+     "marked": "I didn't have time _to eat_."
     },
     {
      "en": "I never got a chance to thank him.",
-     "ru": "Мне так и не довелось его поблагодарить."
+     "ru": "Мне так и не довелось его поблагодарить.",
+     "marked": "I never got a chance _to thank_ him."
     },
     {
      "en": "I don't have the energy to argue.",
-     "ru": "У меня нет сил спорить."
+     "ru": "У меня нет сил спорить.",
+     "marked": "I don't have the energy _to argue_."
     }
    ],
    "note": null,

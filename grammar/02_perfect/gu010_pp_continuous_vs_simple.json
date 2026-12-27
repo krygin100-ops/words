@@ -6,9 +6,56 @@
  "en": "I have been doing / I have done",
  "section": "perfect",
  "file": "02_perfect/gu010_pp_continuous_vs_simple.json",
+ "lesson": {
+  "id": "gu010",
+  "kind": "topic",
+  "title": "have been doing или have done",
+  "form": "have been doing · have done",
+  "idea": "been doing — чем занимался. done — что готово.",
+  "rows": [
+   {
+    "label": "процесс",
+    "card": "gu010a",
+    "en": "I've been painting the kitchen.",
+    "marked": "I_'ve been painting_ the kitchen.",
+    "ru": "Я красил кухню."
+   },
+   {
+    "label": "результат",
+    "card": "gu010a",
+    "en": "I've painted the kitchen.",
+    "marked": "I_'ve painted_ the kitchen.",
+    "ru": "Я покрасил кухню."
+   },
+   {
+    "label": "как долго",
+    "card": "gu010b",
+    "en": "I've been writing emails all morning.",
+    "marked": "I_'ve been writing_ emails [all morning].",
+    "ru": "Я всё утро пишу письма."
+   },
+   {
+    "label": "сколько штук",
+    "card": "gu010b",
+    "en": "I've written ten emails this morning.",
+    "marked": "I_'ve written_ ten emails [this morning].",
+    "ru": "Сегодня утром я написал десять писем."
+   }
+  ],
+  "trap": {
+   "text": "Есть количество — без -ing: I've written ten emails.",
+   "text_marked": "Есть количество — без -ing: I_'ve written_ [ten] emails.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu010.png"
+ },
  "cards": [
   {
    "id": "gu010a",
+   "kind": "card",
+   "topic": "gu010",
    "letter": "A",
    "title": "Процесс или результат",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've been painting the kitchen. (руки в краске)",
-     "ru": "Я красил кухню."
+     "ru": "Я красил кухню.",
+     "marked": "I_'ve been painting_ the kitchen. (руки в краске)"
     },
     {
      "en": "I've painted the kitchen. (кухня готова)",
-     "ru": "Я покрасил кухню."
+     "ru": "Я покрасил кухню.",
+     "marked": "I_'ve painted_ the kitchen. (кухня готова)"
     },
     {
      "en": "She's been reading the report. / She's read the report.",
-     "ru": "Она читала отчёт. / Она прочитала отчёт."
+     "ru": "Она читала отчёт. / Она прочитала отчёт.",
+     "marked": "She_'s been reading_ the report. / She_'s read_ the report."
     }
    ],
    "note": null,
@@ -54,6 +104,8 @@
   },
   {
    "id": "gu010b",
+   "kind": "card",
+   "topic": "gu010",
    "letter": "B",
    "title": "Как долго или сколько",
    "level": "B1",
@@ -62,15 +114,18 @@
    "examples": [
     {
      "en": "I've been writing emails all morning.",
-     "ru": "Я всё утро пишу письма."
+     "ru": "Я всё утро пишу письма.",
+     "marked": "I_'ve been writing_ emails [all morning]."
     },
     {
      "en": "I've written ten emails this morning.",
-     "ru": "Сегодня утром я написал десять писем."
+     "ru": "Сегодня утром я написал десять писем.",
+     "marked": "I_'ve written_ ten emails [this morning]."
     },
     {
      "en": "How many pages have you read?",
-     "ru": "Сколько страниц ты прочитал?"
+     "ru": "Сколько страниц ты прочитал?",
+     "marked": "How many pages _have_ you _read_?"
     }
    ],
    "note": "Нельзя: I've been writing ten emails.",
@@ -103,6 +158,8 @@
   },
   {
    "id": "gu010c",
+   "kind": "card",
+   "topic": "gu010",
    "letter": "C",
    "title": "Временно или навсегда",
    "level": "B1",
@@ -111,15 +168,18 @@
    "examples": [
     {
      "en": "I've been living with a friend since March.",
-     "ru": "С марта я живу у друга."
+     "ru": "С марта я живу у друга.",
+     "marked": "I_'ve been living_ with a friend [since March]."
     },
     {
      "en": "My parents have lived in this house all their lives.",
-     "ru": "Родители всю жизнь живут в этом доме."
+     "ru": "Родители всю жизнь живут в этом доме.",
+     "marked": "My parents _have lived_ in this house [all their lives]."
     },
     {
      "en": "He's been working in sales for a few months.",
-     "ru": "Он пару месяцев работает в продажах."
+     "ru": "Он пару месяцев работает в продажах.",
+     "marked": "He_'s been working_ in sales [for a few months]."
     }
    ],
    "note": null,
@@ -143,6 +203,8 @@
   },
   {
    "id": "gu010d",
+   "kind": "card",
+   "topic": "gu010",
    "letter": "D",
    "title": "I've been meaning to…: давно собираюсь",
    "level": "B1",
@@ -151,15 +213,18 @@
    "examples": [
     {
      "en": "I've been meaning to call you.",
-     "ru": "Я всё собираюсь тебе позвонить."
+     "ru": "Я всё собираюсь тебе позвонить.",
+     "marked": "I've _been meaning to call_ you."
     },
     {
      "en": "I've been wanting to try this place.",
-     "ru": "Я давно хочу сходить в это место."
+     "ru": "Я давно хочу сходить в это место.",
+     "marked": "I_'ve been wanting_ to try this place."
     },
     {
      "en": "I've been thinking about what you said.",
-     "ru": "Я всё думаю о том, что ты сказал."
+     "ru": "Я всё думаю о том, что ты сказал.",
+     "marked": "I_'ve been thinking_ about what you _said_."
     }
    ],
    "note": null,
@@ -183,6 +248,8 @@
   },
   {
    "id": "gu010e",
+   "kind": "card",
+   "topic": "gu010",
    "letter": "E",
    "title": "What have you done with…?: куда ты дел",
    "level": "B1",
@@ -191,15 +258,18 @@
    "examples": [
     {
      "en": "What have you done with my keys?",
-     "ru": "Куда ты дел мои ключи?"
+     "ru": "Куда ты дел мои ключи?",
+     "marked": "What _have_ you _done_ with my keys?"
     },
     {
      "en": "What have you done to your hair?",
-     "ru": "Что ты сделал со своими волосами?"
+     "ru": "Что ты сделал со своими волосами?",
+     "marked": "What _have_ you _done_ to your hair?"
     },
     {
      "en": "What have you been doing with yourself?",
-     "ru": "Чем ты всё это время занимался?"
+     "ru": "Чем ты всё это время занимался?",
+     "marked": "What _have_ you _been doing_ with yourself?"
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "a nice new house",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu099_adj_order.json",
+ "lesson": {
+  "id": "gu099",
+  "kind": "topic",
+  "title": "Порядок прилагательных",
+  "form": "мнение → размер → возраст → цвет → из чего",
+  "idea": "Сначала что думаешь, потом что видишь.",
+  "rows": [
+   {
+    "label": "мнение, факт",
+    "card": "gu099a",
+    "en": "a nice new car",
+    "marked": "a _nice new_ car",
+    "ru": "хорошая новая машина"
+   },
+   {
+    "label": "много слов",
+    "card": "gu099b",
+    "en": "a big old wooden table",
+    "marked": "a _big old wooden_ table",
+    "ru": "большой старый деревянный стол"
+   },
+   {
+    "label": "после look",
+    "card": "gu099c",
+    "en": "You look tired.",
+    "marked": "You _look tired_.",
+    "ru": "Ты выглядишь усталым."
+   },
+   {
+    "label": "first two",
+    "card": "gu099e",
+    "en": "I didn't like the first two days.",
+    "marked": "I didn't like the [first two] days.",
+    "ru": "Первые два дня мне не понравились."
+   }
+  ],
+  "trap": {
+   "text": "После look, feel, sound — какой, а не как: You look tired.",
+   "text_marked": "После look, feel, sound — какой, а не как: You look _tired_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu099.png"
+ },
  "cards": [
   {
    "id": "gu099a",
+   "kind": "card",
+   "topic": "gu099",
    "letter": "A",
    "title": "Порядок: мнение перед фактом",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "a nice new car",
-     "ru": "хорошая новая машина"
+     "ru": "хорошая новая машина",
+     "marked": "a _nice new_ car"
     },
     {
      "en": "a beautiful old house",
-     "ru": "красивый старый дом"
+     "ru": "красивый старый дом",
+     "marked": "a _beautiful old_ house"
     },
     {
      "en": "a delicious hot soup",
-     "ru": "вкусный горячий суп"
+     "ru": "вкусный горячий суп",
+     "marked": "a _delicious hot_ soup"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu099b",
+   "kind": "card",
+   "topic": "gu099",
    "letter": "B",
    "title": "Порядок фактов",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "a big old wooden table",
-     "ru": "большой старый деревянный стол"
+     "ru": "большой старый деревянный стол",
+     "marked": "a _big old wooden_ table"
     },
     {
      "en": "a small round black bag",
-     "ru": "маленькая круглая чёрная сумка"
+     "ru": "маленькая круглая чёрная сумка",
+     "marked": "a _small round black_ bag"
     },
     {
      "en": "an old Italian leather jacket",
-     "ru": "старая итальянская кожаная куртка"
+     "ru": "старая итальянская кожаная куртка",
+     "marked": "an _old Italian_ leather jacket"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu099c",
+   "kind": "card",
+   "topic": "gu099",
    "letter": "C",
    "title": "Прилагательные после глаголов-связок",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You look tired.",
-     "ru": "Ты выглядишь усталым."
+     "ru": "Ты выглядишь усталым.",
+     "marked": "You _look tired_."
     },
     {
      "en": "This sounds great.",
-     "ru": "Звучит отлично."
+     "ru": "Звучит отлично.",
+     "marked": "This sounds _great_."
     },
     {
      "en": "The soup tastes salty.",
-     "ru": "Суп солёный на вкус."
+     "ru": "Суп солёный на вкус.",
+     "marked": "The soup tastes _salty_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu099d",
+   "kind": "card",
+   "topic": "gu099",
    "letter": "D",
    "title": "Два прилагательных после be: and",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The room was big and bright.",
-     "ru": "Комната была большой и светлой."
+     "ru": "Комната была большой и светлой.",
+     "marked": "The room was _big_ and _bright_."
     },
     {
      "en": "She's smart and funny.",
-     "ru": "Она умная и смешная."
+     "ru": "Она умная и смешная.",
+     "marked": "She's _smart_ and _funny_."
     },
     {
      "en": "The weather was cold and windy.",
-     "ru": "Погода была холодной и ветреной."
+     "ru": "Погода была холодной и ветреной.",
+     "marked": "The weather was _cold_ and _windy_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu099e",
+   "kind": "card",
+   "topic": "gu099",
    "letter": "E",
    "title": "the first two days",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I didn't like the first two days.",
-     "ru": "Первые два дня мне не понравились."
+     "ru": "Первые два дня мне не понравились.",
+     "marked": "I didn't like the [first two] days."
     },
     {
      "en": "We'll be away for the next few weeks.",
-     "ru": "Ближайшие несколько недель нас не будет."
+     "ru": "Ближайшие несколько недель нас не будет.",
+     "marked": "We'll be _away_ for the [next few] weeks."
     },
     {
      "en": "I spent the last ten minutes looking for my keys.",
-     "ru": "Последние десять минут я искал ключи."
+     "ru": "Последние десять минут я искал ключи.",
+     "marked": "I spent the [last ten] minutes looking for my keys."
     }
    ],
    "note": "Ошибка: the two first days.",

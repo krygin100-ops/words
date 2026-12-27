@@ -6,9 +6,49 @@
  "en": "should / subjunctive",
  "section": "reported",
  "file": "07_reported/adv039_should_subjunctive.json",
+ "lesson": {
+  "id": "adv039",
+  "kind": "topic",
+  "title": "should в that-придаточных; сослагательное",
+  "form": "demand that he be",
+  "idea": "Требую, советую, важно: глагол в начальной форме без -s.",
+  "rows": [
+   {
+    "label": "с should",
+    "card": "adv039a",
+    "en": "The doctor recommended that she should rest.",
+    "marked": "The doctor _recommended_ [that] she _should rest_.",
+    "ru": "Врач рекомендовал ей отдохнуть."
+   },
+   {
+    "label": "требуем",
+    "card": "adv039b",
+    "en": "We demand that he apologise.",
+    "marked": "We _demand_ [that] he _apologise_.",
+    "ru": "Мы требуем, чтобы он извинился."
+   },
+   {
+    "label": "не",
+    "card": "adv039c",
+    "en": "It's important that he not be late.",
+    "marked": "It_'s_ important [that] he not be late.",
+    "ru": "Важно, чтобы он не опоздал."
+   }
+  ],
+  "trap": {
+   "text": "not стоит прямо перед глаголом, без don't: that he not be late.",
+   "text_marked": "not стоит прямо перед глаголом, без don't: that he [not] _be_ late.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv039.png"
+ },
  "cards": [
   {
    "id": "adv039a",
+   "kind": "card",
+   "topic": "adv039",
    "letter": "A",
    "title": "that-придаточные с should",
    "level": "C1",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "The doctor recommended that she should rest.",
-     "ru": "Врач рекомендовал ей отдохнуть."
+     "ru": "Врач рекомендовал ей отдохнуть.",
+     "marked": "The doctor _recommended_ [that] she _should rest_."
     },
     {
      "en": "They proposed that the meeting should be postponed.",
-     "ru": "Предложили перенести встречу."
+     "ru": "Предложили перенести встречу.",
+     "marked": "They _proposed_ [that] the meeting _should be postponed_."
     },
     {
      "en": "He insisted that we should stay.",
-     "ru": "Он настоял, чтобы мы остались."
+     "ru": "Он настоял, чтобы мы остались.",
+     "marked": "He _insisted_ [that] we _should stay_."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv039b",
+   "kind": "card",
+   "topic": "adv039",
    "letter": "B",
    "title": "Американская норма: начальная форма",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "The rules require that every student wear a uniform.",
-     "ru": "Правила требуют, чтобы каждый ученик носил форму."
+     "ru": "Правила требуют, чтобы каждый ученик носил форму.",
+     "marked": "The rules _require_ [that] every student wear a uniform."
     },
     {
      "en": "She requested that he be present.",
-     "ru": "Она попросила, чтобы он присутствовал."
+     "ru": "Она попросила, чтобы он присутствовал.",
+     "marked": "She _requested_ [that] he be present."
     },
     {
      "en": "We demand that he apologise.",
-     "ru": "Мы требуем, чтобы он извинился."
+     "ru": "Мы требуем, чтобы он извинился.",
+     "marked": "We _demand_ [that] he _apologise_."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv039c",
+   "kind": "card",
+   "topic": "adv039",
    "letter": "C",
    "title": "Отрицание: that he not…",
    "level": "C1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "They asked that we not smoke.",
-     "ru": "Нас попросили не курить."
+     "ru": "Нас попросили не курить.",
+     "marked": "They _asked_ [that] we _not smoke_."
     },
     {
      "en": "It's important that he not be late.",
-     "ru": "Важно, чтобы он не опоздал."
+     "ru": "Важно, чтобы он не опоздал.",
+     "marked": "It_'s_ important [that] he not be late."
     },
     {
      "en": "I suggest that you not tell her.",
-     "ru": "Предлагаю тебе ей не говорить."
+     "ru": "Предлагаю тебе ей не говорить.",
+     "marked": "I _suggest_ [that] you not [tell] her."
     }
    ],
    "note": null,

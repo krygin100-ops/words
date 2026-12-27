@@ -6,9 +6,56 @@
  "en": "boring / bored",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu098_adj_ing_ed.json",
+ "lesson": {
+  "id": "gu098",
+  "kind": "topic",
+  "title": "Прилагательные на -ing и -ed",
+  "form": "bored · boring",
+  "idea": "-ed — что я чувствую. -ing — какое оно.",
+  "rows": [
+   {
+    "label": "чувствую",
+    "card": "gu098a",
+    "en": "I'm bored.",
+    "marked": "I'm _bored_.",
+    "ru": "Мне скучно."
+   },
+   {
+    "label": "вызывает",
+    "card": "gu098b",
+    "en": "The film was boring.",
+    "marked": "The film was _boring_.",
+    "ru": "Фильм был скучным."
+   },
+   {
+    "label": "мне скучно",
+    "card": "gu098c",
+    "en": "I'm so bored at work.",
+    "marked": "I'm so _bored_ at work.",
+    "ru": "Мне так скучно на работе."
+   },
+   {
+    "label": "он зануда",
+    "card": "gu098c",
+    "en": "He's boring — he only talks about cars.",
+    "marked": "He's _boring_ — he only talks about cars.",
+    "ru": "Он зануда — говорит только о машинах."
+   }
+  ],
+  "trap": {
+   "text": "I'm boring — «я зануда».",
+   "text_marked": "I'm boring — «я зануда».",
+   "en": "I'm bored.",
+   "marked": "I'm _bored_.",
+   "ru": "Мне скучно."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu098.png"
+ },
  "cards": [
   {
    "id": "gu098a",
+   "kind": "card",
+   "topic": "gu098",
    "letter": "A",
    "title": "-ed: что я чувствую",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm bored.",
-     "ru": "Мне скучно."
+     "ru": "Мне скучно.",
+     "marked": "I'm _bored_."
     },
     {
      "en": "She was surprised by the news.",
-     "ru": "Она была удивлена новостью."
+     "ru": "Она была удивлена новостью.",
+     "marked": "She was _surprised_ by the news."
     },
     {
      "en": "Are you interested in art?",
-     "ru": "Тебе интересно искусство?"
+     "ru": "Тебе интересно искусство?",
+     "marked": "Are you _interested_ in art?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu098b",
+   "kind": "card",
+   "topic": "gu098",
    "letter": "B",
    "title": "-ing: что вызывает чувство",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The film was boring.",
-     "ru": "Фильм был скучным."
+     "ru": "Фильм был скучным.",
+     "marked": "The film was _boring_."
     },
     {
      "en": "It's a really exciting game.",
-     "ru": "Это очень захватывающая игра."
+     "ru": "Это очень захватывающая игра.",
+     "marked": "It's a _really exciting_ game."
     },
     {
      "en": "These instructions are confusing.",
-     "ru": "Эти инструкции запутанные."
+     "ru": "Эти инструкции запутанные.",
+     "marked": "These instructions are _confusing_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu098c",
+   "kind": "card",
+   "topic": "gu098",
    "letter": "C",
    "title": "Ловушка: I'm boring",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'm so bored at work.",
-     "ru": "Мне так скучно на работе."
+     "ru": "Мне так скучно на работе.",
+     "marked": "I'm so _bored_ at work."
     },
     {
      "en": "He's boring — he only talks about cars.",
-     "ru": "Он зануда — говорит только о машинах."
+     "ru": "Он зануда — говорит только о машинах.",
+     "marked": "He's _boring_ — he only talks about cars."
     },
     {
      "en": "I was embarrassed. / It was embarrassing.",
-     "ru": "Мне было неловко. / Это было неловко."
+     "ru": "Мне было неловко. / Это было неловко.",
+     "marked": "I was _embarrassed_. / It was _embarrassing_."
     }
    ],
    "note": null,

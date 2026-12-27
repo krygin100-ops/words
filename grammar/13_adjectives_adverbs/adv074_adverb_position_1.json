@@ -6,9 +6,49 @@
  "en": "adverb position (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv074_adverb_position_1.json",
+ "lesson": {
+  "id": "adv074",
+  "kind": "topic",
+  "title": "Место наречий (1)",
+  "form": "начало · перед глаголом · конец",
+  "idea": "Как — в конце. Как часто — в середине. Мнение — в начале.",
+  "rows": [
+   {
+    "label": "как",
+    "card": "adv074a",
+    "en": "He did it carefully.",
+    "marked": "He did it [carefully].",
+    "ru": "Он сделал это аккуратно."
+   },
+   {
+    "label": "как часто",
+    "card": "adv074a",
+    "en": "She often works late.",
+    "marked": "She [often] works late.",
+    "ru": "Она часто работает допоздна."
+   },
+   {
+    "label": "мнение",
+    "card": "adv074a",
+    "en": "Luckily, nobody was hurt.",
+    "marked": "[Luckily], nobody was hurt.",
+    "ru": "К счастью, никто не пострадал."
+   }
+  ],
+  "trap": {
+   "text": "Не между глаголом и дополнением: ✗ He opened slowly the door.",
+   "text_marked": "Не между глаголом и дополнением: ✗ He opened slowly the door.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv074.png"
+ },
  "cards": [
   {
    "id": "adv074a",
+   "kind": "card",
+   "topic": "adv074",
    "letter": "A",
    "title": "Наречия в начале, середине и конце",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Luckily, nobody was hurt.",
-     "ru": "К счастью, никто не пострадал."
+     "ru": "К счастью, никто не пострадал.",
+     "marked": "[Luckily], nobody was hurt."
     },
     {
      "en": "She often works late.",
-     "ru": "Она часто работает допоздна."
+     "ru": "Она часто работает допоздна.",
+     "marked": "She [often] works late."
     },
     {
      "en": "He did it carefully.",
-     "ru": "Он сделал это аккуратно."
+     "ru": "Он сделал это аккуратно.",
+     "marked": "He did it [carefully]."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv074b",
+   "kind": "card",
+   "topic": "adv074",
    "letter": "B",
    "title": "Наречие образа действия перед глаголом",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "She quickly left the room.",
-     "ru": "Она быстро вышла из комнаты."
+     "ru": "Она быстро вышла из комнаты.",
+     "marked": "She _quickly_ left the room."
     },
     {
      "en": "He slowly opened the door.",
-     "ru": "Он медленно открыл дверь."
+     "ru": "Он медленно открыл дверь.",
+     "marked": "He _slowly_ opened the door."
     },
     {
      "en": "I completely forgot.",
-     "ru": "Я совсем забыл."
+     "ru": "Я совсем забыл.",
+     "marked": "I _completely_ forgot."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv074c",
+   "kind": "card",
+   "topic": "adv074",
    "letter": "C",
    "title": "Порядок в конце: как, где, когда",
    "level": "B2",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "She sang beautifully at the concert last night.",
-     "ru": "Вчера вечером на концерте она прекрасно пела."
+     "ru": "Вчера вечером на концерте она прекрасно пела.",
+     "marked": "She sang _beautifully_ at the concert _last_ night."
     },
     {
      "en": "We worked hard in the office all day.",
-     "ru": "Мы весь день усердно работали в офисе."
+     "ru": "Мы весь день усердно работали в офисе.",
+     "marked": "We worked _hard_ in the office all day."
     },
     {
      "en": "He waited patiently outside for an hour.",
-     "ru": "Он терпеливо ждал снаружи целый час."
+     "ru": "Он терпеливо ждал снаружи целый час.",
+     "marked": "He waited _patiently_ outside for an hour."
     }
    ],
    "note": null,

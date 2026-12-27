@@ -6,9 +6,56 @@
  "en": "questions (2)",
  "section": "questions",
  "file": "08_questions/gu050_questions_2.json",
+ "lesson": {
+  "id": "gu050",
+  "kind": "topic",
+  "title": "Косвенные вопросы: Do you know where…?",
+  "form": "Do you know where he is?",
+  "idea": "Вопрос внутри вопроса: порядок как в обычной фразе.",
+  "rows": [
+   {
+    "label": "где",
+    "card": "gu050a",
+    "en": "Do you know where the station is?",
+    "marked": "_Do_ you _know_ where the station _is_?",
+    "ru": "Вы не знаете, где вокзал?"
+   },
+   {
+    "label": "вежливо",
+    "card": "gu050b",
+    "en": "Do you happen to know his number?",
+    "marked": "_Do_ you _happen_ to know his number?",
+    "ru": "Вы случайно не знаете его номер?"
+   },
+   {
+    "label": "ли",
+    "card": "gu050c",
+    "en": "Do you know if the shop is open?",
+    "marked": "_Do_ you _know_ [if] the shop _is_ open?",
+    "ru": "Вы не знаете, открыт ли магазин?"
+   },
+   {
+    "label": "пересказ",
+    "card": "gu050e",
+    "en": "He asked me where I lived.",
+    "marked": "He _asked_ me where I _lived_.",
+    "ru": "Он спросил, где я живу."
+   }
+  ],
+  "trap": {
+   "text": "✗ where is the station.",
+   "text_marked": "✗ where is the station.",
+   "en": "Do you know where the station is?",
+   "marked": "Do you know [where] the station _is_?",
+   "ru": "Вы не знаете, где вокзал?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu050.png"
+ },
  "cards": [
   {
    "id": "gu050a",
+   "kind": "card",
+   "topic": "gu050",
    "letter": "A",
    "title": "Do you know where…? прямой порядок",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Do you know where the station is?",
-     "ru": "Вы не знаете, где вокзал?"
+     "ru": "Вы не знаете, где вокзал?",
+     "marked": "_Do_ you _know_ where the station _is_?"
     },
     {
      "en": "Can you tell me what time it opens?",
-     "ru": "Не подскажете, во сколько открывается?"
+     "ru": "Не подскажете, во сколько открывается?",
+     "marked": "_Can_ you _tell_ me what time it _opens_?"
     },
     {
      "en": "Do you know how much it costs?",
-     "ru": "Вы не знаете, сколько это стоит?"
+     "ru": "Вы не знаете, сколько это стоит?",
+     "marked": "_Do_ you _know_ how much it _costs_?"
     }
    ],
    "note": "Ошибка: Do you know where is the station?",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu050b",
+   "kind": "card",
+   "topic": "gu050",
    "letter": "B",
    "title": "Вежливость через косвенный вопрос",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Could you tell me where the toilets are?",
-     "ru": "Не подскажете, где туалет?"
+     "ru": "Не подскажете, где туалет?",
+     "marked": "_Could_ you _tell_ me where the toilets _are_?"
     },
     {
      "en": "I was wondering if you could help me.",
-     "ru": "Не могли бы вы мне помочь?"
+     "ru": "Не могли бы вы мне помочь?",
+     "marked": "I _was wondering_ [if] you _could help_ me."
     },
     {
      "en": "Do you happen to know his number?",
-     "ru": "Вы случайно не знаете его номер?"
+     "ru": "Вы случайно не знаете его номер?",
+     "marked": "_Do_ you _happen_ to know his number?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu050c",
+   "kind": "card",
+   "topic": "gu050",
    "letter": "C",
    "title": "if / whether в косвенном вопросе",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Do you know if the shop is open?",
-     "ru": "Вы не знаете, открыт ли магазин?"
+     "ru": "Вы не знаете, открыт ли магазин?",
+     "marked": "_Do_ you _know_ [if] the shop _is_ open?"
     },
     {
      "en": "I'm not sure whether he's coming.",
-     "ru": "Не уверен, придёт ли он."
+     "ru": "Не уверен, придёт ли он.",
+     "marked": "I_'m not sure_ [whether] he_'s coming_."
     },
     {
      "en": "Can you check if there's any milk?",
-     "ru": "Можешь проверить, есть ли молоко?"
+     "ru": "Можешь проверить, есть ли молоко?",
+     "marked": "_Can_ you _check_ [if] there_'s_ any milk?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu050d",
+   "kind": "card",
+   "topic": "gu050",
    "letter": "D",
    "title": "Вопросительное слово + to V",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I don't know what to say.",
-     "ru": "Не знаю, что сказать."
+     "ru": "Не знаю, что сказать.",
+     "marked": "I _don't know_ what _to say_."
     },
     {
      "en": "Can you show me how to do it?",
-     "ru": "Покажешь, как это делается?"
+     "ru": "Покажешь, как это делается?",
+     "marked": "_Can_ you _show_ me how to do it?"
     },
     {
      "en": "We can't decide where to go.",
-     "ru": "Не можем решить, куда поехать."
+     "ru": "Не можем решить, куда поехать.",
+     "marked": "We _can't decide_ where to go."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu050e",
+   "kind": "card",
+   "topic": "gu050",
    "letter": "E",
    "title": "He asked me where I lived: пересказ вопроса",
    "level": "B1",
@@ -177,19 +244,23 @@
    "examples": [
     {
      "en": "He asked me where I lived.",
-     "ru": "Он спросил, где я живу."
+     "ru": "Он спросил, где я живу.",
+     "marked": "He _asked_ me where I _lived_."
     },
     {
      "en": "She asked if I was hungry.",
-     "ru": "Она спросила, не голоден ли я."
+     "ru": "Она спросила, не голоден ли я.",
+     "marked": "She _asked_ [if] I _was_ hungry."
     },
     {
      "en": "They asked me how long I'd been waiting.",
-     "ru": "Они спросили, сколько я уже жду."
+     "ru": "Они спросили, сколько я уже жду.",
+     "marked": "They _asked_ me how long I'd been waiting."
     },
     {
      "en": "He wanted to know why I'd left.",
-     "ru": "Он хотел знать, почему я ушёл."
+     "ru": "Он хотел знать, почему я ушёл.",
+     "marked": "He _wanted_ to know why I_'d left_."
     }
    ],
    "note": "Нельзя: He asked me where did I live.",

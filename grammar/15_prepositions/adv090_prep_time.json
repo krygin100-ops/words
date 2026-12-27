@@ -6,9 +6,56 @@
  "en": "prepositions of time",
  "section": "preps",
  "file": "15_prepositions/adv090_prep_time.json",
+ "lesson": {
+  "id": "adv090",
+  "kind": "topic",
+  "title": "Предлоги времени",
+  "form": "within · from … to · so far",
+  "idea": "За какое время, с какого по какое, до сих пор.",
+  "rows": [
+   {
+    "label": "в пределах",
+    "card": "adv090a",
+    "en": "Reply within 24 hours.",
+    "marked": "Reply [within] 24 hours.",
+    "ru": "Ответьте в течение 24 часов."
+   },
+   {
+    "label": "с и до",
+    "card": "adv090b",
+    "en": "The shop is open from 9 to 5.",
+    "marked": "The shop is open [from] 9 [to] 5.",
+    "ru": "Магазин работает с 9 до 5."
+   },
+   {
+    "label": "пока что",
+    "card": "adv090e",
+    "en": "So far, so good.",
+    "marked": "So far, so good.",
+    "ru": "Пока всё хорошо."
+   },
+   {
+    "label": "за выходные",
+    "card": "adv090f",
+    "en": "What did you do over the weekend?",
+    "marked": "What did you do [over] the weekend?",
+    "ru": "Что ты делал в выходные?"
+   }
+  ],
+  "trap": {
+   "text": "in two hours — через два часа или за два часа, решает смысл.",
+   "text_marked": "in two hours — через два часа или за два часа, решает смысл.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv090.png"
+ },
  "cards": [
   {
    "id": "adv090a",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "A",
    "title": "Время: in / within / during",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Reply within 24 hours.",
-     "ru": "Ответьте в течение 24 часов."
+     "ru": "Ответьте в течение 24 часов.",
+     "marked": "Reply [within] 24 hours."
     },
     {
      "en": "I finished in two hours.",
-     "ru": "Я закончил за два часа."
+     "ru": "Я закончил за два часа.",
+     "marked": "I finished [in] two hours."
     },
     {
      "en": "It happened during the night.",
-     "ru": "Это случилось ночью."
+     "ru": "Это случилось ночью.",
+     "marked": "It happened [during] the night."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv090b",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "B",
    "title": "from … to / until · since",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The shop is open from 9 to 5.",
-     "ru": "Магазин работает с 9 до 5."
+     "ru": "Магазин работает с 9 до 5.",
+     "marked": "The shop is open [from] 9 [to] 5."
     },
     {
      "en": "I've been here since Monday.",
-     "ru": "Я здесь с понедельника."
+     "ru": "Я здесь с понедельника.",
+     "marked": "I've been here [since] Monday."
     },
     {
      "en": "We worked from morning till night.",
-     "ru": "Мы работали с утра до ночи."
+     "ru": "Мы работали с утра до ночи.",
+     "marked": "We worked [from] morning till night."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv090c",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "C",
    "title": "before / after / prior to",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Wash your hands before eating.",
-     "ru": "Мойте руки перед едой."
+     "ru": "Мойте руки перед едой.",
+     "marked": "Wash your hands [before] eating."
     },
     {
      "en": "Let's meet after work.",
-     "ru": "Встретимся после работы."
+     "ru": "Встретимся после работы.",
+     "marked": "Let's meet [after] work."
     },
     {
      "en": "Please arrive prior to 9 a.m.",
-     "ru": "Пожалуйста, прибудьте до 9 утра."
+     "ru": "Пожалуйста, прибудьте до 9 утра.",
+     "marked": "Please arrive prior [to] 9 a.m."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv090d",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "D",
    "title": "throughout: на протяжении всего",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It rained throughout the night.",
-     "ru": "Дождь шёл всю ночь напролёт."
+     "ru": "Дождь шёл всю ночь напролёт.",
+     "marked": "It rained [throughout] the night."
     },
     {
      "en": "She was calm throughout the interview.",
-     "ru": "Она была спокойна на протяжении всего собеседования."
+     "ru": "Она была спокойна на протяжении всего собеседования.",
+     "marked": "She was calm [throughout] the interview."
     },
     {
      "en": "The shop is open throughout the year.",
-     "ru": "Магазин работает круглый год."
+     "ru": "Магазин работает круглый год.",
+     "marked": "The shop is open [throughout] the year."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv090e",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "E",
    "title": "so far, up to now, until now",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "So far, so good.",
-     "ru": "Пока всё хорошо."
+     "ru": "Пока всё хорошо.",
+     "marked": "So far, so good."
     },
     {
      "en": "I've read fifty pages so far.",
-     "ru": "Пока что я прочитал пятьдесят страниц."
+     "ru": "Пока что я прочитал пятьдесят страниц.",
+     "marked": "I've read fifty pages so far."
     },
     {
      "en": "I'd never tried it until now.",
-     "ru": "До сегодняшнего дня я этого не пробовал."
+     "ru": "До сегодняшнего дня я этого не пробовал.",
+     "marked": "I'd never tried it [until] now."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv090f",
+   "kind": "card",
+   "topic": "adv090",
    "letter": "F",
    "title": "over the weekend, over the last few days",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "What did you do over the weekend?",
-     "ru": "Что ты делал в выходные?"
+     "ru": "Что ты делал в выходные?",
+     "marked": "What did you do [over] the weekend?"
     },
     {
      "en": "It's got colder over the last few days.",
-     "ru": "За последние несколько дней похолодало."
+     "ru": "За последние несколько дней похолодало.",
+     "marked": "It's got colder [over] the last few days."
     },
     {
      "en": "I'll think about it over the summer.",
-     "ru": "Я подумаю об этом за лето."
+     "ru": "Я подумаю об этом за лето.",
+     "marked": "I'll think about it [over] the summer."
     }
    ],
    "note": null,

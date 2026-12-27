@@ -6,9 +6,56 @@
  "en": "like / as",
  "section": "conj",
  "file": "14_conjunctions/gu117_like_as.json",
+ "lesson": {
+  "id": "gu117",
+  "kind": "topic",
+  "title": "like и as",
+  "form": "like + слово · as + фраза",
+  "idea": "like — похож. as — в роли или «так, как».",
+  "rows": [
+   {
+    "label": "похож",
+    "card": "gu117a",
+    "en": "He looks like his dad.",
+    "marked": "He looks [like] his dad.",
+    "ru": "Он похож на отца."
+   },
+   {
+    "label": "кем",
+    "card": "gu117b",
+    "en": "She works as a nurse.",
+    "marked": "She works [as] a nurse.",
+    "ru": "Она работает медсестрой."
+   },
+   {
+    "label": "так, как",
+    "card": "gu117c",
+    "en": "Do as I say.",
+    "marked": "Do [as] I say.",
+    "ru": "Делай, как я говорю."
+   },
+   {
+    "label": "будто",
+    "card": "gu117f",
+    "en": "It's like talking to a wall.",
+    "marked": "It's [like] talking to a wall.",
+    "ru": "Всё равно что со стенкой разговаривать."
+   }
+  ],
+  "trap": {
+   "text": "like a teacher — как учитель, но не учитель. as a teacher — он и есть учитель.",
+   "text_marked": "like a teacher — как учитель, но не учитель. [as] a teacher — он и есть учитель.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu117.png"
+ },
  "cards": [
   {
    "id": "gu117a",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "A",
    "title": "like + сущ.: как, похожий на",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She sings like an angel.",
-     "ru": "Она поёт как ангел."
+     "ru": "Она поёт как ангел.",
+     "marked": "She sings [like] an angel."
     },
     {
      "en": "He looks like his dad.",
-     "ru": "Он похож на отца."
+     "ru": "Он похож на отца.",
+     "marked": "He looks [like] his dad."
     },
     {
      "en": "Don't talk to me like that.",
-     "ru": "Не разговаривай со мной так."
+     "ru": "Не разговаривай со мной так.",
+     "marked": "Don't talk to me [like] that."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu117b",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "B",
    "title": "as + сущ.: в качестве",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She works as a nurse.",
-     "ru": "Она работает медсестрой."
+     "ru": "Она работает медсестрой.",
+     "marked": "She works [as] a nurse."
     },
     {
      "en": "I used the box as a table.",
-     "ru": "Я использовал коробку как стол."
+     "ru": "Я использовал коробку как стол.",
+     "marked": "I used the box [as] a table."
     },
     {
      "en": "As a teacher, I see this every day.",
-     "ru": "Как учитель я вижу это каждый день."
+     "ru": "Как учитель я вижу это каждый день.",
+     "marked": "[As] a teacher, I see this every day."
     }
    ],
    "note": "like a teacher — похоже на учителя, но не учитель.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu117c",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "C",
    "title": "as + предложение: как",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Do as I say.",
-     "ru": "Делай, как я говорю."
+     "ru": "Делай, как я говорю.",
+     "marked": "Do [as] I say."
     },
     {
      "en": "As I said, it's not a problem.",
-     "ru": "Как я и говорил, это не проблема."
+     "ru": "Как я и говорил, это не проблема.",
+     "marked": "[As] I said, it's not a problem."
     },
     {
      "en": "Leave everything as it is.",
-     "ru": "Оставь всё как есть."
+     "ru": "Оставь всё как есть.",
+     "marked": "Leave everything [as] it is."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu117d",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "D",
    "title": "like + предложение в речи",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Like I said, I'm busy.",
-     "ru": "Как я уже говорил, я занят."
+     "ru": "Как я уже говорил, я занят.",
+     "marked": "[Like] I said, I'm busy."
     },
     {
      "en": "Nobody loves you like I do.",
-     "ru": "Никто не любит тебя так, как я."
+     "ru": "Никто не любит тебя так, как я.",
+     "marked": "Nobody loves you [like] I do."
     },
     {
      "en": "It's not like it used to be.",
-     "ru": "Это уже не то, что раньше."
+     "ru": "Это уже не то, что раньше.",
+     "marked": "It's not [like] it used to be."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu117e",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "E",
    "title": "as usual, as always, such as",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "He was late, as usual.",
-     "ru": "Он опоздал, как обычно."
+     "ru": "Он опоздал, как обычно.",
+     "marked": "He was late, [as] usual."
     },
     {
      "en": "As you know, we're moving.",
-     "ru": "Как вы знаете, мы переезжаем."
+     "ru": "Как вы знаете, мы переезжаем.",
+     "marked": "[As] you know, we're moving."
     },
     {
      "en": "I like sports such as tennis.",
-     "ru": "Я люблю такие виды спорта, как теннис."
+     "ru": "Я люблю такие виды спорта, как теннис.",
+     "marked": "I like sports [such as] tennis."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu117f",
+   "kind": "card",
+   "topic": "gu117",
    "letter": "F",
    "title": "It's like walking on ice",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "It's like talking to a wall.",
-     "ru": "Всё равно что со стенкой разговаривать."
+     "ru": "Всё равно что со стенкой разговаривать.",
+     "marked": "It's [like] talking to a wall."
     },
     {
      "en": "It sounds like a baby crying.",
-     "ru": "Похоже на детский плач."
+     "ru": "Похоже на детский плач.",
+     "marked": "It sounds [like] a baby crying."
     },
     {
      "en": "Learning a language is like learning to swim.",
-     "ru": "Учить язык — как учиться плавать."
+     "ru": "Учить язык — как учиться плавать.",
+     "marked": "Learning a language is [like] learning to swim."
     }
    ],
    "note": null,

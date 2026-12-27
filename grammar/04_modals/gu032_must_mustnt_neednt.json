@@ -6,9 +6,56 @@
  "en": "mustn't / needn't",
  "section": "modals",
  "file": "04_modals/gu032_must_mustnt_neednt.json",
+ "lesson": {
+  "id": "gu032",
+  "kind": "topic",
+  "title": "must, mustn't, needn't",
+  "form": "mustn't · don't have to",
+  "idea": "mustn't — нельзя. don't have to — можно, но не обязательно.",
+  "rows": [
+   {
+    "label": "нельзя",
+    "card": "gu032a",
+    "en": "We mustn't be late.",
+    "marked": "We _mustn't be_ late.",
+    "ru": "Нам нельзя опаздывать."
+   },
+   {
+    "label": "не надо",
+    "card": "gu032b",
+    "en": "You don't have to come if you're busy.",
+    "marked": "You _don't have to come_ if you_'re_ busy.",
+    "ru": "Можешь не приходить, если занят."
+   },
+   {
+    "label": "не нужно",
+    "card": "gu032c",
+    "en": "You needn't worry.",
+    "marked": "You _needn't worry_.",
+    "ru": "Не нужно волноваться."
+   },
+   {
+    "label": "зря",
+    "card": "gu032d",
+    "en": "You needn't have bought me a present.",
+    "marked": "You _needn't have bought_ me a present.",
+    "ru": "Не стоило покупать мне подарок."
+   }
+  ],
+  "trap": {
+   "text": "Перепутаешь — скажешь наоборот: You don't have to come — можешь не приходить.",
+   "text_marked": "Перепутаешь — скажешь наоборот: You _don't have to_ come — можешь не приходить.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu032.png"
+ },
  "cards": [
   {
    "id": "gu032a",
+   "kind": "card",
+   "topic": "gu032",
    "letter": "A",
    "title": "mustn't: нельзя",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You mustn't smoke here.",
-     "ru": "Здесь нельзя курить."
+     "ru": "Здесь нельзя курить.",
+     "marked": "You _mustn't smoke_ here."
     },
     {
      "en": "You mustn't tell anyone.",
-     "ru": "Никому нельзя говорить."
+     "ru": "Никому нельзя говорить.",
+     "marked": "You _mustn't tell_ anyone."
     },
     {
      "en": "We mustn't be late.",
-     "ru": "Нам нельзя опаздывать."
+     "ru": "Нам нельзя опаздывать.",
+     "marked": "We _mustn't be_ late."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu032b",
+   "kind": "card",
+   "topic": "gu032",
    "letter": "B",
    "title": "don't have to: не обязательно",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "You don't have to come if you're busy.",
-     "ru": "Можешь не приходить, если занят."
+     "ru": "Можешь не приходить, если занят.",
+     "marked": "You _don't have to come_ if you_'re_ busy."
     },
     {
      "en": "She doesn't have to work on Fridays.",
-     "ru": "По пятницам ей можно не работать."
+     "ru": "По пятницам ей можно не работать.",
+     "marked": "She _doesn't have to work_ on Fridays."
     },
     {
      "en": "We didn't have to wait long.",
-     "ru": "Нам не пришлось долго ждать."
+     "ru": "Нам не пришлось долго ждать.",
+     "marked": "We _didn't have to wait_ long."
     }
    ],
    "note": "mustn't = нельзя, don't have to = не обязательно.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu032c",
+   "kind": "card",
+   "topic": "gu032",
    "letter": "C",
    "title": "needn't / don't need to: не нужно",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "You needn't worry.",
-     "ru": "Не нужно волноваться."
+     "ru": "Не нужно волноваться.",
+     "marked": "You _needn't worry_."
     },
     {
      "en": "You don't need to bring anything.",
-     "ru": "Ничего приносить не надо."
+     "ru": "Ничего приносить не надо.",
+     "marked": "You _don't need to bring_ anything."
     },
     {
      "en": "Do I need to book in advance?",
-     "ru": "Мне нужно бронировать заранее?"
+     "ru": "Мне нужно бронировать заранее?",
+     "marked": "_Do_ I _need to book_ in advance?"
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu032d",
+   "kind": "card",
+   "topic": "gu032",
    "letter": "D",
    "title": "needn't have done: сделал зря",
    "level": "B2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I needn't have cooked so much — nobody was hungry.",
-     "ru": "Зря я столько наготовил — никто не был голоден."
+     "ru": "Зря я столько наготовил — никто не был голоден.",
+     "marked": "I _needn't have cooked_ so much — nobody _was_ hungry."
     },
     {
      "en": "You needn't have bought me a present.",
-     "ru": "Не стоило покупать мне подарок."
+     "ru": "Не стоило покупать мне подарок.",
+     "marked": "You _needn't have bought_ me a present."
     },
     {
      "en": "We needn't have hurried.",
-     "ru": "Мы зря торопились."
+     "ru": "Мы зря торопились.",
+     "marked": "We _needn't have hurried_."
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu032e",
+   "kind": "card",
+   "topic": "gu032",
    "letter": "E",
    "title": "didn't need to: не нужно было",
    "level": "B2",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "I didn't need to wake up early, so I slept in.",
-     "ru": "Мне не надо было вставать рано, так что я выспался."
+     "ru": "Мне не надо было вставать рано, так что я выспался.",
+     "marked": "I didn't _need to wake_ up early, so I _slept_ in."
     },
     {
      "en": "We didn't need to take a taxi — it was close.",
-     "ru": "Такси не понадобилось — было близко."
+     "ru": "Такси не понадобилось — было близко.",
+     "marked": "We didn't _need to take_ a taxi — it _was_ close."
     },
     {
      "en": "She didn't need to ask.",
-     "ru": "Ей не нужно было спрашивать."
+     "ru": "Ей не нужно было спрашивать.",
+     "marked": "She _didn't need to ask_."
     }
    ],
    "note": null,

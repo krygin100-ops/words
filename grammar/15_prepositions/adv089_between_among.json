@@ -6,9 +6,56 @@
  "en": "between / among",
  "section": "preps",
  "file": "15_prepositions/adv089_between_among.json",
+ "lesson": {
+  "id": "adv089",
+  "kind": "topic",
+  "title": "between и among",
+  "form": "between · among · besides",
+  "idea": "between — между отдельными. among — в толпе.",
+  "rows": [
+   {
+    "label": "между",
+    "card": "adv089a",
+    "en": "The café is between the bank and the post office.",
+    "marked": "The café is [between] the bank and the post office.",
+    "ru": "Кафе между банком и почтой."
+   },
+   {
+    "label": "среди",
+    "card": "adv089a",
+    "en": "She was among friends.",
+    "marked": "She was [among] friends.",
+    "ru": "Она была среди друзей."
+   },
+   {
+    "label": "рядом",
+    "card": "adv089b",
+    "en": "Sit beside me.",
+    "marked": "Sit [beside] me.",
+    "ru": "Сядь рядом со мной."
+   },
+   {
+    "label": "к тому же",
+    "card": "adv089b",
+    "en": "Besides, it's too late.",
+    "marked": "[Besides], it's too late.",
+    "ru": "К тому же уже слишком поздно."
+   }
+  ],
+  "trap": {
+   "text": "beside — рядом, besides — кроме того.",
+   "text_marked": "[beside] — рядом, [besides] — кроме того.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv089.png"
+ },
  "cards": [
   {
    "id": "adv089a",
+   "kind": "card",
+   "topic": "adv089",
    "letter": "A",
    "title": "between и among",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The café is between the bank and the post office.",
-     "ru": "Кафе между банком и почтой."
+     "ru": "Кафе между банком и почтой.",
+     "marked": "The café is [between] the bank and the post office."
     },
     {
      "en": "She was among friends.",
-     "ru": "Она была среди друзей."
+     "ru": "Она была среди друзей.",
+     "marked": "She was [among] friends."
     },
     {
      "en": "Share it between the two of you.",
-     "ru": "Поделите на двоих."
+     "ru": "Поделите на двоих.",
+     "marked": "Share it [between] the two of you."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv089b",
+   "kind": "card",
+   "topic": "adv089",
    "letter": "B",
    "title": "beside и besides",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Sit beside me.",
-     "ru": "Сядь рядом со мной."
+     "ru": "Сядь рядом со мной.",
+     "marked": "Sit [beside] me."
     },
     {
      "en": "Besides English, she speaks French.",
-     "ru": "Помимо английского она говорит по-французски."
+     "ru": "Помимо английского она говорит по-французски.",
+     "marked": "[Besides] English, she speaks French."
     },
     {
      "en": "Besides, it's too late.",
-     "ru": "К тому же уже слишком поздно."
+     "ru": "К тому же уже слишком поздно.",
+     "marked": "[Besides], it's too late."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv089c",
+   "kind": "card",
+   "topic": "adv089",
    "letter": "C",
    "title": "except / except for / apart from",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Everyone came except Tom.",
-     "ru": "Пришли все, кроме Тома."
+     "ru": "Пришли все, кроме Тома.",
+     "marked": "Everyone came [except] Tom."
     },
     {
      "en": "Apart from the rain, it was perfect.",
-     "ru": "Если не считать дождя, всё было идеально."
+     "ru": "Если не считать дождя, всё было идеально.",
+     "marked": "Apart [from] the rain, it was perfect."
     },
     {
      "en": "I have nothing to wear other than this.",
-     "ru": "Мне нечего надеть, кроме этого."
+     "ru": "Мне нечего надеть, кроме этого.",
+     "marked": "I have nothing to wear other than this."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv089d",
+   "kind": "card",
+   "topic": "adv089",
    "letter": "D",
    "title": "between — и для многих, если по отдельности",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The deal was signed between three companies.",
-     "ru": "Сделку подписали три компании."
+     "ru": "Сделку подписали три компании.",
+     "marked": "The deal was signed [between] three companies."
     },
     {
      "en": "There's a lot of trust between team members.",
-     "ru": "Между членами команды большое доверие."
+     "ru": "Между членами команды большое доверие.",
+     "marked": "There's a lot of trust [between] team members."
     },
     {
      "en": "You have to choose between these three phones.",
-     "ru": "Нужно выбрать один из этих трёх телефонов."
+     "ru": "Нужно выбрать один из этих трёх телефонов.",
+     "marked": "You have to choose [between] these three phones."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv089e",
+   "kind": "card",
+   "topic": "adv089",
    "letter": "E",
    "title": "between you and me, among other things",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Between you and me, he's wrong.",
-     "ru": "Между нами говоря, он не прав."
+     "ru": "Между нами говоря, он не прав.",
+     "marked": "[Between] you and me, he's wrong."
     },
     {
      "en": "We talked about work, among other things.",
-     "ru": "Мы говорили, среди прочего, о работе."
+     "ru": "Мы говорили, среди прочего, о работе.",
+     "marked": "We talked about work, [among] other things."
     },
     {
      "en": "It's hard to choose between them.",
-     "ru": "Между ними трудно выбрать."
+     "ru": "Между ними трудно выбрать.",
+     "marked": "It's hard to choose [between] them."
     }
    ],
    "note": null,

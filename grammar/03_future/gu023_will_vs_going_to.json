@@ -6,9 +6,56 @@
  "en": "I will / I'm going to",
  "section": "future",
  "file": "03_future/gu023_will_vs_going_to.json",
+ "lesson": {
+  "id": "gu023",
+  "kind": "topic",
+  "title": "will или going to",
+  "form": "will · am going to",
+  "idea": "Когда принял решение? Сейчас — will. Раньше — going to.",
+  "rows": [
+   {
+    "label": "сейчас",
+    "card": "gu023a",
+    "en": "I'll call him right now.",
+    "marked": "I_'ll call_ him [right now].",
+    "ru": "Позвоню ему прямо сейчас."
+   },
+   {
+    "label": "раньше",
+    "card": "gu023b",
+    "en": "I'm going to call him tonight.",
+    "marked": "I_'m going to call_ him [tonight].",
+    "ru": "Сегодня вечером я ему позвоню (так и задумал)."
+   },
+   {
+    "label": "моё мнение",
+    "card": "gu023d",
+    "en": "I think it'll snow tomorrow.",
+    "marked": "I _think_ it_'ll snow_ [tomorrow].",
+    "ru": "Думаю, завтра будет снег."
+   },
+   {
+    "label": "видно",
+    "card": "gu023d",
+    "en": "Look at the sky — it's going to snow.",
+    "marked": "_Look_ at the sky — it_'s going to snow_.",
+    "ru": "Посмотри на небо — сейчас пойдёт снег."
+   }
+  ],
+  "trap": {
+   "text": "Одно решение: сначала I'll do it, а через час уже I'm going to do it.",
+   "text_marked": "Одно решение: сначала I'_ll do_ it, а через час уже I'_m going to do_ it.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu023.png"
+ },
  "cards": [
   {
    "id": "gu023a",
+   "kind": "card",
+   "topic": "gu023",
    "letter": "A",
    "title": "will — решение принято сейчас",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We're out of milk. — Oh, I'll buy some.",
-     "ru": "Молоко кончилось. — А, я куплю."
+     "ru": "Молоко кончилось. — А, я куплю.",
+     "marked": "We_'re_ out of milk. — Oh, I_'ll buy_ some."
     },
     {
      "en": "It's late. I'll take a taxi.",
-     "ru": "Уже поздно. Возьму такси."
+     "ru": "Уже поздно. Возьму такси.",
+     "marked": "It_'s_ late. I_'ll take_ a taxi."
     },
     {
      "en": "I'll call him right now.",
-     "ru": "Позвоню ему прямо сейчас."
+     "ru": "Позвоню ему прямо сейчас.",
+     "marked": "I_'ll call_ him [right now]."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu023b",
+   "kind": "card",
+   "topic": "gu023",
    "letter": "B",
    "title": "going to — решение принято раньше",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I'm going to buy milk on the way home.",
-     "ru": "По дороге домой я куплю молоко (уже решил)."
+     "ru": "По дороге домой я куплю молоко (уже решил).",
+     "marked": "I_'m going to buy_ milk on the way home."
     },
     {
      "en": "I'm going to take a taxi — I've booked it.",
-     "ru": "Я поеду на такси — уже заказал."
+     "ru": "Я поеду на такси — уже заказал.",
+     "marked": "I'm _going to take_ a taxi — I_'ve booked_ it."
     },
     {
      "en": "I'm going to call him tonight.",
-     "ru": "Сегодня вечером я ему позвоню (так и задумал)."
+     "ru": "Сегодня вечером я ему позвоню (так и задумал).",
+     "marked": "I_'m going to call_ him [tonight]."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu023c",
+   "kind": "card",
+   "topic": "gu023",
    "letter": "C",
    "title": "Одна ситуация, два момента",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "The car's dirty. — I'll wash it.",
-     "ru": "Машина грязная. — Я помою."
+     "ru": "Машина грязная. — Я помою.",
+     "marked": "The car's dirty. — I_'ll wash_ it."
     },
     {
      "en": "(позже) Where are you going? — I'm going to wash the car.",
-     "ru": "(позже) Куда ты? — Пойду помою машину."
+     "ru": "(позже) Куда ты? — Пойду помою машину.",
+     "marked": "(позже) Where _are_ you _going_? — I_'m going to wash_ the car."
     },
     {
      "en": "I'll text her. … (через час) I'm going to text her after dinner.",
-     "ru": "Напишу ей. … Я напишу ей после ужина."
+     "ru": "Напишу ей. … Я напишу ей после ужина.",
+     "marked": "I_'ll text_ her. … (через час) I_'m going to text_ her [after] dinner."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu023d",
+   "kind": "card",
+   "topic": "gu023",
    "letter": "D",
    "title": "Прогноз: признаки или мнение",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "Look at the sky — it's going to snow.",
-     "ru": "Посмотри на небо — сейчас пойдёт снег."
+     "ru": "Посмотри на небо — сейчас пойдёт снег.",
+     "marked": "_Look_ at the sky — it_'s going to snow_."
     },
     {
      "en": "I think it'll snow tomorrow.",
-     "ru": "Думаю, завтра будет снег."
+     "ru": "Думаю, завтра будет снег.",
+     "marked": "I _think_ it_'ll snow_ [tomorrow]."
     },
     {
      "en": "He's driving too fast — he's going to crash! / He'll crash one day.",
-     "ru": "Он слишком гонит — сейчас разобьётся! / Однажды он разобьётся."
+     "ru": "Он слишком гонит — сейчас разобьётся! / Однажды он разобьётся.",
+     "marked": "He_'s driving_ too fast — he_'s going to crash_! / He_'ll crash_ [one day]."
     }
    ],
    "note": null,

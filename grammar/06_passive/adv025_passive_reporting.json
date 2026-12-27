@@ -6,9 +6,56 @@
  "en": "reporting with passives",
  "section": "passive",
  "file": "06_passive/adv025_passive_reporting.json",
+ "lesson": {
+  "id": "adv025",
+  "kind": "topic",
+  "title": "Пассив в пересказе: It is said that…",
+  "form": "is said to be · is known to",
+  "idea": "Чужое мнение без «кто сказал».",
+  "rows": [
+   {
+    "label": "известно",
+    "card": "adv025a",
+    "en": "He is known to be difficult.",
+    "marked": "He _is known to be_ difficult.",
+    "ru": "Известно, что он человек сложный."
+   },
+   {
+    "label": "сейчас делает",
+    "card": "adv025b",
+    "en": "He is said to be writing a new book.",
+    "marked": "He _is said to be writing_ a new book.",
+    "ru": "Говорят, он пишет новую книгу."
+   },
+   {
+    "label": "где-то есть",
+    "card": "adv025c",
+    "en": "There was believed to be a secret room.",
+    "marked": "There _was believed to be_ a secret room.",
+    "ru": "Считалось, что там есть тайная комната."
+   },
+   {
+    "label": "заверили",
+    "card": "adv025d",
+    "en": "I was assured that it was safe.",
+    "marked": "I _was assured_ that it _was_ safe.",
+    "ru": "Меня заверили, что это безопасно."
+   }
+  ],
+  "trap": {
+   "text": "О прошлом — to have done: He is said to have left.",
+   "text_marked": "О прошлом — to have done: He is said _to have left_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv025.png"
+ },
  "cards": [
   {
    "id": "adv025a",
+   "kind": "card",
+   "topic": "adv025",
    "letter": "A",
    "title": "Пассивные обороты мнений: всё разнообразие",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "He is known to be difficult.",
-     "ru": "Известно, что он человек сложный."
+     "ru": "Известно, что он человек сложный.",
+     "marked": "He _is known to be_ difficult."
     },
     {
      "en": "She is considered the best in her field.",
-     "ru": "Её считают лучшей в своей области."
+     "ru": "Её считают лучшей в своей области.",
+     "marked": "She _is considered_ the best in her field."
     },
     {
      "en": "The man is alleged to have stolen the money.",
-     "ru": "Предполагается, что этот человек украл деньги."
+     "ru": "Предполагается, что этот человек украл деньги.",
+     "marked": "The man _is alleged to have stolen_ the money."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv025b",
+   "kind": "card",
+   "topic": "adv025",
    "letter": "B",
    "title": "is said to be V-ing: о процессе",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He is said to be writing a new book.",
-     "ru": "Говорят, он пишет новую книгу."
+     "ru": "Говорят, он пишет новую книгу.",
+     "marked": "He _is said to be writing_ a new book."
     },
     {
      "en": "The company is thought to be planning cuts.",
-     "ru": "Считается, что компания планирует сокращения."
+     "ru": "Считается, что компания планирует сокращения.",
+     "marked": "The company _is thought to be planning_ cuts."
     },
     {
      "en": "They are believed to be hiding in the hills.",
-     "ru": "Предполагается, что они скрываются в горах."
+     "ru": "Предполагается, что они скрываются в горах.",
+     "marked": "They _are believed to be hiding_ in the hills."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv025c",
+   "kind": "card",
+   "topic": "adv025",
    "letter": "C",
    "title": "There is said to be…",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "There are said to be wolves in the forest.",
-     "ru": "Говорят, в лесу водятся волки."
+     "ru": "Говорят, в лесу водятся волки.",
+     "marked": "There _are said to be_ wolves in the forest."
     },
     {
      "en": "There is thought to be oil under the sea.",
-     "ru": "Считается, что под морем есть нефть."
+     "ru": "Считается, что под морем есть нефть.",
+     "marked": "There _is thought to be_ oil under the sea."
     },
     {
      "en": "There was believed to be a secret room.",
-     "ru": "Считалось, что там есть тайная комната."
+     "ru": "Считалось, что там есть тайная комната.",
+     "marked": "There _was believed to be_ a secret room."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv025d",
+   "kind": "card",
+   "topic": "adv025",
    "letter": "D",
    "title": "We have been informed that…",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "We have been informed that the flight is delayed.",
-     "ru": "Нам сообщили, что рейс задерживается."
+     "ru": "Нам сообщили, что рейс задерживается.",
+     "marked": "We _have been informed_ that the flight _is delayed_."
     },
     {
      "en": "I was assured that it was safe.",
-     "ru": "Меня заверили, что это безопасно."
+     "ru": "Меня заверили, что это безопасно.",
+     "marked": "I _was assured_ that it _was_ safe."
     },
     {
      "en": "Passengers are reminded that smoking is not allowed.",
-     "ru": "Пассажирам напоминают, что курить нельзя."
+     "ru": "Пассажирам напоминают, что курить нельзя.",
+     "marked": "Passengers _are reminded_ that smoking _is not allowed_."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "each / every",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu091_each_every.json",
+ "lesson": {
+  "id": "gu091",
+  "kind": "topic",
+  "title": "each и every",
+  "form": "each · every",
+  "idea": "each — каждый по отдельности. every — все без исключения.",
+  "rows": [
+   {
+    "label": "каждый из",
+    "card": "gu091b",
+    "en": "Each of us has a key.",
+    "marked": "[Each of] us has a key.",
+    "ru": "У каждого из нас есть ключ."
+   },
+   {
+    "label": "все до одн.",
+    "card": "gu091b",
+    "en": "Every one of them was wrong.",
+    "marked": "[Every one of] them was wrong.",
+    "ru": "Все до одного ошибались."
+   },
+   {
+    "label": "по штуке",
+    "card": "gu091c",
+    "en": "We each paid $20.",
+    "marked": "We [each] paid $20.",
+    "ru": "Каждый из нас заплатил по 20 долларов."
+   },
+   {
+    "label": "через раз",
+    "card": "gu091d",
+    "en": "We meet every other week.",
+    "marked": "We meet [every other] week.",
+    "ru": "Мы встречаемся раз в две недели."
+   }
+  ],
+  "trap": {
+   "text": "every of нельзя.",
+   "text_marked": "every of нельзя.",
+   "en": "every one of them",
+   "marked": "[every one of] them",
+   "ru": "каждый из них"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu091.png"
+ },
  "cards": [
   {
    "id": "gu091a",
+   "kind": "card",
+   "topic": "gu091",
    "letter": "A",
    "title": "each и every: разница",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Each child got a gift.",
-     "ru": "Каждый ребёнок получил подарок."
+     "ru": "Каждый ребёнок получил подарок.",
+     "marked": "[Each] child got a gift."
     },
     {
      "en": "Every child loves presents.",
-     "ru": "Все дети любят подарки."
+     "ru": "Все дети любят подарки.",
+     "marked": "[Every] child loves presents."
     },
     {
      "en": "She kissed each of them.",
-     "ru": "Она поцеловала каждого."
+     "ru": "Она поцеловала каждого.",
+     "marked": "She kissed [each of] them."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu091b",
+   "kind": "card",
+   "topic": "gu091",
    "letter": "B",
    "title": "each of / every one of",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Each of us has a key.",
-     "ru": "У каждого из нас есть ключ."
+     "ru": "У каждого из нас есть ключ.",
+     "marked": "[Each of] us has a key."
     },
     {
      "en": "Every one of them was wrong.",
-     "ru": "Все до одного ошибались."
+     "ru": "Все до одного ошибались.",
+     "marked": "[Every one of] them was wrong."
     },
     {
      "en": "I've read each of these books.",
-     "ru": "Я прочитал каждую из этих книг."
+     "ru": "Я прочитал каждую из этих книг.",
+     "marked": "I've read [each of] these books."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu091c",
+   "kind": "card",
+   "topic": "gu091",
    "letter": "C",
    "title": "each без существительного",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The tickets are $10 each.",
-     "ru": "Билеты по 10 долларов."
+     "ru": "Билеты по 10 долларов.",
+     "marked": "The tickets are $10 [each]."
     },
     {
      "en": "We each paid $20.",
-     "ru": "Каждый из нас заплатил по 20 долларов."
+     "ru": "Каждый из нас заплатил по 20 долларов.",
+     "marked": "We [each] paid $20."
     },
     {
      "en": "They each have their own room.",
-     "ru": "У каждого своя комната."
+     "ru": "У каждого своя комната.",
+     "marked": "They [each] have their own room."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu091d",
+   "kind": "card",
+   "topic": "gu091",
    "letter": "D",
    "title": "every two days, every other week",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Take one pill every six hours.",
-     "ru": "Принимайте по таблетке каждые шесть часов."
+     "ru": "Принимайте по таблетке каждые шесть часов.",
+     "marked": "Take one pill [every] six hours."
     },
     {
      "en": "We meet every other week.",
-     "ru": "Мы встречаемся раз в две недели."
+     "ru": "Мы встречаемся раз в две недели.",
+     "marked": "We meet [every other] week."
     },
     {
      "en": "The bus comes every ten minutes.",
-     "ru": "Автобус ходит каждые десять минут."
+     "ru": "Автобус ходит каждые десять минут.",
+     "marked": "The bus comes [every] ten minutes."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu091e",
+   "kind": "card",
+   "topic": "gu091",
    "letter": "E",
    "title": "everyone или every one",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Everyone enjoyed the party.",
-     "ru": "Всем понравилась вечеринка."
+     "ru": "Всем понравилась вечеринка.",
+     "marked": "[Everyone] enjoyed the party."
     },
     {
      "en": "She's read every one of his books.",
-     "ru": "Она прочитала все до одной его книги."
+     "ru": "Она прочитала все до одной его книги.",
+     "marked": "She's read [every one of] his books."
     },
     {
      "en": "Every one of the answers was wrong.",
-     "ru": "Все ответы до единого были неверны."
+     "ru": "Все ответы до единого были неверны.",
+     "marked": "[Every one of] the answers was wrong."
     }
    ],
    "note": null,

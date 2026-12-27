@@ -6,9 +6,56 @@
  "en": "questions (1)",
  "section": "questions",
  "file": "08_questions/gu049_questions_1.json",
+ "lesson": {
+  "id": "gu049",
+  "kind": "topic",
+  "title": "Вопросы: порядок слов",
+  "form": "слово + do / is / have + кто + глагол",
+  "idea": "В вопросе вспомогательный глагол прыгает вперёд.",
+  "rows": [
+   {
+    "label": "is, have",
+    "card": "gu049a",
+    "en": "Is she coming?",
+    "marked": "_Is_ she _coming_?",
+    "ru": "Она идёт?"
+   },
+   {
+    "label": "do, does",
+    "card": "gu049b",
+    "en": "Where does she work?",
+    "marked": "Where _does_ she _work_?",
+    "ru": "Где она работает?"
+   },
+   {
+    "label": "кто сделал",
+    "card": "gu049c",
+    "en": "What happened?",
+    "marked": "What _happened_?",
+    "ru": "Что случилось?"
+   },
+   {
+    "label": "предлог",
+    "card": "gu049d",
+    "en": "What are you looking at?",
+    "marked": "What _are_ you _looking_ at?",
+    "ru": "На что ты смотришь?"
+   }
+  ],
+  "trap": {
+   "text": "✗ What you said?",
+   "text_marked": "✗ What you said?",
+   "en": "What did you say?",
+   "marked": "What _did_ you _say_?",
+   "ru": "Что ты сказал?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu049.png"
+ },
  "cards": [
   {
    "id": "gu049a",
+   "kind": "card",
+   "topic": "gu049",
    "letter": "A",
    "title": "Вопрос: вспомогательный глагол перед подлежащим",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Is she coming?",
-     "ru": "Она идёт?"
+     "ru": "Она идёт?",
+     "marked": "_Is_ she _coming_?"
     },
     {
      "en": "Have you finished?",
-     "ru": "Ты закончил?"
+     "ru": "Ты закончил?",
+     "marked": "_Have_ you _finished_?"
     },
     {
      "en": "Where can I park?",
-     "ru": "Где я могу припарковаться?"
+     "ru": "Где я могу припарковаться?",
+     "marked": "Where _can_ I _park_?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu049b",
+   "kind": "card",
+   "topic": "gu049",
    "letter": "B",
    "title": "do / does / did, если вспомогательного нет",
    "level": "A1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Do you like jazz?",
-     "ru": "Ты любишь джаз?"
+     "ru": "Ты любишь джаз?",
+     "marked": "Do you like jazz?"
     },
     {
      "en": "Where does she work?",
-     "ru": "Где она работает?"
+     "ru": "Где она работает?",
+     "marked": "Where _does_ she _work_?"
     },
     {
      "en": "What did you say?",
-     "ru": "Что ты сказал?"
+     "ru": "Что ты сказал?",
+     "marked": "What _did_ you _say_?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu049c",
+   "kind": "card",
+   "topic": "gu049",
    "letter": "C",
    "title": "Вопрос к подлежащему: без do",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Who called you?",
-     "ru": "Кто тебе звонил?"
+     "ru": "Кто тебе звонил?",
+     "marked": "Who _called_ you?"
     },
     {
      "en": "What happened?",
-     "ru": "Что случилось?"
+     "ru": "Что случилось?",
+     "marked": "What _happened_?"
     },
     {
      "en": "Who lives here?",
-     "ru": "Кто здесь живёт?"
+     "ru": "Кто здесь живёт?",
+     "marked": "Who _lives_ here?"
     }
    ],
    "note": "Who did you call? — «Кому ты звонил?» (вопрос к дополнению, с did).",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu049d",
+   "kind": "card",
+   "topic": "gu049",
    "letter": "D",
    "title": "Предлог в конце вопроса",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Who are you talking to?",
-     "ru": "С кем ты разговариваешь?"
+     "ru": "С кем ты разговариваешь?",
+     "marked": "Who _are_ you _talking_ to?"
     },
     {
      "en": "What are you looking at?",
-     "ru": "На что ты смотришь?"
+     "ru": "На что ты смотришь?",
+     "marked": "What _are_ you _looking_ at?"
     },
     {
      "en": "Where are you from?",
-     "ru": "Ты откуда?"
+     "ru": "Ты откуда?",
+     "marked": "Where _are_ you from?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu049e",
+   "kind": "card",
+   "topic": "gu049",
    "letter": "E",
    "title": "Отрицательные вопросы: Don't you…?",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Don't you remember me?",
-     "ru": "Ты что, меня не помнишь?"
+     "ru": "Ты что, меня не помнишь?",
+     "marked": "_Don't_ you _remember_ me?"
     },
     {
      "en": "Isn't it beautiful?",
-     "ru": "Разве это не красиво?"
+     "ru": "Разве это не красиво?",
+     "marked": "_Isn't_ it beautiful?"
     },
     {
      "en": "Haven't you eaten yet?",
-     "ru": "Ты ещё не ел?"
+     "ru": "Ты ещё не ел?",
+     "marked": "_Haven't_ you _eaten_ yet?"
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "articles (3)",
  "section": "articles",
  "file": "10_articles_nouns/adv047_articles_3.json",
+ "lesson": {
+  "id": "adv047",
+  "kind": "topic",
+  "title": "a / an, the и без артикля (3)",
+  "form": "the best · in a hurry · by mistake",
+  "idea": "Устойчивые выражения: артикль учим вместе с ними.",
+  "rows": [
+   {
+    "label": "с a",
+    "card": "adv047d",
+    "en": "Have a good time!",
+    "marked": "Have [a] good time!",
+    "ru": "Хорошо повеселиться!"
+   },
+   {
+    "label": "с the",
+    "card": "adv047e",
+    "en": "I'm busy at the moment.",
+    "marked": "I'm busy at [the] moment.",
+    "ru": "Я сейчас занят."
+   },
+   {
+    "label": "без",
+    "card": "adv047f",
+    "en": "I took it by mistake.",
+    "marked": "I took it by mistake.",
+    "ru": "Я взял это по ошибке."
+   },
+   {
+    "label": "какая-то",
+    "card": "adv047g",
+    "en": "It happened on a Saturday.",
+    "marked": "It happened on [a] Saturday.",
+    "ru": "Это случилось в какую-то субботу."
+   }
+  ],
+  "trap": {
+   "text": "По руке, а не по его руке: He hit me on the arm.",
+   "text_marked": "По руке, а не по его руке: He hit me on [the] arm.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv047.png"
+ },
  "cards": [
   {
    "id": "adv047a",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "A",
    "title": "the с превосходной и порядковыми",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's the best pizza in town.",
-     "ru": "Это лучшая пицца в городе."
+     "ru": "Это лучшая пицца в городе.",
+     "marked": "It's [the] best pizza in town."
     },
     {
      "en": "She lives on the third floor.",
-     "ru": "Она живёт на третьем этаже."
+     "ru": "Она живёт на третьем этаже.",
+     "marked": "She lives on [the] third floor."
     },
     {
      "en": "This is the most expensive one.",
-     "ru": "Этот самый дорогой."
+     "ru": "Этот самый дорогой.",
+     "marked": "This is [the] most expensive one."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv047b",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "B",
    "title": "the + сравнительная: the more… the better",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The sooner, the better.",
-     "ru": "Чем раньше, тем лучше."
+     "ru": "Чем раньше, тем лучше.",
+     "marked": "[The] sooner, [the] better."
     },
     {
      "en": "The more you practise, the better you get.",
-     "ru": "Чем больше практикуешься, тем лучше получается."
+     "ru": "Чем больше практикуешься, тем лучше получается.",
+     "marked": "[The] more you practise, [the] better you get."
     },
     {
      "en": "The older I get, the less I sleep.",
-     "ru": "Чем старше я становлюсь, тем меньше сплю."
+     "ru": "Чем старше я становлюсь, тем меньше сплю.",
+     "marked": "[The] older I get, [the] less I sleep."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv047c",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "C",
    "title": "the для частей тела в выражениях",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He hit me on the arm.",
-     "ru": "Он ударил меня по руке."
+     "ru": "Он ударил меня по руке.",
+     "marked": "He hit me on [the] arm."
     },
     {
      "en": "She took him by the hand.",
-     "ru": "Она взяла его за руку."
+     "ru": "Она взяла его за руку.",
+     "marked": "She took him by [the] hand."
     },
     {
      "en": "I got stung on the leg.",
-     "ru": "Меня ужалили в ногу."
+     "ru": "Меня ужалили в ногу.",
+     "marked": "I got stung on [the] leg."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv047d",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "D",
    "title": "Артикль в устойчивых выражениях: с a",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Sorry, I'm in a hurry.",
-     "ru": "Извини, я тороплюсь."
+     "ru": "Извини, я тороплюсь.",
+     "marked": "Sorry, I'm in [a] hurry."
     },
     {
      "en": "As a rule, I don't drink coffee.",
-     "ru": "Как правило, я не пью кофе."
+     "ru": "Как правило, я не пью кофе.",
+     "marked": "As [a] rule, I don't drink coffee."
     },
     {
      "en": "Have a good time!",
-     "ru": "Хорошо повеселиться!"
+     "ru": "Хорошо повеселиться!",
+     "marked": "Have [a] good time!"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv047e",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "E",
    "title": "Устойчивые выражения: с the",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'll call you in the morning.",
-     "ru": "Позвоню утром."
+     "ru": "Позвоню утром.",
+     "marked": "I'll call you in [the] morning."
     },
     {
      "en": "I'm busy at the moment.",
-     "ru": "Я сейчас занят."
+     "ru": "Я сейчас занят.",
+     "marked": "I'm busy at [the] moment."
     },
     {
      "en": "I saw him the other day.",
-     "ru": "Я видел его на днях."
+     "ru": "Я видел его на днях.",
+     "marked": "I saw him [the] other day."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv047f",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "F",
    "title": "Устойчивые выражения: без артикля",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I can't sleep at night.",
-     "ru": "Я не могу спать по ночам."
+     "ru": "Я не могу спать по ночам.",
+     "marked": "I can't sleep at night."
     },
     {
      "en": "I took it by mistake.",
-     "ru": "Я взял это по ошибке."
+     "ru": "Я взял это по ошибке.",
+     "marked": "I took it by mistake."
     },
     {
      "en": "It was love at first sight.",
-     "ru": "Это была любовь с первого взгляда."
+     "ru": "Это была любовь с первого взгляда.",
+     "marked": "It was love at first sight."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv047g",
+   "kind": "card",
+   "topic": "adv047",
    "letter": "G",
    "title": "Праздники, месяцы, дни — без артикля",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "We met in July.",
-     "ru": "Мы познакомились в июле."
+     "ru": "Мы познакомились в июле.",
+     "marked": "We met in July."
     },
     {
      "en": "It happened on a Saturday.",
-     "ru": "Это случилось в какую-то субботу."
+     "ru": "Это случилось в какую-то субботу.",
+     "marked": "It happened on [a] Saturday."
     },
     {
      "en": "I'll never forget the summer of 2015.",
-     "ru": "Никогда не забуду лето 2015-го."
+     "ru": "Никогда не забуду лето 2015-го.",
+     "marked": "I'll never forget [the] summer of 2015."
     }
    ],
    "note": null,

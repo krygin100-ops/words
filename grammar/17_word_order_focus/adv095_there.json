@@ -6,9 +6,56 @@
  "en": "there",
  "section": "focus",
  "file": "17_word_order_focus/adv095_there.json",
+ "lesson": {
+  "id": "adv095",
+  "kind": "topic",
+  "title": "there is: тонкости",
+  "form": "there is · there must be",
+  "idea": "there готовит место для нового.",
+  "rows": [
+   {
+    "label": "есть",
+    "card": "adv095a",
+    "en": "There are two problems.",
+    "marked": "[There] _are_ two problems.",
+    "ru": "Есть две проблемы."
+   },
+   {
+    "label": "должно быть",
+    "card": "adv095b",
+    "en": "There must be a mistake.",
+    "marked": "[There] _must be_ a mistake.",
+    "ru": "Тут, должно быть, ошибка."
+   },
+   {
+    "label": "нельзя",
+    "card": "adv095c",
+    "en": "There's no denying it.",
+    "marked": "There_'s_ no _denying_ it.",
+    "ru": "Этого нельзя отрицать."
+   },
+   {
+    "label": "вероятность",
+    "card": "adv095d",
+    "en": "There's a chance it'll rain.",
+    "marked": "There_'s_ a chance it_'ll rain_.",
+    "ru": "Есть вероятность, что пойдёт дождь."
+   }
+  ],
+  "trap": {
+   "text": "✗ A pen is on the table, если вводишь новое: There's a pen…",
+   "text_marked": "✗ A pen is on the table, если вводишь новое: [There's] a pen…",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv095.png"
+ },
  "cards": [
   {
    "id": "adv095a",
+   "kind": "card",
+   "topic": "adv095",
    "letter": "A",
    "title": "there is / there are: тонкости",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "There are two problems.",
-     "ru": "Есть две проблемы."
+     "ru": "Есть две проблемы.",
+     "marked": "[There] _are_ two problems."
     },
     {
      "en": "There's a pen and two pencils.",
-     "ru": "Там ручка и два карандаша."
+     "ru": "Там ручка и два карандаша.",
+     "marked": "[There's] a pen and two pencils."
     },
     {
      "en": "There's lots of people here. (разговорно)",
-     "ru": "Тут куча народу."
+     "ru": "Тут куча народу.",
+     "marked": "[There's] lots of people here. (разговорно)"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv095b",
+   "kind": "card",
+   "topic": "adv095",
    "letter": "B",
    "title": "there + модальный / seem",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "There must be a mistake.",
-     "ru": "Тут, должно быть, ошибка."
+     "ru": "Тут, должно быть, ошибка.",
+     "marked": "[There] _must be_ a mistake."
     },
     {
      "en": "There seems to be a problem.",
-     "ru": "Похоже, есть проблема."
+     "ru": "Похоже, есть проблема.",
+     "marked": "[There] _seems_ to be a problem."
     },
     {
      "en": "There's bound to be traffic.",
-     "ru": "Пробки будут наверняка."
+     "ru": "Пробки будут наверняка.",
+     "marked": "[There's] _bound to be_ traffic."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv095c",
+   "kind": "card",
+   "topic": "adv095",
    "letter": "C",
    "title": "There's no + -ing: никак нельзя",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "There's no telling what he'll do.",
-     "ru": "Невозможно предсказать, что он сделает."
+     "ru": "Невозможно предсказать, что он сделает.",
+     "marked": "There_'s_ no telling what he_'ll do_."
     },
     {
      "en": "There's no denying it.",
-     "ru": "Этого нельзя отрицать."
+     "ru": "Этого нельзя отрицать.",
+     "marked": "There_'s_ no _denying_ it."
     },
     {
      "en": "There's no stopping her now.",
-     "ru": "Её теперь не остановить."
+     "ru": "Её теперь не остановить.",
+     "marked": "There_'s_ no _stopping_ her now."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv095d",
+   "kind": "card",
+   "topic": "adv095",
    "letter": "D",
    "title": "There's no reason why, There's a chance that",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "There's a chance it'll rain.",
-     "ru": "Есть вероятность, что пойдёт дождь."
+     "ru": "Есть вероятность, что пойдёт дождь.",
+     "marked": "There_'s_ a chance it_'ll rain_."
     },
     {
      "en": "There's no reason why you can't come.",
-     "ru": "Нет причин, почему ты не можешь прийти."
+     "ru": "Нет причин, почему ты не можешь прийти.",
+     "marked": "There_'s_ no reason why you _can't come_."
     },
     {
      "en": "There's no way I'm doing that.",
-     "ru": "Я ни за что этого не сделаю."
+     "ru": "Я ни за что этого не сделаю.",
+     "marked": "There_'s_ no way I_'m doing_ that."
     }
    ],
    "note": null,

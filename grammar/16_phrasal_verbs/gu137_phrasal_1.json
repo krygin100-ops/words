@@ -6,9 +6,56 @@
  "en": "phrasal verbs (1)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu137_phrasal_1.json",
+ "lesson": {
+  "id": "gu137",
+  "kind": "topic",
+  "title": "Фразовые глаголы: как устроены",
+  "form": "глагол + маленькое слово",
+  "idea": "Частица меняет смысл глагола. Учим вместе, как одно слово.",
+  "rows": [
+   {
+    "label": "сам",
+    "card": "gu137b",
+    "en": "The car broke down.",
+    "marked": "The car _broke_ [down].",
+    "ru": "Машина сломалась."
+   },
+   {
+    "label": "до или после",
+    "card": "gu137c",
+    "en": "Turn off the light.",
+    "marked": "_Turn_ [off] the light.",
+    "ru": "Выключи свет."
+   },
+   {
+    "label": "it в середине",
+    "card": "gu137d",
+    "en": "Turn it off.",
+    "marked": "_Turn_ it [off].",
+    "ru": "Выключи это."
+   },
+   {
+    "label": "три слова",
+    "card": "gu137e",
+    "en": "We ran out of milk.",
+    "marked": "We _ran_ [out] of milk.",
+    "ru": "У нас кончилось молоко."
+   }
+  ],
+  "trap": {
+   "text": "✗ turn off it.",
+   "text_marked": "✗ turn off it.",
+   "en": "turn it off",
+   "marked": "turn [it] off",
+   "ru": "выключи это"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu137.png"
+ },
  "cards": [
   {
    "id": "gu137a",
+   "kind": "card",
+   "topic": "gu137",
    "letter": "A",
    "title": "Глагол + частица = новый смысл",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Give up.",
-     "ru": "Сдавайся."
+     "ru": "Сдавайся.",
+     "marked": "_Give_ [up]."
     },
     {
      "en": "Look out!",
-     "ru": "Осторожно!"
+     "ru": "Осторожно!",
+     "marked": "_Look_ [out]!"
     },
     {
      "en": "The plane took off.",
-     "ru": "Самолёт взлетел."
+     "ru": "Самолёт взлетел.",
+     "marked": "The plane _took_ [off]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu137b",
+   "kind": "card",
+   "topic": "gu137",
    "letter": "B",
    "title": "Без дополнения",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The car broke down.",
-     "ru": "Машина сломалась."
+     "ru": "Машина сломалась.",
+     "marked": "The car _broke_ [down]."
     },
     {
      "en": "Hurry up!",
-     "ru": "Поторопись!"
+     "ru": "Поторопись!",
+     "marked": "_Hurry_ [up]!"
     },
     {
      "en": "What time did you get up?",
-     "ru": "Во сколько ты встал?"
+     "ru": "Во сколько ты встал?",
+     "marked": "What time did you _get_ [up]?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu137c",
+   "kind": "card",
+   "topic": "gu137",
    "letter": "C",
    "title": "С дополнением: частица до или после",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Turn off the light. = Turn the light off.",
-     "ru": "Выключи свет."
+     "ru": "Выключи свет.",
+     "marked": "_Turn_ [off] the light. = _Turn_ the light [off]."
     },
     {
      "en": "Take off your shoes. = Take your shoes off.",
-     "ru": "Сними обувь."
+     "ru": "Сними обувь.",
+     "marked": "_Take_ [off] your shoes. = _Take_ your shoes [off]."
     },
     {
      "en": "I picked up the kids. = I picked the kids up.",
-     "ru": "Я забрал детей."
+     "ru": "Я забрал детей.",
+     "marked": "I _picked_ [up] the kids. = I _picked_ the kids [up]."
     }
    ],
    "note": null,
@@ -121,6 +181,8 @@
   },
   {
    "id": "gu137d",
+   "kind": "card",
+   "topic": "gu137",
    "letter": "D",
    "title": "Местоимение — только в середине",
    "level": "B1",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "Put it on.",
-     "ru": "Надень это."
+     "ru": "Надень это.",
+     "marked": "_Put_ it [on]."
     },
     {
      "en": "Turn it off.",
-     "ru": "Выключи это."
+     "ru": "Выключи это.",
+     "marked": "_Turn_ it [off]."
     },
     {
      "en": "I'll pick you up at six.",
-     "ru": "Заеду за тобой в шесть."
+     "ru": "Заеду за тобой в шесть.",
+     "marked": "I'll _pick_ you [up at] six."
     }
    ],
    "note": "Ошибка: Put on it. Turn off it.",
@@ -161,6 +226,8 @@
   },
   {
    "id": "gu137e",
+   "kind": "card",
+   "topic": "gu137",
    "letter": "E",
    "title": "Фразовый + предлог",
    "level": "B2",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "I'm looking forward to the trip.",
-     "ru": "Я с нетерпением жду поездки."
+     "ru": "Я с нетерпением жду поездки.",
+     "marked": "I'm _looking_ forward [to] the trip."
     },
     {
      "en": "We ran out of milk.",
-     "ru": "У нас кончилось молоко."
+     "ru": "У нас кончилось молоко.",
+     "marked": "We _ran_ [out] of milk."
     },
     {
      "en": "I can't put up with this noise.",
-     "ru": "Я не могу терпеть этот шум."
+     "ru": "Я не могу терпеть этот шум.",
+     "marked": "I can't _put_ [up with] this noise."
     }
    ],
    "note": null,

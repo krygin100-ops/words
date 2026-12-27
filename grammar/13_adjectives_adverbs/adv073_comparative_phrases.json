@@ -6,9 +6,56 @@
  "en": "comparative phrases",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv073_comparative_phrases.json",
+ "lesson": {
+  "id": "adv073",
+  "kind": "topic",
+  "title": "Сравнительные обороты",
+  "form": "as soon as possible · nowhere near",
+  "idea": "Как можно, далеко не, чересчур.",
+  "rows": [
+   {
+    "label": "как можно",
+    "card": "adv073a",
+    "en": "Come as soon as possible.",
+    "marked": "Come [as soon as possible].",
+    "ru": "Приходи как можно скорее."
+   },
+   {
+    "label": "далеко не",
+    "card": "adv073b",
+    "en": "He's nowhere near as good as his brother.",
+    "marked": "He's [nowhere near] [as] good [as] his brother.",
+    "ru": "Ему далеко до брата."
+   },
+   {
+    "label": "ничуть не",
+    "card": "adv073c",
+    "en": "She's just as smart as you.",
+    "marked": "She's [just] [as] smart [as] you.",
+    "ru": "Она ничуть не глупее тебя."
+   },
+   {
+    "label": "чересчур",
+    "card": "adv073f",
+    "en": "It's far too expensive.",
+    "marked": "It's [far] [too] expensive.",
+    "ru": "Это слишком уж дорого."
+   }
+  ],
+  "trap": {
+   "text": "Усиливаем too: way too, far too, но не very too.",
+   "text_marked": "Усиливаем too: [way too], [far too], но не very too.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv073.png"
+ },
  "cards": [
   {
    "id": "adv073a",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "A",
    "title": "as … as possible / as … as I can",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Come as soon as possible.",
-     "ru": "Приходи как можно скорее."
+     "ru": "Приходи как можно скорее.",
+     "marked": "Come [as soon as possible]."
     },
     {
      "en": "I ran as fast as I could.",
-     "ru": "Я бежал изо всех сил."
+     "ru": "Я бежал изо всех сил.",
+     "marked": "I ran [as] fast [as] I could."
     },
     {
      "en": "Keep it as short as possible.",
-     "ru": "Сделай как можно короче."
+     "ru": "Сделай как можно короче.",
+     "marked": "Keep it [as] short [as] _possible_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv073b",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "B",
    "title": "not nearly as / nowhere near as",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's not nearly as hard as it looks.",
-     "ru": "Это далеко не так сложно, как кажется."
+     "ru": "Это далеко не так сложно, как кажется.",
+     "marked": "It's [not nearly] [as] hard [as] it looks."
     },
     {
      "en": "He's nowhere near as good as his brother.",
-     "ru": "Ему далеко до брата."
+     "ru": "Ему далеко до брата.",
+     "marked": "He's [nowhere near] [as] good [as] his brother."
     },
     {
      "en": "The sequel isn't nearly as funny.",
-     "ru": "Продолжение и близко не такое смешное."
+     "ru": "Продолжение и близко не такое смешное.",
+     "marked": "The sequel isn't _nearly_ [as] funny."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv073c",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "C",
    "title": "just as / almost as",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She's just as smart as you.",
-     "ru": "Она ничуть не глупее тебя."
+     "ru": "Она ничуть не глупее тебя.",
+     "marked": "She's [just] [as] smart [as] you."
     },
     {
      "en": "It's almost as big as a house.",
-     "ru": "Он почти размером с дом."
+     "ru": "Он почти размером с дом.",
+     "marked": "It's [almost] [as] big [as] a house."
     },
     {
      "en": "The new one is just as expensive.",
-     "ru": "Новый ничуть не дешевле."
+     "ru": "Новый ничуть не дешевле.",
+     "marked": "The new one is [just] [as] expensive."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv073d",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "D",
    "title": "enough перед прилагательным — ошибка",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Is the room big enough?",
-     "ru": "Комната достаточно большая?"
+     "ru": "Комната достаточно большая?",
+     "marked": "Is the room big [enough]?"
     },
     {
      "en": "You're not trying hard enough.",
-     "ru": "Ты недостаточно стараешься."
+     "ru": "Ты недостаточно стараешься.",
+     "marked": "You're not trying hard [enough]."
     },
     {
      "en": "It's good enough.",
-     "ru": "Сойдёт."
+     "ru": "Сойдёт.",
+     "marked": "It's good [enough]."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv073e",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "E",
    "title": "enough of / enough without noun",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I've had enough.",
-     "ru": "С меня хватит."
+     "ru": "С меня хватит.",
+     "marked": "I've had [enough]."
     },
     {
      "en": "That's enough, kids!",
-     "ru": "Хватит, дети!"
+     "ru": "Хватит, дети!",
+     "marked": "That's [enough], kids!"
     },
     {
      "en": "We've seen enough of this place.",
-     "ru": "Мы насмотрелись на это место."
+     "ru": "Мы насмотрелись на это место.",
+     "marked": "We've seen [enough] of this place."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv073f",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "F",
    "title": "far too / much too",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "It's far too expensive.",
-     "ru": "Это слишком уж дорого."
+     "ru": "Это слишком уж дорого.",
+     "marked": "It's [far] [too] expensive."
     },
     {
      "en": "You're driving way too fast.",
-     "ru": "Ты едешь чересчур быстро."
+     "ru": "Ты едешь чересчур быстро.",
+     "marked": "You're driving [way] [too] fast."
     },
     {
      "en": "The music is much too loud.",
-     "ru": "Музыка слишком громкая."
+     "ru": "Музыка слишком громкая.",
+     "marked": "The music is [much] [too] loud."
     }
    ],
    "note": "Не too much expensive.",
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv073g",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "G",
    "title": "as normal a life as possible",
    "level": "C1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "He tried to live as normal a life as possible.",
-     "ru": "Он старался жить как можно более нормальной жизнью."
+     "ru": "Он старался жить как можно более нормальной жизнью.",
+     "marked": "He tried to live [as] _normal_ a life [as] _possible_."
     },
     {
      "en": "It's not as quiet a place as I'd hoped.",
-     "ru": "Это место не такое тихое, как я надеялся."
+     "ru": "Это место не такое тихое, как я надеялся.",
+     "marked": "It's not [as] quiet a place [as] I'd hoped."
     },
     {
      "en": "She's as good a cook as her mother.",
-     "ru": "Она такая же хорошая повариха, как её мать."
+     "ru": "Она такая же хорошая повариха, как её мать.",
+     "marked": "She's [as] good a cook [as] her mother."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv073h",
+   "kind": "card",
+   "topic": "adv073",
    "letter": "H",
    "title": "too good a chance, How big a problem…?",
    "level": "C1",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "It's too good a chance to miss.",
-     "ru": "Это слишком хорошая возможность, чтобы её упустить."
+     "ru": "Это слишком хорошая возможность, чтобы её упустить.",
+     "marked": "It's [too] _good_ a chance to miss."
     },
     {
      "en": "How big a problem is it?",
-     "ru": "Насколько это большая проблема?"
+     "ru": "Насколько это большая проблема?",
+     "marked": "How _big_ a problem is it?"
     },
     {
      "en": "It's not that big a deal.",
-     "ru": "Это не такое уж большое дело."
+     "ru": "Это не такое уж большое дело.",
+     "marked": "It's not that _big_ a deal."
     }
    ],
    "note": null,

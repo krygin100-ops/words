@@ -6,9 +6,56 @@
  "en": "all / most / none",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu088_all_most_none.json",
+ "lesson": {
+  "id": "gu088",
+  "kind": "topic",
+  "title": "all, most, no, none (of)",
+  "form": "most people · most of my friends",
+  "idea": "Вообще — без of. Из конкретной группы — of the / my.",
+  "rows": [
+   {
+    "label": "вообще",
+    "card": "gu088a",
+    "en": "Most people agree.",
+    "marked": "[Most] people agree.",
+    "ru": "Большинство людей согласны."
+   },
+   {
+    "label": "из моих",
+    "card": "gu088b",
+    "en": "Most of my friends live nearby.",
+    "marked": "[Most of] my friends live nearby.",
+    "ru": "Большинство моих друзей живут рядом."
+   },
+   {
+    "label": "нас, их",
+    "card": "gu088c",
+    "en": "All of us were tired.",
+    "marked": "[All of us] were tired.",
+    "ru": "Мы все устали."
+   },
+   {
+    "label": "половина",
+    "card": "gu088e",
+    "en": "Half the class is ill.",
+    "marked": "[Half] the class is ill.",
+    "ru": "Полкласса болеет."
+   }
+  ],
+  "trap": {
+   "text": "✗ most of people.",
+   "text_marked": "✗ most of people.",
+   "en": "most people",
+   "marked": "[most] people",
+   "ru": "большинство людей"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu088.png"
+ },
  "cards": [
   {
    "id": "gu088a",
+   "kind": "card",
+   "topic": "gu088",
    "letter": "A",
    "title": "all / most / some / no + сущ.",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "All children love games.",
-     "ru": "Все дети любят игры."
+     "ru": "Все дети любят игры.",
+     "marked": "[All] children love games."
     },
     {
      "en": "Most people agree.",
-     "ru": "Большинство людей согласны."
+     "ru": "Большинство людей согласны.",
+     "marked": "[Most] people agree."
     },
     {
      "en": "Some cars are very expensive.",
-     "ru": "Некоторые машины очень дорогие."
+     "ru": "Некоторые машины очень дорогие.",
+     "marked": "[Some] cars are very expensive."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu088b",
+   "kind": "card",
+   "topic": "gu088",
    "letter": "B",
    "title": "all of / most of + the / my…",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Most of my friends live nearby.",
-     "ru": "Большинство моих друзей живут рядом."
+     "ru": "Большинство моих друзей живут рядом.",
+     "marked": "[Most of] my friends live nearby."
     },
     {
      "en": "Some of the photos are blurry.",
-     "ru": "Некоторые фотографии размытые."
+     "ru": "Некоторые фотографии размытые.",
+     "marked": "[Some] of the photos are blurry."
     },
     {
      "en": "None of the shops were open.",
-     "ru": "Ни один из магазинов не работал."
+     "ru": "Ни один из магазинов не работал.",
+     "marked": "[None] of the shops were open."
     }
    ],
    "note": "Ошибка: most of people. Правильно: most people / most of the people.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu088c",
+   "kind": "card",
+   "topic": "gu088",
    "letter": "C",
    "title": "of + местоимение",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "All of us were tired.",
-     "ru": "Мы все устали."
+     "ru": "Мы все устали.",
+     "marked": "[All of us] were tired."
     },
     {
      "en": "Some of them are here.",
-     "ru": "Некоторые из них здесь."
+     "ru": "Некоторые из них здесь.",
+     "marked": "[Some] of them are here."
     },
     {
      "en": "None of it was true.",
-     "ru": "Ничего из этого не было правдой."
+     "ru": "Ничего из этого не было правдой.",
+     "marked": "[None] of it was true."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu088d",
+   "kind": "card",
+   "topic": "gu088",
    "letter": "D",
    "title": "all без of",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "All (of) the guests have arrived.",
-     "ru": "Все гости пришли."
+     "ru": "Все гости пришли.",
+     "marked": "[All] (of) the guests have arrived."
     },
     {
      "en": "I spent all (of) my money.",
-     "ru": "Я потратил все деньги."
+     "ru": "Я потратил все деньги.",
+     "marked": "I spent [all] (of) my money."
     },
     {
      "en": "Half (of) the class was absent.",
-     "ru": "Половины класса не было."
+     "ru": "Половины класса не было.",
+     "marked": "Half (of) the class was absent."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu088e",
+   "kind": "card",
+   "topic": "gu088",
    "letter": "E",
    "title": "half an hour, half the class",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'll be there in half an hour.",
-     "ru": "Буду через полчаса."
+     "ru": "Буду через полчаса.",
+     "marked": "I'll be there in [half] an hour."
     },
     {
      "en": "Half the class is ill.",
-     "ru": "Полкласса болеет."
+     "ru": "Полкласса болеет.",
+     "marked": "[Half] the class is ill."
     },
     {
      "en": "It took an hour and a half.",
-     "ru": "Это заняло полтора часа."
+     "ru": "Это заняло полтора часа.",
+     "marked": "It took an hour and a [half]."
     }
    ],
    "note": null,

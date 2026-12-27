@@ -6,9 +6,56 @@
  "en": "relative clauses (1)",
  "section": "relative",
  "file": "12_relative/gu092_relative_1.json",
+ "lesson": {
+  "id": "gu092",
+  "kind": "topic",
+  "title": "who / that / which (1)",
+  "form": "who · which · that · what",
+  "idea": "«Который»: who о людях, which о вещах, that о любых.",
+  "rows": [
+   {
+    "label": "человек",
+    "card": "gu092a",
+    "en": "The man who lives next door is a pilot.",
+    "marked": "The man [who] lives next door is a pilot.",
+    "ru": "Мужчина, который живёт по соседству, — пилот."
+   },
+   {
+    "label": "вещь",
+    "card": "gu092b",
+    "en": "This is the book which changed my life.",
+    "marked": "This is the book [which] changed my life.",
+    "ru": "Это книга, которая изменила мою жизнь."
+   },
+   {
+    "label": "любой",
+    "card": "gu092c",
+    "en": "Where's the money that was on the table?",
+    "marked": "[Where]'s the money [that] was on the table?",
+    "ru": "Где деньги, которые лежали на столе?"
+   },
+   {
+    "label": "то, что",
+    "card": "gu092d",
+    "en": "What she said was true.",
+    "marked": "[What] she said was true.",
+    "ru": "То, что она сказала, было правдой."
+   }
+  ],
+  "trap": {
+   "text": "Не повторяй he / it: не the man who he lives here.",
+   "text_marked": "Не повторяй he / it: не the man who he lives here.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu092.png"
+ },
  "cards": [
   {
    "id": "gu092a",
+   "kind": "card",
+   "topic": "gu092",
    "letter": "A",
    "title": "who — о людях",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The man who lives next door is a pilot.",
-     "ru": "Мужчина, который живёт по соседству, — пилот."
+     "ru": "Мужчина, который живёт по соседству, — пилот.",
+     "marked": "The man [who] lives next door is a pilot."
     },
     {
      "en": "I have a friend who speaks Chinese.",
-     "ru": "У меня есть друг, который говорит по-китайски."
+     "ru": "У меня есть друг, который говорит по-китайски.",
+     "marked": "I have a friend [who] speaks Chinese."
     },
     {
      "en": "The woman who called you left a message.",
-     "ru": "Женщина, которая тебе звонила, оставила сообщение."
+     "ru": "Женщина, которая тебе звонила, оставила сообщение.",
+     "marked": "The woman [who] called you left a message."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu092b",
+   "kind": "card",
+   "topic": "gu092",
    "letter": "B",
    "title": "which — о предметах и животных",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The car which hit me was red.",
-     "ru": "Машина, которая меня сбила, была красной."
+     "ru": "Машина, которая меня сбила, была красной.",
+     "marked": "The car [which] hit me was red."
     },
     {
      "en": "I lost the bag which you gave me.",
-     "ru": "Я потерял сумку, которую ты мне подарил."
+     "ru": "Я потерял сумку, которую ты мне подарил.",
+     "marked": "I lost the bag [which] you gave me."
     },
     {
      "en": "This is the book which changed my life.",
-     "ru": "Это книга, которая изменила мою жизнь."
+     "ru": "Это книга, которая изменила мою жизнь.",
+     "marked": "This is the book [which] changed my life."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu092c",
+   "kind": "card",
+   "topic": "gu092",
    "letter": "C",
    "title": "that — и о людях, и о вещах",
    "level": "A2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "The people that work here are friendly.",
-     "ru": "Люди, которые здесь работают, дружелюбные."
+     "ru": "Люди, которые здесь работают, дружелюбные.",
+     "marked": "The people [that] work here are friendly."
     },
     {
      "en": "Where's the money that was on the table?",
-     "ru": "Где деньги, которые лежали на столе?"
+     "ru": "Где деньги, которые лежали на столе?",
+     "marked": "[Where]'s the money [that] was on the table?"
     },
     {
      "en": "It's a film that everyone loves.",
-     "ru": "Это фильм, который все любят."
+     "ru": "Это фильм, который все любят.",
+     "marked": "It's a film [that] everyone loves."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu092d",
+   "kind": "card",
+   "topic": "gu092",
    "letter": "D",
    "title": "what = то, что",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "What she said was true.",
-     "ru": "То, что она сказала, было правдой."
+     "ru": "То, что она сказала, было правдой.",
+     "marked": "[What] she said was true."
     },
     {
      "en": "I don't understand what you mean.",
-     "ru": "Не понимаю, что ты имеешь в виду."
+     "ru": "Не понимаю, что ты имеешь в виду.",
+     "marked": "I don't understand [what] you mean."
     },
     {
      "en": "Is this what you wanted?",
-     "ru": "Это то, что ты хотел?"
+     "ru": "Это то, что ты хотел?",
+     "marked": "Is this [what] you wanted?"
     }
    ],
    "note": "Ошибка: Everything what he said. Правильно: Everything (that) he said.",
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu092e",
+   "kind": "card",
+   "topic": "gu092",
    "letter": "E",
    "title": "Не повторяем подлежащее",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "The girl who sits next to me is new.",
-     "ru": "Девочка, которая сидит рядом со мной, новенькая."
+     "ru": "Девочка, которая сидит рядом со мной, новенькая.",
+     "marked": "The girl [who] sits next to me is new."
     },
     {
      "en": "The phone that I bought is broken.",
-     "ru": "Телефон, который я купил, сломался."
+     "ru": "Телефон, который я купил, сломался.",
+     "marked": "The phone [that] I bought is broken."
     },
     {
      "en": "I know a guy who can fix it.",
-     "ru": "Я знаю парня, который может это починить."
+     "ru": "Я знаю парня, который может это починить.",
+     "marked": "I know a guy [who] can fix it."
     }
    ],
    "note": "Ошибка: The girl who she sits… The phone that I bought it…",

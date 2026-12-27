@@ -6,9 +6,56 @@
  "en": "exceptions",
  "section": "preps",
  "file": "15_prepositions/adv091_exceptions.json",
+ "lesson": {
+  "id": "adv091",
+  "kind": "topic",
+  "title": "Исключения: except, apart from, but for",
+  "form": "except · apart from · nothing but",
+  "idea": "Все, кроме одного.",
+  "rows": [
+   {
+    "label": "кроме",
+    "card": "adv091a",
+    "en": "Everyone came except (for) Tom.",
+    "marked": "Everyone came [except] ([for]) Tom.",
+    "ru": "Пришли все, кроме Тома."
+   },
+   {
+    "label": "помимо",
+    "card": "adv091b",
+    "en": "Apart from tennis, she plays golf.",
+    "marked": "Apart [from] tennis, she plays golf.",
+    "ru": "Помимо тенниса она играет в гольф."
+   },
+   {
+    "label": "если бы не",
+    "card": "adv091c",
+    "en": "But for your help, we'd have failed.",
+    "marked": "[But for] your help, we'd have failed.",
+    "ru": "Если бы не твоя помощь, мы бы провалились."
+   },
+   {
+    "label": "вовсе не",
+    "card": "adv091d",
+    "en": "It was anything but easy.",
+    "marked": "It was anything [but] easy.",
+    "ru": "Это было вовсе не легко."
+   }
+  ],
+  "trap": {
+   "text": "anything but easy — «вовсе не легко».",
+   "text_marked": "anything but easy — «вовсе не легко».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv091.png"
+ },
  "cards": [
   {
    "id": "adv091a",
+   "kind": "card",
+   "topic": "adv091",
    "letter": "A",
    "title": "except / except for",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Everyone came except (for) Tom.",
-     "ru": "Пришли все, кроме Тома."
+     "ru": "Пришли все, кроме Тома.",
+     "marked": "Everyone came [except] ([for]) Tom."
     },
     {
      "en": "The shop is open every day except on Sunday.",
-     "ru": "Магазин работает каждый день, кроме воскресенья."
+     "ru": "Магазин работает каждый день, кроме воскресенья.",
+     "marked": "The shop is open every day [except] on Sunday."
     },
     {
      "en": "There's nothing to do except wait.",
-     "ru": "Остаётся только ждать."
+     "ru": "Остаётся только ждать.",
+     "marked": "There's nothing to do except wait."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv091b",
+   "kind": "card",
+   "topic": "adv091",
    "letter": "B",
    "title": "apart from / besides",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Apart from Tom, everyone came.",
-     "ru": "Кроме Тома, пришли все."
+     "ru": "Кроме Тома, пришли все.",
+     "marked": "Apart [from] Tom, everyone came."
     },
     {
      "en": "Apart from tennis, she plays golf.",
-     "ru": "Помимо тенниса она играет в гольф."
+     "ru": "Помимо тенниса она играет в гольф.",
+     "marked": "Apart [from] tennis, she plays golf."
     },
     {
      "en": "Besides English, he speaks Spanish.",
-     "ru": "Кроме английского, он говорит по-испански."
+     "ru": "Кроме английского, он говорит по-испански.",
+     "marked": "[Besides] English, he speaks Spanish."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv091c",
+   "kind": "card",
+   "topic": "adv091",
    "letter": "C",
    "title": "but for: если бы не",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "But for your help, we'd have failed.",
-     "ru": "Если бы не твоя помощь, мы бы провалились."
+     "ru": "Если бы не твоя помощь, мы бы провалились.",
+     "marked": "[But for] your help, we'd have failed."
     },
     {
      "en": "But for the rain, the day would have been perfect.",
-     "ru": "Если бы не дождь, день был бы идеальным."
+     "ru": "Если бы не дождь, день был бы идеальным.",
+     "marked": "[But for] the rain, the day would have been perfect."
     },
     {
      "en": "Except for one mistake, the test was good.",
-     "ru": "Если не считать одной ошибки, тест хороший."
+     "ru": "Если не считать одной ошибки, тест хороший.",
+     "marked": "Except [for] one mistake, the test was good."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv091d",
+   "kind": "card",
+   "topic": "adv091",
    "letter": "D",
    "title": "nothing but, anything but, except that",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He's nothing but trouble.",
-     "ru": "От него одни неприятности."
+     "ru": "От него одни неприятности.",
+     "marked": "He's nothing [but] trouble."
     },
     {
      "en": "It was anything but easy.",
-     "ru": "Это было вовсе не легко."
+     "ru": "Это было вовсе не легко.",
+     "marked": "It was anything [but] easy."
     },
     {
      "en": "It's the same, except that it's cheaper.",
-     "ru": "То же самое, только дешевле."
+     "ru": "То же самое, только дешевле.",
+     "marked": "It's the same, [except] that it's cheaper."
     }
    ],
    "note": null,

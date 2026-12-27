@@ -6,9 +6,56 @@
  "en": "inversion (2)",
  "section": "focus",
  "file": "17_word_order_focus/adv100_inversion_2.json",
+ "lesson": {
+  "id": "adv100",
+  "kind": "topic",
+  "title": "Инверсия (2)",
+  "form": "Never have I… · Only then did I…",
+  "idea": "Отрицание вышло вперёд — порядок как в вопросе.",
+  "rows": [
+   {
+    "label": "никогда",
+    "card": "adv100a",
+    "en": "Never have I seen anything like it.",
+    "marked": "[Never] _have_ I _seen_ anything like it.",
+    "ru": "Никогда я не видел ничего подобного."
+   },
+   {
+    "label": "лишь тогда",
+    "card": "adv100b",
+    "en": "Only then did I understand.",
+    "marked": "[Only] then _did_ I _understand_.",
+    "ru": "Только тогда я понял."
+   },
+   {
+    "label": "ни разу",
+    "card": "adv100c",
+    "en": "At no time did I say that.",
+    "marked": "[At no time] _did_ I _say_ that.",
+    "ru": "Я никогда этого не говорил."
+   },
+   {
+    "label": "знал бы я",
+    "card": "adv100f",
+    "en": "Little did I know what was coming.",
+    "marked": "[Little] [did] I _know_ what _was coming_.",
+    "ru": "Знал бы я тогда, что будет дальше."
+   }
+  ],
+  "trap": {
+   "text": "Это книжно и эмоционально. В обычной речи: I've never seen…",
+   "text_marked": "Это книжно и эмоционально. В обычной речи: I've _never seen_…",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv100.png"
+ },
  "cards": [
   {
    "id": "adv100a",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "A",
    "title": "Инверсия после отрицательных слов",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Never have I seen anything like it.",
-     "ru": "Никогда я не видел ничего подобного."
+     "ru": "Никогда я не видел ничего подобного.",
+     "marked": "[Never] _have_ I _seen_ anything like it."
     },
     {
      "en": "Rarely do we get such good weather.",
-     "ru": "Редко бывает такая хорошая погода."
+     "ru": "Редко бывает такая хорошая погода.",
+     "marked": "[Rarely] _do_ we _get_ such good weather."
     },
     {
      "en": "Not only did he lie, he also stole.",
-     "ru": "Он не только солгал, но и украл."
+     "ru": "Он не только солгал, но и украл.",
+     "marked": "[Not only] did he lie, he also _stole_."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "adv100b",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "B",
    "title": "Only then / Only when + инверсия",
    "level": "C1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Only then did I understand.",
-     "ru": "Только тогда я понял."
+     "ru": "Только тогда я понял.",
+     "marked": "[Only] then _did_ I _understand_."
     },
     {
      "en": "Only when she left did I realise.",
-     "ru": "Лишь когда она ушла, я осознал."
+     "ru": "Лишь когда она ушла, я осознал.",
+     "marked": "[Only] when she _left did_ I _realise_."
     },
     {
      "en": "Only after the meeting did we learn the truth.",
-     "ru": "Только после совещания мы узнали правду."
+     "ru": "Только после совещания мы узнали правду.",
+     "marked": "[Only] after the meeting _did_ we _learn_ the truth."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "adv100c",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "C",
    "title": "Under no circumstances / At no time",
    "level": "C1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "Under no circumstances should you open it.",
-     "ru": "Ни при каких обстоятельствах не открывайте это."
+     "ru": "Ни при каких обстоятельствах не открывайте это.",
+     "marked": "[Under no circumstances] _should_ you _open_ it."
     },
     {
      "en": "At no time did I say that.",
-     "ru": "Я никогда этого не говорил."
+     "ru": "Я никогда этого не говорил.",
+     "marked": "[At no time] _did_ I _say_ that."
     },
     {
      "en": "In no way is this my fault.",
-     "ru": "Это никак не моя вина."
+     "ru": "Это никак не моя вина.",
+     "marked": "[In no way] _is_ this my fault."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "adv100d",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "D",
    "title": "So / Such в начале + инверсия",
    "level": "C1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "So tired was she that she fell asleep.",
-     "ru": "Она так устала, что уснула."
+     "ru": "Она так устала, что уснула.",
+     "marked": "[So] tired _was_ she that she _fell_ asleep."
     },
     {
      "en": "Such was his anger that he left.",
-     "ru": "Он был так зол, что ушёл."
+     "ru": "Он был так зол, что ушёл.",
+     "marked": "[Such] _was_ his anger that he _left_."
     },
     {
      "en": "So fast did he run that nobody caught him.",
-     "ru": "Он бежал так быстро, что никто его не догнал."
+     "ru": "Он бежал так быстро, что никто его не догнал.",
+     "marked": "[So] fast _did_ he _run_ that nobody _caught_ him."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "adv100e",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "E",
    "title": "Not until: только когда",
    "level": "C1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "Not until midnight did they arrive.",
-     "ru": "Они приехали только в полночь."
+     "ru": "Они приехали только в полночь.",
+     "marked": "[Not until] midnight _did_ they _arrive_."
     },
     {
      "en": "Not until I saw it did I believe it.",
-     "ru": "Я поверил, только когда увидел это сам."
+     "ru": "Я поверил, только когда увидел это сам.",
+     "marked": "[Not until] I _saw_ it _did_ I _believe_ it."
     },
     {
      "en": "Not once did he say sorry.",
-     "ru": "Он ни разу не извинился."
+     "ru": "Он ни разу не извинился.",
+     "marked": "[Not once] _did_ he _say_ sorry."
     }
    ],
    "note": null,
@@ -218,6 +288,8 @@
   },
   {
    "id": "adv100f",
+   "kind": "card",
+   "topic": "adv100",
    "letter": "F",
    "title": "Little did I know: знал бы я тогда",
    "level": "C1",
@@ -226,15 +298,18 @@
    "examples": [
     {
      "en": "Little did I know what was coming.",
-     "ru": "Знал бы я тогда, что будет дальше."
+     "ru": "Знал бы я тогда, что будет дальше.",
+     "marked": "[Little] [did] I _know_ what _was coming_."
     },
     {
      "en": "Little did she know, he was watching.",
-     "ru": "Она и не подозревала, что он наблюдает."
+     "ru": "Она и не подозревала, что он наблюдает.",
+     "marked": "[Little] [did] she _know_, he _was watching_."
     },
     {
      "en": "Little did we realise how hard it would be.",
-     "ru": "Мы и не догадывались, как это будет трудно."
+     "ru": "Мы и не догадывались, как это будет трудно.",
+     "marked": "[Little] [did] we _realise_ how hard it _would be_."
     }
    ],
    "note": null,

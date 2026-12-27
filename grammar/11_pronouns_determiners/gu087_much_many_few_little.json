@@ -6,9 +6,56 @@
  "en": "much / many / few / little",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu087_much_many_few_little.json",
+ "lesson": {
+  "id": "gu087",
+  "kind": "topic",
+  "title": "much, many, little, few, a lot",
+  "form": "much · many · a lot · few · little",
+  "idea": "many и few считаем, much и little нет. В речи чаще a lot of.",
+  "rows": [
+   {
+    "label": "вопрос",
+    "card": "gu087a",
+    "en": "How many people came?",
+    "marked": "How [many] people came?",
+    "ru": "Сколько людей пришло?"
+   },
+   {
+    "label": "много",
+    "card": "gu087b",
+    "en": "I eat a lot.",
+    "marked": "I eat [a lot].",
+    "ru": "Я много ем."
+   },
+   {
+    "label": "есть пара",
+    "card": "gu087c",
+    "en": "I have a few friends here.",
+    "marked": "I have [a few] friends here.",
+    "ru": "У меня здесь есть несколько друзей."
+   },
+   {
+    "label": "почти нет",
+    "card": "gu087d",
+    "en": "There's little hope.",
+    "marked": "There's [little] hope.",
+    "ru": "Надежды мало."
+   }
+  ],
+  "trap": {
+   "text": "a решает: a few — есть несколько, few — почти нет.",
+   "text_marked": "a решает: [a few] — есть несколько, [few] — почти нет.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu087.png"
+ },
  "cards": [
   {
    "id": "gu087a",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "A",
    "title": "much и many",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "How many people came?",
-     "ru": "Сколько людей пришло?"
+     "ru": "Сколько людей пришло?",
+     "marked": "How [many] people came?"
     },
     {
      "en": "I don't have much time.",
-     "ru": "У меня мало времени."
+     "ru": "У меня мало времени.",
+     "marked": "I don't have [much] time."
     },
     {
      "en": "There aren't many shops here.",
-     "ru": "Здесь немного магазинов."
+     "ru": "Здесь немного магазинов.",
+     "marked": "There aren't [many] shops here."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu087b",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "B",
    "title": "a lot of / lots of",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She has a lot of friends.",
-     "ru": "У неё много друзей."
+     "ru": "У неё много друзей.",
+     "marked": "She has [a lot of] friends."
     },
     {
      "en": "We have lots of time.",
-     "ru": "У нас куча времени."
+     "ru": "У нас куча времени.",
+     "marked": "We have [lots of] time."
     },
     {
      "en": "I eat a lot.",
-     "ru": "Я много ем."
+     "ru": "Я много ем.",
+     "marked": "I eat [a lot]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu087c",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "C",
    "title": "few / a few",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I have a few friends here.",
-     "ru": "У меня здесь есть несколько друзей."
+     "ru": "У меня здесь есть несколько друзей.",
+     "marked": "I have [a few] friends here."
     },
     {
      "en": "Few people know about it.",
-     "ru": "Мало кто об этом знает."
+     "ru": "Мало кто об этом знает.",
+     "marked": "[Few] people know about it."
     },
     {
      "en": "Very few students passed.",
-     "ru": "Сдали совсем немногие."
+     "ru": "Сдали совсем немногие.",
+     "marked": "[Very few] students passed."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu087d",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "D",
    "title": "little / a little",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I have a little money left.",
-     "ru": "У меня осталось немного денег."
+     "ru": "У меня осталось немного денег.",
+     "marked": "I have [a little] money left."
     },
     {
      "en": "There's little hope.",
-     "ru": "Надежды мало."
+     "ru": "Надежды мало.",
+     "marked": "There's [little] hope."
     },
     {
      "en": "Can you speak a little slower?",
-     "ru": "Можете говорить чуть помедленнее?"
+     "ru": "Можете говорить чуть помедленнее?",
+     "marked": "Can you speak [a little] slower?"
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu087e",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "E",
    "title": "plenty of: более чем достаточно",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "Don't hurry, we have plenty of time.",
-     "ru": "Не торопись, у нас полно времени."
+     "ru": "Не торопись, у нас полно времени.",
+     "marked": "Don't hurry, we have [plenty of] time."
     },
     {
      "en": "There's plenty of food.",
-     "ru": "Еды предостаточно."
+     "ru": "Еды предостаточно.",
+     "marked": "There's [plenty of] food."
     },
     {
      "en": "She has plenty of ideas.",
-     "ru": "У неё масса идей."
+     "ru": "У неё масса идей.",
+     "marked": "She has [plenty of] ideas."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu087f",
+   "kind": "card",
+   "topic": "gu087",
    "letter": "F",
    "title": "only a few, very little",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "There were only a few people there.",
-     "ru": "Там было всего несколько человек."
+     "ru": "Там было всего несколько человек.",
+     "marked": "There were [only a few] people there."
     },
     {
      "en": "I speak only a little Spanish.",
-     "ru": "Я лишь немного говорю по-испански."
+     "ru": "Я лишь немного говорю по-испански.",
+     "marked": "I speak only [a little] Spanish."
     },
     {
      "en": "We have very little time.",
-     "ru": "У нас очень мало времени."
+     "ru": "У нас очень мало времени.",
+     "marked": "We have [very little] time."
     }
    ],
    "note": null,

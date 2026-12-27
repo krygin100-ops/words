@@ -6,9 +6,56 @@
  "en": "as",
  "section": "conj",
  "file": "14_conjunctions/gu116_as_time_reason.json",
+ "lesson": {
+  "id": "gu116",
+  "kind": "topic",
+  "title": "as: время и причина",
+  "form": "as · since · just as",
+  "idea": "as — пока, по мере того как, так как.",
+  "rows": [
+   {
+    "label": "пока",
+    "card": "gu116a",
+    "en": "She smiled as she opened the gift.",
+    "marked": "She smiled [as] she opened the gift.",
+    "ru": "Открывая подарок, она улыбалась."
+   },
+   {
+    "label": "по мере",
+    "card": "gu116b",
+    "en": "As you get older, you get wiser.",
+    "marked": "[As] you get older, you get wiser.",
+    "ru": "С возрастом становишься мудрее."
+   },
+   {
+    "label": "так как",
+    "card": "gu116c",
+    "en": "We took a taxi, as it was raining.",
+    "marked": "We took a taxi, [as] it was raining.",
+    "ru": "Мы взяли такси, так как шёл дождь."
+   },
+   {
+    "label": "раз уж",
+    "card": "gu116d",
+    "en": "Since it's free, why not go?",
+    "marked": "[Since] it's free, why not go?",
+    "ru": "Раз бесплатно, почему бы не сходить?"
+   }
+  ],
+  "trap": {
+   "text": "Одно после другого — when, а не as: When I got home, I ate.",
+   "text_marked": "Одно после другого — when, а не as: [When] I got home, I ate.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu116.png"
+ },
  "cards": [
   {
    "id": "gu116a",
+   "kind": "card",
+   "topic": "gu116",
    "letter": "A",
    "title": "as: когда, в то время как",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "As I was leaving, the phone rang.",
-     "ru": "Когда я выходил, зазвонил телефон."
+     "ru": "Когда я выходил, зазвонил телефон.",
+     "marked": "[As] I was leaving, the phone rang."
     },
     {
      "en": "She smiled as she opened the gift.",
-     "ru": "Открывая подарок, она улыбалась."
+     "ru": "Открывая подарок, она улыбалась.",
+     "marked": "She smiled [as] she opened the gift."
     },
     {
      "en": "As we walked, we talked.",
-     "ru": "Пока мы шли, мы разговаривали."
+     "ru": "Пока мы шли, мы разговаривали.",
+     "marked": "[As] we walked, we talked."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu116b",
+   "kind": "card",
+   "topic": "gu116",
    "letter": "B",
    "title": "as: по мере того как",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "As you get older, you get wiser.",
-     "ru": "С возрастом становишься мудрее."
+     "ru": "С возрастом становишься мудрее.",
+     "marked": "[As] you get older, you get wiser."
     },
     {
      "en": "As time went by, she forgot him.",
-     "ru": "Со временем она его забыла."
+     "ru": "Со временем она его забыла.",
+     "marked": "[As] time went by, she forgot him."
     },
     {
      "en": "As the day went on, it got hotter.",
-     "ru": "С каждым часом становилось жарче."
+     "ru": "С каждым часом становилось жарче.",
+     "marked": "[As] the day went on, it got hotter."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu116c",
+   "kind": "card",
+   "topic": "gu116",
    "letter": "C",
    "title": "as: так как",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "As I was hungry, I made a sandwich.",
-     "ru": "Так как я был голоден, я сделал бутерброд."
+     "ru": "Так как я был голоден, я сделал бутерброд.",
+     "marked": "[As] I was hungry, I made a sandwich."
     },
     {
      "en": "As it's late, let's go home.",
-     "ru": "Раз уже поздно, пойдём домой."
+     "ru": "Раз уже поздно, пойдём домой.",
+     "marked": "[As] it's late, let's go home."
     },
     {
      "en": "We took a taxi, as it was raining.",
-     "ru": "Мы взяли такси, так как шёл дождь."
+     "ru": "Мы взяли такси, так как шёл дождь.",
+     "marked": "We took a taxi, [as] it was raining."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu116d",
+   "kind": "card",
+   "topic": "gu116",
    "letter": "D",
    "title": "since: так как",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Since you're here, can you help me?",
-     "ru": "Раз уж ты здесь, поможешь?"
+     "ru": "Раз уж ты здесь, поможешь?",
+     "marked": "[Since] you're here, can you help me?"
     },
     {
      "en": "Since it's free, why not go?",
-     "ru": "Раз бесплатно, почему бы не сходить?"
+     "ru": "Раз бесплатно, почему бы не сходить?",
+     "marked": "[Since] it's free, why not go?"
     },
     {
      "en": "We stayed in since it was cold.",
-     "ru": "Мы остались дома, так как было холодно."
+     "ru": "Мы остались дома, так как было холодно.",
+     "marked": "We stayed in [since] it was cold."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu116e",
+   "kind": "card",
+   "topic": "gu116",
    "letter": "E",
    "title": "just as и when: в тот самый момент",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Just as I sat down, the phone rang.",
-     "ru": "Только я сел, зазвонил телефон."
+     "ru": "Только я сел, зазвонил телефон.",
+     "marked": "[Just as] I sat down, the phone rang."
     },
     {
      "en": "When I got home, I had a shower.",
-     "ru": "Когда я пришёл домой, я принял душ."
+     "ru": "Когда я пришёл домой, я принял душ.",
+     "marked": "[When] I got home, I had a shower."
     },
     {
      "en": "I saw him as I was getting off the bus.",
-     "ru": "Я увидел его, когда выходил из автобуса."
+     "ru": "Я увидел его, когда выходил из автобуса.",
+     "marked": "I saw him [as] I was getting off the bus."
     }
    ],
    "note": "Нельзя: As I got home, I had a shower.",

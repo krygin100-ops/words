@@ -6,9 +6,56 @@
  "en": "well / fast / hard",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu101_adj_adv_2.json",
+ "lesson": {
+  "id": "gu101",
+  "kind": "topic",
+  "title": "Прилагательное или наречие (2): well, fast, hard",
+  "form": "well · fast · hard · late",
+  "idea": "Не все наречия на -ly.",
+  "rows": [
+   {
+    "label": "хорошо",
+    "card": "gu101a",
+    "en": "You did well.",
+    "marked": "You did _well_.",
+    "ru": "Ты хорошо справился."
+   },
+   {
+    "label": "усердно",
+    "card": "gu101b",
+    "en": "She works hard.",
+    "marked": "She works _hard_.",
+    "ru": "Она много работает."
+   },
+   {
+    "label": "почти не",
+    "card": "gu101c",
+    "en": "I can hardly hear you.",
+    "marked": "I can [hardly] hear you.",
+    "ru": "Я тебя почти не слышу."
+   },
+   {
+    "label": "недавно",
+    "card": "gu101d",
+    "en": "He came home late.",
+    "marked": "He came home _late_.",
+    "ru": "Он пришёл домой поздно."
+   }
+  ],
+  "trap": {
+   "text": "hardly — «почти не», а не «усердно»: He hardly works.",
+   "text_marked": "hardly — «почти не», а не «усердно»: He [hardly] works.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu101.png"
+ },
  "cards": [
   {
    "id": "gu101a",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "A",
    "title": "well — наречие от good",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She's a good singer. She sings well.",
-     "ru": "Она хорошая певица. Она хорошо поёт."
+     "ru": "Она хорошая певица. Она хорошо поёт.",
+     "marked": "She's a _good_ singer. She sings _well_."
     },
     {
      "en": "You did well.",
-     "ru": "Ты хорошо справился."
+     "ru": "Ты хорошо справился.",
+     "marked": "You did _well_."
     },
     {
      "en": "I don't feel well.",
-     "ru": "Я плохо себя чувствую."
+     "ru": "Я плохо себя чувствую.",
+     "marked": "I don't feel _well_."
     }
    ],
    "note": "well о здоровье — прилагательное: I'm well.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu101b",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "B",
    "title": "fast, hard, late, early — без -ly",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He drives fast.",
-     "ru": "Он быстро ездит."
+     "ru": "Он быстро ездит.",
+     "marked": "He drives _fast_."
     },
     {
      "en": "She works hard.",
-     "ru": "Она много работает."
+     "ru": "Она много работает.",
+     "marked": "She works _hard_."
     },
     {
      "en": "I got up late.",
-     "ru": "Я поздно встал."
+     "ru": "Я поздно встал.",
+     "marked": "I got up _late_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu101c",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "C",
    "title": "hardly ≠ hard",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I can hardly hear you.",
-     "ru": "Я тебя почти не слышу."
+     "ru": "Я тебя почти не слышу.",
+     "marked": "I can [hardly] hear you."
     },
     {
      "en": "She hardly ever calls.",
-     "ru": "Она почти никогда не звонит."
+     "ru": "Она почти никогда не звонит.",
+     "marked": "She [hardly ever] calls."
     },
     {
      "en": "He works hard. / He hardly works.",
-     "ru": "Он много работает. / Он почти не работает."
+     "ru": "Он много работает. / Он почти не работает.",
+     "marked": "He works _hard_. / He [hardly] works."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "gu101d",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "D",
    "title": "lately ≠ late",
    "level": "B1",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "I've been busy lately.",
-     "ru": "Последнее время я занят."
+     "ru": "Последнее время я занят.",
+     "marked": "I've been _busy_ [lately]."
     },
     {
      "en": "Have you seen him lately?",
-     "ru": "Ты видел его в последнее время?"
+     "ru": "Ты видел его в последнее время?",
+     "marked": "Have you seen him [lately]?"
     },
     {
      "en": "He came home late.",
-     "ru": "Он пришёл домой поздно."
+     "ru": "Он пришёл домой поздно.",
+     "marked": "He came home _late_."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu101e",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "E",
    "title": "hardly any / hardly anything",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "There's hardly any milk left.",
-     "ru": "Молока почти не осталось."
+     "ru": "Молока почти не осталось.",
+     "marked": "There's [hardly any] milk left."
     },
     {
      "en": "Hardly anyone came.",
-     "ru": "Почти никто не пришёл."
+     "ru": "Почти никто не пришёл.",
+     "marked": "[Hardly] anyone came."
     },
     {
      "en": "I hardly ever go out.",
-     "ru": "Я почти никуда не хожу."
+     "ru": "Я почти никуда не хожу.",
+     "marked": "I [hardly ever] go out."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "gu101f",
+   "kind": "card",
+   "topic": "gu101",
    "letter": "F",
    "title": "well-known, well-paid, It's hardly surprising",
    "level": "B2",
@@ -213,15 +285,18 @@
    "examples": [
     {
      "en": "She's a well-known writer.",
-     "ru": "Она известная писательница."
+     "ru": "Она известная писательница.",
+     "marked": "She's a _well_-_known_ writer."
     },
     {
      "en": "It's a well-paid job.",
-     "ru": "Это хорошо оплачиваемая работа."
+     "ru": "Это хорошо оплачиваемая работа.",
+     "marked": "It's a _well_-_paid_ job."
     },
     {
      "en": "It's hardly surprising.",
-     "ru": "Ничего удивительного."
+     "ru": "Ничего удивительного.",
+     "marked": "It's [hardly] _surprising_."
     }
    ],
    "note": null,

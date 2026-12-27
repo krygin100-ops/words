@@ -6,9 +6,56 @@
  "en": "could / could have",
  "section": "modals",
  "file": "04_modals/gu027_could_could_have.json",
+ "lesson": {
+  "id": "gu027",
+  "kind": "topic",
+  "title": "could do и could have done",
+  "form": "could do · could have done",
+  "idea": "could — вариант или «мог бы». could have — мог, но не сделал.",
+  "rows": [
+   {
+    "label": "возможно",
+    "card": "gu027a",
+    "en": "It could rain later.",
+    "marked": "It _could rain_ later.",
+    "ru": "Позже может пойти дождь."
+   },
+   {
+    "label": "мог бы",
+    "card": "gu027b",
+    "en": "I could live here — it's beautiful.",
+    "marked": "I _could live_ here — it_'s_ beautiful.",
+    "ru": "Я бы мог здесь жить — тут красиво."
+   },
+   {
+    "label": "упрёк",
+    "card": "gu027c",
+    "en": "You could have called me!",
+    "marked": "You _could have called_ me!",
+    "ru": "Мог бы и позвонить!"
+   },
+   {
+    "label": "пронесло",
+    "card": "gu027f",
+    "en": "It could have been worse.",
+    "marked": "It _could have been_ worse.",
+    "ru": "Могло быть и хуже."
+   }
+  ],
+  "trap": {
+   "text": "О прошлом нужен have: ✗ You could call me yesterday.",
+   "text_marked": "О прошлом нужен have: ✗ You could call me yesterday.",
+   "en": "You could have called!",
+   "marked": "You _could have called_!",
+   "ru": "Мог бы и позвонить!"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu027.png"
+ },
  "cards": [
   {
    "id": "gu027a",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "A",
    "title": "could: возможность сейчас или в будущем",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We could go to the cinema tonight.",
-     "ru": "Можно сходить вечером в кино."
+     "ru": "Можно сходить вечером в кино.",
+     "marked": "We _could go_ to the cinema tonight."
     },
     {
      "en": "It could rain later.",
-     "ru": "Позже может пойти дождь."
+     "ru": "Позже может пойти дождь.",
+     "marked": "It _could rain_ later."
     },
     {
      "en": "You could ask Tom — he might know.",
-     "ru": "Можешь спросить Тома — может, он знает."
+     "ru": "Можешь спросить Тома — может, он знает.",
+     "marked": "You _could ask_ Tom — he _might know_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu027b",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "B",
    "title": "could: это было бы возможно",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm so tired I could sleep for a week.",
-     "ru": "Я так устал, что мог бы проспать неделю."
+     "ru": "Я так устал, что мог бы проспать неделю.",
+     "marked": "I_'m_ so tired I _could sleep_ for a week."
     },
     {
      "en": "I could live here — it's beautiful.",
-     "ru": "Я бы мог здесь жить — тут красиво."
+     "ru": "Я бы мог здесь жить — тут красиво.",
+     "marked": "I _could live_ here — it_'s_ beautiful."
     },
     {
      "en": "You could be a model.",
-     "ru": "Ты бы мог быть моделью."
+     "ru": "Ты бы мог быть моделью.",
+     "marked": "You _could be_ a model."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu027c",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "C",
    "title": "could have done: мог, но не сделал",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You could have called me!",
-     "ru": "Мог бы и позвонить!"
+     "ru": "Мог бы и позвонить!",
+     "marked": "You _could have called_ me!"
     },
     {
      "en": "We could have taken a taxi, but we walked.",
-     "ru": "Мы могли взять такси, но пошли пешком."
+     "ru": "Мы могли взять такси, но пошли пешком.",
+     "marked": "We _could have taken_ a taxi, but we _walked_."
     },
     {
      "en": "I could have won, but I made a mistake.",
-     "ru": "Я мог выиграть, но ошибся."
+     "ru": "Я мог выиграть, но ошибся.",
+     "marked": "I _could have won_, but I _made_ a mistake."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu027d",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "D",
    "title": "couldn't have done: было невозможно",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "We couldn't have done it without you.",
-     "ru": "Без тебя мы бы не справились."
+     "ru": "Без тебя мы бы не справились.",
+     "marked": "We _couldn't have done_ it without you."
     },
     {
      "en": "I couldn't have been happier.",
-     "ru": "Я не мог быть счастливее."
+     "ru": "Я не мог быть счастливее.",
+     "marked": "I _couldn't have been_ happier."
     },
     {
      "en": "He couldn't have known — nobody told him.",
-     "ru": "Он не мог знать — ему никто не сказал."
+     "ru": "Он не мог знать — ему никто не сказал.",
+     "marked": "He _couldn't have known_ — nobody _told_ him."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu027e",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "E",
    "title": "could have done: возможно, так и было",
    "level": "B2",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "Where's my phone? — You could have left it in the car.",
-     "ru": "Где мой телефон? — Может, ты оставил его в машине."
+     "ru": "Где мой телефон? — Может, ты оставил его в машине.",
+     "marked": "Where_'s_ my phone? — You _could have left_ it in the car."
     },
     {
      "en": "The letter could have got lost.",
-     "ru": "Письмо могло потеряться."
+     "ru": "Письмо могло потеряться.",
+     "marked": "The letter _could have got lost_."
     },
     {
      "en": "She could have missed the train.",
-     "ru": "Возможно, она опоздала на поезд."
+     "ru": "Возможно, она опоздала на поезд.",
+     "marked": "She _could have missed_ the train."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu027f",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "F",
    "title": "could have: чуть не случилось",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "You could have been killed!",
-     "ru": "Ты мог погибнуть!"
+     "ru": "Ты мог погибнуть!",
+     "marked": "You _could have been killed_!"
     },
     {
      "en": "Be careful! You could have hurt yourself.",
-     "ru": "Осторожно! Ты же мог пораниться."
+     "ru": "Осторожно! Ты же мог пораниться.",
+     "marked": "_Be_ careful! You _could have hurt_ yourself."
     },
     {
      "en": "It could have been worse.",
-     "ru": "Могло быть и хуже."
+     "ru": "Могло быть и хуже.",
+     "marked": "It _could have been_ worse."
     }
    ],
    "note": null,
@@ -267,6 +342,8 @@
   },
   {
    "id": "gu027g",
+   "kind": "card",
+   "topic": "gu027",
    "letter": "G",
    "title": "couldn't be better, couldn't agree more",
    "level": "B2",
@@ -275,15 +352,18 @@
    "examples": [
     {
      "en": "How are things? — Couldn't be better!",
-     "ru": "Как дела? — Лучше не бывает!"
+     "ru": "Как дела? — Лучше не бывает!",
+     "marked": "How _are_ things? — _Couldn't be better_!"
     },
     {
      "en": "I couldn't agree more.",
-     "ru": "Полностью согласен."
+     "ru": "Полностью согласен.",
+     "marked": "I _couldn't agree_ more."
     },
     {
      "en": "I couldn't care less.",
-     "ru": "Мне совершенно всё равно."
+     "ru": "Мне совершенно всё равно.",
+     "marked": "I _couldn't care_ less."
     }
    ],
    "note": "I couldn't live there — «я бы там жить не смог»: couldn't о воображаемом.",

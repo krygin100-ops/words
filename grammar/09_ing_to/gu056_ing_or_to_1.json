@@ -6,9 +6,56 @@
  "en": "-ing or to (1)",
  "section": "verbforms",
  "file": "09_ing_to/gu056_ing_or_to_1.json",
+ "lesson": {
+  "id": "gu056",
+  "kind": "topic",
+  "title": "-ing или to (1): remember, regret, go on",
+  "form": "remember to do · remember doing",
+  "idea": "to — ещё предстоит. -ing — уже было.",
+  "rows": [
+   {
+    "label": "не забудь",
+    "card": "gu056a",
+    "en": "Remember to lock the door.",
+    "marked": "Remember _to lock_ the door.",
+    "ru": "Не забудь запереть дверь."
+   },
+   {
+    "label": "помнишь?",
+    "card": "gu056b",
+    "en": "Do you remember locking the door?",
+    "marked": "Do you remember _locking_ the door?",
+    "ru": "Ты помнишь, как запирал дверь?"
+   },
+   {
+    "label": "бросил",
+    "card": "gu056e",
+    "en": "I stopped smoking.",
+    "marked": "I stopped _smoking_.",
+    "ru": "Я бросил курить."
+   },
+   {
+    "label": "остановились",
+    "card": "gu056e",
+    "en": "We stopped to buy coffee.",
+    "marked": "We stopped _to buy_ coffee.",
+    "ru": "Мы остановились купить кофе."
+   }
+  ],
+  "trap": {
+   "text": "stop smoking — бросить. stop to smoke — встать, чтобы покурить.",
+   "text_marked": "stop smoking — бросить. stop to smoke — встать, чтобы покурить.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu056.png"
+ },
  "cards": [
   {
    "id": "gu056a",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "A",
    "title": "remember / forget + to: не забыть сделать",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Remember to lock the door.",
-     "ru": "Не забудь запереть дверь."
+     "ru": "Не забудь запереть дверь.",
+     "marked": "Remember _to lock_ the door."
     },
     {
      "en": "I forgot to call her.",
-     "ru": "Я забыл ей позвонить."
+     "ru": "Я забыл ей позвонить.",
+     "marked": "I forgot _to call_ her."
     },
     {
      "en": "Did you remember to buy milk?",
-     "ru": "Ты не забыл купить молоко?"
+     "ru": "Ты не забыл купить молоко?",
+     "marked": "Did you remember _to buy_ milk?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu056b",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "B",
    "title": "remember / forget + -ing: помнить, как было",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I remember meeting her at a party.",
-     "ru": "Помню, как познакомился с ней на вечеринке."
+     "ru": "Помню, как познакомился с ней на вечеринке.",
+     "marked": "I remember _meeting_ her at a party."
     },
     {
      "en": "I'll never forget seeing the ocean for the first time.",
-     "ru": "Никогда не забуду, как впервые увидел океан."
+     "ru": "Никогда не забуду, как впервые увидел океан.",
+     "marked": "I'll never forget _seeing_ the ocean for the first time."
     },
     {
      "en": "Do you remember locking the door?",
-     "ru": "Ты помнишь, как запирал дверь?"
+     "ru": "Ты помнишь, как запирал дверь?",
+     "marked": "Do you remember _locking_ the door?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu056c",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "C",
    "title": "regret + to / + -ing",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I regret to tell you that the flight is cancelled.",
-     "ru": "С сожалением сообщаю, что рейс отменён."
+     "ru": "С сожалением сообщаю, что рейс отменён.",
+     "marked": "I regret _to tell_ you that the flight is cancelled."
     },
     {
      "en": "I regret leaving my job.",
-     "ru": "Жалею, что ушёл с работы."
+     "ru": "Жалею, что ушёл с работы.",
+     "marked": "I regret _leaving_ my job."
     },
     {
      "en": "She regrets not studying harder.",
-     "ru": "Она жалеет, что плохо училась."
+     "ru": "Она жалеет, что плохо училась.",
+     "marked": "She regrets not _studying_ harder."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu056d",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "D",
    "title": "go on + to / + -ing",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She went on talking for an hour.",
-     "ru": "Она продолжала говорить ещё час."
+     "ru": "Она продолжала говорить ещё час.",
+     "marked": "She went [on] _talking_ for an hour."
     },
     {
      "en": "After school, he went on to study law.",
-     "ru": "После школы он пошёл учиться на юриста."
+     "ru": "После школы он пошёл учиться на юриста.",
+     "marked": "After school, he went on _to study_ law."
     },
     {
      "en": "Go on reading.",
-     "ru": "Читай дальше."
+     "ru": "Читай дальше.",
+     "marked": "Go on reading."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu056e",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "E",
    "title": "stop + -ing / + to",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I stopped smoking.",
-     "ru": "Я бросил курить."
+     "ru": "Я бросил курить.",
+     "marked": "I stopped _smoking_."
     },
     {
      "en": "We stopped to buy coffee.",
-     "ru": "Мы остановились купить кофе."
+     "ru": "Мы остановились купить кофе.",
+     "marked": "We stopped _to buy_ coffee."
     },
     {
      "en": "Stop talking!",
-     "ru": "Хватит болтать!"
+     "ru": "Хватит болтать!",
+     "marked": "Stop _talking_!"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu056f",
+   "kind": "card",
+   "topic": "gu056",
    "letter": "F",
    "title": "Don't bother: не трудись",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Don't bother calling — I'll be home soon.",
-     "ru": "Можешь не звонить, я скоро буду дома."
+     "ru": "Можешь не звонить, я скоро буду дома.",
+     "marked": "Don't bother _calling_ — I'll be home soon."
     },
     {
      "en": "Don't bother to cook. We'll order pizza.",
-     "ru": "Не возись с готовкой. Закажем пиццу."
+     "ru": "Не возись с готовкой. Закажем пиццу.",
+     "marked": "Don't bother _to cook_. We'll order pizza."
     },
     {
      "en": "I couldn't be bothered to go.",
-     "ru": "Мне было лень идти."
+     "ru": "Мне было лень идти.",
+     "marked": "I couldn't be bothered _to go_."
     }
    ],
    "note": null,

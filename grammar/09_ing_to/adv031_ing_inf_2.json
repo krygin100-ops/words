@@ -6,9 +6,56 @@
  "en": "-ing / infinitive (2)",
  "section": "verbforms",
  "file": "09_ing_to/adv031_ing_inf_2.json",
+ "lesson": {
+  "id": "adv031",
+  "kind": "topic",
+  "title": "Глагол + -ing или инфинитив (2)",
+  "form": "to · без to · -ing",
+  "idea": "Когда to нужно, когда нет, а когда можно оставить только его.",
+  "rows": [
+   {
+    "label": "без to",
+    "card": "adv031a",
+    "en": "Don't make me laugh.",
+    "marked": "Don't make me _laugh_.",
+    "ru": "Не смеши меня."
+   },
+   {
+    "label": "один to",
+    "card": "adv031c",
+    "en": "Do you want to come? — I'd love to.",
+    "marked": "Do you want to come? — I'd love [to].",
+    "ru": "Хочешь пойти? — С удовольствием."
+   },
+   {
+    "label": "как подлеж.",
+    "card": "adv031d",
+    "en": "Smoking is bad for you.",
+    "marked": "_Smoking_ is bad for you.",
+    "ru": "Курение вредно."
+   },
+   {
+    "label": "чтобы он",
+    "card": "adv031h",
+    "en": "I'm waiting for him to call.",
+    "marked": "I'm waiting for him _to call_.",
+    "ru": "Я жду, когда он позвонит."
+   }
+  ],
+  "trap": {
+   "text": "✗ wait when he calls: I'm waiting for him to call.",
+   "text_marked": "✗ wait when he calls: I'm waiting [for him] _to call_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv031.png"
+ },
  "cards": [
   {
    "id": "adv031a",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "A",
    "title": "Инфинитив без to: модальные и make / let",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You must try it.",
-     "ru": "Ты должен это попробовать."
+     "ru": "Ты должен это попробовать.",
+     "marked": "You must try it."
     },
     {
      "en": "Don't make me laugh.",
-     "ru": "Не смеши меня."
+     "ru": "Не смеши меня.",
+     "marked": "Don't make me _laugh_."
     },
     {
      "en": "We'd better go.",
-     "ru": "Нам лучше идти."
+     "ru": "Нам лучше идти.",
+     "marked": "We'd better go."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv031b",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "B",
    "title": "Расщеплённый инфинитив: to really understand",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I want to really understand it.",
-     "ru": "Я хочу по-настоящему это понять."
+     "ru": "Я хочу по-настоящему это понять.",
+     "marked": "I want to really understand it."
     },
     {
      "en": "Try to quickly finish.",
-     "ru": "Постарайся быстро закончить."
+     "ru": "Постарайся быстро закончить.",
+     "marked": "Try to quickly finish."
     },
     {
      "en": "To boldly go where no one has gone before.",
-     "ru": "Смело идти туда, где никто не бывал."
+     "ru": "Смело идти туда, где никто не бывал.",
+     "marked": "To boldly go where no one has gone before."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv031c",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "C",
    "title": "to вместо повтора глагола",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Do you want to come? — I'd love to.",
-     "ru": "Хочешь пойти? — С удовольствием."
+     "ru": "Хочешь пойти? — С удовольствием.",
+     "marked": "Do you want to come? — I'd love [to]."
     },
     {
      "en": "You can stay if you want to.",
-     "ru": "Можешь остаться, если хочешь."
+     "ru": "Можешь остаться, если хочешь.",
+     "marked": "You can stay if you want [to]."
     },
     {
      "en": "I didn't mean to.",
-     "ru": "Я не нарочно."
+     "ru": "Я не нарочно.",
+     "marked": "I didn't mean [to]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv031d",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "D",
    "title": "-ing как подлежащее",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Smoking is bad for you.",
-     "ru": "Курение вредно."
+     "ru": "Курение вредно.",
+     "marked": "_Smoking_ is bad for you."
     },
     {
      "en": "Learning a language takes time.",
-     "ru": "Изучение языка требует времени."
+     "ru": "Изучение языка требует времени.",
+     "marked": "_Learning_ a language takes time."
     },
     {
      "en": "It takes time to learn a language.",
-     "ru": "Чтобы выучить язык, нужно время."
+     "ru": "Чтобы выучить язык, нужно время.",
+     "marked": "It takes time _to learn_ a language."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv031e",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "E",
    "title": "his / him + -ing",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Do you mind my opening the window?",
-     "ru": "Вы не против, если я открою окно?"
+     "ru": "Вы не против, если я открою окно?",
+     "marked": "Do you mind my opening the window?"
     },
     {
      "en": "I don't like him calling so late.",
-     "ru": "Мне не нравится, что он звонит так поздно."
+     "ru": "Мне не нравится, что он звонит так поздно.",
+     "marked": "I don't like him _calling_ so late."
     },
     {
      "en": "She was angry about me forgetting.",
-     "ru": "Она злилась, что я забыл."
+     "ru": "Она злилась, что я забыл.",
+     "marked": "She was angry about me _forgetting_."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv031f",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "F",
    "title": "-ing после существительного вместо which",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "The man sitting next to me was snoring.",
-     "ru": "Мужчина, сидевший рядом со мной, храпел."
+     "ru": "Мужчина, сидевший рядом со мной, храпел.",
+     "marked": "The man _sitting_ next to me was snoring."
     },
     {
      "en": "Anyone wanting tickets should call now.",
-     "ru": "Все, кому нужны билеты, звоните сейчас."
+     "ru": "Все, кому нужны билеты, звоните сейчас.",
+     "marked": "Anyone _wanting_ tickets should call now."
     },
     {
      "en": "I saw a car parked outside.",
-     "ru": "Я видел машину, припаркованную у дома."
+     "ru": "Я видел машину, припаркованную у дома.",
+     "marked": "I saw a car parked outside."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv031g",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "G",
    "title": "seem / appear to have done",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "He seems to have forgotten.",
-     "ru": "Похоже, он забыл."
+     "ru": "Похоже, он забыл.",
+     "marked": "He seems _to have_ forgotten."
     },
     {
      "en": "They appear to have left early.",
-     "ru": "По-видимому, они ушли рано."
+     "ru": "По-видимому, они ушли рано.",
+     "marked": "They appear _to have_ left early."
     },
     {
      "en": "She seems to have been crying.",
-     "ru": "Похоже, она плакала."
+     "ru": "Похоже, она плакала.",
+     "marked": "She seems _to have_ been crying."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv031h",
+   "kind": "card",
+   "topic": "adv031",
    "letter": "H",
    "title": "wait for him to call: чтобы кто-то сделал",
    "level": "B1",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "I'm waiting for him to call.",
-     "ru": "Я жду, когда он позвонит."
+     "ru": "Я жду, когда он позвонит.",
+     "marked": "I'm waiting for him _to call_."
     },
     {
      "en": "I've arranged for someone to pick you up.",
-     "ru": "Я договорился, чтобы тебя встретили."
+     "ru": "Я договорился, чтобы тебя встретили.",
+     "marked": "I've arranged for someone _to pick_ you up."
     },
     {
      "en": "I'm counting on you to help me.",
-     "ru": "Я рассчитываю, что ты мне поможешь."
+     "ru": "Я рассчитываю, что ты мне поможешь.",
+     "marked": "I'm counting on you _to help_ me."
     }
    ],
    "note": null,

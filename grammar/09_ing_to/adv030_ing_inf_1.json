@@ -6,9 +6,56 @@
  "en": "-ing / infinitive (1)",
  "section": "verbforms",
  "file": "09_ing_to/adv030_ing_inf_1.json",
+ "lesson": {
+  "id": "adv030",
+  "kind": "topic",
+  "title": "Глагол + -ing или инфинитив (1)",
+  "form": "mean to · supposed to · have him call",
+  "idea": "Один глагол, а смысл меняется от того, что после него.",
+  "rows": [
+   {
+    "label": "хотел",
+    "card": "adv030a",
+    "en": "I didn't mean to upset you.",
+    "marked": "I didn't mean _to upset_ you.",
+    "ru": "Я не хотел тебя расстроить."
+   },
+   {
+    "label": "означает",
+    "card": "adv030a",
+    "en": "Taking the job means moving to Texas.",
+    "marked": "_Taking_ the job means _moving_ to Texas.",
+    "ru": "Согласиться на работу — значит переехать в Техас."
+   },
+   {
+    "label": "поручу",
+    "card": "adv030d",
+    "en": "I'll have him call you.",
+    "marked": "I'll [have] him _call_ you.",
+    "ru": "Я скажу ему, чтобы он вам перезвонил."
+   },
+   {
+    "label": "что касается",
+    "card": "adv030e",
+    "en": "When it comes to cooking, he's the best.",
+    "marked": "When it comes [to] _cooking_, he's the best.",
+    "ru": "Когда дело доходит до готовки, ему нет равных."
+   }
+  ],
+  "trap": {
+   "text": "I mean to go — собираюсь. It means going — это значит идти.",
+   "text_marked": "I _mean to go_ — собираюсь. It _means going_ — это значит идти.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv030.png"
+ },
  "cards": [
   {
    "id": "adv030a",
+   "kind": "card",
+   "topic": "adv030",
    "letter": "A",
    "title": "Глагол + that или -ing или to: разный смысл",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I didn't mean to upset you.",
-     "ru": "Я не хотел тебя расстроить."
+     "ru": "Я не хотел тебя расстроить.",
+     "marked": "I didn't mean _to upset_ you."
     },
     {
      "en": "Taking the job means moving to Texas.",
-     "ru": "Согласиться на работу — значит переехать в Техас."
+     "ru": "Согласиться на работу — значит переехать в Техас.",
+     "marked": "_Taking_ the job means _moving_ to Texas."
     },
     {
      "en": "I meant to call, but I forgot.",
-     "ru": "Я собирался позвонить, но забыл."
+     "ru": "Я собирался позвонить, но забыл.",
+     "marked": "I meant _to call_, but I forgot."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv030b",
+   "kind": "card",
+   "topic": "adv030",
    "letter": "B",
    "title": "be supposed to / be meant to",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You're supposed to take your shoes off here.",
-     "ru": "Здесь положено разуваться."
+     "ru": "Здесь положено разуваться.",
+     "marked": "You're supposed _to take_ your shoes off here."
     },
     {
      "en": "This was meant to be a surprise.",
-     "ru": "Это должно было быть сюрпризом."
+     "ru": "Это должно было быть сюрпризом.",
+     "marked": "This was meant _to be_ a surprise."
     },
     {
      "en": "What's this button supposed to do?",
-     "ru": "Для чего эта кнопка?"
+     "ru": "Для чего эта кнопка?",
+     "marked": "What's this button supposed _to do_?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv030c",
+   "kind": "card",
+   "topic": "adv030",
    "letter": "C",
    "title": "propose + to / + -ing",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I propose to leave at dawn.",
-     "ru": "Я собираюсь выехать на рассвете."
+     "ru": "Я собираюсь выехать на рассвете.",
+     "marked": "I propose _to leave_ at dawn."
     },
     {
      "en": "I propose leaving at dawn.",
-     "ru": "Предлагаю выехать на рассвете."
+     "ru": "Предлагаю выехать на рассвете.",
+     "marked": "I propose _leaving_ at dawn."
     },
     {
      "en": "What do you propose to do?",
-     "ru": "Что вы собираетесь делать?"
+     "ru": "Что вы собираетесь делать?",
+     "marked": "What do you propose _to do_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv030d",
+   "kind": "card",
+   "topic": "adv030",
    "letter": "D",
    "title": "I'll have him call you: поручу",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I'll have him call you.",
-     "ru": "Я скажу ему, чтобы он вам перезвонил."
+     "ru": "Я скажу ему, чтобы он вам перезвонил.",
+     "marked": "I'll [have] him _call_ you."
     },
     {
      "en": "Have her wait outside.",
-     "ru": "Попросите её подождать снаружи."
+     "ru": "Попросите её подождать снаружи.",
+     "marked": "[Have] her _wait_ outside."
     },
     {
      "en": "I'll get someone to help you.",
-     "ru": "Я найду, кто тебе поможет."
+     "ru": "Я найду, кто тебе поможет.",
+     "marked": "I'll get someone _to help_ you."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv030e",
+   "kind": "card",
+   "topic": "adv030",
    "letter": "E",
    "title": "when it comes to cooking: to + -ing",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "When it comes to cooking, he's the best.",
-     "ru": "Когда дело доходит до готовки, ему нет равных."
+     "ru": "Когда дело доходит до готовки, ему нет равных.",
+     "marked": "When it comes [to] _cooking_, he's the best."
     },
     {
      "en": "I never got round to calling her.",
-     "ru": "Я так и не собрался ей позвонить."
+     "ru": "Я так и не собрался ей позвонить.",
+     "marked": "I never got round [to] _calling_ her."
     },
     {
      "en": "We're close to finishing.",
-     "ru": "Мы почти закончили."
+     "ru": "Мы почти закончили.",
+     "marked": "We're close [to] _finishing_."
     }
    ],
    "note": null,

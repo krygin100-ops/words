@@ -6,9 +6,56 @@
  "en": "the (4)",
  "section": "articles",
  "file": "10_articles_nouns/gu076_the_4.json",
+ "lesson": {
+  "id": "gu076",
+  "kind": "topic",
+  "title": "the (4): the giraffe, the + прилагательное",
+  "form": "the piano · the rich · the French",
+  "idea": "the собирает всех в одно: вид, инструмент, группу, народ.",
+  "rows": [
+   {
+    "label": "инструмент",
+    "card": "gu076a",
+    "en": "She plays the piano.",
+    "marked": "She plays [the] piano.",
+    "ru": "Она играет на пианино."
+   },
+   {
+    "label": "группа",
+    "card": "gu076b",
+    "en": "The young don't watch TV.",
+    "marked": "[The] young don't watch TV.",
+    "ru": "Молодёжь не смотрит телевизор."
+   },
+   {
+    "label": "народ",
+    "card": "gu076c",
+    "en": "The French love good food.",
+    "marked": "[The] French love good food.",
+    "ru": "Французы любят хорошую еду."
+   },
+   {
+    "label": "один из них",
+    "card": "gu076d",
+    "en": "I met a French guy on the train.",
+    "marked": "I met [a] French guy on [the] train.",
+    "ru": "В поезде я познакомился с французом."
+   }
+  ],
+  "trap": {
+   "text": "the rich — это люди, поэтому are: The rich are…",
+   "text_marked": "the rich — это люди, поэтому are: The rich _are_…",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu076.png"
+ },
  "cards": [
   {
    "id": "gu076a",
+   "kind": "card",
+   "topic": "gu076",
    "letter": "A",
    "title": "the + единственное = весь вид",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The tiger is in danger.",
-     "ru": "Тигр под угрозой исчезновения."
+     "ru": "Тигр под угрозой исчезновения.",
+     "marked": "[The] tiger is in danger."
     },
     {
      "en": "Who invented the telephone?",
-     "ru": "Кто изобрёл телефон?"
+     "ru": "Кто изобрёл телефон?",
+     "marked": "Who invented [the] telephone?"
     },
     {
      "en": "She plays the piano.",
-     "ru": "Она играет на пианино."
+     "ru": "Она играет на пианино.",
+     "marked": "She plays [the] piano."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu076b",
+   "kind": "card",
+   "topic": "gu076",
    "letter": "B",
    "title": "the + прилагательное = группа людей",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The rich are getting richer.",
-     "ru": "Богатые становятся богаче."
+     "ru": "Богатые становятся богаче.",
+     "marked": "[The] rich are getting richer."
     },
     {
      "en": "We must help the homeless.",
-     "ru": "Мы должны помогать бездомным."
+     "ru": "Мы должны помогать бездомным.",
+     "marked": "We must help [the] homeless."
     },
     {
      "en": "The young don't watch TV.",
-     "ru": "Молодёжь не смотрит телевизор."
+     "ru": "Молодёжь не смотрит телевизор.",
+     "marked": "[The] young don't watch TV."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu076c",
+   "kind": "card",
+   "topic": "gu076",
    "letter": "C",
    "title": "the + национальность = народ",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The French love good food.",
-     "ru": "Французы любят хорошую еду."
+     "ru": "Французы любят хорошую еду.",
+     "marked": "[The] French love good food."
     },
     {
      "en": "The Japanese are very polite.",
-     "ru": "Японцы очень вежливые."
+     "ru": "Японцы очень вежливые.",
+     "marked": "[The] Japanese are very polite."
     },
     {
      "en": "Americans like big cars.",
-     "ru": "Американцы любят большие машины."
+     "ru": "Американцы любят большие машины.",
+     "marked": "Americans like big cars."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu076d",
+   "kind": "card",
+   "topic": "gu076",
    "letter": "D",
    "title": "Один француз: a Frenchman, a French person",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I met a French guy on the train.",
-     "ru": "В поезде я познакомился с французом."
+     "ru": "В поезде я познакомился с французом.",
+     "marked": "I met [a] French guy on [the] train."
     },
     {
      "en": "She's married to an Italian.",
-     "ru": "Она замужем за итальянцем."
+     "ru": "Она замужем за итальянцем.",
+     "marked": "She's married to [an] Italian."
     },
     {
      "en": "I'm Russian.",
-     "ru": "Я русский."
+     "ru": "Я русский.",
+     "marked": "I'm Russian."
     }
    ],
    "note": null,

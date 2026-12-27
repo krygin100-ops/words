@@ -6,9 +6,56 @@
  "en": "gradable adjectives (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv067_gradable_1.json",
+ "lesson": {
+  "id": "adv067",
+  "kind": "topic",
+  "title": "Градуируемые и крайние прилагательные (1)",
+  "form": "very good · absolutely amazing",
+  "idea": "Обычное слово с very, крайнее с absolutely.",
+  "rows": [
+   {
+    "label": "very",
+    "card": "adv067a",
+    "en": "It was very good.",
+    "marked": "It was [very] _good_.",
+    "ru": "Было очень хорошо."
+   },
+   {
+    "label": "absolutely",
+    "card": "adv067a",
+    "en": "It was absolutely amazing.",
+    "marked": "It was [absolutely] _amazing_.",
+    "ru": "Было потрясающе."
+   },
+   {
+    "label": "крайнее",
+    "card": "adv067b",
+    "en": "The house is huge.",
+    "marked": "The house is _huge_.",
+    "ru": "Дом огромный."
+   },
+   {
+    "label": "really всегда",
+    "card": "adv067c",
+    "en": "It's really good.",
+    "marked": "It's [really] _good_.",
+    "ru": "Это очень хорошо."
+   }
+  ],
+  "trap": {
+   "text": "✗ very amazing. Не уверен — бери really: подходит всегда.",
+   "text_marked": "✗ very amazing. Не уверен — бери [really]: подходит всегда.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv067.png"
+ },
  "cards": [
   {
    "id": "adv067a",
+   "kind": "card",
+   "topic": "adv067",
    "letter": "A",
    "title": "very или absolutely",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It was very good.",
-     "ru": "Было очень хорошо."
+     "ru": "Было очень хорошо.",
+     "marked": "It was [very] _good_."
     },
     {
      "en": "It was absolutely amazing.",
-     "ru": "Было потрясающе."
+     "ru": "Было потрясающе.",
+     "marked": "It was [absolutely] _amazing_."
     },
     {
      "en": "I'm absolutely exhausted.",
-     "ru": "Я совершенно вымотан."
+     "ru": "Я совершенно вымотан.",
+     "marked": "I'm [absolutely] _exhausted_."
     }
    ],
    "note": "Ошибка: very amazing, very exhausted.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv067b",
+   "kind": "card",
+   "topic": "adv067",
    "letter": "B",
    "title": "Пары обычное — крайнее",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's freezing outside!",
-     "ru": "На улице мороз!"
+     "ru": "На улице мороз!",
+     "marked": "It's _freezing_ outside!"
     },
     {
      "en": "The house is huge.",
-     "ru": "Дом огромный."
+     "ru": "Дом огромный.",
+     "marked": "The house is _huge_."
     },
     {
      "en": "The food was terrible.",
-     "ru": "Еда была ужасной."
+     "ru": "Еда была ужасной.",
+     "marked": "The food was _terrible_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv067c",
+   "kind": "card",
+   "topic": "adv067",
    "letter": "C",
    "title": "really — с любыми",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's really good.",
-     "ru": "Это очень хорошо."
+     "ru": "Это очень хорошо.",
+     "marked": "It's [really] _good_."
     },
     {
      "en": "It's really amazing.",
-     "ru": "Это просто потрясающе."
+     "ru": "Это просто потрясающе.",
+     "marked": "It's [really] _amazing_."
     },
     {
      "en": "I'm really tired.",
-     "ru": "Я очень устал."
+     "ru": "Я очень устал.",
+     "marked": "I'm [really] _tired_."
     }
    ],
    "note": null,

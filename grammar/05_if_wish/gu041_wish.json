@@ -6,9 +6,56 @@
  "en": "wish",
  "section": "if",
  "file": "05_if_wish/gu041_wish.json",
+ "lesson": {
+  "id": "gu041",
+  "kind": "topic",
+  "title": "wish: все варианты",
+  "form": "wish + did · had done · would",
+  "idea": "Жаль, что не так. Глагол уходит на шаг в прошлое.",
+  "rows": [
+   {
+    "label": "сейчас",
+    "card": "gu041b",
+    "en": "I wish I could swim.",
+    "marked": "I [wish] I _could swim_.",
+    "ru": "Жаль, что я не умею плавать."
+   },
+   {
+    "label": "в прошлом",
+    "card": "gu041c",
+    "en": "I wish I had gone to the party.",
+    "marked": "I [wish] I _had gone_ to the party.",
+    "ru": "Жаль, что я не пошёл на вечеринку."
+   },
+   {
+    "label": "пусть изменится",
+    "card": "gu041a",
+    "en": "I wish it would stop raining.",
+    "marked": "I [wish] it _would stop_ raining.",
+    "ru": "Хоть бы дождь кончился."
+   },
+   {
+    "label": "не смог",
+    "card": "gu041g",
+    "en": "I wish I could have been there.",
+    "marked": "I [wish] I _could have been_ there.",
+    "ru": "Жаль, что я не смог там быть."
+   }
+  ],
+  "trap": {
+   "text": "Реальное желание — hope, а не wish.",
+   "text_marked": "Реальное желание — hope, а не wish.",
+   "en": "I hope you have fun.",
+   "marked": "I _hope_ you _have_ fun.",
+   "ru": "Надеюсь, будет весело."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu041.png"
+ },
  "cards": [
   {
    "id": "gu041a",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "A",
    "title": "I wish + would: хочу, чтобы кто-то изменился",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I wish you would listen to me.",
-     "ru": "Ну послушай же ты меня."
+     "ru": "Ну послушай же ты меня.",
+     "marked": "I [wish] you _would listen_ to me."
     },
     {
      "en": "I wish it would stop raining.",
-     "ru": "Хоть бы дождь кончился."
+     "ru": "Хоть бы дождь кончился.",
+     "marked": "I [wish] it _would stop_ raining."
     },
     {
      "en": "I wish he wouldn't drive so fast.",
-     "ru": "Хотелось бы, чтобы он не гонял так."
+     "ru": "Хотелось бы, чтобы он не гонял так.",
+     "marked": "I [wish] he _wouldn't drive_ so fast."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu041b",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "B",
    "title": "wish would — не о себе и не о состояниях",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I wish I could swim.",
-     "ru": "Жаль, что я не умею плавать."
+     "ru": "Жаль, что я не умею плавать.",
+     "marked": "I [wish] I _could swim_."
     },
     {
      "en": "I wish I had more free time.",
-     "ru": "Жаль, что у меня мало свободного времени."
+     "ru": "Жаль, что у меня мало свободного времени.",
+     "marked": "I [wish] I _had_ more free time."
     },
     {
      "en": "I wish you would stop complaining.",
-     "ru": "Хватит уже жаловаться."
+     "ru": "Хватит уже жаловаться.",
+     "marked": "I [wish] you _would stop_ complaining."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu041c",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "C",
    "title": "Три вида wish",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "I wish I lived closer.",
-     "ru": "Вот бы мне жить поближе."
+     "ru": "Вот бы мне жить поближе.",
+     "marked": "I [wish] I _lived_ closer."
     },
     {
      "en": "I wish I had gone to the party.",
-     "ru": "Жаль, что я не пошёл на вечеринку."
+     "ru": "Жаль, что я не пошёл на вечеринку.",
+     "marked": "I [wish] I _had gone_ to the party."
     },
     {
      "en": "I wish my neighbours would be quiet.",
-     "ru": "Хоть бы соседи вели себя тише."
+     "ru": "Хоть бы соседи вели себя тише.",
+     "marked": "I [wish] my neighbours _would be_ quiet."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu041d",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "D",
    "title": "If only: ещё сильнее, чем wish",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "If only I had more time!",
-     "ru": "Если бы только у меня было больше времени!"
+     "ru": "Если бы только у меня было больше времени!",
+     "marked": "[If only] I _had_ more time!"
     },
     {
      "en": "If only I hadn't lost the ticket.",
-     "ru": "Если бы я только не потерял билет."
+     "ru": "Если бы я только не потерял билет.",
+     "marked": "[If only] I _hadn't lost_ the ticket."
     },
     {
      "en": "If only she would call.",
-     "ru": "Хоть бы она позвонила."
+     "ru": "Хоть бы она позвонила.",
+     "marked": "[If only] she _would call_."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu041e",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "E",
    "title": "wish и hope",
    "level": "B1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "I hope you have a great trip.",
-     "ru": "Надеюсь, у тебя будет отличная поездка."
+     "ru": "Надеюсь, у тебя будет отличная поездка.",
+     "marked": "I [hope] you _have_ a great trip."
     },
     {
      "en": "I wish I were going with you.",
-     "ru": "Жаль, что я не еду с тобой."
+     "ru": "Жаль, что я не еду с тобой.",
+     "marked": "I [wish] I were going with you."
     },
     {
      "en": "I hope it doesn't rain tomorrow.",
-     "ru": "Надеюсь, завтра не будет дождя."
+     "ru": "Надеюсь, завтра не будет дождя.",
+     "marked": "I [hope] it doesn't rain tomorrow."
     }
    ],
    "note": "wish + to V = хотеть (формально): I wish to speak to the manager.",
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu041f",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "F",
    "title": "wish somebody something",
    "level": "A2",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "I wish you good luck.",
-     "ru": "Желаю тебе удачи."
+     "ru": "Желаю тебе удачи.",
+     "marked": "I [wish] you good luck."
     },
     {
      "en": "They wished me a happy birthday.",
-     "ru": "Они поздравили меня с днём рождения."
+     "ru": "Они поздравили меня с днём рождения.",
+     "marked": "They _wished_ me a happy birthday."
     },
     {
      "en": "We wish you all the best.",
-     "ru": "Желаем вам всего наилучшего."
+     "ru": "Желаем вам всего наилучшего.",
+     "marked": "We [wish] you all the best."
     }
    ],
    "note": "Не I wish you have a good time → I hope you have a good time.",
@@ -267,6 +342,8 @@
   },
   {
    "id": "gu041g",
+   "kind": "card",
+   "topic": "gu041",
    "letter": "G",
    "title": "I wish I could have…: жаль, не получилось",
    "level": "B2",
@@ -275,15 +352,18 @@
    "examples": [
     {
      "en": "I wish I could have been there.",
-     "ru": "Жаль, что я не смог там быть."
+     "ru": "Жаль, что я не смог там быть.",
+     "marked": "I [wish] I _could have been_ there."
     },
     {
      "en": "I wish I could have met your dad.",
-     "ru": "Жаль, что мне не довелось познакомиться с твоим папой."
+     "ru": "Жаль, что мне не довелось познакомиться с твоим папой.",
+     "marked": "I [wish] I _could have met_ your dad."
     },
     {
      "en": "I wish we could have stayed longer.",
-     "ru": "Жаль, что мы не смогли остаться подольше."
+     "ru": "Жаль, что мы не смогли остаться подольше.",
+     "marked": "I [wish] we _could have stayed_ longer."
     }
    ],
    "note": null,

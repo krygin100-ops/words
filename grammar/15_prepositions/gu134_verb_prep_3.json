@@ -6,9 +6,56 @@
  "en": "verb + preposition (3)",
  "section": "preps",
  "file": "15_prepositions/gu134_verb_prep_3.json",
+ "lesson": {
+  "id": "gu134",
+  "kind": "topic",
+  "title": "Глагол + предлог (3): about и of",
+  "form": "think about · hear from · remind of",
+  "idea": "Сменил предлог — сменил смысл.",
+  "rows": [
+   {
+    "label": "обдумываю",
+    "card": "gu134c",
+    "en": "I'm thinking about moving.",
+    "marked": "I'm thinking [about] moving.",
+    "ru": "Я подумываю о переезде."
+   },
+   {
+    "label": "мнение",
+    "card": "gu134c",
+    "en": "What do you think of my dress?",
+    "marked": "What do you think [of] my dress?",
+    "ru": "Как тебе моё платье?"
+   },
+   {
+    "label": "знать о",
+    "card": "gu134b",
+    "en": "I've never heard of that band.",
+    "marked": "I've never heard [of] that band.",
+    "ru": "Никогда не слышал об этой группе."
+   },
+   {
+    "label": "похож",
+    "card": "gu134d",
+    "en": "You remind me of my brother.",
+    "marked": "You remind me [of] my brother.",
+    "ru": "Ты напоминаешь мне брата."
+   }
+  ],
+  "trap": {
+   "text": "Как тебе? — ✗ How do you think.",
+   "text_marked": "Как тебе? — ✗ How do you think.",
+   "en": "What do you think of it?",
+   "marked": "[What] do you think [of] it?",
+   "ru": "Как тебе?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu134.png"
+ },
  "cards": [
   {
    "id": "gu134a",
+   "kind": "card",
+   "topic": "gu134",
    "letter": "A",
    "title": "dream of / about",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I dreamt about you last night.",
-     "ru": "Ты мне снился прошлой ночью."
+     "ru": "Ты мне снился прошлой ночью.",
+     "marked": "I dreamt [about] you last night."
     },
     {
      "en": "She dreams of becoming a doctor.",
-     "ru": "Она мечтает стать врачом."
+     "ru": "Она мечтает стать врачом.",
+     "marked": "She dreams [of] becoming a doctor."
     },
     {
      "en": "I've always dreamed of living by the sea.",
-     "ru": "Я всегда мечтал жить у моря."
+     "ru": "Я всегда мечтал жить у моря.",
+     "marked": "I've always dreamed [of] living by the sea."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu134b",
+   "kind": "card",
+   "topic": "gu134",
    "letter": "B",
    "title": "hear about / hear of / hear from",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Did you hear about the fire?",
-     "ru": "Ты слышал про пожар?"
+     "ru": "Ты слышал про пожар?",
+     "marked": "Did you hear [about] the fire?"
     },
     {
      "en": "I've never heard of that band.",
-     "ru": "Никогда не слышал об этой группе."
+     "ru": "Никогда не слышал об этой группе.",
+     "marked": "I've never heard [of] that band."
     },
     {
      "en": "Have you heard from Anna?",
-     "ru": "Есть новости от Анны?"
+     "ru": "Есть новости от Анны?",
+     "marked": "Have you heard [from] Anna?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu134c",
+   "kind": "card",
+   "topic": "gu134",
    "letter": "C",
    "title": "think about / think of",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'm thinking about moving.",
-     "ru": "Я подумываю о переезде."
+     "ru": "Я подумываю о переезде.",
+     "marked": "I'm thinking [about] moving."
     },
     {
      "en": "What do you think of my dress?",
-     "ru": "Как тебе моё платье?"
+     "ru": "Как тебе моё платье?",
+     "marked": "What do you think [of] my dress?"
     },
     {
      "en": "I can't think of his name.",
-     "ru": "Не могу вспомнить его имя."
+     "ru": "Не могу вспомнить его имя.",
+     "marked": "I can't think [of] his name."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu134d",
+   "kind": "card",
+   "topic": "gu134",
    "letter": "D",
    "title": "remind of / remind about",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "You remind me of my brother.",
-     "ru": "Ты напоминаешь мне брата."
+     "ru": "Ты напоминаешь мне брата.",
+     "marked": "You remind me [of] my brother."
     },
     {
      "en": "Remind me about the meeting.",
-     "ru": "Напомни мне про совещание."
+     "ru": "Напомни мне про совещание.",
+     "marked": "Remind me [about] the meeting."
     },
     {
      "en": "This song reminds me of summer.",
-     "ru": "Эта песня напоминает мне о лете."
+     "ru": "Эта песня напоминает мне о лете.",
+     "marked": "This song reminds me [of] summer."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu134e",
+   "kind": "card",
+   "topic": "gu134",
    "letter": "E",
    "title": "complain about / of, warn about / against",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "We complained to the manager about the noise.",
-     "ru": "Мы пожаловались менеджеру на шум."
+     "ru": "Мы пожаловались менеджеру на шум.",
+     "marked": "We complained to the manager [about] the noise."
     },
     {
      "en": "He complained of a headache.",
-     "ru": "Он жаловался на головную боль."
+     "ru": "Он жаловался на головную боль.",
+     "marked": "He complained [of] a headache."
     },
     {
      "en": "They warned us against going there.",
-     "ru": "Нас предупредили не ходить туда."
+     "ru": "Нас предупредили не ходить туда.",
+     "marked": "They warned us [against] going there."
     }
    ],
    "note": null,

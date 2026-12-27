@@ -6,9 +6,56 @@
  "en": "articles (1)",
  "section": "articles",
  "file": "10_articles_nouns/adv045_articles_1.json",
+ "lesson": {
+  "id": "adv045",
+  "kind": "topic",
+  "title": "a / an, the и без артикля (1)",
+  "form": "a good education · flu · some cake",
+  "idea": "Абстрактное слово с прилагательным часто получает a.",
+  "rows": [
+   {
+    "label": "какое-то",
+    "card": "adv045a",
+    "en": "She had a good education.",
+    "marked": "She had [a] good education.",
+    "ru": "Она получила хорошее образование."
+   },
+   {
+    "label": "болячка",
+    "card": "adv045b",
+    "en": "I've got a cold.",
+    "marked": "I've got [a] cold.",
+    "ru": "Я простудился."
+   },
+   {
+    "label": "кусок",
+    "card": "adv045c",
+    "en": "Would you like some chicken?",
+    "marked": "Would you like [some] chicken?",
+    "ru": "Хочешь курицы?"
+   },
+   {
+    "label": "целая",
+    "card": "adv045c",
+    "en": "We bought a whole chicken.",
+    "marked": "We bought [a] whole chicken.",
+    "ru": "Мы купили целую курицу."
+   }
+  ],
+  "trap": {
+   "text": "Боль с a, болезнь без: a cold, но flu, cancer.",
+   "text_marked": "Боль с a, болезнь без: [a] cold, но flu, cancer.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv045.png"
+ },
  "cards": [
   {
    "id": "adv045a",
+   "kind": "card",
+   "topic": "adv045",
    "letter": "A",
    "title": "Неисчисляемые с a: a good education",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She had a good education.",
-     "ru": "Она получила хорошее образование."
+     "ru": "Она получила хорошее образование.",
+     "marked": "She had [a] good education."
     },
     {
      "en": "He has a deep knowledge of history.",
-     "ru": "У него глубокие знания истории."
+     "ru": "У него глубокие знания истории.",
+     "marked": "He has [a] deep knowledge of history."
     },
     {
      "en": "We need a better understanding of the problem.",
-     "ru": "Нам нужно лучше понять проблему."
+     "ru": "Нам нужно лучше понять проблему.",
+     "marked": "We need [a] better understanding of [the] problem."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv045b",
+   "kind": "card",
+   "topic": "adv045",
    "letter": "B",
    "title": "Названия болезней",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I've got a cold.",
-     "ru": "Я простудился."
+     "ru": "Я простудился.",
+     "marked": "I've got [a] cold."
     },
     {
      "en": "She has flu. / the flu",
-     "ru": "У неё грипп."
+     "ru": "У неё грипп.",
+     "marked": "She has flu. / [the] flu"
     },
     {
      "en": "I have a headache.",
-     "ru": "У меня болит голова."
+     "ru": "У меня болит голова.",
+     "marked": "I have [a] headache."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "adv045c",
+   "kind": "card",
+   "topic": "adv045",
    "letter": "C",
    "title": "Еда: some chicken / a chicken",
    "level": "B2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "Would you like some chicken?",
-     "ru": "Хочешь курицы?"
+     "ru": "Хочешь курицы?",
+     "marked": "Would you like [some] chicken?"
     },
     {
      "en": "We bought a whole chicken.",
-     "ru": "Мы купили целую курицу."
+     "ru": "Мы купили целую курицу.",
+     "marked": "We bought [a] whole chicken."
     },
     {
      "en": "She baked a cake. Have some cake!",
-     "ru": "Она испекла торт. Возьми кусочек!"
+     "ru": "Она испекла торт. Возьми кусочек!",
+     "marked": "She baked [a] cake. Have [some] cake!"
     }
    ],
    "note": null,

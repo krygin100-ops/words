@@ -6,9 +6,56 @@
  "en": "by / until",
  "section": "conj",
  "file": "14_conjunctions/gu120_by_until.json",
+ "lesson": {
+  "id": "gu120",
+  "kind": "topic",
+  "title": "by и until; by the time",
+  "form": "by · until",
+  "idea": "by — успеть к сроку. until — длится до срока.",
+  "rows": [
+   {
+    "label": "не позже",
+    "card": "gu120a",
+    "en": "I'll be home by six.",
+    "marked": "I'll be home [by] six.",
+    "ru": "Я буду дома к шести."
+   },
+   {
+    "label": "до",
+    "card": "gu120b",
+    "en": "I'll wait until six.",
+    "marked": "I'll wait [until] six.",
+    "ru": "Я подожду до шести."
+   },
+   {
+    "label": "только в",
+    "card": "gu120d",
+    "en": "We didn't know until later.",
+    "marked": "We didn't know [until] later.",
+    "ru": "Мы узнали только позже."
+   },
+   {
+    "label": "к тому врем.",
+    "card": "gu120e",
+    "en": "By the time you get this, I'll be gone.",
+    "marked": "[By the time] you get this, I'll be gone.",
+    "ru": "Когда ты это получишь, меня уже не будет."
+   }
+  ],
+  "trap": {
+   "text": "Проверка: сделать к — by, продолжать до — until.",
+   "text_marked": "Проверка: сделать к — by, продолжать до — until.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu120.png"
+ },
  "cards": [
   {
    "id": "gu120a",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "A",
    "title": "by: не позже, к",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Please reply by Friday.",
-     "ru": "Пожалуйста, ответьте до пятницы."
+     "ru": "Пожалуйста, ответьте до пятницы.",
+     "marked": "Please reply [by] Friday."
     },
     {
      "en": "I'll be home by six.",
-     "ru": "Я буду дома к шести."
+     "ru": "Я буду дома к шести.",
+     "marked": "I'll be home [by] six."
     },
     {
      "en": "The work must be done by tomorrow.",
-     "ru": "Работа должна быть сделана к завтрашнему дню."
+     "ru": "Работа должна быть сделана к завтрашнему дню.",
+     "marked": "The work must be done [by] tomorrow."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu120b",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "B",
    "title": "until: до (всё время до)",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I'll wait until six.",
-     "ru": "Я подожду до шести."
+     "ru": "Я подожду до шести.",
+     "marked": "I'll wait [until] six."
     },
     {
      "en": "The shop is open until 9 p.m.",
-     "ru": "Магазин работает до 9 вечера."
+     "ru": "Магазин работает до 9 вечера.",
+     "marked": "The shop is open [until] 9 p.m."
     },
     {
      "en": "Let's stay until the end.",
-     "ru": "Давай останемся до конца."
+     "ru": "Давай останемся до конца.",
+     "marked": "Let's stay [until] the end."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu120c",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "C",
    "title": "by или until",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I'll finish by five.",
-     "ru": "Я закончу к пяти."
+     "ru": "Я закончу к пяти.",
+     "marked": "I'll finish [by] five."
     },
     {
      "en": "I'll work until five.",
-     "ru": "Я буду работать до пяти."
+     "ru": "Я буду работать до пяти.",
+     "marked": "I'll work [until] five."
     },
     {
      "en": "Can you stay until Monday? / Can you pay by Monday?",
-     "ru": "Можешь остаться до понедельника? / Можешь заплатить до понедельника?"
+     "ru": "Можешь остаться до понедельника? / Можешь заплатить до понедельника?",
+     "marked": "Can you stay [until] Monday? / Can you pay [by] Monday?"
     }
    ],
    "note": null,
@@ -143,6 +203,8 @@
   },
   {
    "id": "gu120d",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "D",
    "title": "not … until: только когда",
    "level": "B1",
@@ -151,15 +213,18 @@
    "examples": [
     {
      "en": "I didn't go to bed until midnight.",
-     "ru": "Я лёг спать только в полночь."
+     "ru": "Я лёг спать только в полночь.",
+     "marked": "I didn't go to bed [until] midnight."
     },
     {
      "en": "She won't leave until you come.",
-     "ru": "Она не уйдёт, пока ты не придёшь."
+     "ru": "Она не уйдёт, пока ты не придёшь.",
+     "marked": "She won't leave [until] you come."
     },
     {
      "en": "We didn't know until later.",
-     "ru": "Мы узнали только позже."
+     "ru": "Мы узнали только позже.",
+     "marked": "We didn't know [until] later."
     }
    ],
    "note": null,
@@ -183,6 +248,8 @@
   },
   {
    "id": "gu120e",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "E",
    "title": "by the time: к тому времени как",
    "level": "B1",
@@ -191,15 +258,18 @@
    "examples": [
     {
      "en": "By the time we arrived, the film had started.",
-     "ru": "Когда мы пришли, фильм уже начался."
+     "ru": "Когда мы пришли, фильм уже начался.",
+     "marked": "[By the time] we arrived, the film had started."
     },
     {
      "en": "By the time you get this, I'll be gone.",
-     "ru": "Когда ты это получишь, меня уже не будет."
+     "ru": "Когда ты это получишь, меня уже не будет.",
+     "marked": "[By the time] you get this, I'll be gone."
     },
     {
      "en": "By the time I found it, it was too late.",
-     "ru": "Когда я нашёл это, было уже поздно."
+     "ru": "Когда я нашёл это, было уже поздно.",
+     "marked": "[By the time] I found it, it was too late."
     }
    ],
    "note": null,
@@ -232,6 +302,8 @@
   },
   {
    "id": "gu120f",
+   "kind": "card",
+   "topic": "gu120",
    "letter": "F",
    "title": "by now, by then: уже должно было",
    "level": "B1",
@@ -240,15 +312,18 @@
    "examples": [
     {
      "en": "He should be home by now.",
-     "ru": "Он уже должен быть дома."
+     "ru": "Он уже должен быть дома.",
+     "marked": "He should be home [by] now."
     },
     {
      "en": "I'll be asleep by then.",
-     "ru": "К тому времени я уже буду спать."
+     "ru": "К тому времени я уже буду спать.",
+     "marked": "I'll be asleep [by] [then]."
     },
     {
      "en": "By then it was too late.",
-     "ru": "К тому моменту было уже поздно."
+     "ru": "К тому моменту было уже поздно.",
+     "marked": "[By] [then] it was too late."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "verb + preposition (4)",
  "section": "preps",
  "file": "15_prepositions/gu135_verb_prep_4.json",
+ "lesson": {
+  "id": "gu135",
+  "kind": "topic",
+  "title": "Глагол + предлог (4): of, for, from, on",
+  "form": "depend on · thank for · pay for",
+  "idea": "on — на кого опираюсь. for — за что.",
+  "rows": [
+   {
+    "label": "зависит",
+    "card": "gu135d",
+    "en": "It depends on the weather.",
+    "marked": "It depends [on] the weather.",
+    "ru": "Это зависит от погоды."
+   },
+   {
+    "label": "за что",
+    "card": "gu135b",
+    "en": "Thanks for everything.",
+    "marked": "Thanks [for] everything.",
+    "ru": "Спасибо за всё."
+   },
+   {
+    "label": "у кого",
+    "card": "gu135c",
+    "en": "Can I borrow some money from you?",
+    "marked": "Can I borrow some money [from] you?",
+    "ru": "Можно у тебя занять денег?"
+   },
+   {
+    "label": "за товар",
+    "card": "gu135e",
+    "en": "I paid for the tickets.",
+    "marked": "I paid [for] the tickets.",
+    "ru": "Я заплатил за билеты."
+   }
+  ],
+  "trap": {
+   "text": "✗ depends from.",
+   "text_marked": "✗ depends from.",
+   "en": "It depends on you.",
+   "marked": "It depends [on] you.",
+   "ru": "Это зависит от тебя."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu135.png"
+ },
  "cards": [
   {
    "id": "gu135a",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "A",
    "title": "of: состоять, обвинять",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The team consists of five people.",
-     "ru": "Команда состоит из пяти человек."
+     "ru": "Команда состоит из пяти человек.",
+     "marked": "The team consists [of] five people."
     },
     {
      "en": "They accused him of lying.",
-     "ru": "Его обвинили во лжи."
+     "ru": "Его обвинили во лжи.",
+     "marked": "They accused him [of] lying."
     },
     {
      "en": "My parents don't approve of my boyfriend.",
-     "ru": "Родители не одобряют моего парня."
+     "ru": "Родители не одобряют моего парня.",
+     "marked": "My parents don't approve [of] my boyfriend."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu135b",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "B",
    "title": "for: благодарить, винить",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Thanks for everything.",
-     "ru": "Спасибо за всё."
+     "ru": "Спасибо за всё.",
+     "marked": "Thanks [for] everything."
     },
     {
      "en": "Don't blame me for this.",
-     "ru": "Не вини меня в этом."
+     "ru": "Не вини меня в этом.",
+     "marked": "Don't blame me [for] this."
     },
     {
      "en": "Forgive me for being late.",
-     "ru": "Прости за опоздание."
+     "ru": "Прости за опоздание.",
+     "marked": "Forgive me [for] being late."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu135c",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "C",
    "title": "from: страдать, защищать, мешать",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She suffers from headaches.",
-     "ru": "Она страдает головными болями."
+     "ru": "Она страдает головными болями.",
+     "marked": "She suffers [from] headaches."
     },
     {
      "en": "Sunscreen protects you from the sun.",
-     "ru": "Солнцезащитный крем защищает от солнца."
+     "ru": "Солнцезащитный крем защищает от солнца.",
+     "marked": "Sunscreen protects you [from] the sun."
     },
     {
      "en": "Can I borrow some money from you?",
-     "ru": "Можно у тебя занять денег?"
+     "ru": "Можно у тебя занять денег?",
+     "marked": "Can I borrow some money [from] you?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu135d",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "D",
    "title": "on: зависеть, рассчитывать, настаивать",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It depends on the weather.",
-     "ru": "Это зависит от погоды."
+     "ru": "Это зависит от погоды.",
+     "marked": "It depends [on] the weather."
     },
     {
      "en": "You can count on me.",
-     "ru": "Можешь на меня рассчитывать."
+     "ru": "Можешь на меня рассчитывать.",
+     "marked": "You can count [on] me."
     },
     {
      "en": "I spend too much on clothes.",
-     "ru": "Я трачу слишком много на одежду."
+     "ru": "Я трачу слишком много на одежду.",
+     "marked": "I spend too much [on] clothes."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu135e",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "E",
    "title": "pay for, но pay a bill",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I paid for the tickets.",
-     "ru": "Я заплатил за билеты."
+     "ru": "Я заплатил за билеты.",
+     "marked": "I paid [for] the tickets."
     },
     {
      "en": "Did you pay the bill?",
-     "ru": "Ты оплатил счёт?"
+     "ru": "Ты оплатил счёт?",
+     "marked": "Did you pay the bill?"
     },
     {
      "en": "We pay rent every month.",
-     "ru": "Мы платим аренду каждый месяц."
+     "ru": "Мы платим аренду каждый месяц.",
+     "marked": "We pay rent every month."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu135f",
+   "kind": "card",
+   "topic": "gu135",
    "letter": "F",
    "title": "live on, congratulate on, blame it on",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "You can't live on coffee.",
-     "ru": "Нельзя питаться одним кофе."
+     "ru": "Нельзя питаться одним кофе.",
+     "marked": "You can't live [on] coffee."
     },
     {
      "en": "Congratulations on your new job!",
-     "ru": "Поздравляю с новой работой!"
+     "ru": "Поздравляю с новой работой!",
+     "marked": "Congratulations [on] your new job!"
     },
     {
      "en": "Don't blame it on me.",
-     "ru": "Не сваливай это на меня."
+     "ru": "Не сваливай это на меня.",
+     "marked": "Don't blame it [on] me."
     }
    ],
    "note": null,

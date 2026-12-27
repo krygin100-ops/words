@@ -6,9 +6,56 @@
  "en": "it (2)",
  "section": "focus",
  "file": "17_word_order_focus/adv097_it_2.json",
+ "lesson": {
+  "id": "adv097",
+  "kind": "topic",
+  "title": "it (2): I hate it when…",
+  "form": "I hate it when · leave it to me",
+  "idea": "it указывает на всю ситуацию.",
+  "rows": [
+   {
+    "label": "ненавижу",
+    "card": "adv097a",
+    "en": "I hate it when people are late.",
+    "marked": "I _hate_ [it] when people _are_ late.",
+    "ru": "Ненавижу, когда люди опаздывают."
+   },
+   {
+    "label": "оставь мне",
+    "card": "adv097b",
+    "en": "Leave it to me to fix it.",
+    "marked": "_Leave_ [it] to me to fix [it].",
+    "ru": "Предоставь это мне, я починю."
+   },
+   {
+    "label": "без толку",
+    "card": "adv097c",
+    "en": "It's no good waiting.",
+    "marked": "It_'s_ no good waiting.",
+    "ru": "Ждать бесполезно."
+   },
+   {
+    "label": "значит, так",
+    "card": "adv097d",
+    "en": "I take it you're not coming.",
+    "marked": "I _take_ [it] you're not coming.",
+    "ru": "Я так понимаю, ты не придёшь."
+   }
+  ],
+  "trap": {
+   "text": "✗ I hate when.",
+   "text_marked": "✗ I hate when.",
+   "en": "I hate it when people shout.",
+   "marked": "I hate [it] when people shout.",
+   "ru": "Ненавижу, когда кричат."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv097.png"
+ },
  "cards": [
   {
    "id": "adv097a",
+   "kind": "card",
+   "topic": "adv097",
    "letter": "A",
    "title": "it перед that-придаточным после глагола",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I hate it when people are late.",
-     "ru": "Ненавижу, когда люди опаздывают."
+     "ru": "Ненавижу, когда люди опаздывают.",
+     "marked": "I _hate_ [it] when people _are_ late."
     },
     {
      "en": "I'd appreciate it if you called.",
-     "ru": "Буду благодарен, если позвонишь."
+     "ru": "Буду благодарен, если позвонишь.",
+     "marked": "I_'d appreciate_ [it] if you _called_."
     },
     {
      "en": "She loves it when we visit.",
-     "ru": "Она обожает, когда мы приезжаем."
+     "ru": "Она обожает, когда мы приезжаем.",
+     "marked": "She _loves_ [it] when we _visit_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv097b",
+   "kind": "card",
+   "topic": "adv097",
    "letter": "B",
    "title": "leave it / owe it to somebody",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Leave it to me to fix it.",
-     "ru": "Предоставь это мне, я починю."
+     "ru": "Предоставь это мне, я починю.",
+     "marked": "_Leave_ [it] to me to fix [it]."
     },
     {
      "en": "You owe it to yourself to rest.",
-     "ru": "Ты обязан себе отдохнуть."
+     "ru": "Ты обязан себе отдохнуть.",
+     "marked": "You _owe_ [it] to yourself to rest."
     },
     {
      "en": "We'll leave it to you to decide.",
-     "ru": "Решать оставим тебе."
+     "ru": "Решать оставим тебе.",
+     "marked": "We_'ll leave_ [it] to you to decide."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv097c",
+   "kind": "card",
+   "topic": "adv097",
    "letter": "C",
    "title": "It's no use / It's no good / There's no point",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's no use arguing with him.",
-     "ru": "Спорить с ним бесполезно."
+     "ru": "Спорить с ним бесполезно.",
+     "marked": "It_'s_ no use _arguing_ with him."
     },
     {
      "en": "It's no good waiting.",
-     "ru": "Ждать бесполезно."
+     "ru": "Ждать бесполезно.",
+     "marked": "It_'s_ no good waiting."
     },
     {
      "en": "There's no point in calling now.",
-     "ru": "Сейчас звонить бессмысленно."
+     "ru": "Сейчас звонить бессмысленно.",
+     "marked": "There_'s_ no point in calling now."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv097d",
+   "kind": "card",
+   "topic": "adv097",
    "letter": "D",
    "title": "I take it you're coming: я так понимаю",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I take it you're not coming.",
-     "ru": "Я так понимаю, ты не придёшь."
+     "ru": "Я так понимаю, ты не придёшь.",
+     "marked": "I _take_ [it] you're not coming."
     },
     {
      "en": "I'll take it as a yes.",
-     "ru": "Буду считать, что это «да»."
+     "ru": "Буду считать, что это «да».",
+     "marked": "I_'ll take_ [it] as a yes."
     },
     {
      "en": "I can't stand it when people shout.",
-     "ru": "Терпеть не могу, когда люди кричат."
+     "ru": "Терпеть не могу, когда люди кричат.",
+     "marked": "I _can't stand_ [it] when people _shout_."
     }
    ],
    "note": null,

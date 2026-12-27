@@ -6,9 +6,56 @@
  "en": "phrasal verbs (7)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu143_phrasal_7_up.json",
+ "lesson": {
+  "id": "gu143",
+  "kind": "topic",
+  "title": "Фразовые: up (1)",
+  "form": "up: до конца, появиться",
+  "idea": "up — полностью или вдруг возникнуть.",
+  "rows": [
+   {
+    "label": "израсходовать",
+    "card": "gu143a",
+    "en": "We've used up all the milk.",
+    "marked": "We've _used_ [up] all the milk.",
+    "ru": "Мы израсходовали всё молоко."
+   },
+   {
+    "label": "прийти",
+    "card": "gu143b",
+    "en": "He didn't show up.",
+    "marked": "He didn't _show_ [up].",
+    "ru": "Он не пришёл."
+   },
+   {
+    "label": "догнать",
+    "card": "gu143c",
+    "en": "Go ahead, I'll catch up.",
+    "marked": "Go ahead, I'll _catch_ [up].",
+    "ru": "Иди, я догоню."
+   },
+   {
+    "label": "начать",
+    "card": "gu143d",
+    "en": "I've taken up yoga.",
+    "marked": "I've _taken_ [up] yoga.",
+    "ru": "Я начал заниматься йогой."
+   }
+  ],
+  "trap": {
+   "text": "Что-то возникло — Something came up.",
+   "text_marked": "Что-то возникло — Something [came up].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu143.png"
+ },
  "cards": [
   {
    "id": "gu143a",
+   "kind": "card",
+   "topic": "gu143",
    "letter": "A",
    "title": "up: до конца, полностью",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Eat up your dinner.",
-     "ru": "Доешь ужин."
+     "ru": "Доешь ужин.",
+     "marked": "_Eat_ [up] your dinner."
     },
     {
      "en": "We've used up all the milk.",
-     "ru": "Мы израсходовали всё молоко."
+     "ru": "Мы израсходовали всё молоко.",
+     "marked": "We've _used_ [up] all the milk."
     },
     {
      "en": "Let's clean up.",
-     "ru": "Давай уберёмся."
+     "ru": "Давай уберёмся.",
+     "marked": "Let's _clean_ [up]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu143b",
+   "kind": "card",
+   "topic": "gu143",
    "letter": "B",
    "title": "up: появиться, возникнуть",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Something came up.",
-     "ru": "Кое-что случилось (появилось дело)."
+     "ru": "Кое-что случилось (появилось дело).",
+     "marked": "Something _came_ [up]."
     },
     {
      "en": "He didn't show up.",
-     "ru": "Он не пришёл."
+     "ru": "Он не пришёл.",
+     "marked": "He didn't _show_ [up]."
     },
     {
      "en": "An ad popped up.",
-     "ru": "Выскочила реклама."
+     "ru": "Выскочила реклама.",
+     "marked": "An ad _popped_ [up]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu143c",
+   "kind": "card",
+   "topic": "gu143",
    "letter": "C",
    "title": "up: подойти, приблизиться",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "A man came up to me.",
-     "ru": "Ко мне подошёл мужчина."
+     "ru": "Ко мне подошёл мужчина.",
+     "marked": "A man _came_ [up to] me."
     },
     {
      "en": "Go ahead, I'll catch up.",
-     "ru": "Иди, я догоню."
+     "ru": "Иди, я догоню.",
+     "marked": "Go ahead, I'll _catch_ [up]."
     },
     {
      "en": "I need to catch up on work.",
-     "ru": "Мне надо наверстать работу."
+     "ru": "Мне надо наверстать работу.",
+     "marked": "I need to _catch_ [up on] work."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu143d",
+   "kind": "card",
+   "topic": "gu143",
    "letter": "D",
    "title": "up: начать, заняться",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I've taken up yoga.",
-     "ru": "Я начал заниматься йогой."
+     "ru": "Я начал заниматься йогой.",
+     "marked": "I've _taken_ [up] yoga."
     },
     {
      "en": "She set up her own company.",
-     "ru": "Она основала свою компанию."
+     "ru": "Она основала свою компанию.",
+     "marked": "She _set_ [up] her own company."
     },
     {
      "en": "Don't bring up politics.",
-     "ru": "Не поднимай тему политики."
+     "ru": "Не поднимай тему политики.",
+     "marked": "Don't _bring_ [up] politics."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu143e",
+   "kind": "card",
+   "topic": "gu143",
    "letter": "E",
    "title": "Keep it up! tidy up, take up space",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "You're doing great. Keep it up!",
-     "ru": "У тебя отлично получается. Так держать!"
+     "ru": "У тебя отлично получается. Так держать!",
+     "marked": "You're doing great. _Keep_ it [up]!"
     },
     {
      "en": "Tidy up your room.",
-     "ru": "Прибери в комнате."
+     "ru": "Прибери в комнате.",
+     "marked": "_Tidy_ [up] your room."
     },
     {
      "en": "The table takes up too much space.",
-     "ru": "Стол занимает слишком много места."
+     "ru": "Стол занимает слишком много места.",
+     "marked": "The table _takes_ [up] too much space."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "relative clauses (2)",
  "section": "relative",
  "file": "12_relative/gu093_relative_2.json",
+ "lesson": {
+  "id": "gu093",
+  "kind": "topic",
+  "title": "Можно ли опустить who / that / which",
+  "form": "the film (that) we saw",
+  "idea": "Дальше идёт другой человек? Тогда «который» можно выбросить.",
+  "rows": [
+   {
+    "label": "можно убрать",
+    "card": "gu093a",
+    "en": "Is this the book (that) you wanted?",
+    "marked": "Is this the book ([that]) you wanted?",
+    "ru": "Это книга, которую ты хотел?"
+   },
+   {
+    "label": "нельзя убрать",
+    "card": "gu093b",
+    "en": "The man who called you is here.",
+    "marked": "The man [who] called you is here.",
+    "ru": "Мужчина, который тебе звонил, здесь."
+   },
+   {
+    "label": "предлог",
+    "card": "gu093c",
+    "en": "This is the house (that) I grew up in.",
+    "marked": "This is the house ([that]) I grew up in.",
+    "ru": "Это дом, в котором я вырос."
+   },
+   {
+    "label": "после all",
+    "card": "gu093d",
+    "en": "All (that) I need is a holiday.",
+    "marked": "All ([that]) I need is a holiday.",
+    "ru": "Всё, что мне нужно, — это отпуск."
+   }
+  ],
+  "trap": {
+   "text": "После who сразу глагол — убирать нельзя.",
+   "text_marked": "После who сразу глагол — убирать нельзя.",
+   "en": "the man who called",
+   "marked": "the man [who] _called_",
+   "ru": "тот, кто звонил"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu093.png"
+ },
  "cards": [
   {
    "id": "gu093a",
+   "kind": "card",
+   "topic": "gu093",
    "letter": "A",
    "title": "Можно опустить, если это дополнение",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The film (that) we saw was great.",
-     "ru": "Фильм, который мы смотрели, был отличный."
+     "ru": "Фильм, который мы смотрели, был отличный.",
+     "marked": "The film ([that]) we saw was great."
     },
     {
      "en": "The man (who) I met is a lawyer.",
-     "ru": "Мужчина, с которым я познакомился, — юрист."
+     "ru": "Мужчина, с которым я познакомился, — юрист.",
+     "marked": "The man ([who]) I met is a lawyer."
     },
     {
      "en": "Is this the book (that) you wanted?",
-     "ru": "Это книга, которую ты хотел?"
+     "ru": "Это книга, которую ты хотел?",
+     "marked": "Is this the book ([that]) you wanted?"
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu093b",
+   "kind": "card",
+   "topic": "gu093",
    "letter": "B",
    "title": "Нельзя опустить, если это подлежащее",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The man who called you is here.",
-     "ru": "Мужчина, который тебе звонил, здесь."
+     "ru": "Мужчина, который тебе звонил, здесь.",
+     "marked": "The man [who] called you is here."
     },
     {
      "en": "I need a car that doesn't use much gas.",
-     "ru": "Мне нужна машина, которая мало ест бензина."
+     "ru": "Мне нужна машина, которая мало ест бензина.",
+     "marked": "I need a car [that] doesn't use much gas."
     },
     {
      "en": "The woman who helped me was kind.",
-     "ru": "Женщина, которая мне помогла, была добра."
+     "ru": "Женщина, которая мне помогла, была добра.",
+     "marked": "The woman [who] helped me was kind."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu093c",
+   "kind": "card",
+   "topic": "gu093",
    "letter": "C",
    "title": "Предлог в конце",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "The girl (who) I was talking to is my cousin.",
-     "ru": "Девушка, с которой я разговаривал, — моя кузина."
+     "ru": "Девушка, с которой я разговаривал, — моя кузина.",
+     "marked": "The girl ([who]) I was talking to is my cousin."
     },
     {
      "en": "This is the house (that) I grew up in.",
-     "ru": "Это дом, в котором я вырос."
+     "ru": "Это дом, в котором я вырос.",
+     "marked": "This is the house ([that]) I grew up in."
     },
     {
      "en": "The job (that) I applied for is gone.",
-     "ru": "Вакансию, на которую я подавал, закрыли."
+     "ru": "Вакансию, на которую я подавал, закрыли.",
+     "marked": "The job ([that]) I applied for is gone."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu093d",
+   "kind": "card",
+   "topic": "gu093",
    "letter": "D",
    "title": "that после all, everything, the only",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "Everything (that) she said was a lie.",
-     "ru": "Всё, что она сказала, было ложью."
+     "ru": "Всё, что она сказала, было ложью.",
+     "marked": "Everything ([that]) she said was a lie."
     },
     {
      "en": "It's the best film (that) I've ever seen.",
-     "ru": "Это лучший фильм, который я когда-либо видел."
+     "ru": "Это лучший фильм, который я когда-либо видел.",
+     "marked": "It's the best film ([that]) I've ever seen."
     },
     {
      "en": "All (that) I need is a holiday.",
-     "ru": "Всё, что мне нужно, — это отпуск."
+     "ru": "Всё, что мне нужно, — это отпуск.",
+     "marked": "All ([that]) I need is a holiday."
     }
    ],
    "note": null,

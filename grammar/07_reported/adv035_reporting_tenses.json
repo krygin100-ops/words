@@ -6,9 +6,49 @@
  "en": "tense choice in reporting",
  "section": "reported",
  "file": "07_reported/adv035_reporting_tenses.json",
+ "lesson": {
+  "id": "adv035",
+  "kind": "topic",
+  "title": "Выбор времени в пересказе",
+  "form": "said he was · said he did",
+  "idea": "Сдвигать или нет: смотри, правда ли это до сих пор.",
+  "rows": [
+   {
+    "label": "тогда",
+    "card": "adv035a",
+    "en": "They told me the shop was closed.",
+    "marked": "They [told] me the shop _was closed_.",
+    "ru": "Мне сказали, что магазин закрыт."
+   },
+   {
+    "label": "уже",
+    "card": "adv035b",
+    "en": "He said he had already eaten.",
+    "marked": "He _said_ he _had_ already _eaten_.",
+    "ru": "Он сказал, что уже поел."
+   },
+   {
+    "label": "по словам",
+    "card": "adv035c",
+    "en": "According to Anna, the party's off.",
+    "marked": "_According_ to Anna, the party_'s_ off.",
+    "ru": "По словам Анны, вечеринка отменяется."
+   }
+  ],
+  "trap": {
+   "text": "Не уверен, что это правда, — ставь прошедшее: He said he had a house.",
+   "text_marked": "Не уверен, что это правда, — ставь прошедшее: He said he _had_ a house.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv035.png"
+ },
  "cards": [
   {
    "id": "adv035a",
+   "kind": "card",
+   "topic": "adv035",
    "letter": "A",
    "title": "Сдвиг обязателен, если всё уже в прошлом",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "At the time, he said he was happy.",
-     "ru": "Тогда он сказал, что счастлив."
+     "ru": "Тогда он сказал, что счастлив.",
+     "marked": "At the time, he _said_ he _was_ happy."
     },
     {
      "en": "She said she was working on a novel.",
-     "ru": "Она говорила, что работает над романом."
+     "ru": "Она говорила, что работает над романом.",
+     "marked": "She _said_ she _was working_ on a novel."
     },
     {
      "en": "They told me the shop was closed.",
-     "ru": "Мне сказали, что магазин закрыт."
+     "ru": "Мне сказали, что магазин закрыт.",
+     "marked": "They [told] me the shop _was closed_."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv035b",
+   "kind": "card",
+   "topic": "adv035",
    "letter": "B",
    "title": "Past Simple можно не сдвигать",
    "level": "B2",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "\"I met her in 2010.\" → He said he met her in 2010.",
-     "ru": "Он сказал, что познакомился с ней в 2010 году."
+     "ru": "Он сказал, что познакомился с ней в 2010 году.",
+     "marked": "\"I _met_ her in 2010.\" → He _said_ he _met_ her in 2010."
     },
     {
      "en": "She said she grew up in Ohio.",
-     "ru": "Она сказала, что выросла в Огайо."
+     "ru": "Она сказала, что выросла в Огайо.",
+     "marked": "She _said_ she _grew_ up in Ohio."
     },
     {
      "en": "He said he had already eaten.",
-     "ru": "Он сказал, что уже поел."
+     "ru": "Он сказал, что уже поел.",
+     "marked": "He _said_ he _had_ already _eaten_."
     }
    ],
    "note": null,
@@ -85,6 +133,8 @@
   },
   {
    "id": "adv035c",
+   "kind": "card",
+   "topic": "adv035",
    "letter": "C",
    "title": "Пересказ на ходу: what she said was…",
    "level": "B2",
@@ -93,15 +143,18 @@
    "examples": [
     {
      "en": "What he said was that he needed more time.",
-     "ru": "Он сказал, что ему нужно больше времени."
+     "ru": "Он сказал, что ему нужно больше времени.",
+     "marked": "What he _said was_ [that] he _needed_ more time."
     },
     {
      "en": "According to Anna, the party's off.",
-     "ru": "По словам Анны, вечеринка отменяется."
+     "ru": "По словам Анны, вечеринка отменяется.",
+     "marked": "_According_ to Anna, the party_'s_ off."
     },
     {
      "en": "Apparently, they're getting divorced.",
-     "ru": "Говорят, они разводятся."
+     "ru": "Говорят, они разводятся.",
+     "marked": "Apparently, they_'re getting divorced_."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "used to do",
  "section": "perfect",
  "file": "02_perfect/gu018_used_to.json",
+ "lesson": {
+  "id": "gu018",
+  "kind": "topic",
+  "title": "used to: раньше было, теперь нет",
+  "form": "used to + глагол",
+  "idea": "Раньше было так, а теперь нет.",
+  "rows": [
+   {
+    "label": "привычка",
+    "card": "gu018a",
+    "en": "She used to smoke, but she quit.",
+    "marked": "She _used to smoke_, but she _quit_.",
+    "ru": "Раньше она курила, но бросила."
+   },
+   {
+    "label": "состояние",
+    "card": "gu018b",
+    "en": "He used to be shy.",
+    "marked": "He _used to be_ shy.",
+    "ru": "Раньше он был застенчивым."
+   },
+   {
+    "label": "вопрос",
+    "card": "gu018c",
+    "en": "Did you use to live here?",
+    "marked": "_Did_ you _use to live_ here?",
+    "ru": "Ты раньше жил здесь?"
+   },
+   {
+    "label": "а сейчас",
+    "card": "gu018d",
+    "en": "I usually get up at seven.",
+    "marked": "I [usually] _get_ up [at seven].",
+    "ru": "Я обычно встаю в семь."
+   }
+  ],
+  "trap": {
+   "text": "used to do — раньше делал. be used to doing — привык.",
+   "text_marked": "used to do — раньше делал. be used to doing — привык.",
+   "en": "I'm used to living alone.",
+   "marked": "I_'m used to living_ alone.",
+   "ru": "Я привык жить один."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu018.png"
+ },
  "cards": [
   {
    "id": "gu018a",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "A",
    "title": "used to: раньше было, теперь нет",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I used to play football every weekend.",
-     "ru": "Раньше я каждые выходные играл в футбол."
+     "ru": "Раньше я каждые выходные играл в футбол.",
+     "marked": "I _used to play_ football [every weekend]."
     },
     {
      "en": "She used to smoke, but she quit.",
-     "ru": "Раньше она курила, но бросила."
+     "ru": "Раньше она курила, но бросила.",
+     "marked": "She _used to smoke_, but she _quit_."
     },
     {
      "en": "We used to go to the sea every summer.",
-     "ru": "Раньше мы каждое лето ездили на море."
+     "ru": "Раньше мы каждое лето ездили на море.",
+     "marked": "We _used to go_ to the sea [every summer]."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu018b",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "B",
    "title": "used to и о состояниях",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I used to have long hair.",
-     "ru": "Раньше у меня были длинные волосы."
+     "ru": "Раньше у меня были длинные волосы.",
+     "marked": "I _used to have_ long hair."
     },
     {
      "en": "There used to be a cinema here.",
-     "ru": "Раньше здесь был кинотеатр."
+     "ru": "Раньше здесь был кинотеатр.",
+     "marked": "There _used to be_ a cinema here."
     },
     {
      "en": "He used to be shy.",
-     "ru": "Раньше он был застенчивым."
+     "ru": "Раньше он был застенчивым.",
+     "marked": "He _used to be_ shy."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu018c",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "C",
    "title": "Вопрос и отрицание: use to без d",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "Did you use to live here?",
-     "ru": "Ты раньше жил здесь?"
+     "ru": "Ты раньше жил здесь?",
+     "marked": "_Did_ you _use to live_ here?"
     },
     {
      "en": "I didn't use to like coffee.",
-     "ru": "Раньше я не любил кофе."
+     "ru": "Раньше я не любил кофе.",
+     "marked": "I _didn't use to like_ coffee."
     },
     {
      "en": "Where did you use to work?",
-     "ru": "Где ты раньше работал?"
+     "ru": "Где ты раньше работал?",
+     "marked": "Where _did_ you _use to work_?"
     }
    ],
    "note": "Ошибка: Did you used to…? Правильно: Did you use to…?",
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu018d",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "D",
    "title": "У used to нет настоящего",
    "level": "A2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I usually get up at seven.",
-     "ru": "Я обычно встаю в семь."
+     "ru": "Я обычно встаю в семь.",
+     "marked": "I [usually] _get_ up [at seven]."
     },
     {
      "en": "I used to get up at six.",
-     "ru": "Раньше я вставал в шесть."
+     "ru": "Раньше я вставал в шесть.",
+     "marked": "I _used to get_ up [at six]."
     },
     {
      "en": "She usually walks to work now.",
-     "ru": "Сейчас она обычно ходит на работу пешком."
+     "ru": "Сейчас она обычно ходит на работу пешком.",
+     "marked": "She [usually] _walks_ to work [now]."
     }
    ],
    "note": "Ошибка: I use to get up at seven.",
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu018e",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "E",
    "title": "used to do ≠ be used to doing",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "I used to live alone.",
-     "ru": "Раньше я жил один."
+     "ru": "Раньше я жил один.",
+     "marked": "I _used to live_ alone."
     },
     {
      "en": "I'm used to living alone.",
-     "ru": "Я привык жить один."
+     "ru": "Я привык жить один.",
+     "marked": "I_'m used_ to living alone."
     },
     {
      "en": "I'm not used to getting up so early.",
-     "ru": "Я не привык вставать так рано."
+     "ru": "Я не привык вставать так рано.",
+     "marked": "I_'m not used_ to getting up so early."
     }
    ],
    "note": null,
@@ -236,6 +306,8 @@
   },
   {
    "id": "gu018f",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "F",
    "title": "Одно событие — не used to",
    "level": "A2",
@@ -244,15 +316,18 @@
    "examples": [
     {
      "en": "I went to Rome in 2019.",
-     "ru": "В 2019 году я съездил в Рим."
+     "ru": "В 2019 году я съездил в Рим.",
+     "marked": "I _went_ to Rome [in 2019]."
     },
     {
      "en": "I used to go to Rome every year.",
-     "ru": "Раньше я ездил в Рим каждый год."
+     "ru": "Раньше я ездил в Рим каждый год.",
+     "marked": "I _used to go_ to Rome [every year]."
     },
     {
      "en": "We lived in Spain for three years. = We used to live in Spain.",
-     "ru": "Мы три года жили в Испании. = Раньше мы жили в Испании."
+     "ru": "Мы три года жили в Испании. = Раньше мы жили в Испании.",
+     "marked": "We _lived_ in Spain [for three years]. = We _used to live_ in Spain."
     }
    ],
    "note": null,
@@ -272,6 +347,8 @@
   },
   {
    "id": "gu018g",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "G",
    "title": "used to do или was doing",
    "level": "B1",
@@ -280,15 +357,18 @@
    "examples": [
     {
      "en": "I used to watch a lot of TV.",
-     "ru": "Раньше я много смотрел телевизор."
+     "ru": "Раньше я много смотрел телевизор.",
+     "marked": "I _used to watch_ a lot of TV."
     },
     {
      "en": "I was watching TV when you called.",
-     "ru": "Я смотрел телевизор, когда ты позвонил."
+     "ru": "Я смотрел телевизор, когда ты позвонил.",
+     "marked": "I _was watching_ TV [when] you _called_."
     },
     {
      "en": "She used to work nights. / She was working when it happened.",
-     "ru": "Раньше она работала по ночам. / Она была на работе, когда это случилось."
+     "ru": "Раньше она работала по ночам. / Она была на работе, когда это случилось.",
+     "marked": "She _used to work_ nights. / She _was working_ [when] it _happened_."
     }
    ],
    "note": null,
@@ -308,6 +388,8 @@
   },
   {
    "id": "gu018h",
+   "kind": "card",
+   "topic": "gu018",
    "letter": "H",
    "title": "I never used to… и короткое I used to",
    "level": "A2",
@@ -316,15 +398,18 @@
    "examples": [
     {
      "en": "I never used to worry about money.",
-     "ru": "Раньше я никогда не переживал из-за денег."
+     "ru": "Раньше я никогда не переживал из-за денег.",
+     "marked": "I [never] _used to worry_ about money."
     },
     {
      "en": "Do you smoke? — Not now, but I used to.",
-     "ru": "Ты куришь? — Сейчас нет, но раньше курил."
+     "ru": "Ты куришь? — Сейчас нет, но раньше курил.",
+     "marked": "_Do_ you _smoke_? — Not [now], but I _used_ to."
     },
     {
      "en": "I don't play as much as I used to.",
-     "ru": "Я играю не так много, как раньше."
+     "ru": "Я играю не так много, как раньше.",
+     "marked": "I _don't play_ as much as I _used_ to."
     }
    ],
    "note": null,

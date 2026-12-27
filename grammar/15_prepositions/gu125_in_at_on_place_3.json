@@ -6,9 +6,56 @@
  "en": "in / at / on (3)",
  "section": "preps",
  "file": "15_prepositions/gu125_in_at_on_place_3.json",
+ "lesson": {
+  "id": "gu125",
+  "kind": "topic",
+  "title": "in / at / on: место (3)",
+  "form": "in a car · on a bus",
+  "idea": "Можно встать и пройтись — on. Сидишь как в коробке — in.",
+  "rows": [
+   {
+    "label": "машина",
+    "card": "gu125a",
+    "en": "We came in my car.",
+    "marked": "We came [in] my car.",
+    "ru": "Мы приехали на моей машине."
+   },
+   {
+    "label": "транспорт",
+    "card": "gu125a",
+    "en": "I read on the train.",
+    "marked": "I read [on] the train.",
+    "ru": "Я читаю в поезде."
+   },
+   {
+    "label": "угол",
+    "card": "gu125b",
+    "en": "The TV is in the corner.",
+    "marked": "The TV is [in] the corner.",
+    "ru": "Телевизор в углу."
+   },
+   {
+    "label": "сторона",
+    "card": "gu125d",
+    "en": "Stand in the middle.",
+    "marked": "Stand [in] the middle.",
+    "ru": "Встань посередине."
+   }
+  ],
+  "trap": {
+   "text": "В городе — in, на остановке пути — at.",
+   "text_marked": "В городе — in, на остановке пути — at.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu125.png"
+ },
  "cards": [
   {
    "id": "gu125a",
+   "kind": "card",
+   "topic": "gu125",
    "letter": "A",
    "title": "in / on транспорте",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We came in my car.",
-     "ru": "Мы приехали на моей машине."
+     "ru": "Мы приехали на моей машине.",
+     "marked": "We came [in] my car."
     },
     {
      "en": "I read on the train.",
-     "ru": "Я читаю в поезде."
+     "ru": "Я читаю в поезде.",
+     "marked": "I read [on] the train."
     },
     {
      "en": "She's on the bus.",
-     "ru": "Она в автобусе."
+     "ru": "Она в автобусе.",
+     "marked": "She's [on] the bus."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu125b",
+   "kind": "card",
+   "topic": "gu125",
    "letter": "B",
    "title": "in the corner / at the corner / on the corner",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The TV is in the corner.",
-     "ru": "Телевизор в углу."
+     "ru": "Телевизор в углу.",
+     "marked": "The TV is [in] the corner."
     },
     {
      "en": "There's a café on the corner.",
-     "ru": "На углу есть кафе."
+     "ru": "На углу есть кафе.",
+     "marked": "There's a café [on] the corner."
     },
     {
      "en": "Meet me at the corner of 5th and Main.",
-     "ru": "Встретимся на углу 5-й и Мейн."
+     "ru": "Встретимся на углу 5-й и Мейн.",
+     "marked": "Meet me [at] the corner of 5th and Main."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu125c",
+   "kind": "card",
+   "topic": "gu125",
    "letter": "C",
    "title": "at the front / in the front / at the back",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "Sit at the front of the class.",
-     "ru": "Сядь впереди в классе."
+     "ru": "Сядь впереди в классе.",
+     "marked": "Sit [at] the front of the class."
     },
     {
      "en": "The kids are in the back of the car.",
-     "ru": "Дети на заднем сиденье."
+     "ru": "Дети на заднем сиденье.",
+     "marked": "The kids are [in] the [back] of the car."
     },
     {
      "en": "Write your name at the top.",
-     "ru": "Напиши своё имя вверху."
+     "ru": "Напиши своё имя вверху.",
+     "marked": "Write your name [at] the top."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu125d",
+   "kind": "card",
+   "topic": "gu125",
    "letter": "D",
    "title": "on the left / right, in the middle",
    "level": "A2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "The bank is on the right.",
-     "ru": "Банк справа."
+     "ru": "Банк справа.",
+     "marked": "The bank is [on] the right."
     },
     {
      "en": "Stand in the middle.",
-     "ru": "Встань посередине."
+     "ru": "Встань посередине.",
+     "marked": "Stand [in] the middle."
     },
     {
      "en": "We live on the third floor.",
-     "ru": "Мы живём на третьем этаже."
+     "ru": "Мы живём на третьем этаже.",
+     "marked": "We live [on] the third floor."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu125e",
+   "kind": "card",
+   "topic": "gu125",
    "letter": "E",
    "title": "in Paris, но at the station",
    "level": "A2",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "She lives in Paris.",
-     "ru": "Она живёт в Париже."
+     "ru": "Она живёт в Париже.",
+     "marked": "She lives [in] Paris."
     },
     {
      "en": "Does this train stop at Boston?",
-     "ru": "Этот поезд останавливается в Бостоне?"
+     "ru": "Этот поезд останавливается в Бостоне?",
+     "marked": "Does this train stop [at] Boston?"
     },
     {
      "en": "We changed planes at Dallas.",
-     "ru": "Мы сделали пересадку в Далласе."
+     "ru": "Мы сделали пересадку в Далласе.",
+     "marked": "We changed planes [at] Dallas."
     }
    ],
    "note": null,

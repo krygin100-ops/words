@@ -6,9 +6,56 @@
  "en": "if I knew / I wish I knew",
  "section": "if",
  "file": "05_if_wish/gu039_if_i_knew_wish_i_knew.json",
+ "lesson": {
+  "id": "gu039",
+  "kind": "topic",
+  "title": "if I knew… / I wish I knew",
+  "form": "If I knew · I wish I knew",
+  "idea": "Говорим о сейчас, но глагол в прошедшем: это не так на самом деле.",
+  "rows": [
+   {
+    "label": "на твоём месте",
+    "card": "gu039a",
+    "en": "If I were you, I'd take the job.",
+    "marked": "[If] I _were_ you, I_'d take_ the job.",
+    "ru": "На твоём месте я бы согласился на эту работу."
+   },
+   {
+    "label": "если бы",
+    "card": "gu039b",
+    "en": "I'd help you if I could.",
+    "marked": "I_'d help_ you [if] I _could_.",
+    "ru": "Я бы помог, если бы мог."
+   },
+   {
+    "label": "смог бы",
+    "card": "gu039c",
+    "en": "If I had time, I could help you.",
+    "marked": "[If] I _had_ time, I _could help_ you.",
+    "ru": "Если бы у меня было время, я мог бы тебе помочь."
+   },
+   {
+    "label": "жаль, что нет",
+    "card": "gu039d",
+    "en": "I wish I had a car.",
+    "marked": "I [wish] I _had_ a car.",
+    "ru": "Жаль, что у меня нет машины."
+   }
+  ],
+  "trap": {
+   "text": "✗ If I would have a car.",
+   "text_marked": "✗ If I would have a car.",
+   "en": "If I had a car, I'd drive.",
+   "marked": "[If] I _had_ a car, I_'d drive_.",
+   "ru": "Будь у меня машина, я бы ездил."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu039.png"
+ },
  "cards": [
   {
    "id": "gu039a",
+   "kind": "card",
+   "topic": "gu039",
    "letter": "A",
    "title": "If I were: для всех лиц",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "If I were you, I'd take the job.",
-     "ru": "На твоём месте я бы согласился на эту работу."
+     "ru": "На твоём месте я бы согласился на эту работу.",
+     "marked": "[If] I _were_ you, I_'d take_ the job."
     },
     {
      "en": "If she were here, she'd know what to do.",
-     "ru": "Если бы она была здесь, она бы знала, что делать."
+     "ru": "Если бы она была здесь, она бы знала, что делать.",
+     "marked": "[If] she _were_ here, she_'d know_ what _to do_."
     },
     {
      "en": "If it weren't so expensive, I'd buy it.",
-     "ru": "Если бы это не было так дорого, я бы купил."
+     "ru": "Если бы это не было так дорого, я бы купил.",
+     "marked": "[If] it _weren't_ so expensive, I_'d buy_ it."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu039b",
+   "kind": "card",
+   "topic": "gu039",
    "letter": "B",
    "title": "would не ставим после if",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "If I had a car, I'd drive to work.",
-     "ru": "Если бы у меня была машина, я бы ездил на работу на ней."
+     "ru": "Если бы у меня была машина, я бы ездил на работу на ней.",
+     "marked": "[If] I _had_ a car, I_'d drive_ to work."
     },
     {
      "en": "If he studied more, he would pass.",
-     "ru": "Если бы он больше занимался, он бы сдал."
+     "ru": "Если бы он больше занимался, он бы сдал.",
+     "marked": "[If] he _studied_ more, he _would pass_."
     },
     {
      "en": "I'd help you if I could.",
-     "ru": "Я бы помог, если бы мог."
+     "ru": "Я бы помог, если бы мог.",
+     "marked": "I_'d help_ you [if] I _could_."
     }
    ],
    "note": "Ошибка: If I would have a car…",
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu039c",
+   "kind": "card",
+   "topic": "gu039",
    "letter": "C",
    "title": "could и might вместо would",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "If I had time, I could help you.",
-     "ru": "Если бы у меня было время, я мог бы тебе помочь."
+     "ru": "Если бы у меня было время, я мог бы тебе помочь.",
+     "marked": "[If] I _had_ time, I _could help_ you."
     },
     {
      "en": "If you asked him, he might say yes.",
-     "ru": "Если бы ты его попросил, он, может, и согласился бы."
+     "ru": "Если бы ты его попросил, он, может, и согласился бы.",
+     "marked": "[If] you _asked_ him, he _might say_ yes."
     },
     {
      "en": "We could go out if it stopped raining.",
-     "ru": "Мы могли бы выйти, если бы дождь прекратился."
+     "ru": "Мы могли бы выйти, если бы дождь прекратился.",
+     "marked": "We _could go_ out [if] it _stopped_ raining."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu039d",
+   "kind": "card",
+   "topic": "gu039",
    "letter": "D",
    "title": "I wish + Past Simple: жаль, что сейчас не так",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I wish I knew the answer.",
-     "ru": "Жаль, что я не знаю ответа."
+     "ru": "Жаль, что я не знаю ответа.",
+     "marked": "I [wish] I _knew_ the answer."
     },
     {
      "en": "I wish I had a car.",
-     "ru": "Жаль, что у меня нет машины."
+     "ru": "Жаль, что у меня нет машины.",
+     "marked": "I [wish] I _had_ a car."
     },
     {
      "en": "I wish it weren't so cold.",
-     "ru": "Жаль, что так холодно."
+     "ru": "Жаль, что так холодно.",
+     "marked": "I [wish] it _weren't_ so cold."
     }
    ],
    "note": "После wish о настоящем — прошедшее время, хотя смысл «сейчас».",
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu039e",
+   "kind": "card",
+   "topic": "gu039",
    "letter": "E",
    "title": "could в условных: смог бы / мог бы",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "She could get a better job if she spoke English.",
-     "ru": "Она могла бы найти работу получше, если бы говорила по-английски."
+     "ru": "Она могла бы найти работу получше, если бы говорила по-английски.",
+     "marked": "She _could get_ a better job [if] she _spoke_ English."
     },
     {
      "en": "If I could drive, I'd buy a car.",
-     "ru": "Если бы я умел водить, я бы купил машину."
+     "ru": "Если бы я умел водить, я бы купил машину.",
+     "marked": "[If] I _could drive_, I_'d buy_ a car."
     },
     {
      "en": "We could go out if it stopped raining.",
-     "ru": "Мы могли бы выйти, если бы дождь прекратился."
+     "ru": "Мы могли бы выйти, если бы дождь прекратился.",
+     "marked": "We _could go_ out [if] it _stopped_ raining."
     }
    ],
    "note": null,

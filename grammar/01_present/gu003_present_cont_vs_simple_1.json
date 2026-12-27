@@ -6,9 +6,56 @@
  "en": "I am doing / I do (1)",
  "section": "present",
  "file": "01_present/gu003_present_cont_vs_simple_1.json",
+ "lesson": {
+  "id": "gu003",
+  "kind": "topic",
+  "title": "Continuous или Simple: сейчас или вообще",
+  "form": "am / is / are + -ing или просто глагол",
+  "idea": "Спроси себя: это сейчас и временно или вообще и всегда?",
+  "rows": [
+   {
+    "label": "сейчас",
+    "card": "gu003a",
+    "en": "The kettle is boiling — let's have tea.",
+    "marked": "The kettle _is boiling_ — let's have tea.",
+    "ru": "Чайник кипит — давай пить чай."
+   },
+   {
+    "label": "временно",
+    "card": "gu003b",
+    "en": "I'm living with my parents until I find a flat.",
+    "marked": "I_'m living_ with my parents [until] I _find_ a flat.",
+    "ru": "Пока не найду квартиру, живу у родителей."
+   },
+   {
+    "label": "постоянно",
+    "card": "gu003b",
+    "en": "My parents live in Samara.",
+    "marked": "My parents _live_ in Samara.",
+    "ru": "Мои родители живут в Самаре."
+   },
+   {
+    "label": "вечно он…",
+    "card": "gu003c",
+    "en": "You're always complaining.",
+    "marked": "You_'re_ [always] _complaining_.",
+    "ru": "Ты вечно жалуешься."
+   }
+  ],
+  "trap": {
+   "text": "Кем работаешь — ✗ What are you doing?",
+   "text_marked": "Кем работаешь — ✗ What are you doing?",
+   "en": "What do you do?",
+   "marked": "What _do_ you _do_?",
+   "ru": "Кем ты работаешь?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu003.png"
+ },
  "cards": [
   {
    "id": "gu003a",
+   "kind": "card",
+   "topic": "gu003",
    "letter": "A",
    "title": "Сейчас или вообще",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The kettle is boiling — let's have tea.",
-     "ru": "Чайник кипит — давай пить чай."
+     "ru": "Чайник кипит — давай пить чай.",
+     "marked": "The kettle _is boiling_ — let's have tea."
     },
     {
      "en": "Water boils at 100 degrees.",
-     "ru": "Вода кипит при 100 градусах."
+     "ru": "Вода кипит при 100 градусах.",
+     "marked": "Water _boils_ [at 100] degrees."
     },
     {
      "en": "She's speaking Spanish on the phone. She speaks four languages.",
-     "ru": "Она говорит по телефону по-испански. Она говорит на четырёх языках."
+     "ru": "Она говорит по телефону по-испански. Она говорит на четырёх языках.",
+     "marked": "She_'s speaking_ Spanish on the phone. She _speaks_ four languages."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu003b",
+   "kind": "card",
+   "topic": "gu003",
    "letter": "B",
    "title": "Временно или постоянно",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I'm living with my parents until I find a flat.",
-     "ru": "Пока не найду квартиру, живу у родителей."
+     "ru": "Пока не найду квартиру, живу у родителей.",
+     "marked": "I_'m living_ with my parents [until] I _find_ a flat."
     },
     {
      "en": "My parents live in Samara.",
-     "ru": "Мои родители живут в Самаре."
+     "ru": "Мои родители живут в Самаре.",
+     "marked": "My parents _live_ in Samara."
     },
     {
      "en": "He's working nights this month. He usually works days.",
-     "ru": "В этом месяце он работает по ночам. Обычно днём."
+     "ru": "В этом месяце он работает по ночам. Обычно днём.",
+     "marked": "He_'s_ working nights [this month]. He [usually] _works_ days."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu003c",
+   "kind": "card",
+   "topic": "gu003",
    "letter": "C",
    "title": "always + Continuous: «вечно он…»",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "He's always losing his keys!",
-     "ru": "Он вечно теряет ключи!"
+     "ru": "Он вечно теряет ключи!",
+     "marked": "He_'s_ [always] _losing_ his keys!"
     },
     {
      "en": "You're always complaining.",
-     "ru": "Ты вечно жалуешься."
+     "ru": "Ты вечно жалуешься.",
+     "marked": "You_'re_ [always] _complaining_."
     },
     {
      "en": "She's always buying me presents.",
-     "ru": "Она постоянно дарит мне подарки."
+     "ru": "Она постоянно дарит мне подарки.",
+     "marked": "She_'s_ [always] _buying_ me presents."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu003d",
+   "kind": "card",
+   "topic": "gu003",
    "letter": "D",
    "title": "Описание ситуации вокруг сейчас",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "It's raining again.",
-     "ru": "Опять идёт дождь."
+     "ru": "Опять идёт дождь.",
+     "marked": "It_'s raining_ again."
     },
     {
      "en": "It rains a lot in autumn here.",
-     "ru": "Осенью здесь часто идут дожди."
+     "ru": "Осенью здесь часто идут дожди.",
+     "marked": "It _rains_ a lot in autumn here."
     },
     {
      "en": "What do you do? — I'm a teacher. What are you doing? — Checking tests.",
-     "ru": "Кем работаешь? — Учитель. Что делаешь? — Проверяю контрольные."
+     "ru": "Кем работаешь? — Учитель. Что делаешь? — Проверяю контрольные.",
+     "marked": "What _do_ you _do_? — I_'m_ a teacher. What _are_ you _doing_? — _Checking_ tests."
     }
    ],
    "note": "What do you do? — вопрос о профессии, а не о том, чем занят сейчас.",

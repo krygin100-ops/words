@@ -6,9 +6,56 @@
  "en": "when I do / when I have done",
  "section": "future",
  "file": "03_future/gu025_when_i_do.json",
+ "lesson": {
+  "id": "gu025",
+  "kind": "topic",
+  "title": "when / if / as soon as + настоящее о будущем",
+  "form": "when / if + Present",
+  "idea": "По-русски «когда приду», по-английски после when настоящее.",
+  "rows": [
+   {
+    "label": "когда",
+    "card": "gu025a",
+    "en": "I'll call you when I get home.",
+    "marked": "I_'ll call_ you [when] I _get_ home.",
+    "ru": "Я позвоню, когда приду домой."
+   },
+   {
+    "label": "закончу",
+    "card": "gu025b",
+    "en": "I'll lend you the book when I've read it.",
+    "marked": "I_'ll lend_ you the book [when] I_'ve read_ it.",
+    "ru": "Дам тебе книгу, когда дочитаю."
+   },
+   {
+    "label": "если",
+    "card": "gu025c",
+    "en": "If it's sunny tomorrow, we'll go to the beach.",
+    "marked": "[If] it_'s_ sunny [tomorrow], we_'ll go_ to the beach.",
+    "ru": "Если завтра будет солнечно, поедем на пляж."
+   },
+   {
+    "label": "пока",
+    "card": "gu025e",
+    "en": "What are you going to do while I'm away?",
+    "marked": "What _are_ you _going to do_ [while] I_'m_ away?",
+    "ru": "Что ты будешь делать, пока меня не будет?"
+   }
+  ],
+  "trap": {
+   "text": "✗ when I will get home.",
+   "text_marked": "✗ when I will get home.",
+   "en": "I'll call when I get home.",
+   "marked": "I_'ll call_ [when] I _get_ home.",
+   "ru": "Позвоню, когда приду домой."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu025.png"
+ },
  "cards": [
   {
    "id": "gu025a",
+   "kind": "card",
+   "topic": "gu025",
    "letter": "A",
    "title": "when / after / as soon as + настоящее",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'll call you when I get home.",
-     "ru": "Я позвоню, когда приду домой."
+     "ru": "Я позвоню, когда приду домой.",
+     "marked": "I_'ll call_ you [when] I _get_ home."
     },
     {
      "en": "Wait here until I come back.",
-     "ru": "Жди здесь, пока я не вернусь."
+     "ru": "Жди здесь, пока я не вернусь.",
+     "marked": "_Wait_ here [until] I _come_ back."
     },
     {
      "en": "As soon as it stops raining, we'll go out.",
-     "ru": "Как только кончится дождь, выйдем."
+     "ru": "Как только кончится дождь, выйдем.",
+     "marked": "[As soon as] it _stops_ raining, we_'ll go_ out."
     }
    ],
    "note": "Ошибка: when I will get home. Правильно: when I get home.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu025b",
+   "kind": "card",
+   "topic": "gu025",
    "letter": "B",
    "title": "when I've done: сначала закончу",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'll lend you the book when I've read it.",
-     "ru": "Дам тебе книгу, когда дочитаю."
+     "ru": "Дам тебе книгу, когда дочитаю.",
+     "marked": "I_'ll lend_ you the book [when] I_'ve read_ it."
     },
     {
      "en": "You can go after you've finished your homework.",
-     "ru": "Пойдёшь, когда сделаешь уроки."
+     "ru": "Пойдёшь, когда сделаешь уроки.",
+     "marked": "You _can go_ [after] you_'ve finished_ your homework."
     },
     {
      "en": "Don't say anything until I've spoken to him.",
-     "ru": "Ничего не говори, пока я с ним не поговорю."
+     "ru": "Ничего не говори, пока я с ним не поговорю.",
+     "marked": "_Don't say_ anything [until] I_'ve spoken_ to him."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu025c",
+   "kind": "card",
+   "topic": "gu025",
    "letter": "C",
    "title": "if или when",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "When I see Tom, I'll tell him. (точно увижу)",
-     "ru": "Когда увижу Тома, скажу ему."
+     "ru": "Когда увижу Тома, скажу ему.",
+     "marked": "[When] I _see_ Tom, I_'ll tell_ him. (точно увижу)"
     },
     {
      "en": "If I see Tom, I'll tell him. (может, увижу)",
-     "ru": "Если увижу Тома, скажу ему."
+     "ru": "Если увижу Тома, скажу ему.",
+     "marked": "[If] I _see_ Tom, I_'ll tell_ him. (может, увижу)"
     },
     {
      "en": "If it's sunny tomorrow, we'll go to the beach.",
-     "ru": "Если завтра будет солнечно, поедем на пляж."
+     "ru": "Если завтра будет солнечно, поедем на пляж.",
+     "marked": "[If] it_'s_ sunny [tomorrow], we_'ll go_ to the beach."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu025d",
+   "kind": "card",
+   "topic": "gu025",
    "letter": "D",
    "title": "Где will после when всё-таки можно",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I don't know when she'll be back.",
-     "ru": "Не знаю, когда она вернётся."
+     "ru": "Не знаю, когда она вернётся.",
+     "marked": "I _don't know_ [when] she_'ll be_ back."
     },
     {
      "en": "I wonder if it'll rain.",
-     "ru": "Интересно, пойдёт ли дождь."
+     "ru": "Интересно, пойдёт ли дождь.",
+     "marked": "I _wonder_ [if] it_'ll rain_."
     },
     {
      "en": "Do you know when the results will come out?",
-     "ru": "Ты не знаешь, когда будут результаты?"
+     "ru": "Ты не знаешь, когда будут результаты?",
+     "marked": "_Do_ you _know_ [when] the results _will come_ out?"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu025e",
+   "kind": "card",
+   "topic": "gu025",
    "letter": "E",
    "title": "while, by the time, next time: тоже без will",
    "level": "B1",
@@ -177,19 +244,23 @@
    "examples": [
     {
      "en": "What are you going to do while I'm away?",
-     "ru": "Что ты будешь делать, пока меня не будет?"
+     "ru": "Что ты будешь делать, пока меня не будет?",
+     "marked": "What _are_ you _going to do_ [while] I_'m_ away?"
     },
     {
      "en": "By the time you get here, dinner will be cold.",
-     "ru": "Пока ты сюда доберёшься, ужин остынет."
+     "ru": "Пока ты сюда доберёшься, ужин остынет.",
+     "marked": "[By the time] you _get_ here, dinner _will be_ cold."
     },
     {
      "en": "The next time you see her, say hi from me.",
-     "ru": "Когда увидишь её в следующий раз, передай привет."
+     "ru": "Когда увидишь её в следующий раз, передай привет.",
+     "marked": "The [next time] you _see_ her, _say_ hi from me."
     },
     {
      "en": "What do you want to be when you grow up?",
-     "ru": "Кем ты хочешь быть, когда вырастешь?"
+     "ru": "Кем ты хочешь быть, когда вырастешь?",
+     "marked": "What _do_ you _want_ to be [when] you _grow_ up?"
     }
    ],
    "note": null,

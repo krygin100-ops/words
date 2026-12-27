@@ -6,9 +6,56 @@
  "en": "participle clauses (2)",
  "section": "relative",
  "file": "12_relative/adv059_participle_adverbial_2.json",
+ "lesson": {
+  "id": "adv059",
+  "kind": "topic",
+  "title": "Причастные обороты (2): on -ing, by -ing, with",
+  "form": "on -ing · by -ing · if possible",
+  "idea": "Коротко: сразу после, каким способом, если можно.",
+  "rows": [
+   {
+    "label": "сразу после",
+    "card": "adv059a",
+    "en": "On arriving home, I made tea.",
+    "marked": "On _arriving_ home, I made tea.",
+    "ru": "Придя домой, я сразу заварил чай."
+   },
+   {
+    "label": "как",
+    "card": "adv059b",
+    "en": "She got fit by running every day.",
+    "marked": "She got fit by _running_ every day.",
+    "ru": "Она пришла в форму, бегая каждый день."
+   },
+   {
+    "label": "если можно",
+    "card": "adv059d",
+    "en": "If in doubt, ask.",
+    "marked": "If in doubt, ask.",
+    "ru": "Не уверен — спроси."
+   },
+   {
+    "label": "не желая",
+    "card": "adv059e",
+    "en": "I hurt her without meaning to.",
+    "marked": "I hurt her without meaning to.",
+    "ru": "Я обидел её, сам того не желая."
+   }
+  ],
+  "trap": {
+   "text": "Перед -ing тут предлог: by cooking, without knowing.",
+   "text_marked": "Перед -ing тут предлог: [by] _cooking_, [without] _knowing_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv059.png"
+ },
  "cards": [
   {
    "id": "adv059a",
+   "kind": "card",
+   "topic": "adv059",
    "letter": "A",
    "title": "on / after / before + -ing",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "On arriving home, I made tea.",
-     "ru": "Придя домой, я сразу заварил чай."
+     "ru": "Придя домой, я сразу заварил чай.",
+     "marked": "On _arriving_ home, I made tea."
     },
     {
      "en": "After leaving school, she travelled.",
-     "ru": "После школы она путешествовала."
+     "ru": "После школы она путешествовала.",
+     "marked": "After _leaving_ school, she travelled."
     },
     {
      "en": "Before signing, read the contract.",
-     "ru": "Прежде чем подписать, прочитайте договор."
+     "ru": "Прежде чем подписать, прочитайте договор.",
+     "marked": "Before signing, read the contract."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv059b",
+   "kind": "card",
+   "topic": "adv059",
    "letter": "B",
    "title": "by / in + -ing",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You can save money by cooking at home.",
-     "ru": "Можно экономить, готовя дома."
+     "ru": "Можно экономить, готовя дома.",
+     "marked": "You can save money by _cooking_ at home."
     },
     {
      "en": "In trying to help, he made it worse.",
-     "ru": "Пытаясь помочь, он сделал только хуже."
+     "ru": "Пытаясь помочь, он сделал только хуже.",
+     "marked": "In _trying to help_, he made it worse."
     },
     {
      "en": "She got fit by running every day.",
-     "ru": "Она пришла в форму, бегая каждый день."
+     "ru": "Она пришла в форму, бегая каждый день.",
+     "marked": "She got fit by _running_ every day."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv059c",
+   "kind": "card",
+   "topic": "adv059",
    "letter": "C",
    "title": "with + кто-то + -ing: так как",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "With Louise living abroad, we rarely see her.",
-     "ru": "Поскольку Луиза живёт за границей, мы редко её видим."
+     "ru": "Поскольку Луиза живёт за границей, мы редко её видим.",
+     "marked": "With Louise _living_ abroad, we rarely see her."
     },
     {
      "en": "With prices rising, people spend less.",
-     "ru": "Раз цены растут, люди тратят меньше."
+     "ru": "Раз цены растут, люди тратят меньше.",
+     "marked": "With prices _rising_, people spend less."
     },
     {
      "en": "What with the rain and the traffic, we were late.",
-     "ru": "Из-за дождя и пробок мы опоздали."
+     "ru": "Из-за дождя и пробок мы опоздали.",
+     "marked": "[What] with the rain and the traffic, we were late."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv059d",
+   "kind": "card",
+   "topic": "adv059",
    "letter": "D",
    "title": "if possible, when necessary",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Come early, if possible.",
-     "ru": "Приходи пораньше, если можно."
+     "ru": "Приходи пораньше, если можно.",
+     "marked": "Come early, if possible."
     },
     {
      "en": "Ask for help when necessary.",
-     "ru": "Если нужно, проси о помощи."
+     "ru": "Если нужно, проси о помощи.",
+     "marked": "Ask for help when necessary."
     },
     {
      "en": "If in doubt, ask.",
-     "ru": "Не уверен — спроси."
+     "ru": "Не уверен — спроси.",
+     "marked": "If in doubt, ask."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv059e",
+   "kind": "card",
+   "topic": "adv059",
    "letter": "E",
    "title": "without meaning to: сам того не желая",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I hurt her without meaning to.",
-     "ru": "Я обидел её, сам того не желая."
+     "ru": "Я обидел её, сам того не желая.",
+     "marked": "I hurt her without meaning to."
     },
     {
      "en": "He left without even saying goodbye.",
-     "ru": "Он ушёл, даже не попрощавшись."
+     "ru": "Он ушёл, даже не попрощавшись.",
+     "marked": "He left without even _saying_ goodbye."
     },
     {
      "en": "You can do it without knowing it.",
-     "ru": "Можно это сделать и не заметить."
+     "ru": "Можно это сделать и не заметить.",
+     "marked": "You can do it without _knowing_ it."
     }
    ],
    "note": null,

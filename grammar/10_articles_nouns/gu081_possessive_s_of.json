@@ -6,9 +6,56 @@
  "en": "'s / of",
  "section": "articles",
  "file": "10_articles_nouns/gu081_possessive_s_of.json",
+ "lesson": {
+  "id": "gu081",
+  "kind": "topic",
+  "title": "'s и of",
+  "form": "Anna's · the end of",
+  "idea": "У людей 's, у предметов of.",
+  "rows": [
+   {
+    "label": "чьё",
+    "card": "gu081a",
+    "en": "This is my sister's car.",
+    "marked": "This is my sister_'s_ car.",
+    "ru": "Это машина моей сестры."
+   },
+   {
+    "label": "у предмета",
+    "card": "gu081b",
+    "en": "the end of the film",
+    "marked": "the end _of_ the film",
+    "ru": "конец фильма"
+   },
+   {
+    "label": "время",
+    "card": "gu081c",
+    "en": "Did you read today's paper?",
+    "marked": "Did you read today_'s_ paper?",
+    "ru": "Ты читал сегодняшнюю газету?"
+   },
+   {
+    "label": "у кого-то",
+    "card": "gu081d",
+    "en": "Let's meet at Jack's.",
+    "marked": "Let's meet at Jack_'s_.",
+    "ru": "Встретимся у Джека."
+   }
+  ],
+  "trap": {
+   "text": "✗ the car of my sister.",
+   "text_marked": "✗ the car of my sister.",
+   "en": "my sister's car",
+   "marked": "my sister_'s_ car",
+   "ru": "машина моей сестры"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu081.png"
+ },
  "cards": [
   {
    "id": "gu081a",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "A",
    "title": "'s — принадлежность людям",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "This is my sister's car.",
-     "ru": "Это машина моей сестры."
+     "ru": "Это машина моей сестры.",
+     "marked": "This is my sister_'s_ car."
     },
     {
      "en": "The kids' room is upstairs.",
-     "ru": "Детская наверху."
+     "ru": "Детская наверху.",
+     "marked": "The kids_'_ room is upstairs."
     },
     {
      "en": "Where's the dog's bowl?",
-     "ru": "Где миска собаки?"
+     "ru": "Где миска собаки?",
+     "marked": "Where's the dog_'s_ bowl?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu081b",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "B",
    "title": "of — у предметов",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "the end of the film",
-     "ru": "конец фильма"
+     "ru": "конец фильма",
+     "marked": "the end _of_ the film"
     },
     {
      "en": "the name of the street",
-     "ru": "название улицы"
+     "ru": "название улицы",
+     "marked": "the name _of_ the street"
     },
     {
      "en": "the top of the page",
-     "ru": "верх страницы"
+     "ru": "верх страницы",
+     "marked": "the top _of_ the page"
     }
    ],
    "note": "Ошибка: the film's end — возможно, но the end of the film естественнее.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu081c",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "C",
    "title": "'s со временем и организациями",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Did you read today's paper?",
-     "ru": "Ты читал сегодняшнюю газету?"
+     "ru": "Ты читал сегодняшнюю газету?",
+     "marked": "Did you read today_'s_ paper?"
     },
     {
      "en": "The country's economy is growing.",
-     "ru": "Экономика страны растёт."
+     "ru": "Экономика страны растёт.",
+     "marked": "The country_'s_ economy is growing."
     },
     {
      "en": "I'll take a week's holiday.",
-     "ru": "Возьму недельный отпуск."
+     "ru": "Возьму недельный отпуск.",
+     "marked": "I_'_ll take a week_'s_ holiday."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu081d",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "D",
    "title": "'s без существительного: у кого-то дома",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I stayed at my aunt's.",
-     "ru": "Я остановился у тёти."
+     "ru": "Я остановился у тёти.",
+     "marked": "I stayed at my aunt_'s_."
     },
     {
      "en": "She's at the hairdresser's.",
-     "ru": "Она в парикмахерской."
+     "ru": "Она в парикмахерской.",
+     "marked": "She_'s_ at the hairdresser_'s_."
     },
     {
      "en": "Let's meet at Jack's.",
-     "ru": "Встретимся у Джека."
+     "ru": "Встретимся у Джека.",
+     "marked": "Let's meet at Jack_'s_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu081e",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "E",
    "title": "sister's, sisters', children's: где апостроф",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "my sister's room / my sisters' room",
-     "ru": "комната моей сестры / комната моих сестёр"
+     "ru": "комната моей сестры / комната моих сестёр",
+     "marked": "my sister_'s_ room / my sisters_'_ room"
     },
     {
      "en": "The children's toys are everywhere.",
-     "ru": "Детские игрушки повсюду."
+     "ru": "Детские игрушки повсюду.",
+     "marked": "The children_'s_ toys are everywhere."
     },
     {
      "en": "We went to Jack and Karen's wedding.",
-     "ru": "Мы были на свадьбе Джека и Карен."
+     "ru": "Мы были на свадьбе Джека и Карен.",
+     "marked": "We went to Jack and Karen_'s_ wedding."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "gu081f",
+   "kind": "card",
+   "topic": "gu081",
    "letter": "F",
    "title": "the name of the woman sitting there",
    "level": "B1",
@@ -213,15 +285,18 @@
    "examples": [
     {
      "en": "What's the name of the man who called?",
-     "ru": "Как зовут мужчину, который звонил?"
+     "ru": "Как зовут мужчину, который звонил?",
+     "marked": "What's the name _of_ the man who called?"
     },
     {
      "en": "She's the sister of a guy I work with.",
-     "ru": "Она сестра парня, с которым я работаю."
+     "ru": "Она сестра парня, с которым я работаю.",
+     "marked": "She_'s_ the sister _of_ a guy I work with."
     },
     {
      "en": "What's your friend's name?",
-     "ru": "Как зовут твоего друга?"
+     "ru": "Как зовут твоего друга?",
+     "marked": "What's your friend_'s_ name?"
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "linking verbs",
  "section": "passive",
  "file": "06_passive/adv021_linking_verbs.json",
+ "lesson": {
+  "id": "adv021",
+  "kind": "topic",
+  "title": "Глаголы-связки: seem, appear, become, get",
+  "form": "look, seem, get, go + прилагательное",
+  "idea": "После связки какой, а не как: прилагательное, не наречие.",
+  "rows": [
+   {
+    "label": "выглядишь",
+    "card": "adv021c",
+    "en": "You look great.",
+    "marked": "You _look_ great.",
+    "ru": "Ты отлично выглядишь."
+   },
+   {
+    "label": "становится",
+    "card": "adv021b",
+    "en": "It's getting dark.",
+    "marked": "It_'s getting_ dark.",
+    "ru": "Темнеет."
+   },
+   {
+    "label": "к худшему",
+    "card": "adv021g",
+    "en": "The milk's gone bad.",
+    "marked": "The milk_'s gone_ bad.",
+    "ru": "Молоко испортилось."
+   },
+   {
+    "label": "остаться",
+    "card": "adv021h",
+    "en": "Stay calm.",
+    "marked": "_Stay_ calm.",
+    "ru": "Сохраняй спокойствие."
+   }
+  ],
+  "trap": {
+   "text": "Перед существительным нужно like.",
+   "text_marked": "Перед существительным нужно like.",
+   "en": "It sounds like a good idea.",
+   "marked": "It sounds [like] a good idea.",
+   "ru": "Звучит как хорошая идея."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv021.png"
+ },
  "cards": [
   {
    "id": "adv021a",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "A",
    "title": "Глаголы-связки: be, seem, appear",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She seems happy.",
-     "ru": "Она кажется счастливой."
+     "ru": "Она кажется счастливой.",
+     "marked": "She _seems_ happy."
     },
     {
      "en": "He appeared calm.",
-     "ru": "Он выглядел спокойным."
+     "ru": "Он выглядел спокойным.",
+     "marked": "He _appeared_ calm."
     },
     {
      "en": "The problem seems to be the battery.",
-     "ru": "Похоже, проблема в аккумуляторе."
+     "ru": "Похоже, проблема в аккумуляторе.",
+     "marked": "The problem _seems_ to be the battery."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv021b",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "B",
    "title": "become, get, go, turn: стал",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's getting dark.",
-     "ru": "Темнеет."
+     "ru": "Темнеет.",
+     "marked": "It_'s getting_ dark."
     },
     {
      "en": "The milk has gone sour.",
-     "ru": "Молоко прокисло."
+     "ru": "Молоко прокисло.",
+     "marked": "The milk _has gone_ sour."
     },
     {
      "en": "Her face turned red.",
-     "ru": "Она покраснела."
+     "ru": "Она покраснела.",
+     "marked": "Her face _turned_ red."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv021c",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "C",
    "title": "look, sound, feel, taste, smell + прилагательное",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You look great.",
-     "ru": "Ты отлично выглядишь."
+     "ru": "Ты отлично выглядишь.",
+     "marked": "You _look_ great."
     },
     {
      "en": "That sounds like a good idea.",
-     "ru": "Звучит как хорошая идея."
+     "ru": "Звучит как хорошая идея.",
+     "marked": "That _sounds_ like a good idea."
     },
     {
      "en": "This soup tastes strange.",
-     "ru": "У этого супа странный вкус."
+     "ru": "У этого супа странный вкус.",
+     "marked": "This soup _tastes_ strange."
     }
    ],
    "note": "Ошибка: You look greatly. That sounds a good idea (в США нужно like).",
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv021d",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "D",
    "title": "It seems that / It appears that",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It seems that nobody knows.",
-     "ru": "Похоже, никто не знает."
+     "ru": "Похоже, никто не знает.",
+     "marked": "It _seems_ that nobody _knows_."
     },
     {
      "en": "It appears that there was a mistake.",
-     "ru": "По-видимому, произошла ошибка."
+     "ru": "По-видимому, произошла ошибка.",
+     "marked": "It _appears_ that there _was_ a mistake."
     },
     {
      "en": "It seems as if it's going to rain.",
-     "ru": "Кажется, будет дождь."
+     "ru": "Кажется, будет дождь.",
+     "marked": "It _seems_ as if it's _going to rain_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv021e",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "E",
    "title": "seem (to be) + прилагательное / сущ.",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "She seems (to be) tired.",
-     "ru": "Она кажется уставшей."
+     "ru": "Она кажется уставшей.",
+     "marked": "She _seems_ (to be) tired."
     },
     {
      "en": "He seems to be asleep.",
-     "ru": "Похоже, он спит."
+     "ru": "Похоже, он спит.",
+     "marked": "He _seems_ to be asleep."
     },
     {
      "en": "It seems to be the right answer.",
-     "ru": "Похоже, это правильный ответ."
+     "ru": "Похоже, это правильный ответ.",
+     "marked": "It _seems_ to be the right answer."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv021f",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "F",
    "title": "get или become",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "It's getting late.",
-     "ru": "Становится поздно."
+     "ru": "Становится поздно.",
+     "marked": "It_'s getting_ late."
     },
     {
      "en": "She became a doctor. (не got a doctor)",
-     "ru": "Она стала врачом."
+     "ru": "Она стала врачом.",
+     "marked": "She _became_ a doctor. (не got a doctor)"
     },
     {
      "en": "He got angry. / He became angry.",
-     "ru": "Он разозлился."
+     "ru": "Он разозлился.",
+     "marked": "He _got_ angry. / He _became_ angry."
     }
    ],
    "note": null,
@@ -245,6 +320,8 @@
   },
   {
    "id": "adv021g",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "G",
    "title": "go wrong, go crazy, go missing",
    "level": "B2",
@@ -253,19 +330,23 @@
    "examples": [
     {
      "en": "Something went wrong.",
-     "ru": "Что-то пошло не так."
+     "ru": "Что-то пошло не так.",
+     "marked": "Something _went_ wrong."
     },
     {
      "en": "I'm going crazy here.",
-     "ru": "Я тут с ума схожу."
+     "ru": "Я тут с ума схожу.",
+     "marked": "I_'m going_ crazy here."
     },
     {
      "en": "My passport has gone missing.",
-     "ru": "У меня пропал паспорт."
+     "ru": "У меня пропал паспорт.",
+     "marked": "My passport _has gone missing_."
     },
     {
      "en": "The milk's gone bad.",
-     "ru": "Молоко испортилось."
+     "ru": "Молоко испортилось.",
+     "marked": "The milk_'s gone_ bad."
     }
    ],
    "note": "Но: get ill, get old, get tired.",
@@ -293,6 +374,8 @@
   },
   {
    "id": "adv021h",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "H",
    "title": "stay calm, keep quiet, end up alone",
    "level": "B2",
@@ -301,15 +384,18 @@
    "examples": [
     {
      "en": "Stay calm.",
-     "ru": "Сохраняй спокойствие."
+     "ru": "Сохраняй спокойствие.",
+     "marked": "_Stay_ calm."
     },
     {
      "en": "Keep quiet about it.",
-     "ru": "Молчи об этом."
+     "ru": "Молчи об этом.",
+     "marked": "_Keep_ quiet about it."
     },
     {
      "en": "He ended up broke.",
-     "ru": "В итоге он остался без денег."
+     "ru": "В итоге он остался без денег.",
+     "marked": "He _ended_ up _broke_."
     }
    ],
    "note": null,
@@ -333,6 +419,8 @@
   },
   {
    "id": "adv021i",
+   "kind": "card",
+   "topic": "adv021",
    "letter": "I",
    "title": "I've come to like it: постепенно",
    "level": "B2",
@@ -341,15 +429,18 @@
    "examples": [
     {
      "en": "I've come to like this city.",
-     "ru": "Со временем я полюбил этот город."
+     "ru": "Со временем я полюбил этот город.",
+     "marked": "I_'ve come_ to like this city."
     },
     {
      "en": "You'll get to know her.",
-     "ru": "Ты узнаешь её поближе."
+     "ru": "Ты узнаешь её поближе.",
+     "marked": "You_'ll get to know_ her."
     },
     {
      "en": "I grew to respect him.",
-     "ru": "Со временем я стал его уважать."
+     "ru": "Со временем я стал его уважать.",
+     "marked": "I _grew_ to respect him."
     }
    ],
    "note": null,

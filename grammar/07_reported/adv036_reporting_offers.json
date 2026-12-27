@@ -6,9 +6,56 @@
  "en": "reporting offers, orders",
  "section": "reported",
  "file": "07_reported/adv036_reporting_offers.json",
+ "lesson": {
+  "id": "adv036",
+  "kind": "topic",
+  "title": "Пересказ предложений, приказов, намерений",
+  "form": "promised to · admitted doing · apologised for",
+  "idea": "Глагол решает, что после него: to, -ing или предлог.",
+  "rows": [
+   {
+    "label": "to",
+    "card": "adv036a",
+    "en": "She refused to answer.",
+    "marked": "She _refused_ to answer.",
+    "ru": "Она отказалась отвечать."
+   },
+   {
+    "label": "кого + to",
+    "card": "adv036b",
+    "en": "They persuaded me to stay.",
+    "marked": "They _persuaded_ me to stay.",
+    "ru": "Они уговорили меня остаться."
+   },
+   {
+    "label": "-ing",
+    "card": "adv036c",
+    "en": "He admitted taking the money.",
+    "marked": "He _admitted_ taking the money.",
+    "ru": "Он признался, что взял деньги."
+   },
+   {
+    "label": "предлог + -ing",
+    "card": "adv036d",
+    "en": "She accused me of lying.",
+    "marked": "She _accused_ me of lying.",
+    "ru": "Она обвинила меня во лжи."
+   }
+  ],
+  "trap": {
+   "text": "✗ He suggested to go.",
+   "text_marked": "✗ He suggested to go.",
+   "en": "He suggested going.",
+   "marked": "He _suggested going_.",
+   "ru": "Он предложил пойти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv036.png"
+ },
  "cards": [
   {
    "id": "adv036a",
+   "kind": "card",
+   "topic": "adv036",
    "letter": "A",
    "title": "Глаголы сообщения + to V",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "He promised to call.",
-     "ru": "Он пообещал позвонить."
+     "ru": "Он пообещал позвонить.",
+     "marked": "He _promised_ to call."
     },
     {
      "en": "She refused to answer.",
-     "ru": "Она отказалась отвечать."
+     "ru": "Она отказалась отвечать.",
+     "marked": "She _refused_ to answer."
     },
     {
      "en": "They offered to drive us home.",
-     "ru": "Они предложили подвезти нас домой."
+     "ru": "Они предложили подвезти нас домой.",
+     "marked": "They _offered_ to drive us home."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv036b",
+   "kind": "card",
+   "topic": "adv036",
    "letter": "B",
    "title": "Глаголы + кому + to V",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She reminded me to buy milk.",
-     "ru": "Она напомнила мне купить молоко."
+     "ru": "Она напомнила мне купить молоко.",
+     "marked": "She _reminded_ me to buy milk."
     },
     {
      "en": "He warned us not to go there.",
-     "ru": "Он предупредил нас не ходить туда."
+     "ru": "Он предупредил нас не ходить туда.",
+     "marked": "He _warned_ us not to go there."
     },
     {
      "en": "They persuaded me to stay.",
-     "ru": "Они уговорили меня остаться."
+     "ru": "Они уговорили меня остаться.",
+     "marked": "They _persuaded_ me to stay."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv036c",
+   "kind": "card",
+   "topic": "adv036",
    "letter": "C",
    "title": "Глаголы + -ing",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He admitted taking the money.",
-     "ru": "Он признался, что взял деньги."
+     "ru": "Он признался, что взял деньги.",
+     "marked": "He _admitted_ taking the money."
     },
     {
      "en": "She denied breaking the vase.",
-     "ru": "Она отрицала, что разбила вазу."
+     "ru": "Она отрицала, что разбила вазу.",
+     "marked": "She _denied_ breaking the vase."
     },
     {
      "en": "They recommended booking early.",
-     "ru": "Они посоветовали бронировать заранее."
+     "ru": "Они посоветовали бронировать заранее.",
+     "marked": "They _recommended_ booking early."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv036d",
+   "kind": "card",
+   "topic": "adv036",
    "letter": "D",
    "title": "Глаголы + предлог + -ing",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He apologised for being late.",
-     "ru": "Он извинился за опоздание."
+     "ru": "Он извинился за опоздание.",
+     "marked": "He _apologised_ for being late."
     },
     {
      "en": "She accused me of lying.",
-     "ru": "Она обвинила меня во лжи."
+     "ru": "Она обвинила меня во лжи.",
+     "marked": "She _accused_ me of lying."
     },
     {
      "en": "They insisted on paying.",
-     "ru": "Они настояли на том, чтобы заплатить."
+     "ru": "Они настояли на том, чтобы заплатить.",
+     "marked": "They _insisted_ on paying."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv036e",
+   "kind": "card",
+   "topic": "adv036",
    "letter": "E",
    "title": "ask to do или ask somebody to do",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "She asked to leave early.",
-     "ru": "Она попросила разрешения уйти пораньше."
+     "ru": "Она попросила разрешения уйти пораньше.",
+     "marked": "She _asked_ to leave early."
     },
     {
      "en": "She asked me to leave.",
-     "ru": "Она попросила меня уйти."
+     "ru": "Она попросила меня уйти.",
+     "marked": "She _asked_ me to leave."
     },
     {
      "en": "He asked to see the manager.",
-     "ru": "Он попросил позвать менеджера."
+     "ru": "Он попросил позвать менеджера.",
+     "marked": "He _asked_ to see the manager."
     }
    ],
    "note": null,

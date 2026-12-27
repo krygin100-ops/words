@@ -6,9 +6,56 @@
  "en": "verb + two objects",
  "section": "verbforms",
  "file": "09_ing_to/adv029_two_objects.json",
+ "lesson": {
+  "id": "adv029",
+  "kind": "topic",
+  "title": "Глагол + два дополнения",
+  "form": "give me a book · explain it to me",
+  "idea": "Кому? Сразу после глагола или через to / for в конце.",
+  "rows": [
+   {
+    "label": "оба порядка",
+    "card": "adv029a",
+    "en": "She gave me a book.",
+    "marked": "She gave me a book.",
+    "ru": "Она дала мне книгу."
+   },
+   {
+    "label": "для",
+    "card": "adv029b",
+    "en": "She made dinner for us.",
+    "marked": "She made dinner [for us].",
+    "ru": "Она приготовила для нас ужин."
+   },
+   {
+    "label": "только to",
+    "card": "adv029c",
+    "en": "Can you explain the rules to me?",
+    "marked": "Can you explain the rules [to me]?",
+    "ru": "Можешь объяснить мне правила?"
+   },
+   {
+    "label": "it вперёд",
+    "card": "adv029d",
+    "en": "Give it to me.",
+    "marked": "Give it [to me].",
+    "ru": "Дай это мне."
+   }
+  ],
+  "trap": {
+   "text": "✗ Explain me the rules.",
+   "text_marked": "✗ Explain me the rules.",
+   "en": "Explain the rules to me.",
+   "marked": "_Explain_ the rules [to me].",
+   "ru": "Объясни мне правила."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv029.png"
+ },
  "cards": [
   {
    "id": "adv029a",
+   "kind": "card",
+   "topic": "adv029",
    "letter": "A",
    "title": "Глаголы с двумя дополнениями",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She gave me a book. = She gave a book to me.",
-     "ru": "Она дала мне книгу."
+     "ru": "Она дала мне книгу.",
+     "marked": "She gave me a book. = She gave a book to me."
     },
     {
      "en": "Can you send me the link?",
-     "ru": "Скинешь мне ссылку?"
+     "ru": "Скинешь мне ссылку?",
+     "marked": "Can you send me the link?"
     },
     {
      "en": "He showed the photos to everyone.",
-     "ru": "Он показал фото всем."
+     "ru": "Он показал фото всем.",
+     "marked": "He showed the photos to everyone."
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "adv029b",
+   "kind": "card",
+   "topic": "adv029",
    "letter": "B",
    "title": "for вместо to",
    "level": "B2",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "I bought a present for my mom. = I bought my mom a present.",
-     "ru": "Я купил маме подарок."
+     "ru": "Я купил маме подарок.",
+     "marked": "I bought a present for my mom. = I bought my mom a present."
     },
     {
      "en": "She made dinner for us.",
-     "ru": "Она приготовила для нас ужин."
+     "ru": "Она приготовила для нас ужин.",
+     "marked": "She made dinner [for us]."
     },
     {
      "en": "Can you get some milk for me?",
-     "ru": "Купишь мне молока?"
+     "ru": "Купишь мне молока?",
+     "marked": "Can you get some milk for me?"
     }
    ],
    "note": null,
@@ -81,6 +136,8 @@
   },
   {
    "id": "adv029c",
+   "kind": "card",
+   "topic": "adv029",
    "letter": "C",
    "title": "explain / describe / suggest: только с to",
    "level": "B2",
@@ -89,15 +146,18 @@
    "examples": [
     {
      "en": "Can you explain the rules to me?",
-     "ru": "Можешь объяснить мне правила?"
+     "ru": "Можешь объяснить мне правила?",
+     "marked": "Can you explain the rules [to me]?"
     },
     {
      "en": "Describe the man to the police.",
-     "ru": "Опиши этого человека полиции."
+     "ru": "Опиши этого человека полиции.",
+     "marked": "Describe the man to the police."
     },
     {
      "en": "She suggested a plan to us.",
-     "ru": "Она предложила нам план."
+     "ru": "Она предложила нам план.",
+     "marked": "She suggested a plan [to us]."
     }
    ],
    "note": "Ошибка: Explain me the rules.",
@@ -121,6 +181,8 @@
   },
   {
    "id": "adv029d",
+   "kind": "card",
+   "topic": "adv029",
    "letter": "D",
    "title": "Местоимения: bought it for them",
    "level": "B2",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "I bought it for my sister.",
-     "ru": "Я купил это сестре."
+     "ru": "Я купил это сестре.",
+     "marked": "I bought it for my sister."
     },
     {
      "en": "Give it to me.",
-     "ru": "Дай это мне."
+     "ru": "Дай это мне.",
+     "marked": "Give it [to me]."
     },
     {
      "en": "She sent them to her parents.",
-     "ru": "Она отправила их родителям."
+     "ru": "Она отправила их родителям.",
+     "marked": "She sent them to her parents."
     }
    ],
    "note": "Ошибка: Give me it. (в британском разговоре бывает, но лучше Give it to me)",
@@ -161,6 +226,8 @@
   },
   {
    "id": "adv029e",
+   "kind": "card",
+   "topic": "adv029",
    "letter": "E",
    "title": "It cost me $50, You owe me one",
    "level": "B1",
@@ -169,19 +236,23 @@
    "examples": [
     {
      "en": "It cost me fifty dollars.",
-     "ru": "Мне это обошлось в пятьдесят долларов."
+     "ru": "Мне это обошлось в пятьдесят долларов.",
+     "marked": "It cost me fifty dollars."
     },
     {
      "en": "You owe me an apology.",
-     "ru": "Ты должен передо мной извиниться."
+     "ru": "Ты должен передо мной извиниться.",
+     "marked": "You owe me an apology."
     },
     {
      "en": "They charged me twice.",
-     "ru": "С меня взяли деньги дважды."
+     "ru": "С меня взяли деньги дважды.",
+     "marked": "They charged me twice."
     },
     {
      "en": "That'll save us an hour.",
-     "ru": "Это сэкономит нам час."
+     "ru": "Это сэкономит нам час.",
+     "marked": "That'll save us an hour."
     }
    ],
    "note": null,

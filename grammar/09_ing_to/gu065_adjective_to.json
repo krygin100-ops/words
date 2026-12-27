@@ -6,9 +6,56 @@
  "en": "adjective + to",
  "section": "verbforms",
  "file": "09_ing_to/gu065_adjective_to.json",
+ "lesson": {
+  "id": "gu065",
+  "kind": "topic",
+  "title": "Прилагательное + to …",
+  "form": "easy to · nice of you to · likely to",
+  "idea": "Прилагательное, а за ним to + глагол.",
+  "rows": [
+   {
+    "label": "приятно",
+    "card": "gu065a",
+    "en": "It's nice to see you.",
+    "marked": "It's nice _to see_ you.",
+    "ru": "Приятно тебя видеть."
+   },
+   {
+    "label": "с ней легко",
+    "card": "gu065b",
+    "en": "She's easy to talk to.",
+    "marked": "She's easy _to talk_ to.",
+    "ru": "С ней легко разговаривать."
+   },
+   {
+    "label": "мило с тв. ст.",
+    "card": "gu065c",
+    "en": "It's kind of you to help.",
+    "marked": "It's kind of you _to help_.",
+    "ru": "Как мило с твоей стороны помочь."
+   },
+   {
+    "label": "точно",
+    "card": "gu065f",
+    "en": "She's bound to pass.",
+    "marked": "She's bound _to pass_.",
+    "ru": "Она обязательно сдаст."
+   }
+  ],
+  "trap": {
+   "text": "Лишнего it в конце нет: This book is hard to read.",
+   "text_marked": "Лишнего it в конце нет: This book is hard _to read_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu065.png"
+ },
  "cards": [
   {
    "id": "gu065a",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "A",
    "title": "Прилагательное + to",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's easy to make mistakes.",
-     "ru": "Ошибиться легко."
+     "ru": "Ошибиться легко.",
+     "marked": "It's easy _to make_ mistakes."
     },
     {
      "en": "It's nice to see you.",
-     "ru": "Приятно тебя видеть."
+     "ru": "Приятно тебя видеть.",
+     "marked": "It's nice _to see_ you."
     },
     {
      "en": "It's dangerous to swim here.",
-     "ru": "Здесь опасно плавать."
+     "ru": "Здесь опасно плавать.",
+     "marked": "It's dangerous _to swim_ here."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu065b",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "B",
    "title": "He's easy to talk to",
    "level": "B2",
@@ -57,19 +109,23 @@
    "examples": [
     {
      "en": "This book is hard to read.",
-     "ru": "Эту книгу трудно читать."
+     "ru": "Эту книгу трудно читать.",
+     "marked": "This book is hard _to read_."
     },
     {
      "en": "She's easy to talk to.",
-     "ru": "С ней легко разговаривать."
+     "ru": "С ней легко разговаривать.",
+     "marked": "She's easy _to talk_ to."
     },
     {
      "en": "The question was difficult to answer.",
-     "ru": "На этот вопрос было трудно ответить."
+     "ru": "На этот вопрос было трудно ответить.",
+     "marked": "The question was difficult _to answer_."
     },
     {
      "en": "He's a hard person to please.",
-     "ru": "Ему трудно угодить."
+     "ru": "Ему трудно угодить.",
+     "marked": "He's a hard person _to please_."
     }
    ],
    "note": "Не This book is hard to read it.",
@@ -97,6 +153,8 @@
   },
   {
    "id": "gu065c",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "C",
    "title": "It's kind of you to…",
    "level": "B1",
@@ -105,15 +163,18 @@
    "examples": [
     {
      "en": "It's kind of you to help.",
-     "ru": "Как мило с твоей стороны помочь."
+     "ru": "Как мило с твоей стороны помочь.",
+     "marked": "It's kind of you _to help_."
     },
     {
      "en": "It was silly of me to say that.",
-     "ru": "Глупо с моей стороны было это сказать."
+     "ru": "Глупо с моей стороны было это сказать.",
+     "marked": "It was silly of me _to say_ that."
     },
     {
      "en": "That's very generous of you.",
-     "ru": "Очень щедро с твоей стороны."
+     "ru": "Очень щедро с твоей стороны.",
+     "marked": "That's very generous of you."
     }
    ],
    "note": null,
@@ -137,6 +198,8 @@
   },
   {
    "id": "gu065d",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "D",
    "title": "glad / sorry / surprised + to",
    "level": "B1",
@@ -145,15 +208,18 @@
    "examples": [
     {
      "en": "I'm glad to hear that.",
-     "ru": "Рад это слышать."
+     "ru": "Рад это слышать.",
+     "marked": "I'm glad _to hear_ that."
     },
     {
      "en": "I'm sorry to bother you.",
-     "ru": "Извините, что беспокою."
+     "ru": "Извините, что беспокою.",
+     "marked": "I'm sorry _to bother_ you."
     },
     {
      "en": "She was surprised to see me.",
-     "ru": "Она удивилась, увидев меня."
+     "ru": "Она удивилась, увидев меня.",
+     "marked": "She was surprised _to see_ me."
     }
    ],
    "note": null,
@@ -177,6 +243,8 @@
   },
   {
    "id": "gu065e",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "E",
    "title": "the first / the last / the only + to",
    "level": "B2",
@@ -185,15 +253,18 @@
    "examples": [
     {
      "en": "She was the first to arrive.",
-     "ru": "Она пришла первой."
+     "ru": "Она пришла первой.",
+     "marked": "She was the first _to arrive_."
     },
     {
      "en": "He's the only one to know the truth.",
-     "ru": "Он единственный, кто знает правду."
+     "ru": "Он единственный, кто знает правду.",
+     "marked": "He's the only one _to know_ the truth."
     },
     {
      "en": "Who was the last to leave?",
-     "ru": "Кто ушёл последним?"
+     "ru": "Кто ушёл последним?",
+     "marked": "Who was the last _to leave_?"
     }
    ],
    "note": null,
@@ -217,6 +288,8 @@
   },
   {
    "id": "gu065f",
+   "kind": "card",
+   "topic": "gu065",
    "letter": "F",
    "title": "sure / likely / bound to",
    "level": "B1",
@@ -225,15 +298,18 @@
    "examples": [
     {
      "en": "She's bound to pass.",
-     "ru": "Она обязательно сдаст."
+     "ru": "Она обязательно сдаст.",
+     "marked": "She's bound _to pass_."
     },
     {
      "en": "It's likely to rain.",
-     "ru": "Вероятно, пойдёт дождь."
+     "ru": "Вероятно, пойдёт дождь.",
+     "marked": "It's likely _to rain_."
     },
     {
      "en": "He's sure to be late.",
-     "ru": "Он наверняка опоздает."
+     "ru": "Он наверняка опоздает.",
+     "marked": "He's sure _to be_ late."
     }
    ],
    "note": null,

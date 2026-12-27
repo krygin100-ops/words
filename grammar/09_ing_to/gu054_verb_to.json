@@ -6,9 +6,56 @@
  "en": "verb + to",
  "section": "verbforms",
  "file": "09_ing_to/gu054_verb_to.json",
+ "lesson": {
+  "id": "gu054",
+  "kind": "topic",
+  "title": "Глагол + to …",
+  "form": "want · decide · promise · learn + to",
+  "idea": "После этих глаголов второй идёт с to: смотрим вперёд.",
+  "rows": [
+   {
+    "label": "решил",
+    "card": "gu054a",
+    "en": "I decided to stay.",
+    "marked": "I decided _to stay_.",
+    "ru": "Я решил остаться."
+   },
+   {
+    "label": "не",
+    "card": "gu054b",
+    "en": "Try not to be late.",
+    "marked": "Try [not] _to be_ late.",
+    "ru": "Постарайся не опаздывать."
+   },
+   {
+    "label": "склонен",
+    "card": "gu054c",
+    "en": "I tend to eat too much.",
+    "marked": "I tend _to eat_ too much.",
+    "ru": "Я склонен переедать."
+   },
+   {
+    "label": "заслужил",
+    "card": "gu054g",
+    "en": "You deserve to be happy.",
+    "marked": "You deserve _to be_ happy.",
+    "ru": "Ты заслуживаешь счастья."
+   }
+  ],
+  "trap": {
+   "text": "not ставим перед to.",
+   "text_marked": "not ставим перед to.",
+   "en": "I decided not to go.",
+   "marked": "I decided [not] _to go_.",
+   "ru": "Я решил не идти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu054.png"
+ },
  "cards": [
   {
    "id": "gu054a",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "A",
    "title": "Глаголы, после которых to",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I decided to stay.",
-     "ru": "Я решил остаться."
+     "ru": "Я решил остаться.",
+     "marked": "I decided _to stay_."
     },
     {
      "en": "She promised to call.",
-     "ru": "Она пообещала позвонить."
+     "ru": "Она пообещала позвонить.",
+     "marked": "She promised _to call_."
     },
     {
      "en": "We managed to find a taxi.",
-     "ru": "Нам удалось поймать такси."
+     "ru": "Нам удалось поймать такси.",
+     "marked": "We managed _to find_ a taxi."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu054b",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "B",
    "title": "Отрицание: not to",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I decided not to go.",
-     "ru": "Я решил не идти."
+     "ru": "Я решил не идти.",
+     "marked": "I decided [not] _to go_."
     },
     {
      "en": "Try not to be late.",
-     "ru": "Постарайся не опаздывать."
+     "ru": "Постарайся не опаздывать.",
+     "marked": "Try [not] _to be_ late."
     },
     {
      "en": "She promised not to tell anyone.",
-     "ru": "Она пообещала никому не говорить."
+     "ru": "Она пообещала никому не говорить.",
+     "marked": "She promised [not] _to tell_ anyone."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu054c",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "C",
    "title": "seem / appear / pretend + to",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He seems to be busy.",
-     "ru": "Он, кажется, занят."
+     "ru": "Он, кажется, занят.",
+     "marked": "He seems _to be_ busy."
     },
     {
      "en": "She pretended not to see me.",
-     "ru": "Она сделала вид, что меня не видит."
+     "ru": "Она сделала вид, что меня не видит.",
+     "marked": "She pretended [not] _to see_ me."
     },
     {
      "en": "I tend to eat too much.",
-     "ru": "Я склонен переедать."
+     "ru": "Я склонен переедать.",
+     "marked": "I tend _to eat_ too much."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu054d",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "D",
    "title": "to + be V-ing / have V3",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She seems to be working hard.",
-     "ru": "Похоже, она много работает."
+     "ru": "Похоже, она много работает.",
+     "marked": "She seems _to be_ working hard."
     },
     {
      "en": "He pretended to be sleeping.",
-     "ru": "Он притворился спящим."
+     "ru": "Он притворился спящим.",
+     "marked": "He pretended _to be_ sleeping."
     },
     {
      "en": "They seem to have left.",
-     "ru": "Похоже, они ушли."
+     "ru": "Похоже, они ушли.",
+     "marked": "They seem _to have_ left."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu054e",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "E",
    "title": "Глагол + вопросительное слово + to",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I don't know what to do.",
-     "ru": "Не знаю, что делать."
+     "ru": "Не знаю, что делать.",
+     "marked": "I don't know what _to do_."
     },
     {
      "en": "Can you explain how to use it?",
-     "ru": "Объяснишь, как этим пользоваться?"
+     "ru": "Объяснишь, как этим пользоваться?",
+     "marked": "Can you explain how _to use_ it?"
     },
     {
      "en": "We discussed where to go.",
-     "ru": "Мы обсуждали, куда поехать."
+     "ru": "Мы обсуждали, куда поехать.",
+     "marked": "We discussed where _to go_."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu054f",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "F",
    "title": "dare: осмелиться",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I wouldn't dare (to) tell him.",
-     "ru": "Я бы не осмелился ему сказать."
+     "ru": "Я бы не осмелился ему сказать.",
+     "marked": "I wouldn't dare (to) tell him."
     },
     {
      "en": "She didn't dare look at me.",
-     "ru": "Она не смела взглянуть на меня."
+     "ru": "Она не смела взглянуть на меня.",
+     "marked": "She didn't dare look at me."
     },
     {
      "en": "How dare you!",
-     "ru": "Да как ты смеешь!"
+     "ru": "Да как ты смеешь!",
+     "marked": "How dare you!"
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu054g",
+   "kind": "card",
+   "topic": "gu054",
    "letter": "G",
    "title": "Ещё глаголы с to: afford, deserve, tend, threaten",
    "level": "B1",
@@ -257,19 +334,23 @@
    "examples": [
     {
      "en": "We can't afford to buy a house.",
-     "ru": "Мы не можем себе позволить купить дом."
+     "ru": "Мы не можем себе позволить купить дом.",
+     "marked": "We can't afford _to buy_ a house."
     },
     {
      "en": "You deserve to be happy.",
-     "ru": "Ты заслуживаешь счастья."
+     "ru": "Ты заслуживаешь счастья.",
+     "marked": "You deserve _to be_ happy."
     },
     {
      "en": "He threatened to leave.",
-     "ru": "Он грозился уйти."
+     "ru": "Он грозился уйти.",
+     "marked": "He threatened _to leave_."
     },
     {
      "en": "She claims to know him.",
-     "ru": "Она утверждает, что знает его."
+     "ru": "Она утверждает, что знает его.",
+     "marked": "She claims _to know_ him."
     }
    ],
    "note": null,

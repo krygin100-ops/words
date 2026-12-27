@@ -6,9 +6,56 @@
  "en": "past perfect continuous",
  "section": "perfect",
  "file": "02_perfect/adv007_past_perfect_cont.json",
+ "lesson": {
+  "id": "adv007",
+  "kind": "topic",
+  "title": "Past Perfect Continuous, Past Perfect, Past Continuous",
+  "form": "had been doing · had done · was doing",
+  "idea": "Всё как с have been doing, только точка отсчёта в прошлом.",
+  "rows": [
+   {
+    "label": "причина",
+    "card": "adv007a",
+    "en": "I was hungry. I hadn't been eating properly.",
+    "marked": "I _was_ hungry. I _hadn't been eating_ properly.",
+    "ru": "Я был голоден. Я плохо питался."
+   },
+   {
+    "label": "дочитал",
+    "card": "adv007b",
+    "en": "I'd read the book, so I knew the ending.",
+    "marked": "I_'d read_ the book, so I _knew_ the ending.",
+    "ru": "Я прочитал эту книгу, поэтому знал концовку."
+   },
+   {
+    "label": "повторялось",
+    "card": "adv007c",
+    "en": "They'd been arguing for weeks.",
+    "marked": "They_'d been arguing_ [for weeks].",
+    "ru": "Они ругались неделями."
+   },
+   {
+    "label": "шло тогда",
+    "card": "adv007e",
+    "en": "When I arrived, she was cooking.",
+    "marked": "[When] I _arrived_, she _was cooking_.",
+    "ru": "Когда я пришёл, она готовила."
+   }
+  ],
+  "trap": {
+   "text": "Сколько раз — без been doing: I'd met him twice.",
+   "text_marked": "Сколько раз — без been doing: I_'d met_ him [twice].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv007.png"
+ },
  "cards": [
   {
    "id": "adv007a",
+   "kind": "card",
+   "topic": "adv007",
    "letter": "A",
    "title": "Причина в прошлом",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "He was exhausted because he'd been working all week.",
-     "ru": "Он был вымотан, потому что работал всю неделю."
+     "ru": "Он был вымотан, потому что работал всю неделю.",
+     "marked": "He _was exhausted_ because he'd been working [all week]."
     },
     {
      "en": "The kids were dirty — they'd been playing in the mud.",
-     "ru": "Дети были грязные — играли в грязи."
+     "ru": "Дети были грязные — играли в грязи.",
+     "marked": "The kids _were_ dirty — they_'d been playing_ in the mud."
     },
     {
      "en": "I was hungry. I hadn't been eating properly.",
-     "ru": "Я был голоден. Я плохо питался."
+     "ru": "Я был голоден. Я плохо питался.",
+     "marked": "I _was_ hungry. I _hadn't been eating_ properly."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv007b",
+   "kind": "card",
+   "topic": "adv007",
    "letter": "B",
    "title": "Процесс или результат в прошлом",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'd been reading the book. (не дочитал)",
-     "ru": "Я читал эту книгу."
+     "ru": "Я читал эту книгу.",
+     "marked": "I_'d been reading_ the book. (не дочитал)"
     },
     {
      "en": "I'd read the book, so I knew the ending.",
-     "ru": "Я прочитал эту книгу, поэтому знал концовку."
+     "ru": "Я прочитал эту книгу, поэтому знал концовку.",
+     "marked": "I_'d read_ the book, so I _knew_ the ending."
     },
     {
      "en": "She'd been painting. / She'd painted three pictures.",
-     "ru": "Она рисовала. / Она нарисовала три картины."
+     "ru": "Она рисовала. / Она нарисовала три картины.",
+     "marked": "She_'d been painting_. / She_'d painted_ three pictures."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "adv007c",
+   "kind": "card",
+   "topic": "adv007",
    "letter": "C",
    "title": "Повторы до момента в прошлом",
    "level": "B2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "She'd been calling him all day before he answered.",
-     "ru": "Она весь день звонила ему, пока он не ответил."
+     "ru": "Она весь день звонила ему, пока он не ответил.",
+     "marked": "She_'d been calling_ him [all day] [before] he _answered_."
     },
     {
      "en": "They'd been arguing for weeks.",
-     "ru": "Они ругались неделями."
+     "ru": "Они ругались неделями.",
+     "marked": "They_'d been arguing_ [for weeks]."
     },
     {
      "en": "I'd been going to that café for years.",
-     "ru": "Я ходил в то кафе годами."
+     "ru": "Я ходил в то кафе годами.",
+     "marked": "I_'d been going_ to that café [for years]."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv007d",
+   "kind": "card",
+   "topic": "adv007",
    "letter": "D",
    "title": "had been V-ing или had V3: часто без разницы",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "She had been living / had lived there for years.",
-     "ru": "Она прожила там много лет."
+     "ru": "Она прожила там много лет.",
+     "marked": "She had been living / _had lived_ there [for years]."
     },
     {
      "en": "He'd worked / He'd been working there since 2010.",
-     "ru": "Он работал там с 2010 года."
+     "ru": "Он работал там с 2010 года.",
+     "marked": "He_'d worked_ / He_'d been working_ there [since 2010]."
     },
     {
      "en": "They'd studied / been studying French before the move.",
-     "ru": "До переезда они учили французский."
+     "ru": "До переезда они учили французский.",
+     "marked": "They'd _studied_ / _been studying_ French [before] the move."
     }
    ],
    "note": null,
@@ -157,6 +222,8 @@
   },
   {
    "id": "adv007e",
+   "kind": "card",
+   "topic": "adv007",
    "letter": "E",
    "title": "Past Continuous, если длительность не важна",
    "level": "B2",
@@ -165,15 +232,18 @@
    "examples": [
     {
      "en": "When I arrived, she was cooking.",
-     "ru": "Когда я пришёл, она готовила."
+     "ru": "Когда я пришёл, она готовила.",
+     "marked": "[When] I _arrived_, she _was cooking_."
     },
     {
      "en": "When I arrived, she had been cooking for hours.",
-     "ru": "Когда я пришёл, она уже несколько часов готовила."
+     "ru": "Когда я пришёл, она уже несколько часов готовила.",
+     "marked": "[When] I _arrived_, she _had been cooking_ [for hours]."
     },
     {
      "en": "I was reading when the lights went out.",
-     "ru": "Я читал, когда погас свет."
+     "ru": "Я читал, когда погас свет.",
+     "marked": "I _was reading_ [when] the lights _went_ out."
     }
    ],
    "note": null,

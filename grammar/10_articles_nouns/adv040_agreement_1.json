@@ -6,9 +6,56 @@
  "en": "agreement (1)",
  "section": "articles",
  "file": "10_articles_nouns/adv040_agreement_1.json",
+ "lesson": {
+  "id": "adv040",
+  "kind": "topic",
+  "title": "Согласование подлежащего и глагола (1)",
+  "form": "one of… is · the team is",
+  "idea": "Глагол согласуется с главным словом, а не с соседним.",
+  "rows": [
+   {
+    "label": "главное: box",
+    "card": "adv040a",
+    "en": "The quality of the photos is poor.",
+    "marked": "The quality of the photos [is] poor.",
+    "ru": "Качество фотографий плохое."
+   },
+   {
+    "label": "ед. ч.",
+    "card": "adv040b",
+    "en": "Everyone is here.",
+    "marked": "Everyone [is] here.",
+    "ru": "Все здесь."
+   },
+   {
+    "label": "их, не его",
+    "card": "adv040c",
+    "en": "Someone left their umbrella.",
+    "marked": "Someone left their umbrella.",
+    "ru": "Кто-то забыл свой зонт."
+   },
+   {
+    "label": "what is",
+    "card": "adv040e",
+    "en": "What I want is a holiday.",
+    "marked": "What I want [is] a holiday.",
+    "ru": "Мне нужен отпуск."
+   }
+  ],
+  "trap": {
+   "text": "Everybody — это один: Everybody is here.",
+   "text_marked": "Everybody — это один: Everybody [is] here.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv040.png"
+ },
  "cards": [
   {
    "id": "adv040a",
+   "kind": "card",
+   "topic": "adv040",
    "letter": "A",
    "title": "Согласование: подлежащее, а не ближнее слово",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The quality of the photos is poor.",
-     "ru": "Качество фотографий плохое."
+     "ru": "Качество фотографий плохое.",
+     "marked": "The quality of the photos [is] poor."
     },
     {
      "en": "A list of names was posted.",
-     "ru": "Вывесили список имён."
+     "ru": "Вывесили список имён.",
+     "marked": "A list of names [was] posted."
     },
     {
      "en": "The price of these shoes is crazy.",
-     "ru": "Цена этих туфель безумная."
+     "ru": "Цена этих туфель безумная.",
+     "marked": "The price of these shoes [is] crazy."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv040b",
+   "kind": "card",
+   "topic": "adv040",
    "letter": "B",
    "title": "everyone, nobody — ед. ч.",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Everyone is here.",
-     "ru": "Все здесь."
+     "ru": "Все здесь.",
+     "marked": "Everyone [is] here."
     },
     {
      "en": "Nobody knows the answer.",
-     "ru": "Никто не знает ответа."
+     "ru": "Никто не знает ответа.",
+     "marked": "Nobody knows the answer."
     },
     {
      "en": "Each of them has a key.",
-     "ru": "У каждого из них есть ключ."
+     "ru": "У каждого из них есть ключ.",
+     "marked": "Each of them [has] a key."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv040c",
+   "kind": "card",
+   "topic": "adv040",
    "letter": "C",
    "title": "they вместо he / she",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Someone left their umbrella.",
-     "ru": "Кто-то забыл свой зонт."
+     "ru": "Кто-то забыл свой зонт.",
+     "marked": "Someone left their umbrella."
     },
     {
      "en": "If a student is late, they must explain.",
-     "ru": "Если студент опаздывает, он должен объясниться."
+     "ru": "Если студент опаздывает, он должен объясниться.",
+     "marked": "If a student [is] late, they must explain."
     },
     {
      "en": "Ask everyone to bring their ID.",
-     "ru": "Попроси всех взять с собой удостоверение."
+     "ru": "Попроси всех взять с собой удостоверение.",
+     "marked": "Ask everyone to bring their ID."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv040d",
+   "kind": "card",
+   "topic": "adv040",
    "letter": "D",
    "title": "Коллективные: ед. или мн. ч.",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The team is winning.",
-     "ru": "Команда выигрывает."
+     "ru": "Команда выигрывает.",
+     "marked": "The team [is] winning."
     },
     {
      "en": "The staff are all very friendly. (брит.)",
-     "ru": "Весь персонал очень дружелюбный."
+     "ru": "Весь персонал очень дружелюбный.",
+     "marked": "The staff [are] all very friendly. (брит.)"
     },
     {
      "en": "The audience was enthusiastic.",
-     "ru": "Публика была в восторге."
+     "ru": "Публика была в восторге.",
+     "marked": "The audience [was] enthusiastic."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv040e",
+   "kind": "card",
+   "topic": "adv040",
    "letter": "E",
    "title": "what-подлежащее — ед. ч.",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "What we need is more time.",
-     "ru": "Нам нужно больше времени."
+     "ru": "Нам нужно больше времени.",
+     "marked": "What we need [is] more time."
     },
     {
      "en": "What I want is a holiday.",
-     "ru": "Мне нужен отпуск."
+     "ru": "Мне нужен отпуск.",
+     "marked": "What I want [is] a holiday."
     },
     {
      "en": "What surprised me was the price.",
-     "ru": "Меня удивила цена."
+     "ru": "Меня удивила цена.",
+     "marked": "What surprised me [was] the price."
     }
    ],
    "note": null,

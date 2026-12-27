@@ -6,9 +6,56 @@
  "en": "comment and viewpoint adverbs",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv078_comment_viewpoint.json",
+ "lesson": {
+  "id": "adv078",
+  "kind": "topic",
+  "title": "Наречия-комментарии и точки зрения",
+  "form": "Honestly, … · Apparently, …",
+  "idea": "Одно слово в начале — и ясно твоё отношение.",
+  "rows": [
+   {
+    "label": "честно",
+    "card": "adv078a",
+    "en": "Honestly, I don't care.",
+    "marked": "_Honestly_, I don't care.",
+    "ru": "Честно, мне всё равно."
+   },
+   {
+    "label": "говорят",
+    "card": "adv078a",
+    "en": "Apparently, they broke up.",
+    "marked": "_Apparently_, they broke up.",
+    "ru": "Говорят, они расстались."
+   },
+   {
+    "label": "лично я",
+    "card": "adv078b",
+    "en": "Personally, I prefer tea.",
+    "marked": "_Personally_, I prefer tea.",
+    "ru": "Лично я предпочитаю чай."
+   },
+   {
+    "label": "насколько знаю",
+    "card": "adv078e",
+    "en": "As far as I know, he's single.",
+    "marked": "[As] [far] [as] I _know_, he's _single_.",
+    "ru": "Насколько я знаю, он не женат."
+   }
+  ],
+  "trap": {
+   "text": "As for me — «что до меня», а не «по-моему».",
+   "text_marked": "As for me — «что до меня», а не «по-моему».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv078.png"
+ },
  "cards": [
   {
    "id": "adv078a",
+   "kind": "card",
+   "topic": "adv078",
    "letter": "A",
    "title": "Наречия-комментарии",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Honestly, I don't care.",
-     "ru": "Честно, мне всё равно."
+     "ru": "Честно, мне всё равно.",
+     "marked": "_Honestly_, I don't care."
     },
     {
      "en": "Apparently, they broke up.",
-     "ru": "Говорят, они расстались."
+     "ru": "Говорят, они расстались.",
+     "marked": "_Apparently_, they broke up."
     },
     {
      "en": "Surprisingly, it worked.",
-     "ru": "Как ни странно, это сработало."
+     "ru": "Как ни странно, это сработало.",
+     "marked": "_Surprisingly_, it worked."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv078b",
+   "kind": "card",
+   "topic": "adv078",
    "letter": "B",
    "title": "Наречия точки зрения",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Technically, it's not allowed.",
-     "ru": "Формально это не разрешено."
+     "ru": "Формально это не разрешено.",
+     "marked": "Technically, it's not allowed."
     },
     {
      "en": "Personally, I prefer tea.",
-     "ru": "Лично я предпочитаю чай."
+     "ru": "Лично я предпочитаю чай.",
+     "marked": "_Personally_, I prefer tea."
     },
     {
      "en": "Financially, it's a disaster.",
-     "ru": "С финансовой точки зрения это катастрофа."
+     "ru": "С финансовой точки зрения это катастрофа.",
+     "marked": "_Financially_, it's a disaster."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv078c",
+   "kind": "card",
+   "topic": "adv078",
    "letter": "C",
    "title": "Смысл зависит от места",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Honestly, she didn't know.",
-     "ru": "Честно говоря, она не знала."
+     "ru": "Честно говоря, она не знала.",
+     "marked": "_Honestly_, she didn't know."
     },
     {
      "en": "She answered honestly.",
-     "ru": "Она ответила честно."
+     "ru": "Она ответила честно.",
+     "marked": "She answered _honestly_."
     },
     {
      "en": "Naturally, he refused. / He spoke naturally.",
-     "ru": "Естественно, он отказался. / Он говорил естественно."
+     "ru": "Естественно, он отказался. / Он говорил естественно.",
+     "marked": "_Naturally_, he refused. / He _spoke naturally_."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv078d",
+   "kind": "card",
+   "topic": "adv078",
    "letter": "D",
    "title": "kindly offered, stupidly forgot",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "He kindly offered to help.",
-     "ru": "Он любезно предложил помочь."
+     "ru": "Он любезно предложил помочь.",
+     "marked": "He _kindly offered_ to help."
     },
     {
      "en": "I stupidly left my phone at home.",
-     "ru": "Я по глупости оставил телефон дома."
+     "ru": "Я по глупости оставил телефон дома.",
+     "marked": "I _stupidly_ left my phone at home."
     },
     {
      "en": "She wisely said nothing.",
-     "ru": "Она благоразумно промолчала."
+     "ru": "Она благоразумно промолчала.",
+     "marked": "She _wisely_ said nothing."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "adv078e",
+   "kind": "card",
+   "topic": "adv078",
    "letter": "E",
    "title": "as far as I know, as for me",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "As far as I know, he's single.",
-     "ru": "Насколько я знаю, он не женат."
+     "ru": "Насколько я знаю, он не женат.",
+     "marked": "[As] [far] [as] I _know_, he's _single_."
     },
     {
      "en": "As for me, I'm staying.",
-     "ru": "Что касается меня, я остаюсь."
+     "ru": "Что касается меня, я остаюсь.",
+     "marked": "[As] for me, I'm staying."
     },
     {
      "en": "As far as money is concerned, we're fine.",
-     "ru": "Что касается денег, у нас всё в порядке."
+     "ru": "Что касается денег, у нас всё в порядке.",
+     "marked": "[As] [far] [as] money is _concerned_, we're _fine_."
     }
    ],
    "note": "as for me — «что до меня», а не «по-моему». «По-моему» — I think, in my opinion.",

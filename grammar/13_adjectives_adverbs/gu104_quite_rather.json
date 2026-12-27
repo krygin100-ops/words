@@ -6,9 +6,56 @@
  "en": "quite / rather",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu104_quite_rather.json",
+ "lesson": {
+  "id": "gu104",
+  "kind": "topic",
+  "title": "quite, pretty, rather, fairly",
+  "form": "fairly → quite → pretty → very",
+  "idea": "«Довольно», от слабого к сильному.",
+  "rows": [
+   {
+    "label": "почти",
+    "card": "gu104d",
+    "en": "I'm fairly sure.",
+    "marked": "I'm [fairly] sure.",
+    "ru": "Я почти уверен."
+   },
+   {
+    "label": "довольно",
+    "card": "gu104a",
+    "en": "It's pretty good.",
+    "marked": "It's [pretty] good.",
+    "ru": "Довольно неплохо."
+   },
+   {
+    "label": "место a",
+    "card": "gu104e",
+    "en": "It's quite a big city.",
+    "marked": "It's [quite] a big city.",
+    "ru": "Это довольно большой город."
+   },
+   {
+    "label": "не совсем",
+    "card": "gu104f",
+    "en": "I don't quite understand.",
+    "marked": "I don't [quite] understand.",
+    "ru": "Я не совсем понимаю."
+   }
+  ],
+  "trap": {
+   "text": "quite с right, sure, different значит «совершенно».",
+   "text_marked": "quite с right, sure, different значит «совершенно».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu104.png"
+ },
  "cards": [
   {
    "id": "gu104a",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "A",
    "title": "quite и pretty: довольно",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's pretty good.",
-     "ru": "Довольно неплохо."
+     "ru": "Довольно неплохо.",
+     "marked": "It's [pretty] good."
     },
     {
      "en": "The test was quite easy.",
-     "ru": "Тест был довольно лёгким."
+     "ru": "Тест был довольно лёгким.",
+     "marked": "The test was [quite] easy."
     },
     {
      "en": "She's pretty smart.",
-     "ru": "Она довольно умная."
+     "ru": "Она довольно умная.",
+     "marked": "She's [pretty] smart."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu104b",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "B",
    "title": "quite = completely",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You're quite right.",
-     "ru": "Ты совершенно прав."
+     "ru": "Ты совершенно прав.",
+     "marked": "You're [quite] _right_."
     },
     {
      "en": "I'm not quite sure.",
-     "ru": "Я не совсем уверен."
+     "ru": "Я не совсем уверен.",
+     "marked": "I'm not [quite] _sure_."
     },
     {
      "en": "That's quite different.",
-     "ru": "Это совсем другое."
+     "ru": "Это совсем другое.",
+     "marked": "That's [quite] _different_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu104c",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "C",
    "title": "rather: довольно (часто неодобрительно)",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's rather cold today.",
-     "ru": "Сегодня довольно холодно."
+     "ru": "Сегодня довольно холодно.",
+     "marked": "It's [rather] cold today."
     },
     {
      "en": "The film was rather long.",
-     "ru": "Фильм был длинноват."
+     "ru": "Фильм был длинноват.",
+     "marked": "The film was [rather] long."
     },
     {
      "en": "That's rather a good idea.",
-     "ru": "А это неплохая мысль."
+     "ru": "А это неплохая мысль.",
+     "marked": "That's [rather] a good idea."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu104d",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "D",
    "title": "fairly: в меру",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I know him fairly well.",
-     "ru": "Я знаю его неплохо."
+     "ru": "Я знаю его неплохо.",
+     "marked": "I know him [fairly] well."
     },
     {
      "en": "It's a fairly easy job.",
-     "ru": "Работа довольно простая."
+     "ru": "Работа довольно простая.",
+     "marked": "It's a [fairly] easy job."
     },
     {
      "en": "I'm fairly sure.",
-     "ru": "Я почти уверен."
+     "ru": "Я почти уверен.",
+     "marked": "I'm [fairly] sure."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu104e",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "E",
    "title": "quite a good job, quite a lot, quite like",
    "level": "B1",
@@ -177,19 +244,23 @@
    "examples": [
     {
      "en": "It's quite a big city.",
-     "ru": "Это довольно большой город."
+     "ru": "Это довольно большой город.",
+     "marked": "It's [quite] a big city."
     },
     {
      "en": "He has a pretty good job.",
-     "ru": "У него довольно хорошая работа."
+     "ru": "У него довольно хорошая работа.",
+     "marked": "He has a [pretty] _good_ job."
     },
     {
      "en": "That was quite a surprise!",
-     "ru": "Вот это был сюрприз!"
+     "ru": "Вот это был сюрприз!",
+     "marked": "That was [quite] a surprise!"
     },
     {
      "en": "There were quite a lot of people.",
-     "ru": "Народу было довольно много."
+     "ru": "Народу было довольно много.",
+     "marked": "There were [quite] [a lot] of people."
     }
    ],
    "note": null,
@@ -217,6 +288,8 @@
   },
   {
    "id": "gu104f",
+   "kind": "card",
+   "topic": "gu104",
    "letter": "F",
    "title": "not quite: не совсем",
    "level": "B1",
@@ -225,15 +298,18 @@
    "examples": [
     {
      "en": "Are you ready? — Not quite.",
-     "ru": "Готов? — Не совсем."
+     "ru": "Готов? — Не совсем.",
+     "marked": "Are you ready? — Not [quite]."
     },
     {
      "en": "I don't quite understand.",
-     "ru": "Я не совсем понимаю."
+     "ru": "Я не совсем понимаю.",
+     "marked": "I don't [quite] understand."
     },
     {
      "en": "I quite like it.",
-     "ru": "Мне в общем-то нравится."
+     "ru": "Мне в общем-то нравится.",
+     "marked": "I [quite] _like_ it."
     }
    ],
    "note": null,

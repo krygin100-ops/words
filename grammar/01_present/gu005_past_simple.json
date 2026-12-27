@@ -6,9 +6,56 @@
  "en": "I did",
  "section": "present",
  "file": "01_present/gu005_past_simple.json",
+ "lesson": {
+  "id": "gu005",
+  "kind": "topic",
+  "title": "Past Simple: что было и закончилось",
+  "form": "-ed или вторая форма · did в вопросе",
+  "idea": "Было и закончилось. Время названо или понятно.",
+  "rows": [
+   {
+    "label": "когда-то",
+    "card": "gu005a",
+    "en": "I met her in 2018.",
+    "marked": "I _met_ her [in 2018].",
+    "ru": "Я познакомился с ней в 2018 году."
+   },
+   {
+    "label": "цепочка",
+    "card": "gu005g",
+    "en": "I got up, had a shower and left.",
+    "marked": "I _got_ up, _had_ a shower and left.",
+    "ru": "Я встал, принял душ и ушёл."
+   },
+   {
+    "label": "ago",
+    "card": "gu005h",
+    "en": "They moved here ten years ago.",
+    "marked": "They _moved_ here [ten years ago].",
+    "ru": "Они переехали сюда десять лет назад."
+   },
+   {
+    "label": "вопрос",
+    "card": "gu005e",
+    "en": "Did you call your mum?",
+    "marked": "_Did_ you _call_ your mum?",
+    "ru": "Ты позвонил маме?"
+   }
+  ],
+  "trap": {
+   "text": "did уже прошедшее, дальше начальная форма: ✗ Did you went?",
+   "text_marked": "did уже прошедшее, дальше начальная форма: ✗ Did you went?",
+   "en": "Did you go?",
+   "marked": "_Did_ you _go_?",
+   "ru": "Ты ходил?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu005.png"
+ },
  "cards": [
   {
    "id": "gu005a",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "A",
    "title": "Законченное действие в прошлом",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I met her in 2018.",
-     "ru": "Я познакомился с ней в 2018 году."
+     "ru": "Я познакомился с ней в 2018 году.",
+     "marked": "I _met_ her [in 2018]."
     },
     {
      "en": "We watched a film last night.",
-     "ru": "Вчера вечером мы смотрели фильм."
+     "ru": "Вчера вечером мы смотрели фильм.",
+     "marked": "We _watched_ a film [last night]."
     },
     {
      "en": "He left an hour ago.",
-     "ru": "Он ушёл час назад."
+     "ru": "Он ушёл час назад.",
+     "marked": "He _left_ [an hour ago]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu005b",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "B",
    "title": "Правильные глаголы: -ed",
    "level": "A1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "We stopped for coffee.",
-     "ru": "Мы остановились выпить кофе."
+     "ru": "Мы остановились выпить кофе.",
+     "marked": "We _stopped_ for coffee."
     },
     {
      "en": "She studied law.",
-     "ru": "Она училась на юриста."
+     "ru": "Она училась на юриста.",
+     "marked": "She _studied_ law."
     },
     {
      "en": "They planned everything.",
-     "ru": "Они всё спланировали."
+     "ru": "Они всё спланировали.",
+     "marked": "They _planned_ everything."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu005c",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "C",
    "title": "Произношение -ed",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I asked him. (/t/)",
-     "ru": "Я спросил его."
+     "ru": "Я спросил его.",
+     "marked": "I _asked_ him. (/t/)"
     },
     {
      "en": "She smiled. (/d/)",
-     "ru": "Она улыбнулась."
+     "ru": "Она улыбнулась.",
+     "marked": "She _smiled_. (/d/)"
     },
     {
      "en": "We waited and waited. (/ɪd/)",
-     "ru": "Мы всё ждали и ждали."
+     "ru": "Мы всё ждали и ждали.",
+     "marked": "We _waited_ and _waited_. (/ɪd/)"
     }
    ],
    "note": null,
@@ -121,6 +181,8 @@
   },
   {
    "id": "gu005d",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "D",
    "title": "Неправильные глаголы",
    "level": "A1",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "We went to the beach.",
-     "ru": "Мы поехали на пляж."
+     "ru": "Мы поехали на пляж.",
+     "marked": "We _went_ to the beach."
     },
     {
      "en": "I bought a new phone.",
-     "ru": "Я купил новый телефон."
+     "ru": "Я купил новый телефон.",
+     "marked": "I _bought_ a new phone."
     },
     {
      "en": "She took a taxi.",
-     "ru": "Она взяла такси."
+     "ru": "Она взяла такси.",
+     "marked": "She _took_ a taxi."
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "gu005e",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "E",
    "title": "Отрицание и вопрос: did",
    "level": "A1",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "I didn't see him yesterday.",
-     "ru": "Я не видел его вчера."
+     "ru": "Я не видел его вчера.",
+     "marked": "I _didn't see_ him [yesterday]."
     },
     {
      "en": "Did you call your mum?",
-     "ru": "Ты позвонил маме?"
+     "ru": "Ты позвонил маме?",
+     "marked": "_Did_ you _call_ your mum?"
     },
     {
      "en": "Where did they go?",
-     "ru": "Куда они пошли?"
+     "ru": "Куда они пошли?",
+     "marked": "Where _did_ they _go_?"
     }
    ],
    "note": "Ошибка: Did you saw…? / I didn't went. Правильно: Did you see…? I didn't go.",
@@ -201,6 +271,8 @@
   },
   {
    "id": "gu005f",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "F",
    "title": "was / were — без did",
    "level": "A1",
@@ -209,15 +281,18 @@
    "examples": [
     {
      "en": "I was tired after work.",
-     "ru": "После работы я был уставшим."
+     "ru": "После работы я был уставшим.",
+     "marked": "I _was_ tired [after] work."
     },
     {
      "en": "Were you at home last night?",
-     "ru": "Ты был дома вчера вечером?"
+     "ru": "Ты был дома вчера вечером?",
+     "marked": "_Were_ you at home [last night]?"
     },
     {
      "en": "The shop wasn't open.",
-     "ru": "Магазин был закрыт."
+     "ru": "Магазин был закрыт.",
+     "marked": "The shop _wasn't_ open."
     }
    ],
    "note": null,
@@ -241,6 +316,8 @@
   },
   {
    "id": "gu005g",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "G",
    "title": "Цепочка событий",
    "level": "A2",
@@ -249,15 +326,18 @@
    "examples": [
     {
      "en": "I got up, had a shower and left.",
-     "ru": "Я встал, принял душ и ушёл."
+     "ru": "Я встал, принял душ и ушёл.",
+     "marked": "I _got_ up, _had_ a shower and left."
     },
     {
      "en": "He opened the door, looked around and smiled.",
-     "ru": "Он открыл дверь, огляделся и улыбнулся."
+     "ru": "Он открыл дверь, огляделся и улыбнулся.",
+     "marked": "He _opened_ the door, _looked_ around and _smiled_."
     },
     {
      "en": "We landed, took a taxi and went straight to the hotel.",
-     "ru": "Мы приземлились, взяли такси и поехали сразу в отель."
+     "ru": "Мы приземлились, взяли такси и поехали сразу в отель.",
+     "marked": "We _landed_, _took_ a taxi and _went_ straight to the hotel."
     }
    ],
    "note": null,
@@ -281,6 +361,8 @@
   },
   {
    "id": "gu005h",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "H",
    "title": "ago: сколько времени назад",
    "level": "A2",
@@ -289,15 +371,18 @@
    "examples": [
     {
      "en": "I saw him two days ago.",
-     "ru": "Я видел его два дня назад."
+     "ru": "Я видел его два дня назад.",
+     "marked": "I _saw_ him [two days ago]."
     },
     {
      "en": "They moved here ten years ago.",
-     "ru": "Они переехали сюда десять лет назад."
+     "ru": "Они переехали сюда десять лет назад.",
+     "marked": "They _moved_ here [ten years ago]."
     },
     {
      "en": "How long ago did it happen?",
-     "ru": "Как давно это случилось?"
+     "ru": "Как давно это случилось?",
+     "marked": "[How long] [ago] _did_ it _happen_?"
     }
    ],
    "note": "ago ставится после срока: three weeks ago (не ago three weeks).",
@@ -321,6 +406,8 @@
   },
   {
    "id": "gu005i",
+   "kind": "card",
+   "topic": "gu005",
    "letter": "I",
    "title": "do как обычный глагол: did … do",
    "level": "A2",
@@ -329,19 +416,23 @@
    "examples": [
     {
      "en": "What did you do last night?",
-     "ru": "Что ты делал вчера вечером?"
+     "ru": "Что ты делал вчера вечером?",
+     "marked": "What _did_ you _do_ [last night]?"
     },
     {
      "en": "I didn't do anything.",
-     "ru": "Я ничего не делал."
+     "ru": "Я ничего не делал.",
+     "marked": "I _didn't do_ anything."
     },
     {
      "en": "He doesn't do much at weekends.",
-     "ru": "По выходным он мало что делает."
+     "ru": "По выходным он мало что делает.",
+     "marked": "He _doesn't do_ much at weekends."
     },
     {
      "en": "Did you do your homework?",
-     "ru": "Ты сделал уроки?"
+     "ru": "Ты сделал уроки?",
+     "marked": "_Did_ you _do_ your homework?"
     }
    ],
    "note": "Второй do нельзя терять: What did you last night? ✗",

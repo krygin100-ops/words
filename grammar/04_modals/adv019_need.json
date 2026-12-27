@@ -6,9 +6,56 @@
  "en": "need",
  "section": "modals",
  "file": "04_modals/adv019_need.json",
+ "lesson": {
+  "id": "adv019",
+  "kind": "topic",
+  "title": "need(n't), don't need to, don't have to",
+  "form": "need to · needn't · needs doing",
+  "idea": "need — обычный глагол. needn't — британский короткий вариант.",
+  "rows": [
+   {
+    "label": "нужно",
+    "card": "adv019a",
+    "en": "You need to sign here.",
+    "marked": "You _need to sign_ here.",
+    "ru": "Вам нужно расписаться здесь."
+   },
+   {
+    "label": "можешь не",
+    "card": "adv019b",
+    "en": "You needn't wait for me.",
+    "marked": "You _needn't wait_ for me.",
+    "ru": "Можешь меня не ждать."
+   },
+   {
+    "label": "надо помыть",
+    "card": "adv019c",
+    "en": "The car needs washing.",
+    "marked": "The car _needs washing_.",
+    "ru": "Машину нужно помыть."
+   },
+   {
+    "label": "не всегда",
+    "card": "adv019d",
+    "en": "It doesn't have to be perfect.",
+    "marked": "It _doesn't have to be_ perfect.",
+    "ru": "Не обязательно, чтобы было идеально."
+   }
+  ],
+  "trap": {
+   "text": "После needn't нет to: You needn't wait.",
+   "text_marked": "После needn't нет to: You _needn't wait_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv019.png"
+ },
  "cards": [
   {
    "id": "adv019a",
+   "kind": "card",
+   "topic": "adv019",
    "letter": "A",
    "title": "need как обычный глагол",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You need to sign here.",
-     "ru": "Вам нужно расписаться здесь."
+     "ru": "Вам нужно расписаться здесь.",
+     "marked": "You _need to sign_ here."
     },
     {
      "en": "Do we need to bring food?",
-     "ru": "Нам нужно брать с собой еду?"
+     "ru": "Нам нужно брать с собой еду?",
+     "marked": "_Do_ we _need to bring_ food?"
     },
     {
      "en": "He didn't need to say anything.",
-     "ru": "Ему не нужно было ничего говорить."
+     "ru": "Ему не нужно было ничего говорить.",
+     "marked": "He _didn't need to say_ anything."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv019b",
+   "kind": "card",
+   "topic": "adv019",
    "letter": "B",
    "title": "needn't как модальный",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You needn't wait for me.",
-     "ru": "Можешь меня не ждать."
+     "ru": "Можешь меня не ждать.",
+     "marked": "You _needn't wait_ for me."
     },
     {
      "en": "Need I say more?",
-     "ru": "Нужно ли говорить больше?"
+     "ru": "Нужно ли говорить больше?",
+     "marked": "_Need_ I _say_ more?"
     },
     {
      "en": "We needn't decide now.",
-     "ru": "Нам не обязательно решать сейчас."
+     "ru": "Нам не обязательно решать сейчас.",
+     "marked": "We _needn't decide_ now."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv019c",
+   "kind": "card",
+   "topic": "adv019",
    "letter": "C",
    "title": "need + -ing: нуждается в",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The car needs washing.",
-     "ru": "Машину нужно помыть."
+     "ru": "Машину нужно помыть.",
+     "marked": "The car _needs washing_."
     },
     {
      "en": "Your hair needs cutting.",
-     "ru": "Тебе пора подстричься."
+     "ru": "Тебе пора подстричься.",
+     "marked": "Your hair _needs cutting_."
     },
     {
      "en": "The windows need cleaning.",
-     "ru": "Окна надо помыть."
+     "ru": "Окна надо помыть.",
+     "marked": "The windows _need_ cleaning."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv019d",
+   "kind": "card",
+   "topic": "adv019",
    "letter": "D",
    "title": "It doesn't have to be…: не обязательно так",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It doesn't have to be expensive.",
-     "ru": "Это не обязательно должно быть дорого."
+     "ru": "Это не обязательно должно быть дорого.",
+     "marked": "It _doesn't have to be_ expensive."
     },
     {
      "en": "Learning doesn't have to be boring.",
-     "ru": "Учёба не обязана быть скучной."
+     "ru": "Учёба не обязана быть скучной.",
+     "marked": "Learning _doesn't have to be_ boring."
     },
     {
      "en": "It doesn't have to be perfect.",
-     "ru": "Не обязательно, чтобы было идеально."
+     "ru": "Не обязательно, чтобы было идеально.",
+     "marked": "It _doesn't have to be_ perfect."
     }
    ],
    "note": null,

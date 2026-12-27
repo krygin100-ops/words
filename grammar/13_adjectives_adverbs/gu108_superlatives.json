@@ -6,9 +6,56 @@
  "en": "superlatives",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu108_superlatives.json",
+ "lesson": {
+  "id": "gu108",
+  "kind": "topic",
+  "title": "Превосходная степень",
+  "form": "the biggest · the most popular",
+  "idea": "Самый: всегда the, потом -est или most.",
+  "rows": [
+   {
+    "label": "самый",
+    "card": "gu108a",
+    "en": "That was the best day of my life.",
+    "marked": "That was the _best_ day of my life.",
+    "ru": "Это был лучший день в моей жизни."
+   },
+   {
+    "label": "за жизнь",
+    "card": "gu108c",
+    "en": "It's the worst movie I've ever seen.",
+    "marked": "It's the _worst_ movie I've _ever_ seen.",
+    "ru": "Это худший фильм, который я когда-либо видел."
+   },
+   {
+    "label": "один из",
+    "card": "gu108d",
+    "en": "It's one of the best restaurants in town.",
+    "marked": "It's one of the _best_ restaurants in town.",
+    "ru": "Это один из лучших ресторанов в городе."
+   },
+   {
+    "label": "где",
+    "card": "gu108b",
+    "en": "the tallest building in the world",
+    "marked": "the _tallest_ building in the world",
+    "ru": "самое высокое здание в мире"
+   }
+  ],
+  "trap": {
+   "text": "Самый в мире — in, а не of.",
+   "text_marked": "Самый в мире — in, а не of.",
+   "en": "the tallest in the world",
+   "marked": "the tallest [in] the world",
+   "ru": "самый высокий в мире"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu108.png"
+ },
  "cards": [
   {
    "id": "gu108a",
+   "kind": "card",
+   "topic": "gu108",
    "letter": "A",
    "title": "Превосходная: -est или most",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's the biggest city in the country.",
-     "ru": "Это самый большой город в стране."
+     "ru": "Это самый большой город в стране.",
+     "marked": "It's the _biggest_ city in the country."
     },
     {
      "en": "She's the most popular girl in class.",
-     "ru": "Она самая популярная девочка в классе."
+     "ru": "Она самая популярная девочка в классе.",
+     "marked": "She's the _most_ popular girl in class."
     },
     {
      "en": "That was the best day of my life.",
-     "ru": "Это был лучший день в моей жизни."
+     "ru": "Это был лучший день в моей жизни.",
+     "marked": "That was the _best_ day of my life."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu108b",
+   "kind": "card",
+   "topic": "gu108",
    "letter": "B",
    "title": "in / of после превосходной",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "the tallest building in the world",
-     "ru": "самое высокое здание в мире"
+     "ru": "самое высокое здание в мире",
+     "marked": "the _tallest_ building in the world"
     },
     {
      "en": "the happiest day of my life",
-     "ru": "самый счастливый день в моей жизни"
+     "ru": "самый счастливый день в моей жизни",
+     "marked": "the _happiest_ day of my life"
     },
     {
      "en": "the best of all",
-     "ru": "лучший из всех"
+     "ru": "лучший из всех",
+     "marked": "the _best_ of all"
     }
    ],
    "note": "Ошибка: the tallest building of the world.",
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu108c",
+   "kind": "card",
+   "topic": "gu108",
    "letter": "C",
    "title": "the … I've ever + V3",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's the worst movie I've ever seen.",
-     "ru": "Это худший фильм, который я когда-либо видел."
+     "ru": "Это худший фильм, который я когда-либо видел.",
+     "marked": "It's the _worst_ movie I've _ever_ seen."
     },
     {
      "en": "She's the nicest person I've ever met.",
-     "ru": "Она самый приятный человек из всех, кого я встречал."
+     "ru": "Она самый приятный человек из всех, кого я встречал.",
+     "marked": "She's the _nicest_ person I've _ever_ met."
     },
     {
      "en": "That's the craziest thing I've ever heard.",
-     "ru": "Ничего безумнее я не слышал."
+     "ru": "Ничего безумнее я не слышал.",
+     "marked": "That's the _craziest_ thing I've _ever_ heard."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu108d",
+   "kind": "card",
+   "topic": "gu108",
    "letter": "D",
    "title": "one of the + превосходная + мн. ч.",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It's one of the best restaurants in town.",
-     "ru": "Это один из лучших ресторанов в городе."
+     "ru": "Это один из лучших ресторанов в городе.",
+     "marked": "It's one of the _best_ restaurants in town."
     },
     {
      "en": "She's one of the richest women in the world.",
-     "ru": "Она одна из богатейших женщин мира."
+     "ru": "Она одна из богатейших женщин мира.",
+     "marked": "She's one of the _richest_ women in the world."
     },
     {
      "en": "One of the biggest problems is money.",
-     "ru": "Одна из главных проблем — деньги."
+     "ru": "Одна из главных проблем — деньги.",
+     "marked": "One of the _biggest_ problems is money."
     }
    ],
    "note": "После one of the — мн. ч.: one of the best restaurants.",

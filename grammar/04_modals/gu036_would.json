@@ -6,9 +6,56 @@
  "en": "would",
  "section": "modals",
  "file": "04_modals/gu036_would.json",
+ "lesson": {
+  "id": "gu036",
+  "kind": "topic",
+  "title": "would: воображаемое, привычки в прошлом",
+  "form": "would + глагол",
+  "idea": "Не на самом деле, а «было бы».",
+  "rows": [
+   {
+    "label": "было бы",
+    "card": "gu036a",
+    "en": "What would you do without me?",
+    "marked": "What _would_ you _do_ without me?",
+    "ru": "Что бы ты без меня делал?"
+   },
+   {
+    "label": "в прошлом",
+    "card": "gu036b",
+    "en": "It would have been fun.",
+    "marked": "It _would have been_ fun.",
+    "ru": "Было бы весело."
+   },
+   {
+    "label": "не хотел",
+    "card": "gu036d",
+    "en": "He wouldn't listen.",
+    "marked": "He _wouldn't listen_.",
+    "ru": "Он и слушать не хотел."
+   },
+   {
+    "label": "совет",
+    "card": "gu036h",
+    "en": "I wouldn't worry about it.",
+    "marked": "I _wouldn't worry_ about it.",
+    "ru": "Я бы на твоём месте не переживал."
+   }
+  ],
+  "trap": {
+   "text": "would — это ещё и будущее из прошлого: He said he would come.",
+   "text_marked": "would — это ещё и будущее из прошлого: He _said_ he _would_ come.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu036.png"
+ },
  "cards": [
   {
    "id": "gu036a",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "A",
    "title": "would: воображаемая ситуация",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It would be nice to live by the sea.",
-     "ru": "Было бы здорово жить у моря."
+     "ru": "Было бы здорово жить у моря.",
+     "marked": "It _would be_ nice to live by the sea."
     },
     {
      "en": "I'd buy a house, but it's too expensive.",
-     "ru": "Я бы купил дом, но слишком дорого."
+     "ru": "Я бы купил дом, но слишком дорого.",
+     "marked": "I_'d buy_ a house, but it_'s_ too expensive."
     },
     {
      "en": "What would you do without me?",
-     "ru": "Что бы ты без меня делал?"
+     "ru": "Что бы ты без меня делал?",
+     "marked": "What _would_ you _do_ without me?"
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu036b",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "B",
    "title": "would have done: было бы в прошлом",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I would have called, but I didn't have your number.",
-     "ru": "Я бы позвонил, но у меня не было твоего номера."
+     "ru": "Я бы позвонил, но у меня не было твоего номера.",
+     "marked": "I _would have called_, but I _didn't have_ your number."
     },
     {
      "en": "It would have been fun.",
-     "ru": "Было бы весело."
+     "ru": "Было бы весело.",
+     "marked": "It _would have been_ fun."
     },
     {
      "en": "She wouldn't have come anyway.",
-     "ru": "Она бы всё равно не пришла."
+     "ru": "Она бы всё равно не пришла.",
+     "marked": "She _wouldn't have come_ anyway."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu036c",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "C",
    "title": "would после I'd like / I'd love",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I'd like a coffee, please.",
-     "ru": "Мне кофе, пожалуйста."
+     "ru": "Мне кофе, пожалуйста.",
+     "marked": "I_'d like_ a coffee, please."
     },
     {
      "en": "I'd love to come.",
-     "ru": "С удовольствием приду."
+     "ru": "С удовольствием приду.",
+     "marked": "I_'d love_ to come."
     },
     {
      "en": "I'd prefer to stay in tonight.",
-     "ru": "Сегодня я бы предпочёл остаться дома."
+     "ru": "Сегодня я бы предпочёл остаться дома.",
+     "marked": "I_'d prefer_ to stay in tonight."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu036d",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "D",
    "title": "wouldn't: отказывался",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "She wouldn't tell me her name.",
-     "ru": "Она не захотела говорить, как её зовут."
+     "ru": "Она не захотела говорить, как её зовут.",
+     "marked": "She _wouldn't tell_ me her name."
     },
     {
      "en": "The car wouldn't start this morning.",
-     "ru": "Утром машина не заводилась."
+     "ru": "Утром машина не заводилась.",
+     "marked": "The car _wouldn't start_ this morning."
     },
     {
      "en": "He wouldn't listen.",
-     "ru": "Он и слушать не хотел."
+     "ru": "Он и слушать не хотел.",
+     "marked": "He _wouldn't listen_."
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu036e",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "E",
    "title": "would: будущее в прошлом",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "He promised he would help.",
-     "ru": "Он обещал, что поможет."
+     "ru": "Он обещал, что поможет.",
+     "marked": "He _promised_ he _would help_."
     },
     {
      "en": "I knew she would say yes.",
-     "ru": "Я знал, что она согласится."
+     "ru": "Я знал, что она согласится.",
+     "marked": "I _knew_ she _would say_ yes."
     },
     {
      "en": "They said it would rain.",
-     "ru": "Сказали, что будет дождь."
+     "ru": "Сказали, что будет дождь.",
+     "marked": "They _said_ it _would rain_."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu036f",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "F",
    "title": "will и would: реально и воображаемо",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "I'll stay a bit longer.",
-     "ru": "Я побуду ещё немного."
+     "ru": "Я побуду ещё немного.",
+     "marked": "I_'ll stay_ a bit longer."
     },
     {
      "en": "I'd stay longer, but I have to go.",
-     "ru": "Я бы остался подольше, но мне пора."
+     "ru": "Я бы остался подольше, но мне пора.",
+     "marked": "I_'d stay_ longer, but I _have to go_."
     },
     {
      "en": "I'll call her. / I'd call her, but I don't have her number.",
-     "ru": "Позвоню ей. / Я бы позвонил, но у меня нет её номера."
+     "ru": "Позвоню ей. / Я бы позвонил, но у меня нет её номера.",
+     "marked": "I_'ll call_ her. / I_'d call_ her, but I _don't have_ her number."
     }
    ],
    "note": null,
@@ -263,6 +338,8 @@
   },
   {
    "id": "gu036g",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "G",
    "title": "would: что регулярно бывало",
    "level": "B1",
@@ -271,15 +348,18 @@
    "examples": [
     {
      "en": "When we were kids, we would go fishing every Sunday.",
-     "ru": "В детстве мы каждое воскресенье ходили на рыбалку."
+     "ru": "В детстве мы каждое воскресенье ходили на рыбалку.",
+     "marked": "When we _were_ kids, we _would go_ fishing every Sunday."
     },
     {
      "en": "My dad would read to me at night.",
-     "ru": "Папа читал мне по вечерам."
+     "ru": "Папа читал мне по вечерам.",
+     "marked": "My dad _would read_ to me at night."
     },
     {
      "en": "She would always bring us sweets.",
-     "ru": "Она всегда приносила нам конфеты."
+     "ru": "Она всегда приносила нам конфеты.",
+     "marked": "She _would_ always _bring_ us sweets."
     }
    ],
    "note": null,
@@ -303,6 +383,8 @@
   },
   {
    "id": "gu036h",
+   "kind": "card",
+   "topic": "gu036",
    "letter": "H",
    "title": "I wouldn't…: мягкий совет",
    "level": "B1",
@@ -311,15 +393,18 @@
    "examples": [
     {
      "en": "I wouldn't worry about it.",
-     "ru": "Я бы на твоём месте не переживал."
+     "ru": "Я бы на твоём месте не переживал.",
+     "marked": "I _wouldn't worry_ about it."
     },
     {
      "en": "I wouldn't say anything to her.",
-     "ru": "Я бы ей ничего не говорил."
+     "ru": "Я бы ей ничего не говорил.",
+     "marked": "I _wouldn't say_ anything to her."
     },
     {
      "en": "I wouldn't eat that if I were you.",
-     "ru": "Я бы на твоём месте это не ел."
+     "ru": "Я бы на твоём месте это не ел.",
+     "marked": "I _wouldn't eat_ that if I _were_ you."
     }
    ],
    "note": null,

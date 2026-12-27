@@ -6,9 +6,56 @@
  "en": "have something done",
  "section": "passive",
  "file": "06_passive/gu046_have_something_done.json",
+ "lesson": {
+  "id": "gu046",
+  "kind": "topic",
+  "title": "have / get something done",
+  "form": "have / get + вещь + третья форма",
+  "idea": "Делаю не сам: за меня делает мастер.",
+  "rows": [
+   {
+    "label": "мне сделали",
+    "card": "gu046a",
+    "en": "I had my hair cut yesterday.",
+    "marked": "I _had_ my hair _cut_ yesterday.",
+    "ru": "Вчера я подстригся (в парикмахерской)."
+   },
+   {
+    "label": "надо отдать",
+    "card": "gu046b",
+    "en": "I need to get my car fixed.",
+    "marked": "I _need to get_ my car _fixed_.",
+    "ru": "Мне нужно починить машину."
+   },
+   {
+    "label": "неприятность",
+    "card": "gu046c",
+    "en": "He had his phone stolen.",
+    "marked": "He _had_ his phone _stolen_.",
+    "ru": "У него украли телефон."
+   },
+   {
+    "label": "закажу",
+    "card": "gu046d",
+    "en": "I'll get it delivered.",
+    "marked": "I_'ll get_ it _delivered_.",
+    "ru": "Я закажу доставку."
+   }
+  ],
+  "trap": {
+   "text": "I cut my hair — сам себя.",
+   "text_marked": "I cut my hair — сам себя.",
+   "en": "I had my hair cut.",
+   "marked": "I _had_ my hair _cut_.",
+   "ru": "Меня подстригли."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu046.png"
+ },
  "cards": [
   {
    "id": "gu046a",
+   "kind": "card",
+   "topic": "gu046",
    "letter": "A",
    "title": "have something done: мне сделали",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I had my hair cut yesterday.",
-     "ru": "Вчера я подстригся (в парикмахерской)."
+     "ru": "Вчера я подстригся (в парикмахерской).",
+     "marked": "I _had_ my hair _cut_ yesterday."
     },
     {
      "en": "We're having the kitchen painted.",
-     "ru": "Нам красят кухню."
+     "ru": "Нам красят кухню.",
+     "marked": "We_'re having_ the kitchen _painted_."
     },
     {
      "en": "You should have your eyes tested.",
-     "ru": "Тебе стоит проверить зрение."
+     "ru": "Тебе стоит проверить зрение.",
+     "marked": "You _should have_ your eyes _tested_."
     }
    ],
    "note": "I cut my hair — сам. I had my hair cut — в парикмахерской.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu046b",
+   "kind": "card",
+   "topic": "gu046",
    "letter": "B",
    "title": "get something done: разговорно",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I need to get my car fixed.",
-     "ru": "Мне нужно починить машину."
+     "ru": "Мне нужно починить машину.",
+     "marked": "I _need to get_ my car _fixed_."
     },
     {
      "en": "Where did you get your nails done?",
-     "ru": "Где ты делала ногти?"
+     "ru": "Где ты делала ногти?",
+     "marked": "Where _did_ you _get_ your nails _done_?"
     },
     {
      "en": "We got the house cleaned before the party.",
-     "ru": "Перед вечеринкой мы заказали уборку дома."
+     "ru": "Перед вечеринкой мы заказали уборку дома.",
+     "marked": "We _got_ the house _cleaned_ before the party."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu046c",
+   "kind": "card",
+   "topic": "gu046",
    "letter": "C",
    "title": "have something done: случилось неприятное",
    "level": "B2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "He had his phone stolen.",
-     "ru": "У него украли телефон."
+     "ru": "У него украли телефон.",
+     "marked": "He _had_ his phone _stolen_."
     },
     {
      "en": "She had her bag taken at the station.",
-     "ru": "У неё на вокзале утащили сумку."
+     "ru": "У неё на вокзале утащили сумку.",
+     "marked": "She _had_ her bag _taken_ at the station."
     },
     {
      "en": "We had our flight cancelled.",
-     "ru": "Нам отменили рейс."
+     "ru": "Нам отменили рейс.",
+     "marked": "We _had_ our flight _cancelled_."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu046d",
+   "kind": "card",
+   "topic": "gu046",
    "letter": "D",
    "title": "Все времена: have / get в любой форме",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I'm having my teeth cleaned tomorrow.",
-     "ru": "Завтра у меня чистка зубов."
+     "ru": "Завтра у меня чистка зубов.",
+     "marked": "I_'m having_ my teeth _cleaned_ tomorrow."
     },
     {
      "en": "Have you had the car checked?",
-     "ru": "Ты проверил машину?"
+     "ru": "Ты проверил машину?",
+     "marked": "_Have_ you _had_ the car _checked_?"
     },
     {
      "en": "I'll get it delivered.",
-     "ru": "Я закажу доставку."
+     "ru": "Я закажу доставку.",
+     "marked": "I_'ll get_ it _delivered_."
     }
    ],
    "note": null,

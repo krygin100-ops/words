@@ -6,9 +6,56 @@
  "en": "will / going to",
  "section": "future",
  "file": "03_future/adv009_will_going_to.json",
+ "lesson": {
+  "id": "adv009",
+  "kind": "topic",
+  "title": "Углубление: will и going to",
+  "form": "will · going to",
+  "idea": "will нейтрально и официально, going to живее.",
+  "rows": [
+   {
+    "label": "объявление",
+    "card": "adv009a",
+    "en": "The museum will be closed on Monday.",
+    "marked": "The museum _will be closed_ [on Monday].",
+    "ru": "В понедельник музей будет закрыт."
+   },
+   {
+    "label": "если…, то",
+    "card": "adv009b",
+    "en": "If it rains, we'll stay in.",
+    "marked": "[If] it _rains_, we_'ll stay_ in.",
+    "ru": "Если пойдёт дождь, мы останемся дома."
+   },
+   {
+    "label": "в разговоре",
+    "card": "adv009c",
+    "en": "I'm going to start running.",
+    "marked": "I_'m going to start_ running.",
+    "ru": "Я начну бегать."
+   },
+   {
+    "label": "спорим",
+    "card": "adv009e",
+    "en": "I bet he'll forget.",
+    "marked": "I _bet_ he_'ll forget_.",
+    "ru": "Спорим, он забудет."
+   }
+  ],
+  "trap": {
+   "text": "Если вежливо предлагаешь помощь — will: I'll help you.",
+   "text_marked": "Если вежливо предлагаешь помощь — will: I'_ll help_ you.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv009.png"
+ },
  "cards": [
   {
    "id": "adv009a",
+   "kind": "card",
+   "topic": "adv009",
    "letter": "A",
    "title": "will в официальных объявлениях",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The museum will be closed on Monday.",
-     "ru": "В понедельник музей будет закрыт."
+     "ru": "В понедельник музей будет закрыт.",
+     "marked": "The museum _will be closed_ [on Monday]."
     },
     {
      "en": "Flight 207 will depart from gate 12.",
-     "ru": "Рейс 207 отправится от выхода 12."
+     "ru": "Рейс 207 отправится от выхода 12.",
+     "marked": "Flight 207 _will depart_ from gate 12."
     },
     {
      "en": "The new law will come into force in May.",
-     "ru": "Новый закон вступит в силу в мае."
+     "ru": "Новый закон вступит в силу в мае.",
+     "marked": "The new law _will come_ into force [in May]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv009b",
+   "kind": "card",
+   "topic": "adv009",
    "letter": "B",
    "title": "will в главной части условного",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "If you drop it, it'll break.",
-     "ru": "Если уронишь, разобьётся."
+     "ru": "Если уронишь, разобьётся.",
+     "marked": "[If] you _drop_ it, it_'ll break_."
     },
     {
      "en": "If we leave now, we'll catch the train.",
-     "ru": "Если выйдем сейчас, успеем на поезд."
+     "ru": "Если выйдем сейчас, успеем на поезд.",
+     "marked": "[If] we _leave_ [now], we_'ll catch_ the train."
     },
     {
      "en": "If it rains, we'll stay in.",
-     "ru": "Если пойдёт дождь, мы останемся дома."
+     "ru": "Если пойдёт дождь, мы останемся дома.",
+     "marked": "[If] it _rains_, we_'ll stay_ in."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv009c",
+   "kind": "card",
+   "topic": "adv009",
    "letter": "C",
    "title": "going to — неформально, will — нейтрально",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'm going to start running.",
-     "ru": "Я начну бегать."
+     "ru": "Я начну бегать.",
+     "marked": "I_'m going to start_ running."
     },
     {
      "en": "The company will open three new stores.",
-     "ru": "Компания откроет три новых магазина."
+     "ru": "Компания откроет три новых магазина.",
+     "marked": "The company _will open_ three new stores."
     },
     {
      "en": "We're going to need more chairs.",
-     "ru": "Нам понадобится больше стульев."
+     "ru": "Нам понадобится больше стульев.",
+     "marked": "We_'re going to need_ more chairs."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv009d",
+   "kind": "card",
+   "topic": "adv009",
    "letter": "D",
    "title": "will для уверенных выводов о настоящем",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "There's someone at the door. — That'll be Tom.",
-     "ru": "Кто-то пришёл. — Это, наверное, Том."
+     "ru": "Кто-то пришёл. — Это, наверное, Том.",
+     "marked": "There_'s_ someone at the door. — That_'ll be_ Tom."
     },
     {
      "en": "Don't call now, she'll be asleep.",
-     "ru": "Не звони сейчас, она наверняка спит."
+     "ru": "Не звони сейчас, она наверняка спит.",
+     "marked": "Don't call [now], she_'ll be_ asleep."
     },
     {
      "en": "You'll be tired after the trip.",
-     "ru": "Ты, должно быть, устал после поездки."
+     "ru": "Ты, должно быть, устал после поездки.",
+     "marked": "You_'ll be_ tired [after] the trip."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv009e",
+   "kind": "card",
+   "topic": "adv009",
    "letter": "E",
    "title": "I bet / I reckon / I expect + will",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I bet he'll forget.",
-     "ru": "Спорим, он забудет."
+     "ru": "Спорим, он забудет.",
+     "marked": "I _bet_ he_'ll forget_."
     },
     {
      "en": "I reckon it'll rain later.",
-     "ru": "По-моему, позже будет дождь."
+     "ru": "По-моему, позже будет дождь.",
+     "marked": "I _reckon_ it_'ll rain_ later."
     },
     {
      "en": "I expect they'll be late.",
-     "ru": "Думаю, они опоздают."
+     "ru": "Думаю, они опоздают.",
+     "marked": "I _expect_ they_'ll be_ late."
     }
    ],
    "note": null,

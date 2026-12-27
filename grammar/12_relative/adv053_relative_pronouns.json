@@ -6,9 +6,56 @@
  "en": "relative pronouns",
  "section": "relative",
  "file": "12_relative/adv053_relative_pronouns.json",
+ "lesson": {
+  "id": "adv053",
+  "kind": "topic",
+  "title": "Относительные местоимения",
+  "form": "that · which · whatever",
+  "idea": "Уточняем — that или which. Добавляем через запятую — только which.",
+  "rows": [
+   {
+    "label": "уточняю",
+    "card": "adv053a",
+    "en": "Is this the key that opens the door?",
+    "marked": "Is this the key [that] opens the door?",
+    "ru": "Это ключ от двери?"
+   },
+   {
+    "label": "человек",
+    "card": "adv053b",
+    "en": "She's the one who called.",
+    "marked": "She's the one [who] called.",
+    "ru": "Это она звонила."
+   },
+   {
+    "label": "что",
+    "card": "adv053d",
+    "en": "Tell me what happened.",
+    "marked": "Tell me [what] happened.",
+    "ru": "Расскажи, что случилось."
+   },
+   {
+    "label": "что угодно",
+    "card": "adv053e",
+    "en": "Sit wherever you like.",
+    "marked": "Sit [wherever] you like.",
+    "ru": "Садись куда хочешь."
+   }
+  ],
+  "trap": {
+   "text": "what не ставим после слова: не everything what.",
+   "text_marked": "what не ставим после слова: не everything what.",
+   "en": "everything that I know",
+   "marked": "everything [that] I know",
+   "ru": "всё, что я знаю"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv053.png"
+ },
  "cards": [
   {
    "id": "adv053a",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "A",
    "title": "that или which без запятых",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The car that I want is too expensive.",
-     "ru": "Машина, которую я хочу, слишком дорогая."
+     "ru": "Машина, которую я хочу, слишком дорогая.",
+     "marked": "The car [that] I want is too expensive."
     },
     {
      "en": "My car, which is ten years old, still runs well.",
-     "ru": "Моя машина, которой десять лет, всё ещё отлично ездит."
+     "ru": "Моя машина, которой десять лет, всё ещё отлично ездит.",
+     "marked": "My car, [which] is ten years old, still runs well."
     },
     {
      "en": "Is this the key that opens the door?",
-     "ru": "Это ключ от двери?"
+     "ru": "Это ключ от двери?",
+     "marked": "Is this the key [that] opens the door?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv053b",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "B",
    "title": "who или that о людях",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She's the one who called.",
-     "ru": "Это она звонила."
+     "ru": "Это она звонила.",
+     "marked": "She's the one [who] called."
     },
     {
      "en": "He's a guy that knows everybody.",
-     "ru": "Он парень, который всех знает."
+     "ru": "Он парень, который всех знает.",
+     "marked": "He's a guy [that] knows everybody."
     },
     {
      "en": "Anyone who wants to come is welcome.",
-     "ru": "Приходите все, кто хочет."
+     "ru": "Приходите все, кто хочет.",
+     "marked": "Anyone [who] wants to come is welcome."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv053c",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "C",
    "title": "who после местоимений",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Those who arrived late missed it.",
-     "ru": "Те, кто опоздал, это пропустили."
+     "ru": "Те, кто опоздал, это пропустили.",
+     "marked": "Those [who] arrived late missed it."
     },
     {
      "en": "Is there anyone who can help?",
-     "ru": "Кто-нибудь может помочь?"
+     "ru": "Кто-нибудь может помочь?",
+     "marked": "Is there anyone [who] can help?"
     },
     {
      "en": "Someone who knows the area should drive.",
-     "ru": "Пусть ведёт тот, кто знает район."
+     "ru": "Пусть ведёт тот, кто знает район.",
+     "marked": "Someone [who] knows the area should drive."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv053d",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "D",
    "title": "which или what",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He was late, which annoyed me.",
-     "ru": "Он опоздал, что меня разозлило."
+     "ru": "Он опоздал, что меня разозлило.",
+     "marked": "He was late, [which] annoyed me."
     },
     {
      "en": "What annoyed me was his attitude.",
-     "ru": "Меня разозлило его отношение."
+     "ru": "Меня разозлило его отношение.",
+     "marked": "[What] annoyed me was his attitude."
     },
     {
      "en": "Tell me what happened.",
-     "ru": "Расскажи, что случилось."
+     "ru": "Расскажи, что случилось.",
+     "marked": "Tell me [what] happened."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv053e",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "E",
    "title": "whatever, whoever, wherever",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Take whatever you want.",
-     "ru": "Бери всё, что хочешь."
+     "ru": "Бери всё, что хочешь.",
+     "marked": "Take [whatever] you want."
     },
     {
      "en": "Whoever gets there first wins.",
-     "ru": "Кто доберётся первым, тот и выиграл."
+     "ru": "Кто доберётся первым, тот и выиграл.",
+     "marked": "[Whoever] gets there first wins."
     },
     {
      "en": "Sit wherever you like.",
-     "ru": "Садись куда хочешь."
+     "ru": "Садись куда хочешь.",
+     "marked": "Sit [wherever] you like."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv053f",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "F",
    "title": "Whatever / no matter what",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Whatever happens, call me.",
-     "ru": "Что бы ни случилось, звони."
+     "ru": "Что бы ни случилось, звони.",
+     "marked": "[Whatever] happens, call me."
     },
     {
      "en": "No matter what you do, don't panic.",
-     "ru": "Что бы ты ни делал, не паникуй."
+     "ru": "Что бы ты ни делал, не паникуй.",
+     "marked": "[No matter what] you do, don't panic."
     },
     {
      "en": "Whoever calls, I'm not here.",
-     "ru": "Кто бы ни звонил, меня нет."
+     "ru": "Кто бы ни звонил, меня нет.",
+     "marked": "[Whoever] calls, I'm not here."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv053g",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "G",
    "title": "Придаточные в длинных предложениях",
    "level": "C1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "The man who sold us the car last year has moved.",
-     "ru": "Мужчина, который продал нам машину в прошлом году, переехал."
+     "ru": "Мужчина, который продал нам машину в прошлом году, переехал.",
+     "marked": "The man [who] sold us the car last year has moved."
     },
     {
      "en": "The idea that she came up with at the meeting was brilliant.",
-     "ru": "Идея, которую она придумала на совещании, была блестящей."
+     "ru": "Идея, которую она придумала на совещании, была блестящей.",
+     "marked": "The idea [that] she came up with at the meeting was brilliant."
     },
     {
      "en": "Everyone who signed up before Friday gets a discount.",
-     "ru": "Все, кто записался до пятницы, получают скидку."
+     "ru": "Все, кто записался до пятницы, получают скидку.",
+     "marked": "Everyone [who] signed up before Friday gets a discount."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv053h",
+   "kind": "card",
+   "topic": "adv053",
    "letter": "H",
    "title": "Два придаточных подряд",
    "level": "C1",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "The book that I read that you recommended was great.",
-     "ru": "Книга, которую ты посоветовал и которую я прочитал, отличная."
+     "ru": "Книга, которую ты посоветовал и которую я прочитал, отличная.",
+     "marked": "The book [that] I read [that] you recommended was great."
     },
     {
      "en": "I read the book you recommended. It was great.",
-     "ru": "Я прочитал книгу, которую ты посоветовал. Отличная."
+     "ru": "Я прочитал книгу, которую ты посоветовал. Отличная.",
+     "marked": "I read the book you recommended. It was great."
     },
     {
      "en": "The man who owns the shop that sells bikes is my uncle.",
-     "ru": "Владелец веломагазина — мой дядя."
+     "ru": "Владелец веломагазина — мой дядя.",
+     "marked": "The man [who] owns the shop [that] sells bikes is my uncle."
     }
    ],
    "note": null,

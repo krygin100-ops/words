@@ -6,9 +6,56 @@
  "en": "as if",
  "section": "conj",
  "file": "14_conjunctions/gu118_as_if.json",
+ "lesson": {
+  "id": "gu118",
+  "kind": "topic",
+  "title": "like, as if, as though",
+  "form": "look like · as if",
+  "idea": "Выглядит, звучит, будто…",
+  "rows": [
+   {
+    "label": "похоже",
+    "card": "gu118b",
+    "en": "It seems like nobody cares.",
+    "marked": "It seems [like] nobody cares.",
+    "ru": "Такое ощущение, что всем всё равно."
+   },
+   {
+    "label": "звучит",
+    "card": "gu118a",
+    "en": "It sounds as if they're arguing.",
+    "marked": "It sounds [as if] they're arguing.",
+    "ru": "Похоже, они ругаются."
+   },
+   {
+    "label": "а это не так",
+    "card": "gu118c",
+    "en": "He talks as if he were the boss.",
+    "marked": "He talks [as if] he were the boss.",
+    "ru": "Он говорит так, будто он начальник."
+   },
+   {
+    "label": "ещё чего",
+    "card": "gu118d",
+    "en": "Me, jealous? As if!",
+    "marked": "Me, jealous? [As if]!",
+    "ru": "Я — ревную? Ага, сейчас!"
+   }
+  ],
+  "trap": {
+   "text": "Нереально — глагол в прошедшем: as if he were the boss.",
+   "text_marked": "Нереально — глагол в прошедшем: [as if] he _were_ the boss.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu118.png"
+ },
  "cards": [
   {
    "id": "gu118a",
+   "kind": "card",
+   "topic": "gu118",
    "letter": "A",
    "title": "as if / as though: как будто",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You look as if you haven't slept.",
-     "ru": "Ты выглядишь так, будто не спал."
+     "ru": "Ты выглядишь так, будто не спал.",
+     "marked": "You look [as if] you haven't slept."
     },
     {
      "en": "It sounds as if they're arguing.",
-     "ru": "Похоже, они ругаются."
+     "ru": "Похоже, они ругаются.",
+     "marked": "It sounds [as if] they're arguing."
     },
     {
      "en": "I feel as though I'm getting sick.",
-     "ru": "Такое чувство, что я заболеваю."
+     "ru": "Такое чувство, что я заболеваю.",
+     "marked": "I feel [as though] I'm getting sick."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu118b",
+   "kind": "card",
+   "topic": "gu118",
    "letter": "B",
    "title": "like вместо as if в речи",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It looks like it's going to rain.",
-     "ru": "Похоже, будет дождь."
+     "ru": "Похоже, будет дождь.",
+     "marked": "It looks [like] it's going to rain."
     },
     {
      "en": "You sound like you have a cold.",
-     "ru": "По голосу похоже, что ты простыл."
+     "ru": "По голосу похоже, что ты простыл.",
+     "marked": "You sound [like] you have a cold."
     },
     {
      "en": "It seems like nobody cares.",
-     "ru": "Такое ощущение, что всем всё равно."
+     "ru": "Такое ощущение, что всем всё равно.",
+     "marked": "It seems [like] nobody cares."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu118c",
+   "kind": "card",
+   "topic": "gu118",
    "letter": "C",
    "title": "as if + прошедшее: не так на самом деле",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He talks as if he were the boss.",
-     "ru": "Он говорит так, будто он начальник."
+     "ru": "Он говорит так, будто он начальник.",
+     "marked": "He talks [as if] he were the boss."
     },
     {
      "en": "She acted as if nothing had happened.",
-     "ru": "Она вела себя так, будто ничего не случилось."
+     "ru": "Она вела себя так, будто ничего не случилось.",
+     "marked": "She acted [as if] nothing had happened."
     },
     {
      "en": "Don't treat me as if I were a child.",
-     "ru": "Не обращайся со мной как с ребёнком."
+     "ru": "Не обращайся со мной как с ребёнком.",
+     "marked": "Don't treat me [as if] I were a child."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu118d",
+   "kind": "card",
+   "topic": "gu118",
    "letter": "D",
    "title": "As if! — ещё чего",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "He thinks I'll say yes. As if!",
-     "ru": "Он думает, я соглашусь. Ещё чего!"
+     "ru": "Он думает, я соглашусь. Ещё чего!",
+     "marked": "He thinks I'll say yes. [As if]!"
     },
     {
      "en": "As if I'd ever do that!",
-     "ru": "Будто я бы такое сделал!"
+     "ru": "Будто я бы такое сделал!",
+     "marked": "[As if] I'd ever do that!"
     },
     {
      "en": "Me, jealous? As if!",
-     "ru": "Я — ревную? Ага, сейчас!"
+     "ru": "Я — ревную? Ага, сейчас!",
+     "marked": "Me, jealous? [As if]!"
     }
    ],
    "note": null,

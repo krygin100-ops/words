@@ -6,9 +6,56 @@
  "en": "past continuous / past simple",
  "section": "present",
  "file": "01_present/adv004_past_cont.json",
+ "lesson": {
+  "id": "adv004",
+  "kind": "topic",
+  "title": "Past Continuous и Past Simple",
+  "form": "was / were + -ing или прошедшее",
+  "idea": "Continuous рисует фон и временный период, Simple двигает события.",
+  "rows": [
+   {
+    "label": "период",
+    "card": "adv004a",
+    "en": "He was working nights that year.",
+    "marked": "He _was working_ nights [that year].",
+    "ru": "В тот год он работал по ночам."
+   },
+   {
+    "label": "менялось",
+    "card": "adv004b",
+    "en": "It was getting darker.",
+    "marked": "It _was getting_ darker.",
+    "ru": "Становилось темнее."
+   },
+   {
+    "label": "фон",
+    "card": "adv004c",
+    "en": "I was having a shower when the lights went out.",
+    "marked": "I _was having_ a shower [when] the lights _went_ out.",
+    "ru": "Я был в душе, когда погас свет."
+   },
+   {
+    "label": "повторялось",
+    "card": "adv004d",
+    "en": "We went swimming every morning.",
+    "marked": "We _went swimming_ [every morning].",
+    "ru": "Каждое утро мы ходили купаться."
+   }
+  ],
+  "trap": {
+   "text": "Просто повторялось — обычно Simple: We went there every day.",
+   "text_marked": "Просто повторялось — обычно Simple: We _went_ there [every day].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv004.png"
+ },
  "cards": [
   {
    "id": "adv004a",
+   "kind": "card",
+   "topic": "adv004",
    "letter": "A",
    "title": "Past Continuous о периоде в прошлом",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "At that time I was living with my aunt.",
-     "ru": "Тогда я жил у тёти."
+     "ru": "Тогда я жил у тёти.",
+     "marked": "At [that time] I _was living_ with my aunt."
     },
     {
      "en": "He was working nights that year.",
-     "ru": "В тот год он работал по ночам."
+     "ru": "В тот год он работал по ночам.",
+     "marked": "He _was working_ nights [that year]."
     },
     {
      "en": "We were saving for a house back then.",
-     "ru": "Тогда мы копили на дом."
+     "ru": "Тогда мы копили на дом.",
+     "marked": "We _were saving_ for a house back then."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv004b",
+   "kind": "card",
+   "topic": "adv004",
    "letter": "B",
    "title": "Постепенное изменение в прошлом",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It was getting darker.",
-     "ru": "Становилось темнее."
+     "ru": "Становилось темнее.",
+     "marked": "It _was getting_ darker."
     },
     {
      "en": "The noise was getting louder and louder.",
-     "ru": "Шум становился всё громче."
+     "ru": "Шум становился всё громче.",
+     "marked": "The noise _was getting_ louder and louder."
     },
     {
      "en": "Prices were rising every month.",
-     "ru": "Цены росли каждый месяц."
+     "ru": "Цены росли каждый месяц.",
+     "marked": "Prices _were rising_ [every month]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv004c",
+   "kind": "card",
+   "topic": "adv004",
    "letter": "C",
    "title": "as / while / when для фона",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "As I was leaving, the phone rang.",
-     "ru": "Когда я уже выходил, зазвонил телефон."
+     "ru": "Когда я уже выходил, зазвонил телефон.",
+     "marked": "As I was leaving, the phone rang."
     },
     {
      "en": "While she was talking, I checked my email.",
-     "ru": "Пока она говорила, я проверил почту."
+     "ru": "Пока она говорила, я проверил почту.",
+     "marked": "[While] she was talking, I _checked_ my email."
     },
     {
      "en": "I was having a shower when the lights went out.",
-     "ru": "Я был в душе, когда погас свет."
+     "ru": "Я был в душе, когда погас свет.",
+     "marked": "I _was having_ a shower [when] the lights _went_ out."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv004d",
+   "kind": "card",
+   "topic": "adv004",
    "letter": "D",
    "title": "Past Simple о повторах в законченном прошлом",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She visited her grandma every Sunday.",
-     "ru": "Она навещала бабушку каждое воскресенье."
+     "ru": "Она навещала бабушку каждое воскресенье.",
+     "marked": "She _visited_ her grandma [every Sunday]."
     },
     {
      "en": "We went swimming every morning.",
-     "ru": "Каждое утро мы ходили купаться."
+     "ru": "Каждое утро мы ходили купаться.",
+     "marked": "We _went swimming_ [every morning]."
     },
     {
      "en": "He wrote to her every week.",
-     "ru": "Он писал ей каждую неделю."
+     "ru": "Он писал ей каждую неделю.",
+     "marked": "He _wrote_ to her [every week]."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv004e",
+   "kind": "card",
+   "topic": "adv004",
    "letter": "E",
    "title": "Два действия в один период: Simple или Continuous",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "While she worked, I watched TV.",
-     "ru": "Пока она работала, я смотрел телевизор."
+     "ru": "Пока она работала, я смотрел телевизор.",
+     "marked": "[While] she _worked_, I _watched_ TV."
     },
     {
      "en": "While she was working, I was watching TV.",
-     "ru": "То же, с акцентом на процесс."
+     "ru": "То же, с акцентом на процесс.",
+     "marked": "[While] she was working, I _was watching_ TV."
     },
     {
      "en": "I got up, got dressed and left. (только Simple — одно за другим)",
-     "ru": "Я встал, оделся и ушёл."
+     "ru": "Я встал, оделся и ушёл.",
+     "marked": "I _got_ up, _got dressed_ and left. (только Simple — одно за другим)"
     }
    ],
    "note": null,

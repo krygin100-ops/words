@@ -6,9 +6,56 @@
  "en": "I have been doing",
  "section": "perfect",
  "file": "02_perfect/gu009_present_perfect_continuous.json",
+ "lesson": {
+  "id": "gu009",
+  "kind": "topic",
+  "title": "Present Perfect Continuous: делал и только что / до сих пор",
+  "form": "have / has been + -ing",
+  "idea": "Действие тянулось какое-то время: до сих пор или только что кончилось.",
+  "rows": [
+   {
+    "label": "до сих пор",
+    "card": "gu009b",
+    "en": "I've been waiting for an hour.",
+    "marked": "I_'ve been waiting_ [for an hour].",
+    "ru": "Я жду уже час."
+   },
+   {
+    "label": "видны следы",
+    "card": "gu009a",
+    "en": "It's been raining. The streets are wet.",
+    "marked": "It_'s been raining_. The streets _are_ wet.",
+    "ru": "Шёл дождь. Улицы мокрые."
+   },
+   {
+    "label": "повторялось",
+    "card": "gu009c",
+    "en": "She's been calling me all week.",
+    "marked": "She_'s been calling_ me [all week].",
+    "ru": "Она звонит мне всю неделю."
+   },
+   {
+    "label": "вопрос",
+    "card": "gu009d",
+    "en": "What have you been doing?",
+    "marked": "What _have_ you _been doing_?",
+    "ru": "Чем ты занимался?"
+   }
+  ],
+  "trap": {
+   "text": "know, have, want и тут без -ing.",
+   "text_marked": "know, have, want и тут без -ing.",
+   "en": "I've known her for years.",
+   "marked": "I_'ve known_ her [for years].",
+   "ru": "Я знаю её много лет."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu009.png"
+ },
  "cards": [
   {
    "id": "gu009a",
+   "kind": "card",
+   "topic": "gu009",
    "letter": "A",
    "title": "Длилось и только что закончилось: видны следы",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You're out of breath. Have you been running?",
-     "ru": "Ты запыхался. Бегал?"
+     "ru": "Ты запыхался. Бегал?",
+     "marked": "You_'re_ out of breath. _Have_ you _been running_?"
     },
     {
      "en": "Her eyes are red — she's been crying.",
-     "ru": "У неё красные глаза — она плакала."
+     "ru": "У неё красные глаза — она плакала.",
+     "marked": "Her eyes _are_ red — she_'s been crying_."
     },
     {
      "en": "It's been raining. The streets are wet.",
-     "ru": "Шёл дождь. Улицы мокрые."
+     "ru": "Шёл дождь. Улицы мокрые.",
+     "marked": "It_'s been raining_. The streets _are_ wet."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu009b",
+   "kind": "card",
+   "topic": "gu009",
    "letter": "B",
    "title": "Длится до сих пор: как долго",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I've been waiting for an hour.",
-     "ru": "Я жду уже час."
+     "ru": "Я жду уже час.",
+     "marked": "I_'ve been waiting_ [for an hour]."
     },
     {
      "en": "How long have you been learning English?",
-     "ru": "Сколько ты уже учишь английский?"
+     "ru": "Сколько ты уже учишь английский?",
+     "marked": "[How long] _have_ you _been learning_ English?"
     },
     {
      "en": "She's been working here since 2019.",
-     "ru": "Она работает здесь с 2019 года."
+     "ru": "Она работает здесь с 2019 года.",
+     "marked": "She_'s been working_ here [since 2019]."
     }
    ],
    "note": "По-русски «жду уже час» — настоящее время, по-английски только I've been waiting.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu009c",
+   "kind": "card",
+   "topic": "gu009",
    "letter": "C",
    "title": "Повторялось в этот период",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "She's been calling me all week.",
-     "ru": "Она звонит мне всю неделю."
+     "ru": "Она звонит мне всю неделю.",
+     "marked": "She_'s been calling_ me [all week]."
     },
     {
      "en": "I've been going to the gym a lot recently.",
-     "ru": "Последнее время я часто хожу в зал."
+     "ru": "Последнее время я часто хожу в зал.",
+     "marked": "I_'ve been going_ to the gym a lot [recently]."
     },
     {
      "en": "They've been arguing a lot lately.",
-     "ru": "Последнее время они часто ссорятся."
+     "ru": "Последнее время они часто ссорятся.",
+     "marked": "They_'ve been arguing_ a lot [lately]."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu009d",
+   "kind": "card",
+   "topic": "gu009",
    "letter": "D",
    "title": "Образование и вопросы",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "I haven't been feeling well.",
-     "ru": "Я неважно себя чувствую."
+     "ru": "Я неважно себя чувствую.",
+     "marked": "I _haven't been feeling_ well."
     },
     {
      "en": "What have you been doing?",
-     "ru": "Чем ты занимался?"
+     "ru": "Чем ты занимался?",
+     "marked": "What _have_ you _been doing_?"
     },
     {
      "en": "Has it been snowing all night?",
-     "ru": "Снег шёл всю ночь?"
+     "ru": "Снег шёл всю ночь?",
+     "marked": "_Has_ it _been snowing_ [all night]?"
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu009e",
+   "kind": "card",
+   "topic": "gu009",
    "letter": "E",
    "title": "Глаголы состояния — без Continuous",
    "level": "B1",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "I've known her for ten years.",
-     "ru": "Я знаю её десять лет."
+     "ru": "Я знаю её десять лет.",
+     "marked": "I_'ve known_ her [for ten years]."
     },
     {
      "en": "We've had this car since 2015.",
-     "ru": "У нас эта машина с 2015 года."
+     "ru": "У нас эта машина с 2015 года.",
+     "marked": "We_'ve had_ this car [since 2015]."
     },
     {
      "en": "I've always wanted to go to Iceland.",
-     "ru": "Мне всегда хотелось съездить в Исландию."
+     "ru": "Мне всегда хотелось съездить в Исландию.",
+     "marked": "I_'ve_ [always] _wanted_ to go to Iceland."
     }
    ],
    "note": null,

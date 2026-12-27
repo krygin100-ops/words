@@ -6,9 +6,56 @@
  "en": "present for future",
  "section": "future",
  "file": "03_future/adv010_present_for_future.json",
+ "lesson": {
+  "id": "adv010",
+  "kind": "topic",
+  "title": "Углубление: настоящие о будущем",
+  "form": "I start on Monday · What if it rains?",
+  "idea": "О будущем говорят и настоящим: график, hope, what if.",
+  "rows": [
+   {
+    "label": "график",
+    "card": "adv010a",
+    "en": "We fly out on the 15th.",
+    "marked": "We _fly_ out [on the 15th].",
+    "ru": "Мы улетаем 15-го."
+   },
+   {
+    "label": "договорились",
+    "card": "adv010b",
+    "en": "I'm seeing Max tonight.",
+    "marked": "I_'m seeing_ Max [tonight].",
+    "ru": "Вечером я встречаюсь с Максом."
+   },
+   {
+    "label": "а если",
+    "card": "adv010c",
+    "en": "What if they don't come?",
+    "marked": "What [if] they _don't come_?",
+    "ru": "А что, если они не придут?"
+   },
+   {
+    "label": "по плану",
+    "card": "adv010d",
+    "en": "The baby is due in March.",
+    "marked": "The baby _is due_ [in March].",
+    "ru": "Ребёнок должен родиться в марте."
+   }
+  ],
+  "trap": {
+   "text": "Что от тебя не зависит, не ставим в Continuous: ✗ It's raining tomorrow.",
+   "text_marked": "Что от тебя не зависит, не ставим в Continuous: ✗ It's raining tomorrow.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv010.png"
+ },
  "cards": [
   {
    "id": "adv010a",
+   "kind": "card",
+   "topic": "adv010",
    "letter": "A",
    "title": "Present Simple о личном графике",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I start my new job on Monday.",
-     "ru": "В понедельник я выхожу на новую работу."
+     "ru": "В понедельник я выхожу на новую работу.",
+     "marked": "I _start_ my new job [on Monday]."
     },
     {
      "en": "We fly out on the 15th.",
-     "ru": "Мы улетаем 15-го."
+     "ru": "Мы улетаем 15-го.",
+     "marked": "We _fly_ out [on the 15th]."
     },
     {
      "en": "My exams finish next week.",
-     "ru": "Мои экзамены заканчиваются на следующей неделе."
+     "ru": "Мои экзамены заканчиваются на следующей неделе.",
+     "marked": "My exams _finish_ [next week]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv010b",
+   "kind": "card",
+   "topic": "adv010",
    "letter": "B",
    "title": "Continuous или going to: почти одно и то же",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm seeing Max tonight. (договорились)",
-     "ru": "Вечером я встречаюсь с Максом."
+     "ru": "Вечером я встречаюсь с Максом.",
+     "marked": "I_'m seeing_ Max [tonight]. (договорились)"
     },
     {
      "en": "I'm going to see Max tonight. (собираюсь)",
-     "ru": "Вечером я увижусь с Максом."
+     "ru": "Вечером я увижусь с Максом.",
+     "marked": "I_'m going to see_ Max [tonight]. (собираюсь)"
     },
     {
      "en": "I'm going to clean the flat. (не I'm cleaning — ни с кем не договаривался)",
-     "ru": "Я буду убирать квартиру."
+     "ru": "Я буду убирать квартиру.",
+     "marked": "I_'m going to clean_ the flat. (не I'm cleaning — ни с кем не договаривался)"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv010c",
+   "kind": "card",
+   "topic": "adv010",
    "letter": "C",
    "title": "I hope / what if + Present Simple",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I hope you feel better soon.",
-     "ru": "Надеюсь, тебе скоро станет лучше."
+     "ru": "Надеюсь, тебе скоро станет лучше.",
+     "marked": "I _hope_ you _feel better_ [soon]."
     },
     {
      "en": "What if they don't come?",
-     "ru": "А что, если они не придут?"
+     "ru": "А что, если они не придут?",
+     "marked": "What [if] they _don't come_?"
     },
     {
      "en": "Suppose you lose your job — what will you do?",
-     "ru": "Допустим, ты потеряешь работу — что будешь делать?"
+     "ru": "Допустим, ты потеряешь работу — что будешь делать?",
+     "marked": "Suppose you _lose_ your job — what _will_ you _do_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv010d",
+   "kind": "card",
+   "topic": "adv010",
    "letter": "D",
    "title": "be due to: ожидается по плану",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The train is due to arrive at 6:40.",
-     "ru": "Поезд должен прибыть в 6:40."
+     "ru": "Поезд должен прибыть в 6:40.",
+     "marked": "The train _is due to arrive_ [at 6:40]."
     },
     {
      "en": "The baby is due in March.",
-     "ru": "Ребёнок должен родиться в марте."
+     "ru": "Ребёнок должен родиться в марте.",
+     "marked": "The baby _is due_ [in March]."
     },
     {
      "en": "The report is due on Friday.",
-     "ru": "Отчёт нужно сдать в пятницу."
+     "ru": "Отчёт нужно сдать в пятницу.",
+     "marked": "The report _is due_ [on Friday]."
     }
    ],
    "note": null,

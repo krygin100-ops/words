@@ -6,9 +6,56 @@
  "en": "I have done / I did (1)",
  "section": "perfect",
  "file": "02_perfect/gu013_pp_vs_past_1.json",
+ "lesson": {
+  "id": "gu013",
+  "kind": "topic",
+  "title": "Present Perfect или Past Simple (1)",
+  "form": "have done · did",
+  "idea": "Perfect связан с сейчас. Past Simple — отдельная история из прошлого.",
+  "rows": [
+   {
+    "label": "до сих пор",
+    "card": "gu013a",
+    "en": "I've lost my wallet.",
+    "marked": "I_'ve lost_ my wallet.",
+    "ru": "Я потерял кошелёк."
+   },
+   {
+    "label": "уже нашёл",
+    "card": "gu013a",
+    "en": "I lost my wallet last week, but I found it.",
+    "marked": "I _lost_ my wallet [last week], but I _found_ it.",
+    "ru": "На прошлой неделе я потерял кошелёк, но нашёл."
+   },
+   {
+    "label": "время названо",
+    "card": "gu013c",
+    "en": "I saw him yesterday.",
+    "marked": "I _saw_ him [yesterday].",
+    "ru": "Я видел его вчера."
+   },
+   {
+    "label": "человека нет",
+    "card": "gu013d",
+    "en": "Mozart wrote over 600 pieces.",
+    "marked": "Mozart _wrote_ over 600 pieces.",
+    "ru": "Моцарт написал больше 600 произведений."
+   }
+  ],
+  "trap": {
+   "text": "Новость — Perfect, подробности — Past: I've hurt my hand. I fell.",
+   "text_marked": "Новость — Perfect, подробности — Past: I_'ve hurt_ my hand. I _fell_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu013.png"
+ },
  "cards": [
   {
    "id": "gu013a",
+   "kind": "card",
+   "topic": "gu013",
    "letter": "A",
    "title": "Связь с сейчас или законченное прошлое",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've lost my wallet. (до сих пор нет)",
-     "ru": "Я потерял кошелёк."
+     "ru": "Я потерял кошелёк.",
+     "marked": "I_'ve lost_ my wallet. (до сих пор нет)"
     },
     {
      "en": "I lost my wallet last week, but I found it.",
-     "ru": "На прошлой неделе я потерял кошелёк, но нашёл."
+     "ru": "На прошлой неделе я потерял кошелёк, но нашёл.",
+     "marked": "I _lost_ my wallet [last week], but I _found_ it."
     },
     {
      "en": "He's cut his hair. / He cut his hair yesterday.",
-     "ru": "Он подстригся. / Он подстригся вчера."
+     "ru": "Он подстригся. / Он подстригся вчера.",
+     "marked": "He_'s cut_ his hair. / He _cut_ his hair [yesterday]."
     }
    ],
    "note": null,
@@ -54,6 +104,8 @@
   },
   {
    "id": "gu013b",
+   "kind": "card",
+   "topic": "gu013",
    "letter": "B",
    "title": "Новость — Perfect, подробности — Past",
    "level": "B1",
@@ -62,15 +114,18 @@
    "examples": [
     {
      "en": "I've hurt my hand. — How did you do that? — I fell off my bike.",
-     "ru": "Я повредил руку. — Как? — Упал с велосипеда."
+     "ru": "Я повредил руку. — Как? — Упал с велосипеда.",
+     "marked": "I_'ve hurt_ my hand. — How _did_ you _do_ that? — I _fell_ off my bike."
     },
     {
      "en": "Have you heard? Anna's had a baby. She was born on Sunday.",
-     "ru": "Слышал? Анна родила. Девочка родилась в воскресенье."
+     "ru": "Слышал? Анна родила. Девочка родилась в воскресенье.",
+     "marked": "_Have_ you _heard_? Anna's _had_ a baby. She _was born_ [on Sunday]."
     },
     {
      "en": "The police have arrested a man. They caught him at the airport.",
-     "ru": "Полиция арестовала мужчину. Его поймали в аэропорту."
+     "ru": "Полиция арестовала мужчину. Его поймали в аэропорту.",
+     "marked": "The police _have arrested_ a man. They _caught_ him at the airport."
     }
    ],
    "note": null,
@@ -94,6 +149,8 @@
   },
   {
    "id": "gu013c",
+   "kind": "card",
+   "topic": "gu013",
    "letter": "C",
    "title": "Точное время — только Past Simple",
    "level": "A2",
@@ -102,15 +159,18 @@
    "examples": [
     {
      "en": "I saw him yesterday.",
-     "ru": "Я видел его вчера."
+     "ru": "Я видел его вчера.",
+     "marked": "I _saw_ him [yesterday]."
     },
     {
      "en": "They got married in 2012.",
-     "ru": "Они поженились в 2012 году."
+     "ru": "Они поженились в 2012 году.",
+     "marked": "They _got married_ [in 2012]."
     },
     {
      "en": "When did you arrive?",
-     "ru": "Когда ты приехал?"
+     "ru": "Когда ты приехал?",
+     "marked": "[When] _did_ you _arrive_?"
     }
    ],
    "note": "Ошибка: I've seen him yesterday. When have you arrived?",
@@ -134,6 +194,8 @@
   },
   {
    "id": "gu013d",
+   "kind": "card",
+   "topic": "gu013",
    "letter": "D",
    "title": "Человек или период уже в прошлом",
    "level": "B1",
@@ -142,15 +204,18 @@
    "examples": [
     {
      "en": "Mozart wrote over 600 pieces.",
-     "ru": "Моцарт написал больше 600 произведений."
+     "ru": "Моцарт написал больше 600 произведений.",
+     "marked": "Mozart _wrote_ over 600 pieces."
     },
     {
      "en": "Have you ever been to Italy? / Did you go to Italy last summer?",
-     "ru": "Ты бывал в Италии? / Ты ездил в Италию прошлым летом?"
+     "ru": "Ты бывал в Италии? / Ты ездил в Италию прошлым летом?",
+     "marked": "_Have_ you [ever] _been_ to Italy? / _Did_ you _go_ to Italy [last summer]?"
     },
     {
      "en": "My grandmother was a teacher.",
-     "ru": "Моя бабушка была учительницей."
+     "ru": "Моя бабушка была учительницей.",
+     "marked": "My grandmother _was_ a teacher."
     }
    ],
    "note": null,

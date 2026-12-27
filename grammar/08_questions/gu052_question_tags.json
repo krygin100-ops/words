@@ -6,9 +6,56 @@
  "en": "question tags",
  "section": "questions",
  "file": "08_questions/gu052_question_tags.json",
+ "lesson": {
+  "id": "gu052",
+  "kind": "topic",
+  "title": "Разделительные вопросы",
+  "form": "фраза, + хвостик наоборот",
+  "idea": "«Да?», «правда?»: плюс во фразе — минус в хвосте.",
+  "rows": [
+   {
+    "label": "правда ведь?",
+    "card": "gu052a",
+    "en": "You live here, don't you?",
+    "marked": "You _live_ here, _don't_ you?",
+    "ru": "Ты ведь здесь живёшь?"
+   },
+   {
+    "label": "ведь не?",
+    "card": "gu052b",
+    "en": "It isn't far, is it?",
+    "marked": "It _isn't_ far, _is_ it?",
+    "ru": "Это недалеко, да?"
+   },
+   {
+    "label": "пойдём, а?",
+    "card": "gu052d",
+    "en": "Let's go, shall we?",
+    "marked": "Let's go, _shall_ we?",
+    "ru": "Пойдём, а?"
+   },
+   {
+    "label": "просьба",
+    "card": "gu052e",
+    "en": "You haven't seen my keys, have you?",
+    "marked": "You _haven't seen_ my keys, _have_ you?",
+    "ru": "Ты не видел мои ключи?"
+   }
+  ],
+  "trap": {
+   "text": "Хвост берёт глагол из фразы: You live here, don't you?",
+   "text_marked": "Хвост берёт глагол из фразы: You _live_ here, _don't_ you?",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu052.png"
+ },
  "cards": [
   {
    "id": "gu052a",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "A",
    "title": "Хвостик: утверждение + отрицательный вопрос",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's cold today, isn't it?",
-     "ru": "Сегодня холодно, да?"
+     "ru": "Сегодня холодно, да?",
+     "marked": "It_'s_ cold today, _isn't_ it?"
     },
     {
      "en": "You live here, don't you?",
-     "ru": "Ты ведь здесь живёшь?"
+     "ru": "Ты ведь здесь живёшь?",
+     "marked": "You _live_ here, _don't_ you?"
     },
     {
      "en": "She's finished, hasn't she?",
-     "ru": "Она закончила, да?"
+     "ru": "Она закончила, да?",
+     "marked": "She_'s finished_, _hasn't_ she?"
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu052b",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "B",
    "title": "Отрицание + положительный хвостик",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "You don't smoke, do you?",
-     "ru": "Ты ведь не куришь?"
+     "ru": "Ты ведь не куришь?",
+     "marked": "You don't smoke, _do_ you?"
     },
     {
      "en": "It isn't far, is it?",
-     "ru": "Это недалеко, да?"
+     "ru": "Это недалеко, да?",
+     "marked": "It _isn't_ far, _is_ it?"
     },
     {
      "en": "They haven't arrived, have they?",
-     "ru": "Они ещё не приехали, да?"
+     "ru": "Они ещё не приехали, да?",
+     "marked": "They _haven't arrived_, _have_ they?"
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu052c",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "C",
    "title": "Интонация хвостика",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "Nice day, isn't it? ↘",
-     "ru": "Хороший денёк, правда?"
+     "ru": "Хороший денёк, правда?",
+     "marked": "Nice day, _isn't_ it? ↘"
     },
     {
      "en": "You're not leaving, are you? ↗",
-     "ru": "Ты же не уходишь?"
+     "ru": "Ты же не уходишь?",
+     "marked": "You're not leaving, _are_ you? ↗"
     },
     {
      "en": "You've met Tom, haven't you? ↗",
-     "ru": "Ты ведь знаком с Томом?"
+     "ru": "Ты ведь знаком с Томом?",
+     "marked": "You_'ve met_ Tom, _haven't_ you? ↗"
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu052d",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "D",
    "title": "Особые хвостики",
    "level": "B2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I'm late, aren't I?",
-     "ru": "Я опоздал, да?"
+     "ru": "Я опоздал, да?",
+     "marked": "I_'m_ late, _aren't_ I?"
     },
     {
      "en": "Let's go, shall we?",
-     "ru": "Пойдём, а?"
+     "ru": "Пойдём, а?",
+     "marked": "Let's go, _shall_ we?"
     },
     {
      "en": "Nobody called, did they?",
-     "ru": "Никто не звонил?"
+     "ru": "Никто не звонил?",
+     "marked": "Nobody _called_, _did_ they?"
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu052e",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "E",
    "title": "Просьба с хвостиком",
    "level": "B2",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "You couldn't lend me $10, could you?",
-     "ru": "Ты не одолжишь мне 10 долларов?"
+     "ru": "Ты не одолжишь мне 10 долларов?",
+     "marked": "You _couldn't lend_ me $10, _could_ you?"
     },
     {
      "en": "You haven't seen my keys, have you?",
-     "ru": "Ты не видел мои ключи?"
+     "ru": "Ты не видел мои ключи?",
+     "marked": "You _haven't seen_ my keys, _have_ you?"
     },
     {
      "en": "You don't know where she is, do you?",
-     "ru": "Ты не знаешь, где она?"
+     "ru": "Ты не знаешь, где она?",
+     "marked": "You don't know where she _is_, _do_ you?"
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu052f",
+   "kind": "card",
+   "topic": "gu052",
    "letter": "F",
    "title": "Хвостик с there и ответ на него",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "There's a lot of traffic today, isn't there?",
-     "ru": "Сегодня много машин, правда?"
+     "ru": "Сегодня много машин, правда?",
+     "marked": "There_'s_ a lot of traffic today, _isn't_ there?"
     },
     {
      "en": "You're not going out, are you? — No.",
-     "ru": "Ты ведь никуда не идёшь? — Да, не иду."
+     "ru": "Ты ведь никуда не идёшь? — Да, не иду.",
+     "marked": "You're not going out, _are_ you? — No."
     },
     {
      "en": "There won't be a problem, will there?",
-     "ru": "Проблем ведь не будет?"
+     "ru": "Проблем ведь не будет?",
+     "marked": "There _won't be_ a problem, _will_ there?"
     }
    ],
    "note": null,

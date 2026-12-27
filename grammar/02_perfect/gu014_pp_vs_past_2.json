@@ -6,9 +6,56 @@
  "en": "I have done / I did (2)",
  "section": "perfect",
  "file": "02_perfect/gu014_pp_vs_past_2.json",
+ "lesson": {
+  "id": "gu014",
+  "kind": "topic",
+  "title": "Present Perfect или Past Simple (2)",
+  "form": "have done · did",
+  "idea": "Смотри на период: он ещё идёт или уже закрыт?",
+  "rows": [
+   {
+    "label": "ещё идёт",
+    "card": "gu014a",
+    "en": "I've had two coffees this morning.",
+    "marked": "I_'ve had_ two coffees [this morning].",
+    "ru": "Сегодня утром я выпил два кофе."
+   },
+   {
+    "label": "закрыт",
+    "card": "gu014a",
+    "en": "I had two coffees this morning.",
+    "marked": "I _had_ two coffees [this morning].",
+    "ru": "Утром я выпил два кофе."
+   },
+   {
+    "label": "работает там",
+    "card": "gu014b",
+    "en": "He's worked at the bank for 20 years.",
+    "marked": "He_'s worked_ at the bank [for 20 years].",
+    "ru": "Он 20 лет работает в банке."
+   },
+   {
+    "label": "когда?",
+    "card": "gu014d",
+    "en": "When did she leave?",
+    "marked": "[When] _did_ she _leave_?",
+    "ru": "Когда она ушла?"
+   }
+  ],
+  "trap": {
+   "text": "С When всегда Past Simple.",
+   "text_marked": "С When всегда Past Simple.",
+   "en": "When did you buy it?",
+   "marked": "[When] _did_ you _buy_ it?",
+   "ru": "Когда ты это купил?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu014.png"
+ },
  "cards": [
   {
    "id": "gu014a",
+   "kind": "card",
+   "topic": "gu014",
    "letter": "A",
    "title": "today, this morning: открыт или закрыт период",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I've had two coffees this morning. (сейчас 10 утра)",
-     "ru": "Сегодня утром я выпил два кофе."
+     "ru": "Сегодня утром я выпил два кофе.",
+     "marked": "I_'ve had_ two coffees [this morning]. (сейчас 10 утра)"
     },
     {
      "en": "I had two coffees this morning. (сейчас вечер)",
-     "ru": "Утром я выпил два кофе."
+     "ru": "Утром я выпил два кофе.",
+     "marked": "I _had_ two coffees [this morning]. (сейчас вечер)"
     },
     {
      "en": "Have you seen Kate today?",
-     "ru": "Ты видел Кейт сегодня?"
+     "ru": "Ты видел Кейт сегодня?",
+     "marked": "_Have_ you _seen_ Kate [today]?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu014b",
+   "kind": "card",
+   "topic": "gu014",
    "letter": "B",
    "title": "Живу до сих пор или жил раньше",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "He's worked at the bank for 20 years.",
-     "ru": "Он 20 лет работает в банке."
+     "ru": "Он 20 лет работает в банке.",
+     "marked": "He_'s worked_ at the bank [for 20 years]."
     },
     {
      "en": "He worked at the bank for 20 years before he retired.",
-     "ru": "Он проработал в банке 20 лет до пенсии."
+     "ru": "Он проработал в банке 20 лет до пенсии.",
+     "marked": "He _worked_ at the bank [for 20 years] [before] he _retired_."
     },
     {
      "en": "We've been friends since school. / We were friends at school.",
-     "ru": "Мы дружим со школы. / Мы дружили в школе."
+     "ru": "Мы дружим со школы. / Мы дружили в школе.",
+     "marked": "We_'ve been_ friends [since school]. / We _were_ friends at school."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu014c",
+   "kind": "card",
+   "topic": "gu014",
    "letter": "C",
    "title": "Американская норма: Did you eat yet?",
    "level": "B1",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "I just saw her. = I've just seen her.",
-     "ru": "Я только что её видел."
+     "ru": "Я только что её видел.",
+     "marked": "I [just] _saw_ her. = I_'ve_ [just] _seen_ her."
     },
     {
      "en": "Did you eat yet? = Have you eaten yet?",
-     "ru": "Ты уже поел?"
+     "ru": "Ты уже поел?",
+     "marked": "_Did_ you _eat_ [yet]? = _Have_ you _eaten_ [yet]?"
     },
     {
      "en": "I already told you. = I've already told you.",
-     "ru": "Я тебе уже сказал."
+     "ru": "Я тебе уже сказал.",
+     "marked": "I [already] _told_ you. = I_'ve_ [already] _told_ you."
     }
    ],
    "note": "Это касается только just, already, yet. Опыт (ever / never) и «уже час» в США тоже Perfect.",
@@ -117,6 +177,8 @@
   },
   {
    "id": "gu014d",
+   "kind": "card",
+   "topic": "gu014",
    "letter": "D",
    "title": "Вопрос When…? — всегда Past",
    "level": "A2",
@@ -125,15 +187,18 @@
    "examples": [
     {
      "en": "When did you buy it?",
-     "ru": "Когда ты это купил?"
+     "ru": "Когда ты это купил?",
+     "marked": "[When] _did_ you _buy_ it?"
     },
     {
      "en": "When did she leave?",
-     "ru": "Когда она ушла?"
+     "ru": "Когда она ушла?",
+     "marked": "[When] _did_ she _leave_?"
     },
     {
      "en": "What time did the film start?",
-     "ru": "Во сколько начался фильм?"
+     "ru": "Во сколько начался фильм?",
+     "marked": "What time _did_ the film _start_?"
     }
    ],
    "note": null,
@@ -157,6 +222,8 @@
   },
   {
    "id": "gu014e",
+   "kind": "card",
+   "topic": "gu014",
    "letter": "E",
    "title": "It's been a great evening: итог, пока не разошлись",
    "level": "B1",
@@ -165,15 +232,18 @@
    "examples": [
     {
      "en": "It's been a long day. I'm going to bed.",
-     "ru": "День был долгий. Я спать."
+     "ru": "День был долгий. Я спать.",
+     "marked": "It_'s been_ a long day. I_'m going_ to bed."
     },
     {
      "en": "It's been great talking to you.",
-     "ru": "Было здорово с тобой поболтать."
+     "ru": "Было здорово с тобой поболтать.",
+     "marked": "It_'s been_ great talking to you."
     },
     {
      "en": "It was a great evening, wasn't it?",
-     "ru": "Отличный тогда был вечер, правда?"
+     "ru": "Отличный тогда был вечер, правда?",
+     "marked": "It _was_ a great evening, _wasn't_ it?"
     }
    ],
    "note": null,

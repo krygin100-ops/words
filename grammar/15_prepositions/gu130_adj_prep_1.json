@@ -6,9 +6,56 @@
  "en": "adjective + preposition (1)",
  "section": "preps",
  "file": "15_prepositions/gu130_adj_prep_1.json",
+ "lesson": {
+  "id": "gu130",
+  "kind": "topic",
+  "title": "Прилагательное + предлог (1)",
+  "form": "nice to · angry with · good at",
+  "idea": "К человеку, о чём, в чём: предлог даёт прилагательное.",
+  "rows": [
+   {
+    "label": "ко мне",
+    "card": "gu130a",
+    "en": "She's always nice to me.",
+    "marked": "She's always nice [to] me.",
+    "ru": "Она всегда со мной мила."
+   },
+   {
+    "label": "на меня",
+    "card": "gu130c",
+    "en": "She's angry with me.",
+    "marked": "She's angry [with] me.",
+    "ru": "Она на меня злится."
+   },
+   {
+    "label": "в чём",
+    "card": "gu130d",
+    "en": "She's good at maths.",
+    "marked": "She's good [at] maths.",
+    "ru": "Она хороша в математике."
+   },
+   {
+    "label": "надоело",
+    "card": "gu130e",
+    "en": "I'm fed up with this weather.",
+    "marked": "I'm fed [up with] this weather.",
+    "ru": "Мне надоела эта погода."
+   }
+  ],
+  "trap": {
+   "text": "✗ good in.",
+   "text_marked": "✗ good in.",
+   "en": "good at maths",
+   "marked": "good [at] maths",
+   "ru": "хорош в математике"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu130.png"
+ },
  "cards": [
   {
    "id": "gu130a",
+   "kind": "card",
+   "topic": "gu130",
    "letter": "A",
    "title": "Прилагательное + to: доброта к",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She's always nice to me.",
-     "ru": "Она всегда со мной мила."
+     "ru": "Она всегда со мной мила.",
+     "marked": "She's always nice [to] me."
     },
     {
      "en": "Don't be rude to your mother.",
-     "ru": "Не груби матери."
+     "ru": "Не груби матери.",
+     "marked": "Don't be rude [to] your mother."
     },
     {
      "en": "They were very kind to us.",
-     "ru": "Они были к нам очень добры."
+     "ru": "Они были к нам очень добры.",
+     "marked": "They were very kind [to] us."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu130b",
+   "kind": "card",
+   "topic": "gu130",
    "letter": "B",
    "title": "Прилагательное + of: kind of you",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's kind of you to help.",
-     "ru": "Как мило с твоей стороны помочь."
+     "ru": "Как мило с твоей стороны помочь.",
+     "marked": "It's kind [of] you to help."
     },
     {
      "en": "That was stupid of me.",
-     "ru": "Это было глупо с моей стороны."
+     "ru": "Это было глупо с моей стороны.",
+     "marked": "That was stupid [of] me."
     },
     {
      "en": "How nice of you!",
-     "ru": "Как мило с твоей стороны!"
+     "ru": "Как мило с твоей стороны!",
+     "marked": "How nice [of] you!"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu130c",
+   "kind": "card",
+   "topic": "gu130",
    "letter": "C",
    "title": "Чувства + about / with",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'm worried about the exam.",
-     "ru": "Я переживаю из-за экзамена."
+     "ru": "Я переживаю из-за экзамена.",
+     "marked": "I'm worried [about] the exam."
     },
     {
      "en": "She's angry with me.",
-     "ru": "Она на меня злится."
+     "ru": "Она на меня злится.",
+     "marked": "She's angry [with] me."
     },
     {
      "en": "We're excited about the trip.",
-     "ru": "Мы в восторге от предстоящей поездки."
+     "ru": "Мы в восторге от предстоящей поездки.",
+     "marked": "We're excited [about] the trip."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu130d",
+   "kind": "card",
+   "topic": "gu130",
    "letter": "D",
    "title": "Прилагательное + at / by",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She's good at maths.",
-     "ru": "Она хороша в математике."
+     "ru": "Она хороша в математике.",
+     "marked": "She's good [at] maths."
     },
     {
      "en": "I'm terrible at cooking.",
-     "ru": "Я ужасно готовлю."
+     "ru": "Я ужасно готовлю.",
+     "marked": "I'm terrible [at] cooking."
     },
     {
      "en": "We were surprised by the news.",
-     "ru": "Нас удивила новость."
+     "ru": "Нас удивила новость.",
+     "marked": "We were surprised [by] the news."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu130e",
+   "kind": "card",
+   "topic": "gu130",
    "letter": "E",
    "title": "happy with, impressed by, fed up with",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'm not happy with my new phone.",
-     "ru": "Я недоволен новым телефоном."
+     "ru": "Я недоволен новым телефоном.",
+     "marked": "I'm not happy [with] my new phone."
     },
     {
      "en": "I'm fed up with this weather.",
-     "ru": "Мне надоела эта погода."
+     "ru": "Мне надоела эта погода.",
+     "marked": "I'm fed [up with] this weather."
     },
     {
      "en": "I was impressed by her English.",
-     "ru": "Меня впечатлил её английский."
+     "ru": "Меня впечатлил её английский.",
+     "marked": "I was impressed [by] her English."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "may / might (1)",
  "section": "modals",
  "file": "04_modals/gu029_may_might_1.json",
+ "lesson": {
+  "id": "gu029",
+  "kind": "topic",
+  "title": "may и might: возможно (1)",
+  "form": "may / might + глагол",
+  "idea": "Не уверен: может быть, да, а может, нет.",
+  "rows": [
+   {
+    "label": "возможно",
+    "card": "gu029a",
+    "en": "It may snow tomorrow.",
+    "marked": "It _may snow_ tomorrow.",
+    "ru": "Завтра, может быть, пойдёт снег."
+   },
+   {
+    "label": "может, и нет",
+    "card": "gu029b",
+    "en": "He might not come.",
+    "marked": "He _might not come_.",
+    "ru": "Он, может, и не придёт."
+   },
+   {
+    "label": "в процессе",
+    "card": "gu029c",
+    "en": "I might be working late tomorrow.",
+    "marked": "I _might be working_ late tomorrow.",
+    "ru": "Возможно, завтра я буду задерживаться."
+   },
+   {
+    "label": "было раньше",
+    "card": "gu029d",
+    "en": "She may have missed the bus.",
+    "marked": "She _may have missed_ the bus.",
+    "ru": "Она, возможно, опоздала на автобус."
+   }
+  ],
+  "trap": {
+   "text": "might not — может, и нет. couldn't — точно нет.",
+   "text_marked": "might not — может, и нет. couldn't — точно нет.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu029.png"
+ },
  "cards": [
   {
    "id": "gu029a",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "A",
    "title": "may / might: возможно",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I might be late tonight.",
-     "ru": "Возможно, я сегодня задержусь."
+     "ru": "Возможно, я сегодня задержусь.",
+     "marked": "I _might be_ late tonight."
     },
     {
      "en": "It may snow tomorrow.",
-     "ru": "Завтра, может быть, пойдёт снег."
+     "ru": "Завтра, может быть, пойдёт снег.",
+     "marked": "It _may snow_ tomorrow."
     },
     {
      "en": "She might know the answer.",
-     "ru": "Может, она знает ответ."
+     "ru": "Может, она знает ответ.",
+     "marked": "She _might know_ the answer."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu029b",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "B",
    "title": "may not / might not: может, и нет",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "He might not come.",
-     "ru": "Он, может, и не придёт."
+     "ru": "Он, может, и не придёт.",
+     "marked": "He _might not come_."
     },
     {
      "en": "You may not like it.",
-     "ru": "Тебе может не понравиться."
+     "ru": "Тебе может не понравиться.",
+     "marked": "You _may not like_ it."
     },
     {
      "en": "I might not have time.",
-     "ru": "Может, у меня не будет времени."
+     "ru": "Может, у меня не будет времени.",
+     "marked": "I _might not have_ time."
     }
    ],
    "note": "may not — «возможно, не», а не «нельзя». Нельзя — mustn't / can't.",
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu029c",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "C",
    "title": "might be V-ing: может, сейчас делает",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "Don't call now — she might be sleeping.",
-     "ru": "Не звони сейчас — она, может, спит."
+     "ru": "Не звони сейчас — она, может, спит.",
+     "marked": "Don't call now — she _might be sleeping_."
     },
     {
      "en": "I might be working late tomorrow.",
-     "ru": "Возможно, завтра я буду задерживаться."
+     "ru": "Возможно, завтра я буду задерживаться.",
+     "marked": "I _might be working_ late tomorrow."
     },
     {
      "en": "They may be waiting for us.",
-     "ru": "Они, возможно, нас ждут."
+     "ru": "Они, возможно, нас ждут.",
+     "marked": "They _may be waiting_ for us."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu029d",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "D",
    "title": "might have done: может, сделал",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "I can't find my wallet. I might have left it at work.",
-     "ru": "Не могу найти кошелёк. Может, оставил на работе."
+     "ru": "Не могу найти кошелёк. Может, оставил на работе.",
+     "marked": "I _can't find_ my wallet. I _might have left_ it at work."
     },
     {
      "en": "She may have missed the bus.",
-     "ru": "Она, возможно, опоздала на автобус."
+     "ru": "Она, возможно, опоздала на автобус.",
+     "marked": "She _may have missed_ the bus."
     },
     {
      "en": "They might not have heard the news.",
-     "ru": "Может, они не слышали новость."
+     "ru": "Может, они не слышали новость.",
+     "marked": "They _might not have heard_ the news."
     }
    ],
    "note": null,
@@ -205,6 +270,8 @@
   },
   {
    "id": "gu029e",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "E",
    "title": "could = may / might о возможности",
    "level": "B1",
@@ -213,15 +280,18 @@
    "examples": [
     {
      "en": "It could be true. = It might be true.",
-     "ru": "Это может быть правдой."
+     "ru": "Это может быть правдой.",
+     "marked": "It _could be_ true. = It _might be_ true."
     },
     {
      "en": "The keys could be in the car.",
-     "ru": "Ключи могут быть в машине."
+     "ru": "Ключи могут быть в машине.",
+     "marked": "The keys _could be_ in the car."
     },
     {
      "en": "It couldn't be true. (= невозможно)",
-     "ru": "Это не может быть правдой."
+     "ru": "Это не может быть правдой.",
+     "marked": "It _couldn't be_ true. (= невозможно)"
     }
    ],
    "note": null,
@@ -237,6 +307,8 @@
   },
   {
    "id": "gu029f",
+   "kind": "card",
+   "topic": "gu029",
    "letter": "F",
    "title": "might not have или couldn't have",
    "level": "B2",
@@ -245,15 +317,18 @@
    "examples": [
     {
      "en": "She might not have got my message.",
-     "ru": "Возможно, она не получила моё сообщение."
+     "ru": "Возможно, она не получила моё сообщение.",
+     "marked": "She _might not have got_ my message."
     },
     {
      "en": "She couldn't have got my message — I never sent it.",
-     "ru": "Она не могла получить моё сообщение: я его не отправил."
+     "ru": "Она не могла получить моё сообщение: я его не отправил.",
+     "marked": "She _couldn't have got_ my message — I never _sent_ it."
     },
     {
      "en": "He might not have been feeling well.",
-     "ru": "Может быть, он неважно себя чувствовал."
+     "ru": "Может быть, он неважно себя чувствовал.",
+     "marked": "He _might not have been feeling_ well."
     }
    ],
    "note": null,

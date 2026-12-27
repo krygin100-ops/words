@@ -6,9 +6,56 @@
  "en": "verb + preposition (1)",
  "section": "preps",
  "file": "15_prepositions/gu132_verb_prep_1.json",
+ "lesson": {
+  "id": "gu132",
+  "kind": "topic",
+  "title": "Глагол + предлог (1): to и at",
+  "form": "listen to · look at · explain to",
+  "idea": "to — кому. at — в кого, в цель.",
+  "rows": [
+   {
+    "label": "слушать",
+    "card": "gu132a",
+    "en": "Listen to me.",
+    "marked": "Listen [to] me.",
+    "ru": "Послушай меня."
+   },
+   {
+    "label": "смотреть",
+    "card": "gu132b",
+    "en": "Look at this!",
+    "marked": "Look [at] this!",
+    "ru": "Посмотри на это!"
+   },
+   {
+    "label": "со злостью",
+    "card": "gu132c",
+    "en": "She shouted at me.",
+    "marked": "She shouted [at] me.",
+    "ru": "Она на меня наорала."
+   },
+   {
+    "label": "передать",
+    "card": "gu132c",
+    "en": "Throw the ball to me!",
+    "marked": "Throw the ball [to] me!",
+    "ru": "Брось мне мяч!"
+   }
+  ],
+  "trap": {
+   "text": "✗ listen me.",
+   "text_marked": "✗ listen me.",
+   "en": "listen to me",
+   "marked": "listen [to] me",
+   "ru": "послушай меня"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu132.png"
+ },
  "cards": [
   {
    "id": "gu132a",
+   "kind": "card",
+   "topic": "gu132",
    "letter": "A",
    "title": "to: говорить, писать, слушать",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Who were you talking to?",
-     "ru": "С кем ты говорил?"
+     "ru": "С кем ты говорил?",
+     "marked": "Who were you talking [to]?"
     },
     {
      "en": "Listen to me.",
-     "ru": "Послушай меня."
+     "ru": "Послушай меня.",
+     "marked": "Listen [to] me."
     },
     {
      "en": "I apologised to her.",
-     "ru": "Я извинился перед ней."
+     "ru": "Я извинился перед ней.",
+     "marked": "I apologised [to] her."
     }
    ],
    "note": "Без to: phone / call / email / text somebody.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu132b",
+   "kind": "card",
+   "topic": "gu132",
    "letter": "B",
    "title": "at: смотреть, улыбаться, кричать",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Look at this!",
-     "ru": "Посмотри на это!"
+     "ru": "Посмотри на это!",
+     "marked": "Look [at] this!"
     },
     {
      "en": "Why are you laughing at me?",
-     "ru": "Почему ты надо мной смеёшься?"
+     "ru": "Почему ты надо мной смеёшься?",
+     "marked": "Why are you laughing [at] me?"
     },
     {
      "en": "Don't shout at the kids.",
-     "ru": "Не кричи на детей."
+     "ru": "Не кричи на детей.",
+     "marked": "Don't shout [at] the kids."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu132c",
+   "kind": "card",
+   "topic": "gu132",
    "letter": "C",
    "title": "shout at / shout to, throw at / throw to",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She shouted at me.",
-     "ru": "Она на меня наорала."
+     "ru": "Она на меня наорала.",
+     "marked": "She shouted [at] me."
     },
     {
      "en": "I shouted to him to stop.",
-     "ru": "Я крикнул ему, чтобы остановился."
+     "ru": "Я крикнул ему, чтобы остановился.",
+     "marked": "I shouted [to] him to stop."
     },
     {
      "en": "Throw the ball to me!",
-     "ru": "Брось мне мяч!"
+     "ru": "Брось мне мяч!",
+     "marked": "Throw the ball [to] me!"
     }
    ],
    "note": null,

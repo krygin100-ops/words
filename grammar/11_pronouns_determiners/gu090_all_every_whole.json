@@ -6,9 +6,56 @@
  "en": "all / every / whole",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu090_all_every_whole.json",
+ "lesson": {
+  "id": "gu090",
+  "kind": "topic",
+  "title": "all, every, whole",
+  "form": "all day · every day · the whole day",
+  "idea": "every — каждый по очереди. all и whole — целиком.",
+  "rows": [
+   {
+    "label": "каждый",
+    "card": "gu090b",
+    "en": "I go there every week.",
+    "marked": "I go there [every] week.",
+    "ru": "Я хожу туда каждую неделю."
+   },
+   {
+    "label": "весь",
+    "card": "gu090a",
+    "en": "I worked all day.",
+    "marked": "I worked [all] day.",
+    "ru": "Я работал весь день."
+   },
+   {
+    "label": "целый",
+    "card": "gu090c",
+    "en": "The whole family came.",
+    "marked": "[The whole] family came.",
+    "ru": "Пришла вся семья."
+   },
+   {
+    "label": "все люди",
+    "card": "gu090f",
+    "en": "Everybody laughed.",
+    "marked": "[Everybody] laughed.",
+    "ru": "Все засмеялись."
+   }
+  ],
+  "trap": {
+   "text": "«Все пришли» — ✗ All came.",
+   "text_marked": "«Все пришли» — ✗ All came.",
+   "en": "Everybody came.",
+   "marked": "[Everybody] came.",
+   "ru": "Все пришли."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu090.png"
+ },
  "cards": [
   {
    "id": "gu090a",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "A",
    "title": "all: весь, всё",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I worked all day.",
-     "ru": "Я работал весь день."
+     "ru": "Я работал весь день.",
+     "marked": "I worked [all] day."
     },
     {
      "en": "All the lights were on.",
-     "ru": "Все лампы горели."
+     "ru": "Все лампы горели.",
+     "marked": "[All] the lights were on."
     },
     {
      "en": "She ate all the cake.",
-     "ru": "Она съела весь торт."
+     "ru": "Она съела весь торт.",
+     "marked": "She ate [all] the cake."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu090b",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "B",
    "title": "every: каждый",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Every room has a balcony.",
-     "ru": "В каждом номере есть балкон."
+     "ru": "В каждом номере есть балкон.",
+     "marked": "[Every] room has a balcony."
     },
     {
      "en": "I go there every week.",
-     "ru": "Я хожу туда каждую неделю."
+     "ru": "Я хожу туда каждую неделю.",
+     "marked": "I go there [every] week."
     },
     {
      "en": "Every student must pass the test.",
-     "ru": "Каждый студент должен сдать тест."
+     "ru": "Каждый студент должен сдать тест.",
+     "marked": "[Every] student must pass the test."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu090c",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "C",
    "title": "whole: целый",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I read the whole book in a day.",
-     "ru": "Я прочитал всю книгу за день."
+     "ru": "Я прочитал всю книгу за день.",
+     "marked": "I read [the whole] book in a day."
     },
     {
      "en": "She spent her whole life here.",
-     "ru": "Она прожила здесь всю жизнь."
+     "ru": "Она прожила здесь всю жизнь.",
+     "marked": "She spent her [whole] life here."
     },
     {
      "en": "The whole family came.",
-     "ru": "Пришла вся семья."
+     "ru": "Пришла вся семья.",
+     "marked": "[The whole] family came."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu090d",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "D",
    "title": "every day ≠ all day",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I run every day.",
-     "ru": "Я бегаю каждый день."
+     "ru": "Я бегаю каждый день.",
+     "marked": "I run [every] day."
     },
     {
      "en": "I was in bed all day.",
-     "ru": "Я весь день провалялся в постели."
+     "ru": "Я весь день провалялся в постели.",
+     "marked": "I was in bed [all] day."
     },
     {
      "en": "She calls every morning. / She was busy all morning.",
-     "ru": "Она звонит каждое утро. / Всё утро она была занята."
+     "ru": "Она звонит каждое утро. / Всё утро она была занята.",
+     "marked": "She calls [every] morning. / She was busy [all] morning."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu090e",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "E",
    "title": "all = everything в речи",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "All I want is sleep.",
-     "ru": "Всё, чего я хочу, — это спать."
+     "ru": "Всё, чего я хочу, — это спать.",
+     "marked": "[All] I want is sleep."
     },
     {
      "en": "Everything is fine.",
-     "ru": "Всё в порядке."
+     "ru": "Всё в порядке.",
+     "marked": "[Everything] is fine."
     },
     {
      "en": "That's all I know.",
-     "ru": "Это всё, что я знаю."
+     "ru": "Это всё, что я знаю.",
+     "marked": "That's [all] I know."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "gu090f",
+   "kind": "card",
+   "topic": "gu090",
    "letter": "F",
    "title": "Everybody laughed: «все», а не all",
    "level": "A2",
@@ -213,19 +285,23 @@
    "examples": [
     {
      "en": "Everybody laughed.",
-     "ru": "Все засмеялись."
+     "ru": "Все засмеялись.",
+     "marked": "[Everybody] laughed."
     },
     {
      "en": "Everyone has gone home.",
-     "ru": "Все ушли домой."
+     "ru": "Все ушли домой.",
+     "marked": "[Everyone] has gone home."
     },
     {
      "en": "All of us were tired.",
-     "ru": "Мы все устали."
+     "ru": "Мы все устали.",
+     "marked": "[All of] us were tired."
     },
     {
      "en": "Is everybody ready?",
-     "ru": "Все готовы?"
+     "ru": "Все готовы?",
+     "marked": "Is [everybody] ready?"
     }
    ],
    "note": "Глагол в единственном числе: everybody is (не are).",

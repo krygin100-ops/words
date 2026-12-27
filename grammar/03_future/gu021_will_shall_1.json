@@ -6,9 +6,56 @@
  "en": "will / shall (1)",
  "section": "future",
  "file": "03_future/gu021_will_shall_1.json",
+ "lesson": {
+  "id": "gu021",
+  "kind": "topic",
+  "title": "will / shall: решение сейчас, предложение, обещание",
+  "form": "will + глагол · shall I…?",
+  "idea": "Решение рождается прямо сейчас, в разговоре.",
+  "rows": [
+   {
+    "label": "решил сейчас",
+    "card": "gu021a",
+    "en": "I'm cold. — I'll close the window.",
+    "marked": "I_'m_ cold. — I_'ll close_ the window.",
+    "ru": "Мне холодно. — Я закрою окно."
+   },
+   {
+    "label": "обещаю",
+    "card": "gu021b",
+    "en": "I'll pay you back tomorrow, I promise.",
+    "marked": "I_'ll pay_ you back [tomorrow], I _promise_.",
+    "ru": "Я верну тебе завтра, обещаю."
+   },
+   {
+    "label": "отказ",
+    "card": "gu021c",
+    "en": "The door won't open.",
+    "marked": "The door _won't open_.",
+    "ru": "Дверь никак не открывается."
+   },
+   {
+    "label": "предлагаю",
+    "card": "gu021d",
+    "en": "Shall we go?",
+    "marked": "_Shall_ we _go_?",
+    "ru": "Пойдём?"
+   }
+  ],
+  "trap": {
+   "text": "Решил раньше — going to, а не will.",
+   "text_marked": "Решил раньше — going to, а не will.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu021.png"
+ },
  "cards": [
   {
    "id": "gu021a",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "A",
    "title": "will: решаю прямо сейчас",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The phone's ringing. — I'll get it.",
-     "ru": "Телефон звонит. — Я отвечу."
+     "ru": "Телефон звонит. — Я отвечу.",
+     "marked": "The phone's ringing. — I_'ll get_ it."
     },
     {
      "en": "I'm cold. — I'll close the window.",
-     "ru": "Мне холодно. — Я закрою окно."
+     "ru": "Мне холодно. — Я закрою окно.",
+     "marked": "I_'m_ cold. — I_'ll close_ the window."
     },
     {
      "en": "I think I'll have the chicken.",
-     "ru": "Пожалуй, я возьму курицу."
+     "ru": "Пожалуй, я возьму курицу.",
+     "marked": "I _think_ I_'ll have_ the chicken."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu021b",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "B",
    "title": "will: предложение, обещание, согласие",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "That bag looks heavy. I'll carry it.",
-     "ru": "Сумка, похоже, тяжёлая. Давай я понесу."
+     "ru": "Сумка, похоже, тяжёлая. Давай я понесу.",
+     "marked": "That bag _looks_ heavy. I_'ll carry_ it."
     },
     {
      "en": "I'll pay you back tomorrow, I promise.",
-     "ru": "Я верну тебе завтра, обещаю."
+     "ru": "Я верну тебе завтра, обещаю.",
+     "marked": "I_'ll pay_ you back [tomorrow], I _promise_."
     },
     {
      "en": "Can you help me? — Sure, I'll do it.",
-     "ru": "Поможешь? — Конечно, сделаю."
+     "ru": "Поможешь? — Конечно, сделаю.",
+     "marked": "_Can_ you _help_ me? — Sure, I_'ll do_ it."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu021c",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "C",
    "title": "won't: не хочет, отказывается",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "He won't listen to me.",
-     "ru": "Он не хочет меня слушать."
+     "ru": "Он не хочет меня слушать.",
+     "marked": "He _won't listen_ to me."
     },
     {
      "en": "The door won't open.",
-     "ru": "Дверь никак не открывается."
+     "ru": "Дверь никак не открывается.",
+     "marked": "The door _won't open_."
     },
     {
      "en": "My son won't eat vegetables.",
-     "ru": "Мой сын отказывается есть овощи."
+     "ru": "Мой сын отказывается есть овощи.",
+     "marked": "My son _won't eat_ vegetables."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu021d",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "D",
    "title": "Shall I…? Shall we…?",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "Shall I open the window?",
-     "ru": "Открыть окно?"
+     "ru": "Открыть окно?",
+     "marked": "_Shall_ I _open_ the window?"
     },
     {
      "en": "Shall we go?",
-     "ru": "Пойдём?"
+     "ru": "Пойдём?",
+     "marked": "_Shall_ we _go_?"
     },
     {
      "en": "What shall we do tonight?",
-     "ru": "Что будем делать вечером?"
+     "ru": "Что будем делать вечером?",
+     "marked": "What _shall_ we _do_ [tonight]?"
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu021e",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "E",
    "title": "will — не для решённого заранее",
    "level": "A2",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "I'm going to see a film tonight. I've got tickets.",
-     "ru": "Вечером я иду в кино. У меня билеты."
+     "ru": "Вечером я иду в кино. У меня билеты.",
+     "marked": "I_'m going to see_ a film [tonight]. I_'ve got_ tickets."
     },
     {
      "en": "Oh, there's a new film on. I'll go and see it.",
-     "ru": "О, вышел новый фильм. Схожу посмотрю."
+     "ru": "О, вышел новый фильм. Схожу посмотрю.",
+     "marked": "Oh, there_'s_ a new film on. I_'ll go_ and _see_ it."
     },
     {
      "en": "We're going to get married next year.",
-     "ru": "В следующем году мы поженимся."
+     "ru": "В следующем году мы поженимся.",
+     "marked": "We_'re going to get married_ [next year]."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu021f",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "F",
    "title": "Shall I…? или Will you…?: кто делает",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "Shall I shut the door?",
-     "ru": "Мне закрыть дверь?"
+     "ru": "Мне закрыть дверь?",
+     "marked": "_Shall_ I _shut_ the door?"
     },
     {
      "en": "Will you shut the door, please?",
-     "ru": "Закроешь дверь, пожалуйста?"
+     "ru": "Закроешь дверь, пожалуйста?",
+     "marked": "_Will_ you _shut_ the door, please?"
     },
     {
      "en": "Will you marry me?",
-     "ru": "Ты выйдешь за меня?"
+     "ru": "Ты выйдешь за меня?",
+     "marked": "_Will_ you _marry_ me?"
     }
    ],
    "note": null,
@@ -267,6 +342,8 @@
   },
   {
    "id": "gu021g",
+   "kind": "card",
+   "topic": "gu021",
    "letter": "G",
    "title": "I don't think I'll…: пожалуй, не буду",
    "level": "A2",
@@ -275,15 +352,18 @@
    "examples": [
     {
      "en": "I think I'll go home.",
-     "ru": "Пойду-ка я домой."
+     "ru": "Пойду-ка я домой.",
+     "marked": "I _think_ I_'ll go_ home."
     },
     {
      "en": "I don't think I'll go out tonight.",
-     "ru": "Пожалуй, я сегодня никуда не пойду."
+     "ru": "Пожалуй, я сегодня никуда не пойду.",
+     "marked": "I _don't think_ I_'ll go_ out [tonight]."
     },
     {
      "en": "I think I'll have another coffee.",
-     "ru": "Выпью, пожалуй, ещё кофе."
+     "ru": "Выпью, пожалуй, ещё кофе.",
+     "marked": "I _think_ I_'ll have_ another coffee."
     }
    ],
    "note": null,

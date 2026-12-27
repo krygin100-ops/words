@@ -6,9 +6,56 @@
  "en": "to / preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu066_afraid_to_of.json",
+ "lesson": {
+  "id": "gu066",
+  "kind": "topic",
+  "title": "afraid to do и afraid of doing",
+  "form": "afraid to · afraid of -ing",
+  "idea": "to — решаюсь сам. of -ing — может случиться само.",
+  "rows": [
+   {
+    "label": "не решился",
+    "card": "gu066a",
+    "en": "I was afraid to tell her.",
+    "marked": "I was afraid _to tell_ her.",
+    "ru": "Я боялся ей сказать."
+   },
+   {
+    "label": "боюсь, что",
+    "card": "gu066a",
+    "en": "I'm afraid of falling.",
+    "marked": "I'm afraid [of] _falling_.",
+    "ru": "Я боюсь упасть."
+   },
+   {
+    "label": "извини, что",
+    "card": "gu066c",
+    "en": "Sorry to keep you waiting.",
+    "marked": "Sorry _to keep_ you _waiting_.",
+    "ru": "Извини, что заставляю ждать."
+   },
+   {
+    "label": "интерес",
+    "card": "gu066b",
+    "en": "I'm interested in learning Japanese.",
+    "marked": "I'm interested [in] _learning_ Japanese.",
+    "ru": "Мне интересно учить японский."
+   }
+  ],
+  "trap": {
+   "text": "sorry to — за то, что сейчас. sorry for -ing — за то, что было.",
+   "text_marked": "sorry to — за то, что сейчас. sorry for -ing — за то, что было.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu066.png"
+ },
  "cards": [
   {
    "id": "gu066a",
+   "kind": "card",
+   "topic": "gu066",
    "letter": "A",
    "title": "afraid to do / afraid of doing",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I was afraid to tell her.",
-     "ru": "Я боялся ей сказать."
+     "ru": "Я боялся ей сказать.",
+     "marked": "I was afraid _to tell_ her."
     },
     {
      "en": "I'm afraid of falling.",
-     "ru": "Я боюсь упасть."
+     "ru": "Я боюсь упасть.",
+     "marked": "I'm afraid [of] _falling_."
     },
     {
      "en": "Don't be afraid to ask.",
-     "ru": "Не бойся спрашивать."
+     "ru": "Не бойся спрашивать.",
+     "marked": "Don't be afraid _to ask_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu066b",
+   "kind": "card",
+   "topic": "gu066",
    "letter": "B",
    "title": "interested to / interested in",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm interested in learning Japanese.",
-     "ru": "Мне интересно учить японский."
+     "ru": "Мне интересно учить японский.",
+     "marked": "I'm interested [in] _learning_ Japanese."
     },
     {
      "en": "I'd be interested to hear what you think.",
-     "ru": "Мне было бы интересно узнать твоё мнение."
+     "ru": "Мне было бы интересно узнать твоё мнение.",
+     "marked": "I'd be interested _to hear_ what you think."
     },
     {
      "en": "I was interested to read about it.",
-     "ru": "Мне было интересно прочитать об этом."
+     "ru": "Мне было интересно прочитать об этом.",
+     "marked": "I was interested _to read_ about it."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu066c",
+   "kind": "card",
+   "topic": "gu066",
    "letter": "C",
    "title": "sorry to / sorry for",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Sorry to keep you waiting.",
-     "ru": "Извини, что заставляю ждать."
+     "ru": "Извини, что заставляю ждать.",
+     "marked": "Sorry _to keep_ you _waiting_."
     },
     {
      "en": "I'm sorry for shouting at you.",
-     "ru": "Прости, что накричал на тебя."
+     "ru": "Прости, что накричал на тебя.",
+     "marked": "I'm sorry [for] _shouting_ at you."
     },
     {
      "en": "Sorry to hear about your dad.",
-     "ru": "Сочувствую насчёт твоего отца."
+     "ru": "Сочувствую насчёт твоего отца.",
+     "marked": "Sorry _to hear_ about your dad."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu066d",
+   "kind": "card",
+   "topic": "gu066",
    "letter": "D",
    "title": "sure to / sure of",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She's sure to win.",
-     "ru": "Она точно победит (я уверен)."
+     "ru": "Она точно победит (я уверен).",
+     "marked": "She's sure _to win_."
     },
     {
      "en": "She's sure of winning.",
-     "ru": "Она уверена, что победит."
+     "ru": "Она уверена, что победит.",
+     "marked": "She's sure [of] _winning_."
     },
     {
      "en": "He's sure to call.",
-     "ru": "Он обязательно позвонит."
+     "ru": "Он обязательно позвонит.",
+     "marked": "He's sure _to call_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu066e",
+   "kind": "card",
+   "topic": "gu066",
    "letter": "E",
    "title": "Пары: to или предлог + -ing",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I want to move. / I'm thinking of moving.",
-     "ru": "Я хочу переехать. / Подумываю переехать."
+     "ru": "Я хочу переехать. / Подумываю переехать.",
+     "marked": "I want _to move_. / I'm thinking [of] _moving_."
     },
     {
      "en": "He failed to win. / He succeeded in winning.",
-     "ru": "Он не сумел выиграть. / Ему удалось выиграть."
+     "ru": "Он не сумел выиграть. / Ему удалось выиграть.",
+     "marked": "He failed _to win_. / He succeeded [in] _winning_."
     },
     {
      "en": "They allowed us to stay. / They prevented us from leaving.",
-     "ru": "Нам разрешили остаться. / Нам не дали уйти."
+     "ru": "Нам разрешили остаться. / Нам не дали уйти.",
+     "marked": "They allowed us _to stay_. / They prevented us [from] _leaving_."
     }
    ],
    "note": null,

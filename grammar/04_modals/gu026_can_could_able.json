@@ -6,9 +6,56 @@
  "en": "can / could / be able to",
  "section": "modals",
  "file": "04_modals/gu026_can_could_able.json",
+ "lesson": {
+  "id": "gu026",
+  "kind": "topic",
+  "title": "can, could, be able to",
+  "form": "can · could · be able to",
+  "idea": "Могу и умею. Где can не хватает формы, берём be able to.",
+  "rows": [
+   {
+    "label": "умею",
+    "card": "gu026a",
+    "en": "I can't swim.",
+    "marked": "I _can't swim_.",
+    "ru": "Я не умею плавать."
+   },
+   {
+    "label": "смогу",
+    "card": "gu026b",
+    "en": "I'll be able to help you tomorrow.",
+    "marked": "I_'ll be able to help_ you tomorrow.",
+    "ru": "Завтра я смогу тебе помочь."
+   },
+   {
+    "label": "умел",
+    "card": "gu026c",
+    "en": "I could read when I was four.",
+    "marked": "I _could read_ when I _was_ four.",
+    "ru": "Я умел читать в четыре года."
+   },
+   {
+    "label": "удалось",
+    "card": "gu026d",
+    "en": "I managed to find a parking space.",
+    "marked": "I _managed to find_ a parking space.",
+    "ru": "Мне удалось найти место для парковки."
+   }
+  ],
+  "trap": {
+   "text": "Один раз получилось — не could.",
+   "text_marked": "Один раз получилось — не could.",
+   "en": "I managed to find it.",
+   "marked": "I _managed to_ find it.",
+   "ru": "Мне удалось это найти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu026.png"
+ },
  "cards": [
   {
    "id": "gu026a",
+   "kind": "card",
+   "topic": "gu026",
    "letter": "A",
    "title": "can: умею, могу",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She can speak three languages.",
-     "ru": "Она говорит на трёх языках."
+     "ru": "Она говорит на трёх языках.",
+     "marked": "She _can speak_ three languages."
     },
     {
      "en": "I can't swim.",
-     "ru": "Я не умею плавать."
+     "ru": "Я не умею плавать.",
+     "marked": "I _can't swim_."
     },
     {
      "en": "Can you see the sign?",
-     "ru": "Ты видишь табличку?"
+     "ru": "Ты видишь табличку?",
+     "marked": "_Can_ you _see_ the sign?"
     }
    ],
    "note": "Ошибка: He cans / I can to swim. Правильно: He can / I can swim.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu026b",
+   "kind": "card",
+   "topic": "gu026",
    "letter": "B",
    "title": "be able to: там, где can нет",
    "level": "A2",
@@ -66,19 +118,23 @@
    "examples": [
     {
      "en": "I'll be able to help you tomorrow.",
-     "ru": "Завтра я смогу тебе помочь."
+     "ru": "Завтра я смогу тебе помочь.",
+     "marked": "I_'ll be able to help_ you tomorrow."
     },
     {
      "en": "I haven't been able to sleep lately.",
-     "ru": "Последнее время я не могу уснуть."
+     "ru": "Последнее время я не могу уснуть.",
+     "marked": "I _haven't been able to sleep_ lately."
     },
     {
      "en": "I'd love to be able to play the piano.",
-     "ru": "Я бы очень хотел уметь играть на пианино."
+     "ru": "Я бы очень хотел уметь играть на пианино.",
+     "marked": "I_'d love_ to be _able to play_ the piano."
     },
     {
      "en": "Tom might be able to help you.",
-     "ru": "Возможно, Том сможет тебе помочь."
+     "ru": "Возможно, Том сможет тебе помочь.",
+     "marked": "Tom _might be able to help_ you."
     }
    ],
    "note": null,
@@ -106,6 +162,8 @@
   },
   {
    "id": "gu026c",
+   "kind": "card",
+   "topic": "gu026",
    "letter": "C",
    "title": "could: умел в прошлом вообще",
    "level": "A2",
@@ -114,15 +172,18 @@
    "examples": [
     {
      "en": "My grandma could dance really well.",
-     "ru": "Моя бабушка прекрасно танцевала."
+     "ru": "Моя бабушка прекрасно танцевала.",
+     "marked": "My grandma _could dance_ really well."
     },
     {
      "en": "I could read when I was four.",
-     "ru": "Я умел читать в четыре года."
+     "ru": "Я умел читать в четыре года.",
+     "marked": "I _could read_ when I _was_ four."
     },
     {
      "en": "We could see the sea from our window.",
-     "ru": "Из окна нам было видно море."
+     "ru": "Из окна нам было видно море.",
+     "marked": "We _could see_ the sea from our window."
     }
    ],
    "note": null,
@@ -146,6 +207,8 @@
   },
   {
    "id": "gu026d",
+   "kind": "card",
+   "topic": "gu026",
    "letter": "D",
    "title": "was able to: смог в конкретный раз",
    "level": "B1",
@@ -154,15 +217,18 @@
    "examples": [
     {
      "en": "The fire spread fast, but everyone was able to escape.",
-     "ru": "Пожар распространился быстро, но всем удалось спастись."
+     "ru": "Пожар распространился быстро, но всем удалось спастись.",
+     "marked": "The fire _spread_ fast, but everyone _was able to escape_."
     },
     {
      "en": "I managed to find a parking space.",
-     "ru": "Мне удалось найти место для парковки."
+     "ru": "Мне удалось найти место для парковки.",
+     "marked": "I _managed to find_ a parking space."
     },
     {
      "en": "After hours of trying, we were able to fix it.",
-     "ru": "После нескольких часов попыток мы смогли это починить."
+     "ru": "После нескольких часов попыток мы смогли это починить.",
+     "marked": "After hours of trying, we _were able to fix_ it."
     }
    ],
    "note": "В отрицании couldn't подходит всегда: I couldn't find it.",
@@ -186,6 +252,8 @@
   },
   {
    "id": "gu026e",
+   "kind": "card",
+   "topic": "gu026",
    "letter": "E",
    "title": "could с глаголами восприятия",
    "level": "B1",
@@ -194,15 +262,18 @@
    "examples": [
     {
      "en": "I could hear voices next door.",
-     "ru": "Я слышал голоса за стеной."
+     "ru": "Я слышал голоса за стеной.",
+     "marked": "I _could hear_ voices next door."
     },
     {
      "en": "She could smell smoke.",
-     "ru": "Она почувствовала запах дыма."
+     "ru": "Она почувствовала запах дыма.",
+     "marked": "She _could smell_ smoke."
     },
     {
      "en": "I couldn't understand a word.",
-     "ru": "Я не понял ни слова."
+     "ru": "Я не понял ни слова.",
+     "marked": "I _couldn't understand_ a word."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "I have done (2)",
  "section": "perfect",
  "file": "02_perfect/gu008_present_perfect_2.json",
+ "lesson": {
+  "id": "gu008",
+  "kind": "topic",
+  "title": "Present Perfect: опыт и «до сих пор»",
+  "form": "have / has + третья форма",
+  "idea": "Опыт за жизнь и всё, что было в периоде, который ещё идёт.",
+  "rows": [
+   {
+    "label": "опыт",
+    "card": "gu008a",
+    "en": "Have you ever been to Japan?",
+    "marked": "_Have_ you [ever] _been_ to Japan?",
+    "ru": "Ты когда-нибудь был в Японии?"
+   },
+   {
+    "label": "никогда",
+    "card": "gu008b",
+    "en": "I've never seen snow.",
+    "marked": "I_'ve_ [never] _seen_ snow.",
+    "ru": "Я никогда не видел снег."
+   },
+   {
+    "label": "ещё идёт",
+    "card": "gu008c",
+    "en": "We've sold 200 tickets so far.",
+    "marked": "We_'ve sold_ 200 tickets [so far].",
+    "ru": "Пока мы продали 200 билетов."
+   },
+   {
+    "label": "впервые",
+    "card": "gu008e",
+    "en": "It's the first time I've driven a car.",
+    "marked": "It_'s_ [the first time] I_'ve driven_ a car.",
+    "ru": "Я впервые веду машину."
+   }
+  ],
+  "trap": {
+   "text": "Впервые — ✗ It's the first time I drive.",
+   "text_marked": "Впервые — ✗ It's the first time I drive.",
+   "en": "It's the first time I've driven.",
+   "marked": "It's [the first time] I_'ve driven_.",
+   "ru": "Я впервые за рулём."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu008.png"
+ },
  "cards": [
   {
    "id": "gu008a",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "A",
    "title": "Опыт за всю жизнь",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Have you ever been to Japan?",
-     "ru": "Ты когда-нибудь был в Японии?"
+     "ru": "Ты когда-нибудь был в Японии?",
+     "marked": "_Have_ you [ever] _been_ to Japan?"
     },
     {
      "en": "I've tried sushi, but I didn't like it.",
-     "ru": "Я пробовал суши, но мне не понравилось."
+     "ru": "Я пробовал суши, но мне не понравилось.",
+     "marked": "I_'ve tried_ sushi, but I _didn't like_ it."
     },
     {
      "en": "She's met a lot of famous people.",
-     "ru": "Она встречала много знаменитостей."
+     "ru": "Она встречала много знаменитостей.",
+     "marked": "She_'s met_ a lot of famous people."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu008b",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "B",
    "title": "never и ever",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I've never seen snow.",
-     "ru": "Я никогда не видел снег."
+     "ru": "Я никогда не видел снег.",
+     "marked": "I_'ve_ [never] _seen_ snow."
     },
     {
      "en": "Has she ever told you about it?",
-     "ru": "Она тебе когда-нибудь об этом рассказывала?"
+     "ru": "Она тебе когда-нибудь об этом рассказывала?",
+     "marked": "_Has_ she [ever] _told_ you about it?"
     },
     {
      "en": "We've never been abroad.",
-     "ru": "Мы никогда не были за границей."
+     "ru": "Мы никогда не были за границей.",
+     "marked": "We_'ve_ [never] _been_ abroad."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu008c",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "C",
    "title": "Период ещё не кончился: today, this week",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I've drunk three coffees today.",
-     "ru": "Сегодня я уже выпил три кофе."
+     "ru": "Сегодня я уже выпил три кофе.",
+     "marked": "I_'ve drunk_ three coffees [today]."
     },
     {
      "en": "It's rained every day this week.",
-     "ru": "На этой неделе дождь шёл каждый день."
+     "ru": "На этой неделе дождь шёл каждый день.",
+     "marked": "It_'s rained_ [every day] [this week]."
     },
     {
      "en": "We've sold 200 tickets so far.",
-     "ru": "Пока мы продали 200 билетов."
+     "ru": "Пока мы продали 200 билетов.",
+     "marked": "We_'ve sold_ 200 tickets [so far]."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu008d",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "D",
    "title": "The best … I've ever …",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "It's the best film I've ever seen.",
-     "ru": "Это лучший фильм, который я когда-либо видел."
+     "ru": "Это лучший фильм, который я когда-либо видел.",
+     "marked": "It_'s_ the best film I_'ve_ [ever] _seen_."
     },
     {
      "en": "She's the kindest person I've ever met.",
-     "ru": "Она самый добрый человек, которого я встречал."
+     "ru": "Она самый добрый человек, которого я встречал.",
+     "marked": "She_'s_ the kindest person I_'ve_ [ever] _met_."
     },
     {
      "en": "That's the worst coffee I've ever had.",
-     "ru": "Хуже кофе я не пил."
+     "ru": "Хуже кофе я не пил.",
+     "marked": "That_'s_ the worst coffee I_'ve_ [ever] _had_."
     }
    ],
    "note": null,
@@ -205,6 +270,8 @@
   },
   {
    "id": "gu008e",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "E",
    "title": "It's the first time I've …",
    "level": "B1",
@@ -213,15 +280,18 @@
    "examples": [
     {
      "en": "It's the first time I've driven a car.",
-     "ru": "Я впервые веду машину."
+     "ru": "Я впервые веду машину.",
+     "marked": "It_'s_ [the first time] I_'ve driven_ a car."
     },
     {
      "en": "This is the second time you've been late this week.",
-     "ru": "Ты опаздываешь уже второй раз за неделю."
+     "ru": "Ты опаздываешь уже второй раз за неделю.",
+     "marked": "This _is_ [the second time] you_'ve been_ late [this week]."
     },
     {
      "en": "Is this the first time you've been here?",
-     "ru": "Ты здесь впервые?"
+     "ru": "Ты здесь впервые?",
+     "marked": "_Is_ this [the first time] you_'ve been_ here?"
     }
    ],
    "note": "Ошибка: It's the first time I drive. Правильно: It's the first time I've driven.",
@@ -254,6 +324,8 @@
   },
   {
    "id": "gu008f",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "F",
    "title": "recently, lately, in the last few days",
    "level": "B1",
@@ -262,15 +334,18 @@
    "examples": [
     {
      "en": "Have you seen Tom recently?",
-     "ru": "Ты видел Тома в последнее время?"
+     "ru": "Ты видел Тома в последнее время?",
+     "marked": "_Have_ you _seen_ Tom [recently]?"
     },
     {
      "en": "I haven't been sleeping well lately.",
-     "ru": "Последнее время я плохо сплю."
+     "ru": "Последнее время я плохо сплю.",
+     "marked": "I _haven't been sleeping_ well [lately]."
     },
     {
      "en": "Prices have gone up in the last few months.",
-     "ru": "За последние несколько месяцев цены выросли."
+     "ru": "За последние несколько месяцев цены выросли.",
+     "marked": "Prices _have gone_ up in the [last few months]."
     }
    ],
    "note": null,
@@ -294,6 +369,8 @@
   },
   {
    "id": "gu008g",
+   "kind": "card",
+   "topic": "gu008",
    "letter": "G",
    "title": "Сколько раз: I've seen it three times",
    "level": "A2",
@@ -302,15 +379,18 @@
    "examples": [
     {
      "en": "I've seen this film three times.",
-     "ru": "Я смотрел этот фильм три раза."
+     "ru": "Я смотрел этот фильм три раза.",
+     "marked": "I_'ve seen_ this film [three times]."
     },
     {
      "en": "She's called you twice today.",
-     "ru": "Она звонила тебе сегодня дважды."
+     "ru": "Она звонила тебе сегодня дважды.",
+     "marked": "She_'s called_ you [twice] [today]."
     },
     {
      "en": "How many times have I told you?",
-     "ru": "Сколько раз я тебе говорил?"
+     "ru": "Сколько раз я тебе говорил?",
+     "marked": "[How many times] _have_ I _told_ you?"
     }
    ],
    "note": null,

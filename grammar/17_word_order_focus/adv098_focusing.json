@@ -6,9 +6,56 @@
  "en": "focusing",
  "section": "focus",
  "file": "17_word_order_focus/adv098_focusing.json",
+ "lesson": {
+  "id": "adv098",
+  "kind": "topic",
+  "title": "Выделение: it- и what-придаточные",
+  "form": "It was Tom who · What I need is",
+  "idea": "Ставим прожектор на одно слово.",
+  "rows": [
+   {
+    "label": "это он",
+    "card": "adv098a",
+    "en": "It was Tom who broke the window.",
+    "marked": "[It] _was_ Tom who _broke_ the window.",
+    "ru": "Это Том разбил окно."
+   },
+   {
+    "label": "что нужно",
+    "card": "adv098b",
+    "en": "What I need is a holiday.",
+    "marked": "[What] I _need is_ a holiday.",
+    "ru": "Что мне нужно — так это отпуск."
+   },
+   {
+    "label": "правда",
+    "card": "adv098e",
+    "en": "I do love you.",
+    "marked": "I [do] _love_ you.",
+    "ru": "Я правда тебя люблю."
+   },
+   {
+    "label": "вот что",
+    "card": "adv098h",
+    "en": "What I did was call the police.",
+    "marked": "[What] I [did] _was_ call the police.",
+    "ru": "Я сделал вот что: вызвал полицию."
+   }
+  ],
+  "trap": {
+   "text": "Выделяем одно, не всё подряд.",
+   "text_marked": "Выделяем одно, не всё подряд.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv098.png"
+ },
  "cards": [
   {
    "id": "adv098a",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "A",
    "title": "Выделение: It was … who / that",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It was Tom who broke the window.",
-     "ru": "Это Том разбил окно."
+     "ru": "Это Том разбил окно.",
+     "marked": "[It] _was_ Tom who _broke_ the window."
     },
     {
      "en": "It's the price that worries me.",
-     "ru": "Меня беспокоит именно цена."
+     "ru": "Меня беспокоит именно цена.",
+     "marked": "[It]_'s_ the price that _worries_ me."
     },
     {
      "en": "It was in Paris that we met.",
-     "ru": "Мы познакомились именно в Париже."
+     "ru": "Мы познакомились именно в Париже.",
+     "marked": "[It] _was_ in Paris that we _met_."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "adv098b",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "B",
    "title": "Выделение: What I need is…",
    "level": "C1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "What I need is a holiday.",
-     "ru": "Что мне нужно — так это отпуск."
+     "ru": "Что мне нужно — так это отпуск.",
+     "marked": "[What] I _need is_ a holiday."
     },
     {
      "en": "What she said was true.",
-     "ru": "То, что она сказала, — правда."
+     "ru": "То, что она сказала, — правда.",
+     "marked": "[What] she _said was_ true."
     },
     {
      "en": "What I love about it is the view.",
-     "ru": "Больше всего мне в нём нравится вид."
+     "ru": "Больше всего мне в нём нравится вид.",
+     "marked": "[What] I _love_ about it _is_ the view."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "adv098c",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "C",
    "title": "All I want is… · The thing is…",
    "level": "B2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "All I want is some sleep.",
-     "ru": "Всё, чего я хочу, — поспать."
+     "ru": "Всё, чего я хочу, — поспать.",
+     "marked": "[All] I _want is_ some sleep."
     },
     {
      "en": "The problem is, we have no money.",
-     "ru": "Проблема в том, что у нас нет денег."
+     "ru": "Проблема в том, что у нас нет денег.",
+     "marked": "The problem _is_, we _have_ no money."
     },
     {
      "en": "The reason I called is to say sorry.",
-     "ru": "Я позвонил, чтобы извиниться."
+     "ru": "Я позвонил, чтобы извиниться.",
+     "marked": "The reason I _called is_ to say sorry."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "adv098d",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "D",
    "title": "Акцент голосом",
    "level": "B2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "I didn't take your car. (это был кто-то другой)",
-     "ru": "Это не я взял твою машину."
+     "ru": "Это не я взял твою машину.",
+     "marked": "I _didn't take_ your car. (это был кто-то другой)"
     },
     {
      "en": "I didn't take your car. (взял чужую)",
-     "ru": "Я взял не твою машину."
+     "ru": "Я взял не твою машину.",
+     "marked": "I _didn't take_ your car. (взял чужую)"
     },
     {
      "en": "I didn't take your car. (а позаимствовал / сломал)",
-     "ru": "Я не брал твою машину."
+     "ru": "Я не брал твою машину.",
+     "marked": "I _didn't take_ your car. (а позаимствовал / сломал)"
     }
    ],
    "note": null,
@@ -183,6 +248,8 @@
   },
   {
    "id": "adv098e",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "E",
    "title": "do / did для усиления",
    "level": "B2",
@@ -191,15 +258,18 @@
    "examples": [
     {
      "en": "I do love you.",
-     "ru": "Я правда тебя люблю."
+     "ru": "Я правда тебя люблю.",
+     "marked": "I [do] _love_ you."
     },
     {
      "en": "He did say that!",
-     "ru": "Он действительно это сказал!"
+     "ru": "Он действительно это сказал!",
+     "marked": "He [did] _say_ that!"
     },
     {
      "en": "Do come in.",
-     "ru": "Проходите, пожалуйста."
+     "ru": "Проходите, пожалуйста.",
+     "marked": "[Do] _come_ in."
     }
    ],
    "note": null,
@@ -223,6 +293,8 @@
   },
   {
    "id": "adv098f",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "F",
    "title": "Порядок: старое в начало, новое в конец",
    "level": "C1",
@@ -231,15 +303,18 @@
    "examples": [
     {
      "en": "I bought a car. The car was cheap.",
-     "ru": "Я купил машину. Машина была дешёвой."
+     "ru": "Я купил машину. Машина была дешёвой.",
+     "marked": "I _bought_ a car. The car _was_ cheap."
     },
     {
      "en": "We stayed at a hotel. It was run by a family.",
-     "ru": "Мы жили в отеле. Его держала одна семья."
+     "ru": "Мы жили в отеле. Его держала одна семья.",
+     "marked": "We _stayed_ at a hotel. It _was run_ by a family."
     },
     {
      "en": "Our guide was Anna. She was born in Rome.",
-     "ru": "Нашим гидом была Анна. Она родилась в Риме."
+     "ru": "Нашим гидом была Анна. Она родилась в Риме.",
+     "marked": "Our guide _was_ Anna. She _was born_ in Rome."
     }
    ],
    "note": null,
@@ -263,6 +338,8 @@
   },
   {
    "id": "adv098g",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "G",
    "title": "Выделение с myself и very",
    "level": "B2",
@@ -271,15 +348,18 @@
    "examples": [
     {
      "en": "That's the very book I was looking for!",
-     "ru": "Это та самая книга, которую я искал!"
+     "ru": "Это та самая книга, которую я искал!",
+     "marked": "That_'s_ [the very] book I _was looking_ for!"
     },
     {
      "en": "The town itself is small.",
-     "ru": "Сам город маленький."
+     "ru": "Сам город маленький.",
+     "marked": "The town [itself] _is_ small."
     },
     {
      "en": "She did it herself.",
-     "ru": "Она сделала это сама."
+     "ru": "Она сделала это сама.",
+     "marked": "She _did_ it herself."
     }
    ],
    "note": null,
@@ -303,6 +383,8 @@
   },
   {
    "id": "adv098h",
+   "kind": "card",
+   "topic": "adv098",
    "letter": "H",
    "title": "What I did was…, What happened was…",
    "level": "B2",
@@ -311,15 +393,18 @@
    "examples": [
     {
      "en": "What I did was call the police.",
-     "ru": "Я сделал вот что: вызвал полицию."
+     "ru": "Я сделал вот что: вызвал полицию.",
+     "marked": "[What] I [did] _was_ call the police."
     },
     {
      "en": "What happened was, I missed the train.",
-     "ru": "А вышло так: я опоздал на поезд."
+     "ru": "А вышло так: я опоздал на поезд.",
+     "marked": "[What] _happened was_, I _missed_ the train."
     },
     {
      "en": "What you should do is talk to her.",
-     "ru": "Что тебе надо сделать, так это поговорить с ней."
+     "ru": "Что тебе надо сделать, так это поговорить с ней.",
+     "marked": "[What] you _should do is_ talk to her."
     }
    ],
    "note": null,

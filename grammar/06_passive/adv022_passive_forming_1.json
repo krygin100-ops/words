@@ -6,9 +6,56 @@
  "en": "forming passives (1)",
  "section": "passive",
  "file": "06_passive/adv022_passive_forming_1.json",
+ "lesson": {
+  "id": "adv022",
+  "kind": "topic",
+  "title": "Как строится пассив (1)",
+  "form": "be + третья форма",
+  "idea": "Пассив есть только у глаголов, которым есть что «делать с кем-то».",
+  "rows": [
+   {
+    "label": "посоветовали",
+    "card": "adv022b",
+    "en": "We were advised to book early.",
+    "marked": "We _were advised_ to book early.",
+    "ru": "Нам посоветовали бронировать заранее."
+   },
+   {
+    "label": "заставили",
+    "card": "adv022c",
+    "en": "We were made to sign the papers.",
+    "marked": "We _were made_ to sign the papers.",
+    "ru": "Нас заставили подписать документы."
+   },
+   {
+    "label": "разрешено",
+    "card": "adv022d",
+    "en": "Kids aren't allowed to go in.",
+    "marked": "Kids _aren't allowed to go_ in.",
+    "ru": "Детям нельзя входить."
+   },
+   {
+    "label": "без пассива",
+    "card": "adv022e",
+    "en": "That colour suits you.",
+    "marked": "That colour suits you.",
+    "ru": "Тебе идёт этот цвет."
+   }
+  ],
+  "trap": {
+   "text": "happen, arrive, die без пассива: не was happened.",
+   "text_marked": "happen, arrive, die без пассива: не was happened.",
+   "en": "It happened at night.",
+   "marked": "It _happened_ at night.",
+   "ru": "Это случилось ночью."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv022.png"
+ },
  "cards": [
   {
    "id": "adv022a",
+   "kind": "card",
+   "topic": "adv022",
    "letter": "A",
    "title": "Какие глаголы не бывают в пассиве",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The accident happened at night.",
-     "ru": "Авария случилась ночью."
+     "ru": "Авария случилась ночью.",
+     "marked": "The accident _happened_ at night."
     },
     {
      "en": "She arrived late.",
-     "ru": "Она приехала поздно."
+     "ru": "Она приехала поздно.",
+     "marked": "She _arrived_ late."
     },
     {
      "en": "This car belongs to my dad.",
-     "ru": "Эта машина принадлежит отцу."
+     "ru": "Эта машина принадлежит отцу.",
+     "marked": "This car _belongs_ to my dad."
     }
    ],
    "note": "Ошибка: The accident was happened.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv022b",
+   "kind": "card",
+   "topic": "adv022",
    "letter": "B",
    "title": "Пассив с that- и to-конструкциями",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Passengers are asked to remain seated.",
-     "ru": "Пассажиров просят оставаться на местах."
+     "ru": "Пассажиров просят оставаться на местах.",
+     "marked": "Passengers _are asked_ to remain seated."
     },
     {
      "en": "We were advised to book early.",
-     "ru": "Нам посоветовали бронировать заранее."
+     "ru": "Нам посоветовали бронировать заранее.",
+     "marked": "We _were advised_ to book early."
     },
     {
      "en": "Prices are expected to rise.",
-     "ru": "Ожидается, что цены вырастут."
+     "ru": "Ожидается, что цены вырастут.",
+     "marked": "Prices _are expected to rise_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv022c",
+   "kind": "card",
+   "topic": "adv022",
    "letter": "C",
    "title": "Пассив с make, see, hear: to появляется",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "They made him wait. → He was made to wait.",
-     "ru": "Его заставили ждать."
+     "ru": "Его заставили ждать.",
+     "marked": "They _made_ him wait. → He _was made_ to wait."
     },
     {
      "en": "She was seen to leave the building.",
-     "ru": "Видели, как она вышла из здания."
+     "ru": "Видели, как она вышла из здания.",
+     "marked": "She _was seen_ to leave the building."
     },
     {
      "en": "We were made to sign the papers.",
-     "ru": "Нас заставили подписать документы."
+     "ru": "Нас заставили подписать документы.",
+     "marked": "We _were made_ to sign the papers."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv022d",
+   "kind": "card",
+   "topic": "adv022",
    "letter": "D",
    "title": "Пассив с let нет — be allowed to",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "They let us leave early. → We were allowed to leave early.",
-     "ru": "Нас отпустили пораньше."
+     "ru": "Нас отпустили пораньше.",
+     "marked": "They _let_ us leave early. → We _were allowed to leave_ early."
     },
     {
      "en": "Kids aren't allowed to go in.",
-     "ru": "Детям нельзя входить."
+     "ru": "Детям нельзя входить.",
+     "marked": "Kids _aren't allowed to go_ in."
     },
     {
      "en": "Were you allowed to take photos?",
-     "ru": "Тебе разрешили фотографировать?"
+     "ru": "Тебе разрешили фотографировать?",
+     "marked": "_Were_ you _allowed to take_ photos?"
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "adv022e",
+   "kind": "card",
+   "topic": "adv022",
    "letter": "E",
    "title": "Глаголы без пассива: have, fit, suit, lack",
    "level": "B2",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "This dress doesn't fit me.",
-     "ru": "Это платье мне не по размеру."
+     "ru": "Это платье мне не по размеру.",
+     "marked": "This dress _doesn't fit_ me."
     },
     {
      "en": "That colour suits you.",
-     "ru": "Тебе идёт этот цвет."
+     "ru": "Тебе идёт этот цвет.",
+     "marked": "That colour suits you."
     },
     {
      "en": "She resembles her mother.",
-     "ru": "Она похожа на мать."
+     "ru": "Она похожа на мать.",
+     "marked": "She _resembles_ her mother."
     }
    ],
    "note": "Ошибка: I am suited by this colour.",

@@ -6,9 +6,56 @@
  "en": "phrasal verbs (4)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu140_phrasal_4_on_off.json",
+ "lesson": {
+  "id": "gu140",
+  "kind": "topic",
+  "title": "Фразовые: on / off (1)",
+  "form": "on: включено, надето · off: прочь",
+  "idea": "on — контакт есть. off — контакт пропал.",
+  "rows": [
+   {
+    "label": "включить",
+    "card": "gu140a",
+    "en": "Turn on the TV.",
+    "marked": "_Turn_ [on] the TV.",
+    "ru": "Включи телевизор."
+   },
+   {
+    "label": "снять",
+    "card": "gu140b",
+    "en": "Take off your shoes, please.",
+    "marked": "_Take_ [off] your shoes, please.",
+    "ru": "Разуйтесь, пожалуйста."
+   },
+   {
+    "label": "выйти",
+    "card": "gu140d",
+    "en": "I get off at the next stop.",
+    "marked": "I _get_ [off at] the next stop.",
+    "ru": "Я выхожу на следующей остановке."
+   },
+   {
+    "label": "ушёл",
+    "card": "gu140e",
+    "en": "I'm off — see you tomorrow!",
+    "marked": "I'm [off] — see you tomorrow!",
+    "ru": "Я пошёл — до завтра!"
+   }
+  ],
+  "trap": {
+   "text": "Надеть — put on, а быть одетым — wear.",
+   "text_marked": "Надеть — put on, а быть одетым — wear.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu140.png"
+ },
  "cards": [
   {
    "id": "gu140a",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "A",
    "title": "on / off: включить, выключить",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Turn on the TV.",
-     "ru": "Включи телевизор."
+     "ru": "Включи телевизор.",
+     "marked": "_Turn_ [on] the TV."
     },
     {
      "en": "Don't forget to switch off the lights.",
-     "ru": "Не забудь выключить свет."
+     "ru": "Не забудь выключить свет.",
+     "marked": "Don't forget to _switch_ [off] the lights."
     },
     {
      "en": "Is the oven on?",
-     "ru": "Духовка включена?"
+     "ru": "Духовка включена?",
+     "marked": "Is the oven [on]?"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu140b",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "B",
    "title": "put on / take off: надеть, снять",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Put on your jacket.",
-     "ru": "Надень куртку."
+     "ru": "Надень куртку.",
+     "marked": "_Put_ [on] your jacket."
     },
     {
      "en": "Take off your shoes, please.",
-     "ru": "Разуйтесь, пожалуйста."
+     "ru": "Разуйтесь, пожалуйста.",
+     "marked": "_Take_ [off] your shoes, please."
     },
     {
      "en": "She took off her glasses.",
-     "ru": "Она сняла очки."
+     "ru": "Она сняла очки.",
+     "marked": "She _took_ [off] her glasses."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu140c",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "C",
    "title": "take off: взлететь, пойти в гору",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The plane took off on time.",
-     "ru": "Самолёт взлетел вовремя."
+     "ru": "Самолёт взлетел вовремя.",
+     "marked": "The plane _took_ [off on] time."
     },
     {
      "en": "Her career really took off.",
-     "ru": "Её карьера пошла в гору."
+     "ru": "Её карьера пошла в гору.",
+     "marked": "Her career really _took_ [off]."
     },
     {
      "en": "I'm taking a day off.",
-     "ru": "Я беру выходной."
+     "ru": "Я беру выходной.",
+     "marked": "I'm _taking_ a day [off]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu140d",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "D",
    "title": "get on / get off: транспорт",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Get on the bus.",
-     "ru": "Садись в автобус."
+     "ru": "Садись в автобус.",
+     "marked": "_Get_ [on] the bus."
     },
     {
      "en": "I get off at the next stop.",
-     "ru": "Я выхожу на следующей остановке."
+     "ru": "Я выхожу на следующей остановке.",
+     "marked": "I _get_ [off at] the next stop."
     },
     {
      "en": "We got off the plane.",
-     "ru": "Мы вышли из самолёта."
+     "ru": "Мы вышли из самолёта.",
+     "marked": "We _got_ [off] the plane."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu140e",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "E",
    "title": "be off: уйти, уехать",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'm off — see you tomorrow!",
-     "ru": "Я пошёл — до завтра!"
+     "ru": "Я пошёл — до завтра!",
+     "marked": "I'm [off] — see you tomorrow!"
     },
     {
      "en": "We're off to Spain next week.",
-     "ru": "На следующей неделе мы уезжаем в Испанию."
+     "ru": "На следующей неделе мы уезжаем в Испанию.",
+     "marked": "We're [off] to Spain next week."
     },
     {
      "en": "She's off work today.",
-     "ru": "У неё сегодня выходной."
+     "ru": "У неё сегодня выходной.",
+     "marked": "She's [off] work today."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu140f",
+   "kind": "card",
+   "topic": "gu140",
    "letter": "F",
    "title": "try on, put on weight, see off",
    "level": "B1",
@@ -217,19 +289,23 @@
    "examples": [
     {
      "en": "Can I try this on?",
-     "ru": "Можно это примерить?"
+     "ru": "Можно это примерить?",
+     "marked": "Can I _try_ this [on]?"
     },
     {
      "en": "I've put on weight.",
-     "ru": "Я поправился."
+     "ru": "Я поправился.",
+     "marked": "I've _put_ [on] weight."
     },
     {
      "en": "Put some music on.",
-     "ru": "Включи музыку."
+     "ru": "Включи музыку.",
+     "marked": "_Put_ some music [on]."
     },
     {
      "en": "We saw her off at the airport.",
-     "ru": "Мы проводили её в аэропорту."
+     "ru": "Мы проводили её в аэропорту.",
+     "marked": "We _saw_ her [off at] the airport."
     }
    ],
    "note": null,

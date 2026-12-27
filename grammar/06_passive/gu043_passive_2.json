@@ -6,9 +6,56 @@
  "en": "passive (2)",
  "section": "passive",
  "file": "06_passive/gu043_passive_2.json",
+ "lesson": {
+  "id": "gu043",
+  "kind": "topic",
+  "title": "Пассив: инфинитив, -ing, вопросы",
+  "form": "will be done · has been done · is being done",
+  "idea": "Время показывает be, третья форма не меняется.",
+  "rows": [
+   {
+    "label": "будет",
+    "card": "gu043a",
+    "en": "The work will be finished tomorrow.",
+    "marked": "The work _will be finished_ tomorrow.",
+    "ru": "Работа будет закончена завтра."
+   },
+   {
+    "label": "уже",
+    "card": "gu043b",
+    "en": "My car has been repaired.",
+    "marked": "My car _has been repaired_.",
+    "ru": "Мою машину починили."
+   },
+   {
+    "label": "прямо сейчас",
+    "card": "gu043c",
+    "en": "The road is being repaired.",
+    "marked": "The road _is being repaired_.",
+    "ru": "Дорогу ремонтируют."
+   },
+   {
+    "label": "надо было",
+    "card": "gu043f",
+    "en": "The room should have been cleaned.",
+    "marked": "The room _should have been cleaned_.",
+    "ru": "Комнату должны были убрать (а не убрали)."
+   }
+  ],
+  "trap": {
+   "text": "Процесс сейчас — is being: The road is being repaired.",
+   "text_marked": "Процесс сейчас — is being: The road _is being repaired_.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu043.png"
+ },
  "cards": [
   {
    "id": "gu043a",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "A",
    "title": "Пассив с модальными и will",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The work will be finished tomorrow.",
-     "ru": "Работа будет закончена завтра."
+     "ru": "Работа будет закончена завтра.",
+     "marked": "The work _will be finished_ tomorrow."
     },
     {
      "en": "This can't be done in a day.",
-     "ru": "Это нельзя сделать за день."
+     "ru": "Это нельзя сделать за день.",
+     "marked": "This _can't be done_ in a day."
     },
     {
      "en": "Phones must be switched off.",
-     "ru": "Телефоны должны быть выключены."
+     "ru": "Телефоны должны быть выключены.",
+     "marked": "Phones _must be switched_ off."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu043b",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "B",
    "title": "Пассив с have been / had been",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "My car has been repaired.",
-     "ru": "Мою машину починили."
+     "ru": "Мою машину починили.",
+     "marked": "My car _has been repaired_."
     },
     {
      "en": "Have you been told about the changes?",
-     "ru": "Тебе сказали об изменениях?"
+     "ru": "Тебе сказали об изменениях?",
+     "marked": "_Have_ you _been told_ about the changes?"
     },
     {
      "en": "The room had been cleaned before we arrived.",
-     "ru": "Комнату убрали до нашего приезда."
+     "ru": "Комнату убрали до нашего приезда.",
+     "marked": "The room _had been cleaned_ before we _arrived_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu043c",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "C",
    "title": "Пассив в процессе: is being done",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The road is being repaired.",
-     "ru": "Дорогу ремонтируют."
+     "ru": "Дорогу ремонтируют.",
+     "marked": "The road _is being repaired_."
     },
     {
      "en": "I felt I was being watched.",
-     "ru": "Мне казалось, что за мной следят."
+     "ru": "Мне казалось, что за мной следят.",
+     "marked": "I _felt_ I _was being watched_."
     },
     {
      "en": "Your order is being prepared.",
-     "ru": "Ваш заказ готовят."
+     "ru": "Ваш заказ готовят.",
+     "marked": "Your order _is being prepared_."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu043d",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "D",
    "title": "Пассивный инфинитив и -ing",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I don't like being told what to do.",
-     "ru": "Я не люблю, когда мне указывают."
+     "ru": "Я не люблю, когда мне указывают.",
+     "marked": "I _don't like being told_ what to do."
     },
     {
      "en": "She wants to be promoted.",
-     "ru": "Она хочет, чтобы её повысили."
+     "ru": "Она хочет, чтобы её повысили.",
+     "marked": "She _wants to be promoted_."
     },
     {
      "en": "He hates being interrupted.",
-     "ru": "Он терпеть не может, когда его перебивают."
+     "ru": "Он терпеть не может, когда его перебивают.",
+     "marked": "He _hates being interrupted_."
     }
    ],
    "note": null,
@@ -178,6 +243,8 @@
   },
   {
    "id": "gu043e",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "E",
    "title": "Вопросы в пассиве",
    "level": "B1",
@@ -186,15 +253,18 @@
    "examples": [
     {
      "en": "When was the bridge built?",
-     "ru": "Когда построили мост?"
+     "ru": "Когда построили мост?",
+     "marked": "When _was_ the bridge _built_?"
     },
     {
      "en": "Are you being served?",
-     "ru": "Вас обслуживают?"
+     "ru": "Вас обслуживают?",
+     "marked": "_Are_ you _being served_?"
     },
     {
      "en": "Who was this painted by?",
-     "ru": "Кто это нарисовал?"
+     "ru": "Кто это нарисовал?",
+     "marked": "Who _was_ this _painted_ by?"
     }
    ],
    "note": null,
@@ -218,6 +288,8 @@
   },
   {
    "id": "gu043f",
+   "kind": "card",
+   "topic": "gu043",
    "letter": "F",
    "title": "Пассив с перфектным инфинитивом",
    "level": "B2",
@@ -226,15 +298,18 @@
    "examples": [
     {
      "en": "The room should have been cleaned.",
-     "ru": "Комнату должны были убрать (а не убрали)."
+     "ru": "Комнату должны были убрать (а не убрали).",
+     "marked": "The room _should have been cleaned_."
     },
     {
      "en": "The letter must have been sent to the wrong address.",
-     "ru": "Письмо, должно быть, отправили не по тому адресу."
+     "ru": "Письмо, должно быть, отправили не по тому адресу.",
+     "marked": "The letter _must have been sent_ to the wrong address."
     },
     {
      "en": "He might have been told.",
-     "ru": "Ему, возможно, сказали."
+     "ru": "Ему, возможно, сказали.",
+     "marked": "He _might have been told_."
     }
    ],
    "note": null,

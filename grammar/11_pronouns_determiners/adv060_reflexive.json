@@ -6,9 +6,56 @@
  "en": "reflexive pronouns",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv060_reflexive.json",
+ "lesson": {
+  "id": "adv060",
+  "kind": "topic",
+  "title": "Возвратные местоимения",
+  "form": "behind me · be yourself",
+  "idea": "После предлога места обычно me, him, а не myself.",
+  "rows": [
+   {
+    "label": "с собой",
+    "card": "adv060a",
+    "en": "I have no money on me.",
+    "marked": "I have no money on [me].",
+    "ru": "У меня нет с собой денег."
+   },
+   {
+    "label": "веди себя",
+    "card": "adv060b",
+    "en": "Behave yourself!",
+    "marked": "Behave [yourself]!",
+    "ru": "Веди себя прилично!"
+   },
+   {
+    "label": "не в себе",
+    "card": "adv060d",
+    "en": "I'm not myself today.",
+    "marked": "I'm not [myself] today.",
+    "ru": "Я сегодня сам не свой."
+   },
+   {
+    "label": "не myself",
+    "card": "adv060c",
+    "en": "Please contact me or Anna.",
+    "marked": "Please contact [me] or Anna.",
+    "ru": "Свяжитесь со мной или с Анной."
+   }
+  ],
+  "trap": {
+   "text": "✗ Contact myself.",
+   "text_marked": "✗ Contact myself.",
+   "en": "Contact me.",
+   "marked": "Contact [me].",
+   "ru": "Свяжитесь со мной."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv060.png"
+ },
  "cards": [
   {
    "id": "adv060a",
+   "kind": "card",
+   "topic": "adv060",
    "letter": "A",
    "title": "-self после предлога места: him / himself",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She closed the door behind her.",
-     "ru": "Она закрыла за собой дверь."
+     "ru": "Она закрыла за собой дверь.",
+     "marked": "She closed the door behind [her]."
     },
     {
      "en": "I have no money on me.",
-     "ru": "У меня нет с собой денег."
+     "ru": "У меня нет с собой денег.",
+     "marked": "I have no money on [me]."
     },
     {
      "en": "He was talking to himself.",
-     "ru": "Он разговаривал сам с собой."
+     "ru": "Он разговаривал сам с собой.",
+     "marked": "He was talking to [himself]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv060b",
+   "kind": "card",
+   "topic": "adv060",
    "letter": "B",
    "title": "Глаголы, где -self обязательно",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Let me introduce myself.",
-     "ru": "Позвольте представиться."
+     "ru": "Позвольте представиться.",
+     "marked": "Let me introduce [myself]."
     },
     {
      "en": "Behave yourself!",
-     "ru": "Веди себя прилично!"
+     "ru": "Веди себя прилично!",
+     "marked": "Behave [yourself]!"
     },
     {
      "en": "She expressed herself clearly.",
-     "ru": "Она ясно выразила мысль."
+     "ru": "Она ясно выразила мысль.",
+     "marked": "She expressed [herself] clearly."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv060c",
+   "kind": "card",
+   "topic": "adv060",
    "letter": "C",
    "title": "myself вместо me — ошибка",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Please contact me or Anna.",
-     "ru": "Свяжитесь со мной или с Анной."
+     "ru": "Свяжитесь со мной или с Анной.",
+     "marked": "Please contact [me] or Anna."
     },
     {
      "en": "Tom and I went there.",
-     "ru": "Мы с Томом ходили туда."
+     "ru": "Мы с Томом ходили туда.",
+     "marked": "[Tom and I] went there."
     },
     {
      "en": "She invited my wife and me.",
-     "ru": "Она пригласила меня с женой."
+     "ru": "Она пригласила меня с женой.",
+     "marked": "She invited my wife and me."
     }
    ],
    "note": "Ошибка: Contact myself. Tom and myself went.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv060d",
+   "kind": "card",
+   "topic": "adv060",
    "letter": "D",
    "title": "be yourself, not myself today",
    "level": "B1",
@@ -137,19 +199,23 @@
    "examples": [
     {
      "en": "Just be yourself.",
-     "ru": "Просто будь собой."
+     "ru": "Просто будь собой.",
+     "marked": "Just be [yourself]."
     },
     {
      "en": "I'm not myself today.",
-     "ru": "Я сегодня сам не свой."
+     "ru": "Я сегодня сам не свой.",
+     "marked": "I'm not [myself] today."
     },
     {
      "en": "Make yourself at home.",
-     "ru": "Чувствуй себя как дома."
+     "ru": "Чувствуй себя как дома.",
+     "marked": "Make [yourself] at home."
     },
     {
      "en": "Keep it to yourself.",
-     "ru": "Никому об этом не говори."
+     "ru": "Никому об этом не говори.",
+     "marked": "Keep it to [yourself]."
     }
    ],
    "note": null,

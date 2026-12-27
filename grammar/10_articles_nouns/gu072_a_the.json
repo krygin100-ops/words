@@ -6,9 +6,56 @@
  "en": "a / the",
  "section": "articles",
  "file": "10_articles_nouns/gu072_a_the.json",
+ "lesson": {
+  "id": "gu072",
+  "kind": "topic",
+  "title": "a / an и the",
+  "form": "a · the",
+  "idea": "a — какой-то, новый для тебя. the — тот самый, ты понял какой.",
+  "rows": [
+   {
+    "label": "понятно",
+    "card": "gu072b",
+    "en": "The kids are asleep.",
+    "marked": "[The] kids are asleep.",
+    "ru": "Дети спят."
+   },
+   {
+    "label": "один такой",
+    "card": "gu072c",
+    "en": "The sun is shining.",
+    "marked": "[The] sun is shining.",
+    "ru": "Светит солнце."
+   },
+   {
+    "label": "тот, что",
+    "card": "gu072d",
+    "en": "The book you gave me is great.",
+    "marked": "[The] book you gave me is great.",
+    "ru": "Книга, которую ты мне дал, отличная."
+   },
+   {
+    "label": "в неделю",
+    "card": "gu072e",
+    "en": "Apples are $2 a pound.",
+    "marked": "Apples are $2 [a] pound.",
+    "ru": "Яблоки по 2 доллара за фунт."
+   }
+  ],
+  "trap": {
+   "text": "Проверь: можно спросить «какой именно?» Ещё да — a. Уже ясно — the.",
+   "text_marked": "Проверь: можно спросить «какой именно?» Ещё да — a. Уже ясно — the.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu072.png"
+ },
  "cards": [
   {
    "id": "gu072a",
+   "kind": "card",
+   "topic": "gu072",
    "letter": "A",
    "title": "a — впервые, the — уже знаем",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I saw a man and a woman. The man was laughing.",
-     "ru": "Я видел мужчину и женщину. Мужчина смеялся."
+     "ru": "Я видел мужчину и женщину. Мужчина смеялся.",
+     "marked": "I saw [a] man and [a] woman. [The] man was laughing."
     },
     {
      "en": "We stayed in a hotel. The hotel was nice.",
-     "ru": "Мы остановились в отеле. Отель был хороший."
+     "ru": "Мы остановились в отеле. Отель был хороший.",
+     "marked": "We stayed in [a] hotel. [The] hotel was nice."
     },
     {
      "en": "I bought a shirt, but the shirt was too small.",
-     "ru": "Я купил рубашку, но она оказалась мала."
+     "ru": "Я купил рубашку, но она оказалась мала.",
+     "marked": "I bought [a] shirt, but [the] shirt was too small."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu072b",
+   "kind": "card",
+   "topic": "gu072",
    "letter": "B",
    "title": "the — понятно из ситуации",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Can you close the door?",
-     "ru": "Закрой дверь."
+     "ru": "Закрой дверь.",
+     "marked": "Can you close [the] door?"
     },
     {
      "en": "Where's the bathroom?",
-     "ru": "Где ванная?"
+     "ru": "Где ванная?",
+     "marked": "Where's [the] bathroom?"
     },
     {
      "en": "The kids are asleep.",
-     "ru": "Дети спят."
+     "ru": "Дети спят.",
+     "marked": "[The] kids are asleep."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu072c",
+   "kind": "card",
+   "topic": "gu072",
    "letter": "C",
    "title": "the — единственный в своём роде",
    "level": "A2",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "The sun is shining.",
-     "ru": "Светит солнце."
+     "ru": "Светит солнце.",
+     "marked": "[The] sun is shining."
     },
     {
      "en": "She's travelled all over the world.",
-     "ru": "Она объездила весь мир."
+     "ru": "Она объездила весь мир.",
+     "marked": "She's travelled all over [the] world."
     },
     {
      "en": "I found it on the internet.",
-     "ru": "Я нашёл это в интернете."
+     "ru": "Я нашёл это в интернете.",
+     "marked": "I found it on [the] internet."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu072d",
+   "kind": "card",
+   "topic": "gu072",
    "letter": "D",
    "title": "the + уточнение",
    "level": "A2",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "The man in the red jacket is my boss.",
-     "ru": "Мужчина в красной куртке — мой начальник."
+     "ru": "Мужчина в красной куртке — мой начальник.",
+     "marked": "[The] man in [the] red jacket is my boss."
     },
     {
      "en": "The book you gave me is great.",
-     "ru": "Книга, которую ты мне дал, отличная."
+     "ru": "Книга, которую ты мне дал, отличная.",
+     "marked": "[The] book you gave me is great."
     },
     {
      "en": "What's the name of this street?",
-     "ru": "Как называется эта улица?"
+     "ru": "Как называется эта улица?",
+     "marked": "What's [the] name of this street?"
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu072e",
+   "kind": "card",
+   "topic": "gu072",
    "letter": "E",
    "title": "a = «в», «за»: once a week, $3 a pound",
    "level": "A2",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "I go swimming twice a week.",
-     "ru": "Я плаваю два раза в неделю."
+     "ru": "Я плаваю два раза в неделю.",
+     "marked": "I go swimming twice [a] week."
     },
     {
      "en": "Apples are $2 a pound.",
-     "ru": "Яблоки по 2 доллара за фунт."
+     "ru": "Яблоки по 2 доллара за фунт.",
+     "marked": "Apples are $2 [a] pound."
     },
     {
      "en": "She earns $40 an hour.",
-     "ru": "Она зарабатывает 40 долларов в час."
+     "ru": "Она зарабатывает 40 долларов в час.",
+     "marked": "She earns $40 [an] hour."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "the (3)",
  "section": "articles",
  "file": "10_articles_nouns/gu075_the_3_general.json",
+ "lesson": {
+  "id": "gu075",
+  "kind": "topic",
+  "title": "the (3): children / the children",
+  "form": "dogs · the dogs",
+  "idea": "Вообще — без the. Конкретные, эти — с the.",
+  "rows": [
+   {
+    "label": "вообще",
+    "card": "gu075a",
+    "en": "I love music.",
+    "marked": "I love music.",
+    "ru": "Я люблю музыку."
+   },
+   {
+    "label": "конкретно",
+    "card": "gu075b",
+    "en": "The music was too loud.",
+    "marked": "[The] music was too loud.",
+    "ru": "Музыка была слишком громкой (на той вечеринке)."
+   },
+   {
+    "label": "все люди",
+    "card": "gu075c",
+    "en": "People are strange.",
+    "marked": "People are strange.",
+    "ru": "Люди странные."
+   },
+   {
+    "label": "эти люди",
+    "card": "gu075c",
+    "en": "The people next door are noisy.",
+    "marked": "[The] people next door are noisy.",
+    "ru": "Соседи шумные."
+   }
+  ],
+  "trap": {
+   "text": "✗ The life is hard.",
+   "text_marked": "✗ The life is hard.",
+   "en": "Life is hard.",
+   "marked": "_Life_ is hard.",
+   "ru": "Жизнь трудная."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu075.png"
+ },
  "cards": [
   {
    "id": "gu075a",
+   "kind": "card",
+   "topic": "gu075",
    "letter": "A",
    "title": "Вообще — без the",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I love music.",
-     "ru": "Я люблю музыку."
+     "ru": "Я люблю музыку.",
+     "marked": "I love music."
     },
     {
      "en": "Children need sleep.",
-     "ru": "Детям нужен сон."
+     "ru": "Детям нужен сон.",
+     "marked": "Children need sleep."
     },
     {
      "en": "Life is short.",
-     "ru": "Жизнь коротка."
+     "ru": "Жизнь коротка.",
+     "marked": "Life is short."
     }
    ],
    "note": "«Большинство людей» — most people, без the.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu075b",
+   "kind": "card",
+   "topic": "gu075",
    "letter": "B",
    "title": "Конкретные — с the",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The children are playing outside.",
-     "ru": "Дети играют на улице (наши)."
+     "ru": "Дети играют на улице (наши).",
+     "marked": "[The] children are playing outside."
     },
     {
      "en": "The music was too loud.",
-     "ru": "Музыка была слишком громкой (на той вечеринке)."
+     "ru": "Музыка была слишком громкой (на той вечеринке).",
+     "marked": "[The] music was too loud."
     },
     {
      "en": "I liked the people I met there.",
-     "ru": "Мне понравились люди, с которыми я там познакомился."
+     "ru": "Мне понравились люди, с которыми я там познакомился.",
+     "marked": "I liked [the] people I met there."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu075c",
+   "kind": "card",
+   "topic": "gu075",
    "letter": "C",
    "title": "Ловушка: в русском артиклей нет",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "People are strange.",
-     "ru": "Люди странные."
+     "ru": "Люди странные.",
+     "marked": "People are strange."
     },
     {
      "en": "The people next door are noisy.",
-     "ru": "Соседи шумные."
+     "ru": "Соседи шумные.",
+     "marked": "[The] people next door are noisy."
     },
     {
      "en": "I hate traffic. / The traffic was terrible today.",
-     "ru": "Ненавижу пробки. / Сегодня были ужасные пробки."
+     "ru": "Ненавижу пробки. / Сегодня были ужасные пробки.",
+     "marked": "I hate traffic. / [The] traffic was terrible today."
     }
    ],
    "note": null,

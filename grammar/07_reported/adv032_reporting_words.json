@@ -6,9 +6,56 @@
  "en": "reporting words and thoughts",
  "section": "reported",
  "file": "07_reported/adv032_reporting_words.json",
+ "lesson": {
+  "id": "adv032",
+  "kind": "topic",
+  "title": "Пересказ слов и мыслей",
+  "form": "told me to · asked if · was like",
+  "idea": "Чужие слова не цитируем, а пересказываем смысл.",
+  "rows": [
+   {
+    "label": "велел",
+    "card": "adv032a",
+    "en": "He told me to sit down.",
+    "marked": "He [told] me to sit down.",
+    "ru": "Он велел мне сесть."
+   },
+   {
+    "label": "говорит",
+    "card": "adv032b",
+    "en": "She says dinner's ready.",
+    "marked": "She _says_ dinner's ready.",
+    "ru": "Она говорит, что ужин готов."
+   },
+   {
+    "label": "в разговоре",
+    "card": "adv032c",
+    "en": "And I was like, \"No way!\"",
+    "marked": "And I _was_ like, \"No way!\"",
+    "ru": "А я такой: «Да ладно!»"
+   },
+   {
+    "label": "слышал",
+    "card": "adv032d",
+    "en": "I heard they broke up.",
+    "marked": "I _heard_ they _broke_ up.",
+    "ru": "Я слышал, они расстались."
+   }
+  ],
+  "trap": {
+   "text": "В живой речи: I was like, no way! — «а я такой: да ладно!»",
+   "text_marked": "В живой речи: I _was like_, no way! — «а я такой: да ладно!»",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv032.png"
+ },
  "cards": [
   {
    "id": "adv032a",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "A",
    "title": "Пересказ с tell, ask, say — частые шаблоны",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "He told me to sit down.",
-     "ru": "Он велел мне сесть."
+     "ru": "Он велел мне сесть.",
+     "marked": "He [told] me to sit down."
     },
     {
      "en": "She asked me to help her.",
-     "ru": "Она попросила меня помочь."
+     "ru": "Она попросила меня помочь.",
+     "marked": "She _asked_ me to help her."
     },
     {
      "en": "They asked me if I was OK.",
-     "ru": "Они спросили, всё ли со мной в порядке."
+     "ru": "Они спросили, всё ли со мной в порядке.",
+     "marked": "They _asked_ me [if] I _was_ OK."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv032b",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "B",
    "title": "Пересказ в настоящем: она говорит",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She says dinner's ready.",
-     "ru": "Она говорит, что ужин готов."
+     "ru": "Она говорит, что ужин готов.",
+     "marked": "She _says_ dinner's ready."
     },
     {
      "en": "He's asking if you want coffee.",
-     "ru": "Он спрашивает, хочешь ли ты кофе."
+     "ru": "Он спрашивает, хочешь ли ты кофе.",
+     "marked": "He_'s asking_ [if] you _want_ coffee."
     },
     {
      "en": "Mom wants to know when you'll be home.",
-     "ru": "Мама хочет знать, когда ты будешь дома."
+     "ru": "Мама хочет знать, когда ты будешь дома.",
+     "marked": "Mom _wants_ to know when you_'ll be_ home."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv032c",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "C",
    "title": "Разговорное: be like / go",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "And I was like, \"No way!\"",
-     "ru": "А я такой: «Да ладно!»"
+     "ru": "А я такой: «Да ладно!»",
+     "marked": "And I _was_ like, \"No way!\""
     },
     {
      "en": "Then he goes, \"Where's my phone?\"",
-     "ru": "А он: «Где мой телефон?»"
+     "ru": "А он: «Где мой телефон?»",
+     "marked": "Then he _goes_, \"Where_'s_ my phone?\""
     },
     {
      "en": "She was like, \"I'm not going.\"",
-     "ru": "А она: «Я не пойду»."
+     "ru": "А она: «Я не пойду».",
+     "marked": "She _was_ like, \"I'm not going.\""
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv032d",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "D",
    "title": "Пересказ без кавычек: по словам",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "According to the forecast, it'll snow.",
-     "ru": "Согласно прогнозу, пойдёт снег."
+     "ru": "Согласно прогнозу, пойдёт снег.",
+     "marked": "_According_ to the forecast, it_'ll snow_."
     },
     {
      "en": "Apparently, the boss is leaving.",
-     "ru": "Говорят, начальник уходит."
+     "ru": "Говорят, начальник уходит.",
+     "marked": "Apparently, the boss _is leaving_."
     },
     {
      "en": "I heard they broke up.",
-     "ru": "Я слышал, они расстались."
+     "ru": "Я слышал, они расстались.",
+     "marked": "I _heard_ they _broke_ up."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv032e",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "E",
    "title": "Пересказ мыслей и чувств",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I thought you were joking.",
-     "ru": "Я думал, ты шутишь."
+     "ru": "Я думал, ты шутишь.",
+     "marked": "I _thought_ you _were joking_."
     },
     {
      "en": "She hoped he would call.",
-     "ru": "Она надеялась, что он позвонит."
+     "ru": "Она надеялась, что он позвонит.",
+     "marked": "She _hoped_ he _would call_."
     },
     {
      "en": "I wondered if I'd made a mistake.",
-     "ru": "Я думал, не ошибся ли я."
+     "ru": "Я думал, не ошибся ли я.",
+     "marked": "I _wondered_ [if] I_'d made_ a mistake."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv032f",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "F",
    "title": "Пересказ короткими фразами: I think so",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Is he coming? — He said so.",
-     "ru": "Он придёт? — Он так сказал."
+     "ru": "Он придёт? — Он так сказал.",
+     "marked": "_Is_ he _coming_? — He _said_ so."
     },
     {
      "en": "Who told you? — Nobody. I just think so.",
-     "ru": "Кто тебе сказал? — Никто. Мне так кажется."
+     "ru": "Кто тебе сказал? — Никто. Мне так кажется.",
+     "marked": "Who [told] you? — Nobody. I just _think_ so."
     },
     {
      "en": "Can we park here? — I was told not.",
-     "ru": "Здесь можно парковаться? — Мне сказали, что нет."
+     "ru": "Здесь можно парковаться? — Мне сказали, что нет.",
+     "marked": "_Can_ we _park_ here? — I _was_ [told] _not_."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv032g",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "G",
    "title": "I don't think he's… — отрицание к глаголу мысли",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I don't think she's coming.",
-     "ru": "Думаю, она не придёт."
+     "ru": "Думаю, она не придёт.",
+     "marked": "I _don't think_ she_'s coming_."
     },
     {
      "en": "I don't believe he knows.",
-     "ru": "Не думаю, что он знает."
+     "ru": "Не думаю, что он знает.",
+     "marked": "I _don't believe_ he _knows_."
     },
     {
      "en": "I don't expect it'll rain.",
-     "ru": "Вряд ли пойдёт дождь."
+     "ru": "Вряд ли пойдёт дождь.",
+     "marked": "I _don't expect_ it_'ll rain_."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv032h",
+   "kind": "card",
+   "topic": "adv032",
    "letter": "H",
    "title": "Слова автора в середине цитаты",
    "level": "B2",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "\"I think,\" she said, \"we should go.\"",
-     "ru": "«Я думаю, — сказала она, — нам пора»."
+     "ru": "«Я думаю, — сказала она, — нам пора».",
+     "marked": "\"I _think_,\" she _said_, \"we _should go_.\""
     },
     {
      "en": "\"Come in,\" said the doctor.",
-     "ru": "«Входите», — сказал врач."
+     "ru": "«Входите», — сказал врач.",
+     "marked": "\"_Come_ in,\" _said_ the doctor."
     },
     {
      "en": "\"Really?\" he asked.",
-     "ru": "«Правда?» — спросил он."
+     "ru": "«Правда?» — спросил он.",
+     "marked": "\"Really?\" he _asked_."
     }
    ],
    "note": null,

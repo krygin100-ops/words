@@ -6,9 +6,56 @@
  "en": "the (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu073_the_1.json",
+ "lesson": {
+  "id": "gu073",
+  "kind": "topic",
+  "title": "the (1)",
+  "form": "the same · the sea · lunch · Room 5",
+  "idea": "Где the стоит всегда, а где его никогда нет.",
+  "rows": [
+   {
+    "label": "место: the",
+    "card": "gu073a",
+    "en": "Let's go to the cinema.",
+    "marked": "Let's go to [the] cinema.",
+    "ru": "Пойдём в кино."
+   },
+   {
+    "label": "TV",
+    "card": "gu073b",
+    "en": "What's on TV tonight?",
+    "marked": "What's on TV tonight?",
+    "ru": "Что сегодня по телевизору?"
+   },
+   {
+    "label": "еда",
+    "card": "gu073c",
+    "en": "What's for dinner?",
+    "marked": "What's for dinner?",
+    "ru": "Что на ужин?"
+   },
+   {
+    "label": "один",
+    "card": "gu073d",
+    "en": "It's the only way.",
+    "marked": "It's [the] only way.",
+    "ru": "Это единственный способ."
+   }
+  ],
+  "trap": {
+   "text": "Еда без артикля, а с прилагательным a: We had a nice lunch.",
+   "text_marked": "Еда без артикля, а с прилагательным a: We had [a] nice lunch.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu073.png"
+ },
  "cards": [
   {
    "id": "gu073a",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "A",
    "title": "the в устойчивых сочетаниях с местом",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Let's go to the cinema.",
-     "ru": "Пойдём в кино."
+     "ru": "Пойдём в кино.",
+     "marked": "Let's go to [the] cinema."
     },
     {
      "en": "I need to go to the bank.",
-     "ru": "Мне нужно в банк."
+     "ru": "Мне нужно в банк.",
+     "marked": "I need to go to [the] bank."
     },
     {
      "en": "She's at the doctor's.",
-     "ru": "Она у врача."
+     "ru": "Она у врача.",
+     "marked": "She's at [the] doctor's."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu073b",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "B",
    "title": "the radio / TV — без the",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I heard it on the radio.",
-     "ru": "Я слышал это по радио."
+     "ru": "Я слышал это по радио.",
+     "marked": "I heard it on [the] radio."
     },
     {
      "en": "What's on TV tonight?",
-     "ru": "Что сегодня по телевизору?"
+     "ru": "Что сегодня по телевизору?",
+     "marked": "What's on TV tonight?"
     },
     {
      "en": "We watched TV all evening.",
-     "ru": "Мы весь вечер смотрели телевизор."
+     "ru": "Мы весь вечер смотрели телевизор.",
+     "marked": "We watched TV all evening."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu073c",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "C",
    "title": "Приёмы пищи — без артикля",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "What's for dinner?",
-     "ru": "Что на ужин?"
+     "ru": "Что на ужин?",
+     "marked": "What's for dinner?"
     },
     {
      "en": "We had lunch at noon.",
-     "ru": "Мы пообедали в полдень."
+     "ru": "Мы пообедали в полдень.",
+     "marked": "We had lunch at noon."
     },
     {
      "en": "We had a great dinner.",
-     "ru": "У нас был прекрасный ужин."
+     "ru": "У нас был прекрасный ужин.",
+     "marked": "We had [a] great dinner."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu073d",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "D",
    "title": "the same, the first, the only",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "We go to the same school.",
-     "ru": "Мы ходим в одну школу."
+     "ru": "Мы ходим в одну школу.",
+     "marked": "We go to [the] same school."
     },
     {
      "en": "She was the first to arrive.",
-     "ru": "Она пришла первой."
+     "ru": "Она пришла первой.",
+     "marked": "She was [the] first to arrive."
     },
     {
      "en": "It's the only way.",
-     "ru": "Это единственный способ."
+     "ru": "Это единственный способ.",
+     "marked": "It's [the] only way."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu073e",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "E",
    "title": "Без the перед номером",
    "level": "A2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Our flight leaves from Gate 12.",
-     "ru": "Наш рейс отправляется от выхода 12."
+     "ru": "Наш рейс отправляется от выхода 12.",
+     "marked": "Our flight leaves from Gate 12."
     },
     {
      "en": "We're in Room 204.",
-     "ru": "Мы в номере 204."
+     "ru": "Мы в номере 204.",
+     "marked": "We're in Room 204."
     },
     {
      "en": "Do you have these in size 9?",
-     "ru": "У вас есть такие 9-го размера?"
+     "ru": "У вас есть такие 9-го размера?",
+     "marked": "Do you have these in size 9?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu073f",
+   "kind": "card",
+   "topic": "gu073",
    "letter": "F",
    "title": "the environment, но space, nature, society",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "We need to protect the environment.",
-     "ru": "Нам нужно беречь окружающую среду."
+     "ru": "Нам нужно беречь окружающую среду.",
+     "marked": "We need to protect [the] environment."
     },
     {
      "en": "There's no gravity in space.",
-     "ru": "В космосе нет гравитации."
+     "ru": "В космосе нет гравитации.",
+     "marked": "There's no gravity in space."
     },
     {
      "en": "I love nature.",
-     "ru": "Я люблю природу."
+     "ru": "Я люблю природу.",
+     "marked": "I love nature."
     }
    ],
    "note": "the space — это место, промежуток: The space was too small to park.",

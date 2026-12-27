@@ -6,9 +6,56 @@
  "en": "-ing or to (2)",
  "section": "verbforms",
  "file": "09_ing_to/gu057_ing_or_to_2.json",
+ "lesson": {
+  "id": "gu057",
+  "kind": "topic",
+  "title": "-ing или to (2): try, need, help",
+  "form": "try to · try -ing · can't help -ing",
+  "idea": "to — старался. -ing — попробуй вот так.",
+  "rows": [
+   {
+    "label": "старался",
+    "card": "gu057a",
+    "en": "I tried to open the window, but it was stuck.",
+    "marked": "I tried _to open_ the window, but it was stuck.",
+    "ru": "Я пытался открыть окно, но его заело."
+   },
+   {
+    "label": "попробуй",
+    "card": "gu057a",
+    "en": "Try restarting your phone.",
+    "marked": "Try _restarting_ your phone.",
+    "ru": "Попробуй перезагрузить телефон."
+   },
+   {
+    "label": "надо помыть",
+    "card": "gu057b",
+    "en": "The car needs washing.",
+    "marked": "The car needs _washing_.",
+    "ru": "Машину нужно помыть."
+   },
+   {
+    "label": "не сдержалась",
+    "card": "gu057c",
+    "en": "She couldn't help crying.",
+    "marked": "She couldn't help _crying_.",
+    "ru": "Она не смогла сдержать слёз."
+   }
+  ],
+  "trap": {
+   "text": "can't help — не «не могу помочь»: I can't help laughing — не могу не смеяться.",
+   "text_marked": "can't help — не «не могу помочь»: I _can't help laughing_ — не могу не смеяться.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu057.png"
+ },
  "cards": [
   {
    "id": "gu057a",
+   "kind": "card",
+   "topic": "gu057",
    "letter": "A",
    "title": "try + to / + -ing",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I tried to open the window, but it was stuck.",
-     "ru": "Я пытался открыть окно, но его заело."
+     "ru": "Я пытался открыть окно, но его заело.",
+     "marked": "I tried _to open_ the window, but it was stuck."
     },
     {
      "en": "If you can't sleep, try drinking warm milk.",
-     "ru": "Если не спится, попробуй выпить тёплого молока."
+     "ru": "Если не спится, попробуй выпить тёплого молока.",
+     "marked": "If you can't sleep, try _drinking_ warm milk."
     },
     {
      "en": "Try restarting your phone.",
-     "ru": "Попробуй перезагрузить телефон."
+     "ru": "Попробуй перезагрузить телефон.",
+     "marked": "Try _restarting_ your phone."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu057b",
+   "kind": "card",
+   "topic": "gu057",
    "letter": "B",
    "title": "need + to / + -ing",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I need to call my mum.",
-     "ru": "Мне нужно позвонить маме."
+     "ru": "Мне нужно позвонить маме.",
+     "marked": "I need _to call_ my mum."
     },
     {
      "en": "The car needs washing.",
-     "ru": "Машину нужно помыть."
+     "ru": "Машину нужно помыть.",
+     "marked": "The car needs _washing_."
     },
     {
      "en": "Your shoes need cleaning.",
-     "ru": "Твои туфли надо почистить."
+     "ru": "Твои туфли надо почистить.",
+     "marked": "Your shoes need cleaning."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu057c",
+   "kind": "card",
+   "topic": "gu057",
    "letter": "C",
    "title": "can't help + -ing",
    "level": "B1",
@@ -97,19 +154,23 @@
    "examples": [
     {
      "en": "I can't help laughing when I see him.",
-     "ru": "Не могу не смеяться, когда вижу его."
+     "ru": "Не могу не смеяться, когда вижу его.",
+     "marked": "I can't help _laughing_ when I see him."
     },
     {
      "en": "She couldn't help crying.",
-     "ru": "Она не смогла сдержать слёз."
+     "ru": "Она не смогла сдержать слёз.",
+     "marked": "She couldn't help _crying_."
     },
     {
      "en": "I'm sorry, I can't help it.",
-     "ru": "Извини, ничего не могу с собой поделать."
+     "ru": "Извини, ничего не могу с собой поделать.",
+     "marked": "I'm sorry, I can't help it."
     },
     {
      "en": "I can't help thinking we made a mistake.",
-     "ru": "Не могу отделаться от мысли, что мы ошиблись."
+     "ru": "Не могу отделаться от мысли, что мы ошиблись.",
+     "marked": "I can't help _thinking_ we made a mistake."
     }
    ],
    "note": null,
@@ -137,6 +198,8 @@
   },
   {
    "id": "gu057d",
+   "kind": "card",
+   "topic": "gu057",
    "letter": "D",
    "title": "help + (to) V",
    "level": "B1",
@@ -145,15 +208,18 @@
    "examples": [
     {
      "en": "Can you help me move?",
-     "ru": "Поможешь мне с переездом?"
+     "ru": "Поможешь мне с переездом?",
+     "marked": "Can you help me move?"
     },
     {
      "en": "This helps keep you warm.",
-     "ru": "Это помогает сохранять тепло."
+     "ru": "Это помогает сохранять тепло.",
+     "marked": "This helps keep you warm."
     },
     {
      "en": "They helped (to) build the school.",
-     "ru": "Они помогли построить школу."
+     "ru": "Они помогли построить школу.",
+     "marked": "They helped (to) build the school."
     }
    ],
    "note": null,

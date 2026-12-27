@@ -6,9 +6,56 @@
  "en": "phrasal verbs (3)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu139_phrasal_3_out.json",
+ "lesson": {
+  "id": "gu139",
+  "kind": "topic",
+  "title": "Фразовые: out",
+  "form": "out: до конца, наружу",
+  "idea": "out — кончилось, выяснилось, получилось.",
+  "rows": [
+   {
+    "label": "кончилось",
+    "card": "gu139a",
+    "en": "The lights went out.",
+    "marked": "The lights _went_ [out].",
+    "ru": "Погас свет."
+   },
+   {
+    "label": "узнать",
+    "card": "gu139c",
+    "en": "We'll figure it out.",
+    "marked": "We'll _figure_ it [out].",
+    "ru": "Разберёмся."
+   },
+   {
+    "label": "сложится",
+    "card": "gu139e",
+    "en": "I hope everything works out.",
+    "marked": "I hope everything _works_ [out].",
+    "ru": "Надеюсь, всё сложится."
+   },
+   {
+    "label": "оказалось",
+    "card": "gu139g",
+    "en": "Everything turned out fine.",
+    "marked": "Everything _turned_ [out] fine.",
+    "ru": "Всё закончилось хорошо."
+   }
+  ],
+  "trap": {
+   "text": "work out — тренироваться, решить, сложиться: смотри по фразе.",
+   "text_marked": "work out — тренироваться, решить, сложиться: смотри по фразе.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu139.png"
+ },
  "cards": [
   {
    "id": "gu139a",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "A",
    "title": "out: исчезнуть, закончиться",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We've run out of coffee.",
-     "ru": "У нас кончился кофе."
+     "ru": "У нас кончился кофе.",
+     "marked": "We've _run_ [out] of coffee."
     },
     {
      "en": "The lights went out.",
-     "ru": "Погас свет."
+     "ru": "Погас свет.",
+     "marked": "The lights _went_ [out]."
     },
     {
      "en": "My shoes have worn out.",
-     "ru": "Мои туфли износились."
+     "ru": "Мои туфли износились.",
+     "marked": "My shoes have _worn_ [out]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu139b",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "B",
    "title": "out: громко, вслух, всем",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Read the answers out.",
-     "ru": "Зачитай ответы вслух."
+     "ru": "Зачитай ответы вслух.",
+     "marked": "_Read_ the answers [out]."
     },
     {
      "en": "He called out my name.",
-     "ru": "Он выкрикнул моё имя."
+     "ru": "Он выкрикнул моё имя.",
+     "marked": "He _called_ [out] my name."
     },
     {
      "en": "She spoke out against the plan.",
-     "ru": "Она открыто выступила против плана."
+     "ru": "Она открыто выступила против плана.",
+     "marked": "She _spoke_ [out against] the plan."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu139c",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "C",
    "title": "out: найти, разобраться",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I found out the truth.",
-     "ru": "Я узнал правду."
+     "ru": "Я узнал правду.",
+     "marked": "I _found_ [out] the truth."
     },
     {
      "en": "We'll figure it out.",
-     "ru": "Разберёмся."
+     "ru": "Разберёмся.",
+     "marked": "We'll _figure_ it [out]."
     },
     {
      "en": "Can you sort out this mess?",
-     "ru": "Можешь разобраться с этим бардаком?"
+     "ru": "Можешь разобраться с этим бардаком?",
+     "marked": "Can you _sort_ [out] this mess?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu139d",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "D",
    "title": "out: выделиться, отобрать",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Her red dress stood out.",
-     "ru": "Её красное платье выделялось."
+     "ru": "Её красное платье выделялось.",
+     "marked": "Her red dress _stood_ [out]."
     },
     {
      "en": "Don't leave anyone out.",
-     "ru": "Никого не пропусти."
+     "ru": "Никого не пропусти.",
+     "marked": "Don't _leave_ anyone [out]."
     },
     {
      "en": "He pointed out my mistake.",
-     "ru": "Он указал на мою ошибку."
+     "ru": "Он указал на мою ошибку.",
+     "marked": "He _pointed_ [out] my mistake."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu139e",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "E",
    "title": "work out: тренироваться, получиться",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I work out every morning.",
-     "ru": "Я тренируюсь каждое утро."
+     "ru": "Я тренируюсь каждое утро.",
+     "marked": "I _work_ [out] every morning."
     },
     {
      "en": "I hope everything works out.",
-     "ru": "Надеюсь, всё сложится."
+     "ru": "Надеюсь, всё сложится.",
+     "marked": "I hope everything _works_ [out]."
     },
     {
      "en": "It didn't work out between them.",
-     "ru": "У них не сложилось."
+     "ru": "У них не сложилось.",
+     "marked": "It didn't _work_ [out between] them."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu139f",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "F",
    "title": "carry out: выполнить",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "The police carried out a search.",
-     "ru": "Полиция провела обыск."
+     "ru": "Полиция провела обыск.",
+     "marked": "The police _carried_ [out] a search."
     },
     {
      "en": "We carried out the plan.",
-     "ru": "Мы выполнили план."
+     "ru": "Мы выполнили план.",
+     "marked": "We _carried_ [out] the plan."
     },
     {
      "en": "Scientists are carrying out tests.",
-     "ru": "Учёные проводят испытания."
+     "ru": "Учёные проводят испытания.",
+     "marked": "Scientists are _carrying_ [out] tests."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu139g",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "G",
    "title": "turn out: оказаться",
    "level": "B1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "It turned out that he was right.",
-     "ru": "Оказалось, что он был прав."
+     "ru": "Оказалось, что он был прав.",
+     "marked": "It _turned_ [out] that he was right."
     },
     {
      "en": "She turned out to be my neighbour.",
-     "ru": "Она оказалась моей соседкой."
+     "ru": "Она оказалась моей соседкой.",
+     "marked": "She _turned_ [out] to be my neighbour."
     },
     {
      "en": "Everything turned out fine.",
-     "ru": "Всё закончилось хорошо."
+     "ru": "Всё закончилось хорошо.",
+     "marked": "Everything _turned_ [out] fine."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "gu139h",
+   "kind": "card",
+   "topic": "gu139",
    "letter": "H",
    "title": "fall out, try out, hand out, put out",
    "level": "B1",
@@ -297,19 +379,23 @@
    "examples": [
     {
      "en": "They've fallen out again.",
-     "ru": "Они опять поссорились."
+     "ru": "Они опять поссорились.",
+     "marked": "They've _fallen_ [out] again."
     },
     {
      "en": "Let's try it out.",
-     "ru": "Давай опробуем."
+     "ru": "Давай опробуем.",
+     "marked": "Let's _try_ it [out]."
     },
     {
      "en": "He was handing out flyers.",
-     "ru": "Он раздавал листовки."
+     "ru": "Он раздавал листовки.",
+     "marked": "He was _handing_ [out] flyers."
     },
     {
      "en": "It took hours to put out the fire.",
-     "ru": "Пожар тушили несколько часов."
+     "ru": "Пожар тушили несколько часов.",
+     "marked": "It took hours to _put_ [out] the fire."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "agreement (2)",
  "section": "articles",
  "file": "10_articles_nouns/adv041_agreement_2.json",
+ "lesson": {
+  "id": "adv041",
+  "kind": "topic",
+  "title": "Согласование (2)",
+  "form": "a number of are · the number of is",
+  "idea": "Смотри, что считаешь: людей или само количество.",
+  "rows": [
+   {
+    "label": "много: are",
+    "card": "adv041a",
+    "en": "A number of people have complained.",
+    "marked": "A number of people [have] complained.",
+    "ru": "Несколько человек пожаловались."
+   },
+   {
+    "label": "число: is",
+    "card": "adv041a",
+    "en": "The number of tourists is growing.",
+    "marked": "The number of tourists [is] growing.",
+    "ru": "Количество туристов растёт."
+   },
+   {
+    "label": "смотри после of",
+    "card": "adv041c",
+    "en": "Most of the money is gone.",
+    "marked": "Most of the money [is] gone.",
+    "ru": "Большая часть денег закончилась."
+   },
+   {
+    "label": "один: is",
+    "card": "adv041d",
+    "en": "One of them has a car.",
+    "marked": "One of them [has] a car.",
+    "ru": "У одного из них есть машина."
+   }
+  ],
+  "trap": {
+   "text": "One of my friends is, хотя друзей много.",
+   "text_marked": "One of my friends [is], хотя друзей много.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv041.png"
+ },
  "cards": [
   {
    "id": "adv041a",
+   "kind": "card",
+   "topic": "adv041",
    "letter": "A",
    "title": "A number of / the number of",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "A number of people have complained.",
-     "ru": "Несколько человек пожаловались."
+     "ru": "Несколько человек пожаловались.",
+     "marked": "A number of people [have] complained."
     },
     {
      "en": "The number of tourists is growing.",
-     "ru": "Количество туристов растёт."
+     "ru": "Количество туристов растёт.",
+     "marked": "The number of tourists [is] growing."
     },
     {
      "en": "A lot of people were there.",
-     "ru": "Там было много людей."
+     "ru": "Там было много людей.",
+     "marked": "A lot of people [were] there."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv041b",
+   "kind": "card",
+   "topic": "adv041",
    "letter": "B",
    "title": "either / neither … or: ближнее слово",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Neither my parents nor my brother likes it.",
-     "ru": "Это не нравится ни родителям, ни брату."
+     "ru": "Это не нравится ни родителям, ни брату.",
+     "marked": "Neither my parents nor my brother likes it."
     },
     {
      "en": "Either the kids or their mom is home.",
-     "ru": "Дома или дети, или их мама."
+     "ru": "Дома или дети, или их мама.",
+     "marked": "Either the kids or their mom [is] home."
     },
     {
      "en": "Neither of them is ready.",
-     "ru": "Никто из них не готов."
+     "ru": "Никто из них не готов.",
+     "marked": "Neither of them [is] ready."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv041c",
+   "kind": "card",
+   "topic": "adv041",
    "letter": "C",
    "title": "Неисчисляемые и проценты",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Most of the money is gone.",
-     "ru": "Большая часть денег закончилась."
+     "ru": "Большая часть денег закончилась.",
+     "marked": "Most of the money [is] gone."
     },
     {
      "en": "Most of my friends are married.",
-     "ru": "Большинство моих друзей женаты."
+     "ru": "Большинство моих друзей женаты.",
+     "marked": "Most of my friends [are] married."
     },
     {
      "en": "30% of the population lives in cities.",
-     "ru": "30% населения живёт в городах."
+     "ru": "30% населения живёт в городах.",
+     "marked": "30% of the population lives in cities."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv041d",
+   "kind": "card",
+   "topic": "adv041",
    "letter": "D",
    "title": "one of + мн. ч. + глагол в ед. ч.",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "One of my friends lives in Austin.",
-     "ru": "Один из моих друзей живёт в Остине."
+     "ru": "Один из моих друзей живёт в Остине.",
+     "marked": "One of my friends lives in Austin."
     },
     {
      "en": "One of the reasons is cost.",
-     "ru": "Одна из причин — стоимость."
+     "ru": "Одна из причин — стоимость.",
+     "marked": "One of the reasons [is] cost."
     },
     {
      "en": "One of them has a car.",
-     "ru": "У одного из них есть машина."
+     "ru": "У одного из них есть машина.",
+     "marked": "One of them [has] a car."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv041e",
+   "kind": "card",
+   "topic": "adv041",
    "letter": "E",
    "title": "Две вещи как одно: ед. ч.",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Fish and chips is my favourite meal.",
-     "ru": "Рыба с картошкой — моё любимое блюдо."
+     "ru": "Рыба с картошкой — моё любимое блюдо.",
+     "marked": "Fish and chips [is] my favourite meal."
     },
     {
      "en": "Bread and butter is enough.",
-     "ru": "Хватит хлеба с маслом."
+     "ru": "Хватит хлеба с маслом.",
+     "marked": "Bread and butter [is] enough."
     },
     {
      "en": "Tom and Anna are coming. (два человека — мн. ч.)",
-     "ru": "Том и Анна придут."
+     "ru": "Том и Анна придут.",
+     "marked": "Tom and Anna [are] coming. (два человека — мн. ч.)"
     }
    ],
    "note": null,

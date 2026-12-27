@@ -6,9 +6,56 @@
  "en": "adjectives and adverbs",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv071_adj_adv.json",
+ "lesson": {
+  "id": "adv071",
+  "kind": "topic",
+  "title": "Прилагательные и наречия",
+  "form": "free / freely · close / closely",
+  "idea": "С -ly и без — часто разный смысл.",
+  "rows": [
+   {
+    "label": "бесплатно",
+    "card": "adv071a",
+    "en": "Kids eat free.",
+    "marked": "Kids eat _free_.",
+    "ru": "Дети едят бесплатно."
+   },
+   {
+    "label": "свободно",
+    "card": "adv071a",
+    "en": "You can speak freely.",
+    "marked": "You can speak _freely_.",
+    "ru": "Можешь говорить свободно."
+   },
+   {
+    "label": "внимательно",
+    "card": "adv071b",
+    "en": "Watch closely.",
+    "marked": "Watch _closely_.",
+    "ru": "Смотри внимательно."
+   },
+   {
+    "label": "скоро",
+    "card": "adv071e",
+    "en": "I'll be with you shortly.",
+    "marked": "I'll be with you _shortly_.",
+    "ru": "Я скоро к вам подойду."
+   }
+  ],
+  "trap": {
+   "text": "I'm doing good говорят в США, на письме лучше well.",
+   "text_marked": "I'm doing good говорят в США, на письме лучше well.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv071.png"
+ },
  "cards": [
   {
    "id": "adv071a",
+   "kind": "card",
+   "topic": "adv071",
    "letter": "A",
    "title": "Наречия с двумя формами",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Kids eat free.",
-     "ru": "Дети едят бесплатно."
+     "ru": "Дети едят бесплатно.",
+     "marked": "Kids eat _free_."
     },
     {
      "en": "You can speak freely.",
-     "ru": "Можешь говорить свободно."
+     "ru": "Можешь говорить свободно.",
+     "marked": "You can speak _freely_."
     },
     {
      "en": "I highly recommend it.",
-     "ru": "Очень рекомендую."
+     "ru": "Очень рекомендую.",
+     "marked": "I _highly_ recommend it."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv071b",
+   "kind": "card",
+   "topic": "adv071",
    "letter": "B",
    "title": "close / closely, wide / widely",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Come close.",
-     "ru": "Подойди ближе."
+     "ru": "Подойди ближе.",
+     "marked": "Come _close_."
     },
     {
      "en": "Watch closely.",
-     "ru": "Смотри внимательно."
+     "ru": "Смотри внимательно.",
+     "marked": "Watch _closely_."
     },
     {
      "en": "English is widely spoken.",
-     "ru": "На английском говорят повсеместно."
+     "ru": "На английском говорят повсеместно.",
+     "marked": "English is _widely_ spoken."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv071c",
+   "kind": "card",
+   "topic": "adv071",
    "letter": "C",
    "title": "Разговорное: real, good вместо наречий",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "That was real good.",
-     "ru": "Это было очень хорошо."
+     "ru": "Это было очень хорошо.",
+     "marked": "That was _real good_."
     },
     {
      "en": "Drive slow, there are kids.",
-     "ru": "Езжай медленно, тут дети."
+     "ru": "Езжай медленно, тут дети.",
+     "marked": "Drive _slow_, there are kids."
     },
     {
      "en": "I'm doing good, thanks.",
-     "ru": "У меня всё хорошо, спасибо."
+     "ru": "У меня всё хорошо, спасибо.",
+     "marked": "I'm doing good, thanks."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv071d",
+   "kind": "card",
+   "topic": "adv071",
    "letter": "D",
    "title": "-ed-прилагательные без наречия",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She looked at me in a frightened way.",
-     "ru": "Она испуганно посмотрела на меня."
+     "ru": "Она испуганно посмотрела на меня.",
+     "marked": "She looked at me in a _frightened_ [way]."
     },
     {
      "en": "He spoke in a worried voice.",
-     "ru": "Он говорил встревоженным голосом."
+     "ru": "Он говорил встревоженным голосом.",
+     "marked": "He spoke in a _worried_ voice."
     },
     {
      "en": "They answered in a bored way.",
-     "ru": "Они ответили со скучающим видом."
+     "ru": "Они ответили со скучающим видом.",
+     "marked": "They answered in a _bored_ [way]."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv071e",
+   "kind": "card",
+   "topic": "adv071",
    "letter": "E",
    "title": "mostly, shortly, directly",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "We mostly stay at home.",
-     "ru": "Мы в основном сидим дома."
+     "ru": "Мы в основном сидим дома.",
+     "marked": "We _mostly_ stay at home."
     },
     {
      "en": "What do you like most?",
-     "ru": "Что тебе нравится больше всего?"
+     "ru": "Что тебе нравится больше всего?",
+     "marked": "What do you like _most_?"
     },
     {
      "en": "I'll be with you shortly.",
-     "ru": "Я скоро к вам подойду."
+     "ru": "Я скоро к вам подойду.",
+     "marked": "I'll be with you _shortly_."
     }
    ],
    "note": null,

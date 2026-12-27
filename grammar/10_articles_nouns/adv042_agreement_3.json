@@ -6,9 +6,56 @@
  "en": "agreement (3)",
  "section": "articles",
  "file": "10_articles_nouns/adv042_agreement_3.json",
+ "lesson": {
+  "id": "adv042",
+  "kind": "topic",
+  "title": "Согласование (3): goods, series, проценты",
+  "form": "clothes are · two weeks is",
+  "idea": "-s на конце ещё не значит «много».",
+  "rows": [
+   {
+    "label": "только мн. ч.",
+    "card": "adv042a",
+    "en": "Your clothes are on the bed.",
+    "marked": "Your clothes [are] on the bed.",
+    "ru": "Твоя одежда на кровати."
+   },
+   {
+    "label": "сериал",
+    "card": "adv042b",
+    "en": "This series is great.",
+    "marked": "This series [is] great.",
+    "ru": "Этот сериал отличный."
+   },
+   {
+    "label": "срок как одно",
+    "card": "adv042c",
+    "en": "Two weeks isn't long enough.",
+    "marked": "Two weeks [isn't] long enough.",
+    "ru": "Двух недель недостаточно."
+   },
+   {
+    "label": "доли",
+    "card": "adv042d",
+    "en": "Half of the cake is gone.",
+    "marked": "Half of the cake [is] gone.",
+    "ru": "Половины торта уже нет."
+   }
+  ],
+  "trap": {
+   "text": "Одежда — clothes, всегда are: My clothes are wet.",
+   "text_marked": "Одежда — clothes, всегда are: My clothes [are] wet.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv042.png"
+ },
  "cards": [
   {
    "id": "adv042a",
+   "kind": "card",
+   "topic": "adv042",
    "letter": "A",
    "title": "Слова только во мн. ч.: goods, clothes, surroundings",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Your clothes are on the bed.",
-     "ru": "Твоя одежда на кровати."
+     "ru": "Твоя одежда на кровати.",
+     "marked": "Your clothes [are] on the bed."
     },
     {
      "en": "The goods were delivered late.",
-     "ru": "Товар доставили поздно."
+     "ru": "Товар доставили поздно.",
+     "marked": "The goods [were] delivered late."
     },
     {
      "en": "His earnings are high.",
-     "ru": "У него высокий доход."
+     "ru": "У него высокий доход.",
+     "marked": "His earnings [are] high."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv042b",
+   "kind": "card",
+   "topic": "adv042",
    "letter": "B",
    "title": "Мн. ч. с глаголом в ед. ч.",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "This series is great.",
-     "ru": "Этот сериал отличный."
+     "ru": "Этот сериал отличный.",
+     "marked": "This series [is] great."
     },
     {
      "en": "A new species has been found.",
-     "ru": "Найден новый вид."
+     "ru": "Найден новый вид.",
+     "marked": "A new species [has] been found."
     },
     {
      "en": "Is there a means of contacting him?",
-     "ru": "Есть способ с ним связаться?"
+     "ru": "Есть способ с ним связаться?",
+     "marked": "[Is] there a means of contacting him?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv042c",
+   "kind": "card",
+   "topic": "adv042",
    "letter": "C",
    "title": "Количество как одно целое",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Two weeks isn't long enough.",
-     "ru": "Двух недель недостаточно."
+     "ru": "Двух недель недостаточно.",
+     "marked": "Two weeks [isn't] long enough."
     },
     {
      "en": "Only three seconds separates them.",
-     "ru": "Их разделяют всего три секунды."
+     "ru": "Их разделяют всего три секунды.",
+     "marked": "Only three seconds separates them."
     },
     {
      "en": "Five hundred dollars is a lot.",
-     "ru": "Пятьсот долларов — это много."
+     "ru": "Пятьсот долларов — это много.",
+     "marked": "Five hundred dollars [is] a lot."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv042d",
+   "kind": "card",
+   "topic": "adv042",
    "letter": "D",
    "title": "Проценты и доли: по главному слову",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Half of the cake is gone.",
-     "ru": "Половины торта уже нет."
+     "ru": "Половины торта уже нет.",
+     "marked": "Half of the cake [is] gone."
     },
     {
      "en": "About 30% of the students are from abroad.",
-     "ru": "Около 30% студентов из-за рубежа."
+     "ru": "Около 30% студентов из-за рубежа.",
+     "marked": "About 30% of the students [are] from abroad."
     },
     {
      "en": "A third of the population lives in cities.",
-     "ru": "Треть населения живёт в городах."
+     "ru": "Треть населения живёт в городах.",
+     "marked": "A third of the population lives in cities."
     }
    ],
    "note": null,

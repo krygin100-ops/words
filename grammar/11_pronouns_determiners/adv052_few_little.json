@@ -6,9 +6,49 @@
  "en": "few / little",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv052_few_little.json",
+ "lesson": {
+  "id": "adv052",
+  "kind": "topic",
+  "title": "few, little, less, fewer",
+  "form": "few · little · fewer · less",
+  "idea": "Без a — мало, почти нет. С a — немного, но есть.",
+  "rows": [
+   {
+    "label": "почти никто",
+    "card": "adv052a",
+    "en": "Few people know the answer.",
+    "marked": "[Few] people know the answer.",
+    "ru": "Мало кто знает ответ."
+   },
+   {
+    "label": "то немногое",
+    "card": "adv052b",
+    "en": "We should use the little time we have.",
+    "marked": "We should use the [little] time we have.",
+    "ru": "Нам нужно использовать то малое время, что у нас есть."
+   },
+   {
+    "label": "меньше",
+    "card": "adv052c",
+    "en": "I spend less money now.",
+    "marked": "I spend [less] money now.",
+    "ru": "Сейчас я трачу меньше денег."
+   }
+  ],
+  "trap": {
+   "text": "Штуки — fewer, вещество — less: fewer cars, less money.",
+   "text_marked": "Штуки — fewer, вещество — less: [fewer] cars, [less] money.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv052.png"
+ },
  "cards": [
   {
    "id": "adv052a",
+   "kind": "card",
+   "topic": "adv052",
    "letter": "A",
    "title": "few / little: мало",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Few people know the answer.",
-     "ru": "Мало кто знает ответ."
+     "ru": "Мало кто знает ответ.",
+     "marked": "[Few] people know the answer."
     },
     {
      "en": "There's little time left.",
-     "ru": "Времени почти не осталось."
+     "ru": "Времени почти не осталось.",
+     "marked": "There's [little] time left."
     },
     {
      "en": "She has few friends here.",
-     "ru": "У неё здесь мало друзей."
+     "ru": "У неё здесь мало друзей.",
+     "marked": "She has [few] friends here."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv052b",
+   "kind": "card",
+   "topic": "adv052",
    "letter": "B",
    "title": "the few / what few: те немногие",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "We should use the little time we have.",
-     "ru": "Нам нужно использовать то малое время, что у нас есть."
+     "ru": "Нам нужно использовать то малое время, что у нас есть.",
+     "marked": "We should use the [little] time we have."
     },
     {
      "en": "What few visitors we get are always welcome.",
-     "ru": "Те немногие гости, что к нам заходят, всегда желанны."
+     "ru": "Те немногие гости, что к нам заходят, всегда желанны.",
+     "marked": "What [few] visitors we get are always welcome."
     },
     {
      "en": "She gave away what little money she had.",
-     "ru": "Она отдала те немногие деньги, что у неё были."
+     "ru": "Она отдала те немногие деньги, что у неё были.",
+     "marked": "She gave away what [little] money she had."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv052c",
+   "kind": "card",
+   "topic": "adv052",
    "letter": "C",
    "title": "less и fewer",
    "level": "B2",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "There are fewer cars on Sundays.",
-     "ru": "В воскресенье машин меньше."
+     "ru": "В воскресенье машин меньше.",
+     "marked": "There are [fewer] cars on Sundays."
     },
     {
      "en": "I spend less money now.",
-     "ru": "Сейчас я трачу меньше денег."
+     "ru": "Сейчас я трачу меньше денег.",
+     "marked": "I spend [less] money now."
     },
     {
      "en": "No fewer than 50 people came.",
-     "ru": "Пришло не меньше 50 человек."
+     "ru": "Пришло не меньше 50 человек.",
+     "marked": "No [fewer] than 50 people came."
     }
    ],
    "note": null,

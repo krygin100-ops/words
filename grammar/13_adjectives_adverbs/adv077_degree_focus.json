@@ -6,9 +6,56 @@
  "en": "degree and focus adverbs",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv077_degree_focus.json",
+ "lesson": {
+  "id": "adv077",
+  "kind": "topic",
+  "title": "Наречия степени и фокусирующие",
+  "form": "a bit · only · just · not that",
+  "idea": "Маленькие слова, которые меняют силу фразы.",
+  "rows": [
+   {
+    "label": "дороговато",
+    "card": "adv077b",
+    "en": "It's a bit expensive.",
+    "marked": "It's [a bit] _expensive_.",
+    "ru": "Дороговато."
+   },
+   {
+    "label": "только",
+    "card": "adv077d",
+    "en": "Only Tom knows.",
+    "marked": "[Only] Tom knows.",
+    "ru": "Знает только Том."
+   },
+   {
+    "label": "только что",
+    "card": "adv077e",
+    "en": "I just got home.",
+    "marked": "I [just] got home.",
+    "ru": "Я только что пришёл домой."
+   },
+   {
+    "label": "не очень",
+    "card": "adv077h",
+    "en": "I'm not too sure.",
+    "marked": "I'm [not too] _sure_.",
+    "ru": "Я не очень уверен."
+   }
+  ],
+  "trap": {
+   "text": "«Тоже» в отрицании — either: I don't like it either.",
+   "text_marked": "«Тоже» в отрицании — either: I don't like it [either].",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv077.png"
+ },
  "cards": [
   {
    "id": "adv077a",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "A",
    "title": "Наречия степени: шкала",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's a bit cold.",
-     "ru": "Немного холодно."
+     "ru": "Немного холодно.",
+     "marked": "It's [a bit] _cold_."
     },
     {
      "en": "It's pretty cold.",
-     "ru": "Довольно холодно."
+     "ru": "Довольно холодно.",
+     "marked": "It's [pretty] _cold_."
     },
     {
      "en": "It's extremely cold.",
-     "ru": "Чрезвычайно холодно."
+     "ru": "Чрезвычайно холодно.",
+     "marked": "It's _extremely cold_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv077b",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "B",
    "title": "a bit / a little — с негативом",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's a bit expensive.",
-     "ru": "Дороговато."
+     "ru": "Дороговато.",
+     "marked": "It's [a bit] _expensive_."
     },
     {
      "en": "I'm a little tired.",
-     "ru": "Я немного устал."
+     "ru": "Я немного устал.",
+     "marked": "I'm [a little] _tired_."
     },
     {
      "en": "The room is a bit small.",
-     "ru": "Комната маловата."
+     "ru": "Комната маловата.",
+     "marked": "The room is [a bit] _small_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv077c",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "C",
    "title": "a bit + сравнительная",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Can you speak a bit slower?",
-     "ru": "Можете говорить чуть медленнее?"
+     "ru": "Можете говорить чуть медленнее?",
+     "marked": "Can you speak [a bit] _slower_?"
     },
     {
      "en": "I feel a little better.",
-     "ru": "Мне немного лучше."
+     "ru": "Мне немного лучше.",
+     "marked": "I feel [a little] _better_."
     },
     {
      "en": "It's a bit cheaper here.",
-     "ru": "Здесь чуть дешевле."
+     "ru": "Здесь чуть дешевле.",
+     "marked": "It's [a bit] _cheaper_ here."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv077d",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "D",
    "title": "only: место меняет смысл",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I only eat fish on Fridays.",
-     "ru": "Я ем рыбу только по пятницам."
+     "ru": "Я ем рыбу только по пятницам.",
+     "marked": "I [only] eat fish on Fridays."
     },
     {
      "en": "Only Tom knows.",
-     "ru": "Знает только Том."
+     "ru": "Знает только Том.",
+     "marked": "[Only] Tom knows."
     },
     {
      "en": "She only had $5.",
-     "ru": "У неё было всего 5 долларов."
+     "ru": "У неё было всего 5 долларов.",
+     "marked": "She [only] had $5."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv077e",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "E",
    "title": "just: только что, просто, как раз",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I just got home.",
-     "ru": "Я только что пришёл домой."
+     "ru": "Я только что пришёл домой.",
+     "marked": "I [just] got home."
     },
     {
      "en": "Just relax.",
-     "ru": "Просто расслабься."
+     "ru": "Просто расслабься.",
+     "marked": "[Just] relax."
     },
     {
      "en": "It's just what I needed.",
-     "ru": "Это как раз то, что мне было нужно."
+     "ru": "Это как раз то, что мне было нужно.",
+     "marked": "It's [just] what I needed."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv077f",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "F",
    "title": "also, too, as well",
    "level": "A2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I also like jazz.",
-     "ru": "Я тоже люблю джаз."
+     "ru": "Я тоже люблю джаз.",
+     "marked": "I [also] like jazz."
     },
     {
      "en": "I like jazz too.",
-     "ru": "Я тоже люблю джаз."
+     "ru": "Я тоже люблю джаз.",
+     "marked": "I like jazz [too]."
     },
     {
      "en": "She speaks French as well.",
-     "ru": "Она ещё и по-французски говорит."
+     "ru": "Она ещё и по-французски говорит.",
+     "marked": "She speaks French [as well]."
     }
    ],
    "note": "В отрицании — either: I don't like it either.",
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv077g",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "G",
    "title": "much как усилитель глагола",
    "level": "C1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I much prefer tea.",
-     "ru": "Я гораздо больше люблю чай."
+     "ru": "Я гораздо больше люблю чай.",
+     "marked": "I [much] _prefer_ tea."
     },
     {
      "en": "We very much appreciate your help.",
-     "ru": "Мы очень ценим вашу помощь."
+     "ru": "Мы очень ценим вашу помощь.",
+     "marked": "We [very] [much] _appreciate_ your help."
     },
     {
      "en": "I very much doubt it.",
-     "ru": "Очень сомневаюсь."
+     "ru": "Очень сомневаюсь.",
+     "marked": "I [very] [much] doubt it."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv077h",
+   "kind": "card",
+   "topic": "adv077",
    "letter": "H",
    "title": "not too, not that, not really: не очень",
    "level": "B1",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "I'm not too sure.",
-     "ru": "Я не очень уверен."
+     "ru": "Я не очень уверен.",
+     "marked": "I'm [not too] _sure_."
     },
     {
      "en": "It's not that far.",
-     "ru": "Это не так уж далеко."
+     "ru": "Это не так уж далеко.",
+     "marked": "It's [not that] _far_."
     },
     {
      "en": "Are you hungry? — Not really.",
-     "ru": "Ты голоден? — Не особо."
+     "ru": "Ты голоден? — Не особо.",
+     "marked": "Are you _hungry_? — Not [really]."
     }
    ],
    "note": null,

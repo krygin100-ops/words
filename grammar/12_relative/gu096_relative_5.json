@@ -6,9 +6,49 @@
  "en": "relative clauses (5)",
  "section": "relative",
  "file": "12_relative/gu096_relative_5.json",
+ "lesson": {
+  "id": "gu096",
+  "kind": "topic",
+  "title": "Придаточные с запятыми (2)",
+  "form": "…, which · most of whom",
+  "idea": "which подхватывает всю мысль: «и это…», «что…»",
+  "rows": [
+   {
+    "label": "и это",
+    "card": "gu096a",
+    "en": "She didn't call, which was strange.",
+    "marked": "She didn't call, [which] was strange.",
+    "ru": "Она не позвонила, что было странно."
+   },
+   {
+    "label": "из них",
+    "card": "gu096b",
+    "en": "I have ten cousins, most of whom live in Texas.",
+    "marked": "I have ten cousins, [most of whom] live in Texas.",
+    "ru": "У меня десять двоюродных братьев, большинство живёт в Техасе."
+   },
+   {
+    "label": "предлог",
+    "card": "gu096c",
+    "en": "The hotel (that) we stayed at was excellent.",
+    "marked": "The hotel ([that]) we stayed at was excellent.",
+    "ru": "То же разговорно."
+   }
+  ],
+  "trap": {
+   "text": "✗ …, what was strange.",
+   "text_marked": "✗ …, what was strange.",
+   "en": "…, which was strange",
+   "marked": "…, [which] was strange",
+   "ru": "и это было странно"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu096.png"
+ },
  "cards": [
   {
    "id": "gu096a",
+   "kind": "card",
+   "topic": "gu096",
    "letter": "A",
    "title": "which о всём предложении",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "She didn't call, which was strange.",
-     "ru": "Она не позвонила, что было странно."
+     "ru": "Она не позвонила, что было странно.",
+     "marked": "She didn't call, [which] was strange."
     },
     {
      "en": "He passed the test, which surprised everyone.",
-     "ru": "Он сдал тест, что всех удивило."
+     "ru": "Он сдал тест, что всех удивило.",
+     "marked": "He passed the test, [which] surprised everyone."
     },
     {
      "en": "It rained all day, which ruined our plans.",
-     "ru": "Весь день шёл дождь, что испортило наши планы."
+     "ru": "Весь день шёл дождь, что испортило наши планы.",
+     "marked": "It rained all day, [which] ruined our plans."
     }
    ],
    "note": "Нельзя what: …, what was strange — ошибка.",
@@ -49,6 +92,8 @@
   },
   {
    "id": "gu096b",
+   "kind": "card",
+   "topic": "gu096",
    "letter": "B",
    "title": "most of which / some of whom",
    "level": "B2",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "I have ten cousins, most of whom live in Texas.",
-     "ru": "У меня десять двоюродных братьев, большинство живёт в Техасе."
+     "ru": "У меня десять двоюродных братьев, большинство живёт в Техасе.",
+     "marked": "I have ten cousins, [most of whom] live in Texas."
     },
     {
      "en": "She bought three dresses, none of which fit.",
-     "ru": "Она купила три платья, и ни одно не подошло."
+     "ru": "Она купила три платья, и ни одно не подошло.",
+     "marked": "She bought three dresses, [none of which] fit."
     },
     {
      "en": "We met some people, two of whom were from Peru.",
-     "ru": "Мы познакомились с людьми, двое из них были из Перу."
+     "ru": "Мы познакомились с людьми, двое из них были из Перу.",
+     "marked": "We met some people, [two of whom] were from Peru."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "gu096c",
+   "kind": "card",
+   "topic": "gu096",
    "letter": "C",
    "title": "Предлог + which / whom в официальной речи",
    "level": "B2",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "The hotel at which we stayed was excellent.",
-     "ru": "Отель, в котором мы останавливались, был превосходен."
+     "ru": "Отель, в котором мы останавливались, был превосходен.",
+     "marked": "The hotel [at which] we stayed was excellent."
     },
     {
      "en": "The hotel (that) we stayed at was excellent.",
-     "ru": "То же разговорно."
+     "ru": "То же разговорно.",
+     "marked": "The hotel ([that]) we stayed at was excellent."
     },
     {
      "en": "The man with whom she works is French.",
-     "ru": "Мужчина, с которым она работает, француз."
+     "ru": "Мужчина, с которым она работает, француз.",
+     "marked": "The man [with whom] she works is French."
     }
    ],
    "note": null,

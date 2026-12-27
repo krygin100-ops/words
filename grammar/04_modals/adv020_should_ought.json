@@ -6,9 +6,56 @@
  "en": "should / ought to",
  "section": "modals",
  "file": "04_modals/adv020_should_ought.json",
+ "lesson": {
+  "id": "adv020",
+  "kind": "topic",
+  "title": "should, ought to, had better",
+  "form": "should · ought to · 'd better",
+  "idea": "Все три советуют. 'd better самый срочный.",
+  "rows": [
+   {
+    "label": "совет",
+    "card": "adv020a",
+    "en": "Should we tell him?",
+    "marked": "_Should_ we _tell_ him?",
+    "ru": "Сказать ему?"
+   },
+   {
+    "label": "удивление",
+    "card": "adv020b",
+    "en": "Why should she lie?",
+    "marked": "Why _should_ she _lie_?",
+    "ru": "С чего бы ей врать?"
+   },
+   {
+    "label": "уже пора",
+    "card": "adv020c",
+    "en": "They should have arrived by now.",
+    "marked": "They _should have arrived_ by now.",
+    "ru": "Они уже должны были приехать."
+   },
+   {
+    "label": "пора",
+    "card": "adv020d",
+    "en": "I'd better be going.",
+    "marked": "I_'d better be going_.",
+    "ru": "Мне, пожалуй, пора."
+   }
+  ],
+  "trap": {
+   "text": "О прошлом 'd better не говорят: You should have gone.",
+   "text_marked": "О прошлом 'd better не говорят: You _should have_ gone.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv020.png"
+ },
  "cards": [
   {
    "id": "adv020a",
+   "kind": "card",
+   "topic": "adv020",
    "letter": "A",
    "title": "should и ought to: почти одно и то же",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You should rest. = You ought to rest.",
-     "ru": "Тебе стоит отдохнуть."
+     "ru": "Тебе стоит отдохнуть.",
+     "marked": "You _should rest_. = You _ought to rest_."
     },
     {
      "en": "Should we tell him? (Ought we to… — редко)",
-     "ru": "Сказать ему?"
+     "ru": "Сказать ему?",
+     "marked": "_Should_ we _tell_ him? (Ought we to… — редко)"
     },
     {
      "en": "They ought not to park there.",
-     "ru": "Им не стоит там парковаться."
+     "ru": "Им не стоит там парковаться.",
+     "marked": "They _ought not to park_ there."
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "adv020b",
+   "kind": "card",
+   "topic": "adv020",
    "letter": "B",
    "title": "should: удивление",
    "level": "C1",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "It's funny that you should mention it.",
-     "ru": "Забавно, что ты об этом заговорил."
+     "ru": "Забавно, что ты об этом заговорил.",
+     "marked": "It_'s_ funny that you _should mention_ it."
     },
     {
      "en": "It's strange that he should be so late.",
-     "ru": "Странно, что он так опаздывает."
+     "ru": "Странно, что он так опаздывает.",
+     "marked": "It_'s_ strange that he _should be_ so late."
     },
     {
      "en": "Why should she lie?",
-     "ru": "С чего бы ей врать?"
+     "ru": "С чего бы ей врать?",
+     "marked": "Why _should_ she _lie_?"
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "adv020c",
+   "kind": "card",
+   "topic": "adv020",
    "letter": "C",
    "title": "should have done о том, что ожидали",
    "level": "B2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "They should have arrived by now.",
-     "ru": "Они уже должны были приехать."
+     "ru": "Они уже должны были приехать.",
+     "marked": "They _should have arrived_ by now."
     },
     {
      "en": "The parcel should have come yesterday.",
-     "ru": "Посылка должна была прийти вчера."
+     "ru": "Посылка должна была прийти вчера.",
+     "marked": "The parcel _should have come_ yesterday."
     },
     {
      "en": "It's 6 — the shop should have closed.",
-     "ru": "Уже шесть — магазин должен был закрыться."
+     "ru": "Уже шесть — магазин должен был закрыться.",
+     "marked": "It_'s_ 6 — the shop _should have closed_."
     }
    ],
    "note": null,
@@ -125,6 +185,8 @@
   },
   {
    "id": "adv020d",
+   "kind": "card",
+   "topic": "adv020",
    "letter": "D",
    "title": "had better: срочный совет",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "You'd better hurry or you'll miss it.",
-     "ru": "Поторопись, а то опоздаешь."
+     "ru": "Поторопись, а то опоздаешь.",
+     "marked": "You_'d better hurry_ or you_'ll miss_ it."
     },
     {
      "en": "We'd better not wake him.",
-     "ru": "Лучше его не будить."
+     "ru": "Лучше его не будить.",
+     "marked": "We_'d better not wake_ him."
     },
     {
      "en": "I'd better be going.",
-     "ru": "Мне, пожалуй, пора."
+     "ru": "Мне, пожалуй, пора.",
+     "marked": "I_'d better be going_."
     }
    ],
    "note": null,

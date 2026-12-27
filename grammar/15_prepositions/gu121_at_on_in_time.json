@@ -6,9 +6,56 @@
  "en": "at / on / in (time)",
  "section": "preps",
  "file": "15_prepositions/gu121_at_on_in_time.json",
+ "lesson": {
+  "id": "gu121",
+  "kind": "topic",
+  "title": "at / on / in: время",
+  "form": "at · on · in",
+  "idea": "at — точка, on — день, in — длинный период.",
+  "rows": [
+   {
+    "label": "час",
+    "card": "gu121a",
+    "en": "The film starts at 8 p.m.",
+    "marked": "The film starts [at] 8 p.m.",
+    "ru": "Фильм начинается в 8 вечера."
+   },
+   {
+    "label": "день",
+    "card": "gu121b",
+    "en": "I'll call you on Monday.",
+    "marked": "I'll call you [on] Monday.",
+    "ru": "Позвоню в понедельник."
+   },
+   {
+    "label": "год, сезон",
+    "card": "gu121c",
+    "en": "We met in 2015.",
+    "marked": "We met [in] 2015.",
+    "ru": "Мы познакомились в 2015 году."
+   },
+   {
+    "label": "через",
+    "card": "gu121e",
+    "en": "See you in a week.",
+    "marked": "See you [in] a week.",
+    "ru": "Увидимся через неделю."
+   }
+  ],
+  "trap": {
+   "text": "next, last, this, every — без предлога.",
+   "text_marked": "next, last, this, every — без предлога.",
+   "en": "See you next week.",
+   "marked": "See you [next week].",
+   "ru": "До следующей недели."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu121.png"
+ },
  "cards": [
   {
    "id": "gu121a",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "A",
    "title": "at — точное время",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The film starts at 8 p.m.",
-     "ru": "Фильм начинается в 8 вечера."
+     "ru": "Фильм начинается в 8 вечера.",
+     "marked": "The film starts [at] 8 p.m."
     },
     {
      "en": "I'll see you at lunchtime.",
-     "ru": "Увидимся в обед."
+     "ru": "Увидимся в обед.",
+     "marked": "I'll see you [at] lunchtime."
     },
     {
      "en": "I can't sleep at night.",
-     "ru": "Я не могу спать по ночам."
+     "ru": "Я не могу спать по ночам.",
+     "marked": "I can't sleep [at] night."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu121b",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "B",
    "title": "on — дни и даты",
    "level": "A1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I'll call you on Monday.",
-     "ru": "Позвоню в понедельник."
+     "ru": "Позвоню в понедельник.",
+     "marked": "I'll call you [on] Monday."
     },
     {
      "en": "She was born on May 5th.",
-     "ru": "Она родилась 5 мая."
+     "ru": "Она родилась 5 мая.",
+     "marked": "She was born [on] May 5th."
     },
     {
      "en": "What are you doing on the weekend?",
-     "ru": "Что делаешь на выходных?"
+     "ru": "Что делаешь на выходных?",
+     "marked": "What are you doing [on] the weekend?"
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu121c",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "C",
    "title": "in — месяцы, годы, части дня",
    "level": "A1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "We met in 2015.",
-     "ru": "Мы познакомились в 2015 году."
+     "ru": "Мы познакомились в 2015 году.",
+     "marked": "We met [in] 2015."
     },
     {
      "en": "It's cold in winter.",
-     "ru": "Зимой холодно."
+     "ru": "Зимой холодно.",
+     "marked": "It's cold [in] winter."
     },
     {
      "en": "I work in the morning.",
-     "ru": "Я работаю по утрам."
+     "ru": "Я работаю по утрам.",
+     "marked": "I work [in] the morning."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu121d",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "D",
    "title": "Без предлога: next, last, this, every",
    "level": "A2",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "I'll see you next week.",
-     "ru": "Увидимся на следующей неделе."
+     "ru": "Увидимся на следующей неделе.",
+     "marked": "I'll see you [next] week."
     },
     {
      "en": "We met last year.",
-     "ru": "Мы познакомились в прошлом году."
+     "ru": "Мы познакомились в прошлом году.",
+     "marked": "We met last year."
     },
     {
      "en": "I go there every Friday.",
-     "ru": "Я хожу туда каждую пятницу."
+     "ru": "Я хожу туда каждую пятницу.",
+     "marked": "I go there every Friday."
     }
    ],
    "note": "Ошибка: on next Monday, in last year.",
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu121e",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "E",
    "title": "in + срок: через",
    "level": "B1",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "I'll be ready in ten minutes.",
-     "ru": "Буду готов через десять минут."
+     "ru": "Буду готов через десять минут.",
+     "marked": "I'll be ready [in] ten minutes."
     },
     {
      "en": "The train leaves in an hour.",
-     "ru": "Поезд отправляется через час."
+     "ru": "Поезд отправляется через час.",
+     "marked": "The train leaves [in] an hour."
     },
     {
      "en": "See you in a week.",
-     "ru": "Увидимся через неделю."
+     "ru": "Увидимся через неделю.",
+     "marked": "See you [in] a week."
     }
    ],
    "note": null,
@@ -236,6 +306,8 @@
   },
   {
    "id": "gu121f",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "F",
    "title": "at night, at Christmas · on Friday morning",
    "level": "A2",
@@ -244,15 +316,18 @@
    "examples": [
     {
      "en": "I'll call you in the evening.",
-     "ru": "Позвоню вечером."
+     "ru": "Позвоню вечером.",
+     "marked": "I'll call you [in] the evening."
     },
     {
      "en": "I'll call you on Monday evening.",
-     "ru": "Позвоню в понедельник вечером."
+     "ru": "Позвоню в понедельник вечером.",
+     "marked": "I'll call you [on] Monday evening."
     },
     {
      "en": "We visit my parents at Christmas.",
-     "ru": "На Рождество мы навещаем родителей."
+     "ru": "На Рождество мы навещаем родителей.",
+     "marked": "We visit my parents [at] Christmas."
     }
    ],
    "note": null,
@@ -276,6 +351,8 @@
   },
   {
    "id": "gu121g",
+   "kind": "card",
+   "topic": "gu121",
    "letter": "G",
    "title": "in: за сколько сделал",
    "level": "B1",
@@ -284,15 +361,18 @@
    "examples": [
     {
      "en": "I read it in two days.",
-     "ru": "Я прочитал это за два дня."
+     "ru": "Я прочитал это за два дня.",
+     "marked": "I read it [in] two days."
     },
     {
      "en": "Rome wasn't built in a day.",
-     "ru": "Москва не сразу строилась."
+     "ru": "Москва не сразу строилась.",
+     "marked": "Rome wasn't built [in] a day."
     },
     {
      "en": "They're getting married in six months' time.",
-     "ru": "Они женятся через полгода."
+     "ru": "Они женятся через полгода.",
+     "marked": "They're getting married [in] six months' time."
     }
    ],
    "note": "«Работал два дня» (без результата) — for two days.",

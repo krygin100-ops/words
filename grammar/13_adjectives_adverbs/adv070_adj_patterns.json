@@ -6,9 +6,56 @@
  "en": "adjective patterns",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/adv070_adj_patterns.json",
+ "lesson": {
+  "id": "adv070",
+  "kind": "topic",
+  "title": "Прилагательное + to, -ing, that, wh-",
+  "form": "glad that · busy -ing · nice meeting",
+  "idea": "Прилагательное решает, что идёт дальше.",
+  "rows": [
+   {
+    "label": "рад, что",
+    "card": "adv070a",
+    "en": "I'm sure (that) he'll come.",
+    "marked": "I'm _sure_ (that) he'll come.",
+    "ru": "Я уверен, что он придёт."
+   },
+   {
+    "label": "занят",
+    "card": "adv070c",
+    "en": "I'm busy cooking.",
+    "marked": "I'm _busy_ cooking.",
+    "ru": "Я занят готовкой."
+   },
+   {
+    "label": "прощаемся",
+    "card": "adv070e",
+    "en": "It was nice meeting you.",
+    "marked": "It was _nice meeting_ you.",
+    "ru": "Было приятно познакомиться."
+   },
+   {
+    "label": "неловко",
+    "card": "adv070f",
+    "en": "I felt stupid asking that.",
+    "marked": "I felt _stupid_ asking that.",
+    "ru": "Мне было неудобно об этом спрашивать."
+   }
+  ],
+  "trap": {
+   "text": "Знакомимся — Nice to meet you. Прощаемся — Nice meeting you.",
+   "text_marked": "Знакомимся — Nice _to meet_ you. Прощаемся — Nice _meeting_ you.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv070.png"
+ },
  "cards": [
   {
    "id": "adv070a",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "A",
    "title": "Прилагательное + that",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm sure (that) he'll come.",
-     "ru": "Я уверен, что он придёт."
+     "ru": "Я уверен, что он придёт.",
+     "marked": "I'm _sure_ (that) he'll come."
     },
     {
      "en": "I'm glad you're here.",
-     "ru": "Я рад, что ты здесь."
+     "ru": "Я рад, что ты здесь.",
+     "marked": "I'm _glad_ you're here."
     },
     {
      "en": "I'm afraid we're closed.",
-     "ru": "Боюсь, мы закрыты."
+     "ru": "Боюсь, мы закрыты.",
+     "marked": "I'm _afraid_ we're _closed_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv070b",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "B",
    "title": "It's + прил. + that",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It's clear that he's lying.",
-     "ru": "Ясно, что он врёт."
+     "ru": "Ясно, что он врёт.",
+     "marked": "It's _clear_ that he's lying."
     },
     {
      "en": "It's lucky that nobody was hurt.",
-     "ru": "Повезло, что никто не пострадал."
+     "ru": "Повезло, что никто не пострадал.",
+     "marked": "It's _lucky_ that nobody was hurt."
     },
     {
      "en": "It's strange that she didn't call.",
-     "ru": "Странно, что она не позвонила."
+     "ru": "Странно, что она не позвонила.",
+     "marked": "It's _strange_ that she didn't call."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv070c",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "C",
    "title": "Прилагательное + -ing / to",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'm busy cooking.",
-     "ru": "Я занят готовкой."
+     "ru": "Я занят готовкой.",
+     "marked": "I'm _busy_ cooking."
     },
     {
      "en": "She's willing to help.",
-     "ru": "Она готова помочь."
+     "ru": "Она готова помочь.",
+     "marked": "She's _willing_ to help."
     },
     {
      "en": "It's likely to rain.",
-     "ru": "Вероятно, пойдёт дождь."
+     "ru": "Вероятно, пойдёт дождь.",
+     "marked": "It's _likely_ to rain."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv070d",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "D",
    "title": "It makes me + прил. + that / when",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It makes me angry when people lie.",
-     "ru": "Меня злит, когда люди врут."
+     "ru": "Меня злит, когда люди врут.",
+     "marked": "It _makes_ me _angry_ when people lie."
     },
     {
      "en": "It made her happy to see them.",
-     "ru": "Ей было радостно их видеть."
+     "ru": "Ей было радостно их видеть.",
+     "marked": "It made her _happy_ to see them."
     },
     {
      "en": "It makes me sad that he left.",
-     "ru": "Мне грустно, что он ушёл."
+     "ru": "Мне грустно, что он ушёл.",
+     "marked": "It _makes_ me _sad_ that he left."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv070e",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "E",
    "title": "Nice to meet you и Nice meeting you",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Nice to meet you.",
-     "ru": "Приятно познакомиться."
+     "ru": "Приятно познакомиться.",
+     "marked": "_Nice_ to _meet_ you."
     },
     {
      "en": "It was nice meeting you.",
-     "ru": "Было приятно познакомиться."
+     "ru": "Было приятно познакомиться.",
+     "marked": "It was _nice meeting_ you."
     },
     {
      "en": "It's been fun working with you.",
-     "ru": "С тобой было весело работать."
+     "ru": "С тобой было весело работать.",
+     "marked": "It's been _fun_ working with you."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv070f",
+   "kind": "card",
+   "topic": "adv070",
    "letter": "F",
    "title": "I feel bad about…: совестно",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I feel bad about leaving early.",
-     "ru": "Мне неловко, что я ушёл рано."
+     "ru": "Мне неловко, что я ушёл рано.",
+     "marked": "I _feel bad_ about leaving _early_."
     },
     {
      "en": "Don't feel guilty about it.",
-     "ru": "Не вини себя за это."
+     "ru": "Не вини себя за это.",
+     "marked": "Don't _feel guilty_ about it."
     },
     {
      "en": "I felt stupid asking that.",
-     "ru": "Мне было неудобно об этом спрашивать."
+     "ru": "Мне было неудобно об этом спрашивать.",
+     "marked": "I felt _stupid_ asking that."
     }
    ],
    "note": null,

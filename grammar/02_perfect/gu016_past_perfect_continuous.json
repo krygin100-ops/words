@@ -6,9 +6,56 @@
  "en": "I had been doing",
  "section": "perfect",
  "file": "02_perfect/gu016_past_perfect_continuous.json",
+ "lesson": {
+  "id": "gu016",
+  "kind": "topic",
+  "title": "Past Perfect Continuous",
+  "form": "had been + -ing",
+  "idea": "Действие длилось до какого-то момента в прошлом.",
+  "rows": [
+   {
+    "label": "как долго",
+    "card": "gu016a",
+    "en": "I'd been waiting for an hour when he finally came.",
+    "marked": "I_'d been waiting_ [for an hour] [when] he finally _came_.",
+    "ru": "Я прождал час, когда он наконец пришёл."
+   },
+   {
+    "label": "видны следы",
+    "card": "gu016b",
+    "en": "The ground was wet. It had been raining.",
+    "marked": "The ground _was_ wet. It _had been raining_.",
+    "ru": "Земля была мокрой: до этого шёл дождь."
+   },
+   {
+    "label": "шло тогда",
+    "card": "gu016c",
+    "en": "When I came, she was crying.",
+    "marked": "[When] I _came_, she _was crying_.",
+    "ru": "Когда я пришёл, она плакала."
+   },
+   {
+    "label": "know, have",
+    "card": "gu016d",
+    "en": "She'd always wanted a dog.",
+    "marked": "She_'d_ [always] _wanted_ a dog.",
+    "ru": "Ей всегда хотелось собаку."
+   }
+  ],
+  "trap": {
+   "text": "Не говоришь, сколько длилось, — хватит was doing.",
+   "text_marked": "Не говоришь, сколько длилось, — хватит was doing.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu016.png"
+ },
  "cards": [
   {
    "id": "gu016a",
+   "kind": "card",
+   "topic": "gu016",
    "letter": "A",
    "title": "Длилось до момента в прошлом",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'd been waiting for an hour when he finally came.",
-     "ru": "Я прождал час, когда он наконец пришёл."
+     "ru": "Я прождал час, когда он наконец пришёл.",
+     "marked": "I_'d been waiting_ [for an hour] [when] he finally _came_."
     },
     {
      "en": "We'd been driving for hours, so we stopped for a break.",
-     "ru": "Мы ехали уже несколько часов, поэтому остановились отдохнуть."
+     "ru": "Мы ехали уже несколько часов, поэтому остановились отдохнуть.",
+     "marked": "We'd been driving [for hours], so we _stopped_ for a break."
     },
     {
      "en": "She'd been working there for years before she got promoted.",
-     "ru": "Она много лет работала там, прежде чем её повысили."
+     "ru": "Она много лет работала там, прежде чем её повысили.",
+     "marked": "She_'d been working_ there [for years] [before] she _got promoted_."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu016b",
+   "kind": "card",
+   "topic": "gu016",
    "letter": "B",
    "title": "Следы в прошлом",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "His clothes were dirty — he'd been working in the garden.",
-     "ru": "Одежда у него была грязной — он работал в саду."
+     "ru": "Одежда у него была грязной — он работал в саду.",
+     "marked": "His clothes _were_ dirty — he_'d been working_ in the garden."
     },
     {
      "en": "The ground was wet. It had been raining.",
-     "ru": "Земля была мокрой: до этого шёл дождь."
+     "ru": "Земля была мокрой: до этого шёл дождь.",
+     "marked": "The ground _was_ wet. It _had been raining_."
     },
     {
      "en": "She was tired because she'd been studying all night.",
-     "ru": "Она устала, потому что занималась всю ночь."
+     "ru": "Она устала, потому что занималась всю ночь.",
+     "marked": "She _was_ tired because she'd been studying [all night]."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu016c",
+   "kind": "card",
+   "topic": "gu016",
    "letter": "C",
    "title": "was V-ing или had been V-ing",
    "level": "B2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "When I came, she was crying.",
-     "ru": "Когда я пришёл, она плакала."
+     "ru": "Когда я пришёл, она плакала.",
+     "marked": "[When] I _came_, she _was crying_."
     },
     {
      "en": "When I came, she'd been crying. (уже перестала, глаза красные)",
-     "ru": "Когда я пришёл, было видно, что она плакала."
+     "ru": "Когда я пришёл, было видно, что она плакала.",
+     "marked": "[When] I _came_, she_'d been crying_. (уже перестала, глаза красные)"
     },
     {
      "en": "He was sleeping. / He'd been sleeping for ten hours.",
-     "ru": "Он спал. / Он проспал десять часов."
+     "ru": "Он спал. / Он проспал десять часов.",
+     "marked": "He _was sleeping_. / He_'d been sleeping_ [for ten hours]."
     }
    ],
    "note": null,
@@ -134,6 +194,8 @@
   },
   {
    "id": "gu016d",
+   "kind": "card",
+   "topic": "gu016",
    "letter": "D",
    "title": "State-глаголы — had + V3",
    "level": "B2",
@@ -142,15 +204,18 @@
    "examples": [
     {
      "en": "We'd known each other for years.",
-     "ru": "Мы были знакомы много лет."
+     "ru": "Мы были знакомы много лет.",
+     "marked": "We_'d known_ each other [for years]."
     },
     {
      "en": "I'd had the car for a month when it broke down.",
-     "ru": "Машина была у меня месяц, когда сломалась."
+     "ru": "Машина была у меня месяц, когда сломалась.",
+     "marked": "I_'d had_ the car [for a month] [when] it _broke_ down."
     },
     {
      "en": "She'd always wanted a dog.",
-     "ru": "Ей всегда хотелось собаку."
+     "ru": "Ей всегда хотелось собаку.",
+     "marked": "She_'d_ [always] _wanted_ a dog."
     }
    ],
    "note": null,

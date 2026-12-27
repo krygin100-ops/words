@@ -6,9 +6,56 @@
  "en": "word order (2)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu110_word_order_2.json",
+ "lesson": {
+  "id": "gu110",
+  "kind": "topic",
+  "title": "Порядок слов (2): наречия при глаголе",
+  "form": "always, often, also: перед глаголом",
+  "idea": "Но после be и после первого вспомогательного.",
+  "rows": [
+   {
+    "label": "перед глаг.",
+    "card": "gu110a",
+    "en": "I always drink tea in the morning.",
+    "marked": "I always drink tea in the morning.",
+    "ru": "Я всегда пью чай по утрам."
+   },
+   {
+    "label": "после be",
+    "card": "gu110a",
+    "en": "She's often late.",
+    "marked": "She's often late.",
+    "ru": "Она часто опаздывает."
+   },
+   {
+    "label": "после will",
+    "card": "gu110b",
+    "en": "She will probably be late.",
+    "marked": "She will probably be late.",
+    "ru": "Она, наверное, опоздает."
+   },
+   {
+    "label": "probably",
+    "card": "gu110c",
+    "en": "She probably doesn't know.",
+    "marked": "She [probably] doesn't know.",
+    "ru": "Она, наверное, не знает."
+   }
+  ],
+  "trap": {
+   "text": "Перед won't, а не после: He probably won't come.",
+   "text_marked": "Перед won't, а не после: He [probably] _won't_ come.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu110.png"
+ },
  "cards": [
   {
    "id": "gu110a",
+   "kind": "card",
+   "topic": "gu110",
    "letter": "A",
    "title": "Наречия частоты в середине",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I always drink tea in the morning.",
-     "ru": "Я всегда пью чай по утрам."
+     "ru": "Я всегда пью чай по утрам.",
+     "marked": "I always drink tea in the morning."
     },
     {
      "en": "She's often late.",
-     "ru": "Она часто опаздывает."
+     "ru": "Она часто опаздывает.",
+     "marked": "She's often late."
     },
     {
      "en": "I've never been there.",
-     "ru": "Я никогда там не был."
+     "ru": "Я никогда там не был.",
+     "marked": "I've never been there."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu110b",
+   "kind": "card",
+   "topic": "gu110",
    "letter": "B",
    "title": "При двух вспомогательных — после первого",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I've always been interested in art.",
-     "ru": "Мне всегда было интересно искусство."
+     "ru": "Мне всегда было интересно искусство.",
+     "marked": "I've always been interested in art."
     },
     {
      "en": "She will probably be late.",
-     "ru": "Она, наверное, опоздает."
+     "ru": "Она, наверное, опоздает.",
+     "marked": "She will probably be late."
     },
     {
      "en": "They must have already left.",
-     "ru": "Они, должно быть, уже ушли."
+     "ru": "Они, должно быть, уже ушли.",
+     "marked": "They must have already left."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu110c",
+   "kind": "card",
+   "topic": "gu110",
    "letter": "C",
    "title": "probably, definitely, certainly",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He'll definitely come.",
-     "ru": "Он точно придёт."
+     "ru": "Он точно придёт.",
+     "marked": "He'll [definitely] come."
     },
     {
      "en": "She probably doesn't know.",
-     "ru": "Она, наверное, не знает."
+     "ru": "Она, наверное, не знает.",
+     "marked": "She [probably] doesn't know."
     },
     {
      "en": "I certainly won't forget.",
-     "ru": "Я точно не забуду."
+     "ru": "Я точно не забуду.",
+     "marked": "I [certainly] won't forget."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu110d",
+   "kind": "card",
+   "topic": "gu110",
    "letter": "D",
    "title": "also, all, both — в середине",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I also speak French.",
-     "ru": "Я также говорю по-французски."
+     "ru": "Я также говорю по-французски.",
+     "marked": "I [also] speak French."
     },
     {
      "en": "We all agreed.",
-     "ru": "Мы все согласились."
+     "ru": "Мы все согласились.",
+     "marked": "We [all] agreed."
     },
     {
      "en": "They're both doctors.",
-     "ru": "Они оба врачи."
+     "ru": "Они оба врачи.",
+     "marked": "They're [both] doctors."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu110e",
+   "kind": "card",
+   "topic": "gu110",
    "letter": "E",
    "title": "I never will, He always is: в коротком ответе",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I've never tried it and I never will.",
-     "ru": "Я никогда этого не пробовал и не буду."
+     "ru": "Я никогда этого не пробовал и не буду.",
+     "marked": "I've [never] tried it and I [never] will."
     },
     {
      "en": "Is he late? — He always is.",
-     "ru": "Он опаздывает? — Как всегда."
+     "ru": "Он опаздывает? — Как всегда.",
+     "marked": "Is he late? — He [always] is."
     },
     {
      "en": "I always have to do everything.",
-     "ru": "Мне вечно приходится всё делать самому."
+     "ru": "Мне вечно приходится всё делать самому.",
+     "marked": "I [always] _have_ to do everything."
     }
    ],
    "note": null,

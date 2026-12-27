@@ -6,9 +6,56 @@
  "en": "phrasal verbs: word order",
  "section": "phrasal",
  "file": "16_phrasal_verbs/adv094_phrasal_word_order.json",
+ "lesson": {
+  "id": "adv094",
+  "kind": "topic",
+  "title": "Двух- и трёхсловные глаголы: порядок слов",
+  "form": "turn it off · look after it",
+  "idea": "Частица отпускает it в середину, предлог — нет.",
+  "rows": [
+   {
+    "label": "середина",
+    "card": "adv094e",
+    "en": "Turn the music down.",
+    "marked": "_Turn_ the music [down].",
+    "ru": "Сделай музыку тише."
+   },
+   {
+    "label": "нахвататься",
+    "card": "adv094b",
+    "en": "I picked up some Spanish in Mexico.",
+    "marked": "I _picked_ [up] some Spanish in Mexico.",
+    "ru": "Я нахватался испанского в Мексике."
+   },
+   {
+    "label": "свысока",
+    "card": "adv094g",
+    "en": "Don't look down on people.",
+    "marked": "Don't _look_ [down on] people.",
+    "ru": "Не смотри на людей свысока."
+   },
+   {
+    "label": "подменить",
+    "card": "adv094i",
+    "en": "Can you take over for a minute?",
+    "marked": "Can you _take_ [over for] a minute?",
+    "ru": "Можешь подменить меня на минутку?"
+   }
+  ],
+  "trap": {
+   "text": "✗ look her after.",
+   "text_marked": "✗ look her after.",
+   "en": "look after her",
+   "marked": "look [after] her",
+   "ru": "присматривать за ней"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv094.png"
+ },
  "cards": [
   {
    "id": "adv094a",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "A",
    "title": "Фразовый или обычный глагол: стиль",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We put off the meeting. / We postponed the meeting.",
-     "ru": "Мы перенесли встречу."
+     "ru": "Мы перенесли встречу.",
+     "marked": "We _put_ [off] the meeting. / We postponed the meeting."
     },
     {
      "en": "I found out the truth. / I discovered the truth.",
-     "ru": "Я узнал правду."
+     "ru": "Я узнал правду.",
+     "marked": "I _found_ [out] the truth. / I discovered the truth."
     },
     {
      "en": "Turn down the offer. / Reject the offer.",
-     "ru": "Отклонить предложение."
+     "ru": "Отклонить предложение.",
+     "marked": "_Turn_ [down] the offer. / Reject the offer."
     }
    ],
    "note": null,
@@ -41,6 +91,8 @@
   },
   {
    "id": "adv094b",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "B",
    "title": "Буквальное и переносное значение",
    "level": "B2",
@@ -49,15 +101,18 @@
    "examples": [
     {
      "en": "Pick up that box.",
-     "ru": "Подними ту коробку."
+     "ru": "Подними ту коробку.",
+     "marked": "_Pick_ [up] that box."
     },
     {
      "en": "I picked up some Spanish in Mexico.",
-     "ru": "Я нахватался испанского в Мексике."
+     "ru": "Я нахватался испанского в Мексике.",
+     "marked": "I _picked_ [up] some Spanish in Mexico."
     },
     {
      "en": "I'll pick you up at the airport.",
-     "ru": "Встречу тебя в аэропорту."
+     "ru": "Встречу тебя в аэропорту.",
+     "marked": "I'll _pick_ you [up at] the airport."
     }
    ],
    "note": null,
@@ -81,6 +136,8 @@
   },
   {
    "id": "adv094c",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "C",
    "title": "Существительные от фразовых глаголов",
    "level": "B2",
@@ -89,15 +146,18 @@
    "examples": [
     {
      "en": "The breakdown cost us a day.",
-     "ru": "Поломка стоила нам дня."
+     "ru": "Поломка стоила нам дня.",
+     "marked": "The breakdown cost us a day."
     },
     {
      "en": "That was a great workout.",
-     "ru": "Отличная была тренировка."
+     "ru": "Отличная была тренировка.",
+     "marked": "That was a great workout."
     },
     {
      "en": "The checkout is over there.",
-     "ru": "Касса вон там."
+     "ru": "Касса вон там.",
+     "marked": "The checkout is over there."
     }
    ],
    "note": null,
@@ -121,6 +181,8 @@
   },
   {
    "id": "adv094d",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "D",
    "title": "Прилагательные от фразовых глаголов",
    "level": "B2",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "I'm totally worn out.",
-     "ru": "Я совершенно вымотан."
+     "ru": "Я совершенно вымотан.",
+     "marked": "I'm totally _worn_ [out]."
     },
     {
      "en": "He's very laid-back.",
-     "ru": "Он очень спокойный."
+     "ru": "Он очень спокойный.",
+     "marked": "He's very _laid_-[back]."
     },
     {
      "en": "It's a run-down old hotel.",
-     "ru": "Это обшарпанная старая гостиница."
+     "ru": "Это обшарпанная старая гостиница.",
+     "marked": "It's a _run_-[down] old hotel."
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "adv094e",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "E",
    "title": "Порядок слов: где дополнение",
    "level": "B2",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "She looked after the kids. / She looked after them.",
-     "ru": "Она присматривала за детьми."
+     "ru": "Она присматривала за детьми.",
+     "marked": "She _looked_ [after] the kids. / She _looked_ [after] them."
     },
     {
      "en": "Turn the music down. / Turn it down.",
-     "ru": "Сделай музыку тише."
+     "ru": "Сделай музыку тише.",
+     "marked": "_Turn_ the music [down]. / _Turn_ it [down]."
     },
     {
      "en": "We're looking forward to it.",
-     "ru": "Мы ждём этого с нетерпением."
+     "ru": "Мы ждём этого с нетерпением.",
+     "marked": "We're _looking_ forward [to] it."
     }
    ],
    "note": null,
@@ -193,6 +263,8 @@
   },
   {
    "id": "adv094f",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "F",
    "title": "Длинное дополнение — после частицы",
    "level": "C1",
@@ -201,15 +273,18 @@
    "examples": [
     {
      "en": "She gave back all the books she had borrowed.",
-     "ru": "Она вернула все книги, которые брала."
+     "ru": "Она вернула все книги, которые брала.",
+     "marked": "She _gave_ [back] all the books she had borrowed."
     },
     {
      "en": "Please fill out the form on the back of the page.",
-     "ru": "Пожалуйста, заполните форму на обороте страницы."
+     "ru": "Пожалуйста, заполните форму на обороте страницы.",
+     "marked": "Please _fill_ [out] the form [on] the back of the page."
     },
     {
      "en": "He put off the meeting with the new client.",
-     "ru": "Он перенёс встречу с новым клиентом."
+     "ru": "Он перенёс встречу с новым клиентом.",
+     "marked": "He _put_ [off] the meeting [with] the new client."
     }
    ],
    "note": null,
@@ -233,6 +308,8 @@
   },
   {
    "id": "adv094g",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "G",
    "title": "look up to, look down on, live up to",
    "level": "B2",
@@ -241,15 +318,18 @@
    "examples": [
     {
      "en": "I've always looked up to my brother.",
-     "ru": "Я всегда равнялся на брата."
+     "ru": "Я всегда равнялся на брата.",
+     "marked": "I've always _looked_ [up to] my brother."
     },
     {
      "en": "Don't look down on people.",
-     "ru": "Не смотри на людей свысока."
+     "ru": "Не смотри на людей свысока.",
+     "marked": "Don't _look_ [down on] people."
     },
     {
      "en": "It didn't live up to my expectations.",
-     "ru": "Это не оправдало моих ожиданий."
+     "ru": "Это не оправдало моих ожиданий.",
+     "marked": "It didn't _live_ [up to] my expectations."
     }
    ],
    "note": null,
@@ -273,6 +353,8 @@
   },
   {
    "id": "adv094h",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "H",
    "title": "talk me out of it, let me in on it",
    "level": "B2",
@@ -281,15 +363,18 @@
    "examples": [
     {
      "en": "She talked me out of it.",
-     "ru": "Она меня отговорила."
+     "ru": "Она меня отговорила.",
+     "marked": "She _talked_ me [out] of it."
     },
     {
      "en": "He talked me into buying it.",
-     "ru": "Он уговорил меня это купить."
+     "ru": "Он уговорил меня это купить.",
+     "marked": "He _talked_ me [into] buying it."
     },
     {
      "en": "Let me in on the secret.",
-     "ru": "Посвяти меня в секрет."
+     "ru": "Посвяти меня в секрет.",
+     "marked": "Let me in on the secret."
     }
    ],
    "note": null,
@@ -313,6 +398,8 @@
   },
   {
    "id": "adv094i",
+   "kind": "card",
+   "topic": "adv094",
    "letter": "I",
    "title": "run into, take after, fall through, take over",
    "level": "B2",
@@ -321,19 +408,23 @@
    "examples": [
     {
      "en": "I ran into Anna yesterday.",
-     "ru": "Я вчера случайно встретил Анну."
+     "ru": "Я вчера случайно встретил Анну.",
+     "marked": "I _ran_ [into] Anna yesterday."
     },
     {
      "en": "She takes after her dad.",
-     "ru": "Она пошла в отца."
+     "ru": "Она пошла в отца.",
+     "marked": "She _takes_ [after] her dad."
     },
     {
      "en": "Our plans fell through.",
-     "ru": "Наши планы сорвались."
+     "ru": "Наши планы сорвались.",
+     "marked": "Our plans _fell_ [through]."
     },
     {
      "en": "Can you take over for a minute?",
-     "ru": "Можешь подменить меня на минутку?"
+     "ru": "Можешь подменить меня на минутку?",
+     "marked": "Can you _take_ [over for] a minute?"
     }
    ],
    "note": null,

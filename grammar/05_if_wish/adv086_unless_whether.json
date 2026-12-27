@@ -6,9 +6,56 @@
  "en": "unless / whether",
  "section": "if",
  "file": "05_if_wish/adv086_unless_whether.json",
+ "lesson": {
+  "id": "adv086",
+  "kind": "topic",
+  "title": "if … not и unless; if и whether",
+  "form": "unless · as long as · whether",
+  "idea": "Условие с оттенком: если не, лишь бы, всё равно.",
+  "rows": [
+   {
+    "label": "если не",
+    "card": "adv086a",
+    "en": "Unless it rains, we'll play.",
+    "marked": "[Unless] it _rains_, we_'ll play_.",
+    "ru": "Если не будет дождя, сыграем."
+   },
+   {
+    "label": "при условии",
+    "card": "adv086b",
+    "en": "You can borrow it as long as you return it.",
+    "marked": "You _can borrow_ it [as long as] you _return_ it.",
+    "ru": "Можешь взять, если вернёшь."
+   },
+   {
+    "label": "даже если",
+    "card": "adv086c",
+    "en": "I'll go even if it rains.",
+    "marked": "I_'ll go_ [even if] it _rains_.",
+    "ru": "Я пойду, даже если будет дождь."
+   },
+   {
+    "label": "в любом случае",
+    "card": "adv086d",
+    "en": "I'll call you whether I find it or not.",
+    "marked": "I_'ll call_ you [whether] I _find_ it or not.",
+    "ru": "Я позвоню, найду я это или нет."
+   }
+  ],
+  "trap": {
+   "text": "После unless глагол без not.",
+   "text_marked": "После unless глагол без not.",
+   "en": "I won't go unless you come.",
+   "marked": "I won't go [unless] you _come_.",
+   "ru": "Не пойду, если ты не пойдёшь."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv086.png"
+ },
  "cards": [
   {
    "id": "adv086a",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "A",
    "title": "unless = if … not",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I won't go unless you come with me.",
-     "ru": "Я не пойду, если ты не пойдёшь со мной."
+     "ru": "Я не пойду, если ты не пойдёшь со мной.",
+     "marked": "I _won't go_ [unless] you _come_ with me."
     },
     {
      "en": "Unless it rains, we'll play.",
-     "ru": "Если не будет дождя, сыграем."
+     "ru": "Если не будет дождя, сыграем.",
+     "marked": "[Unless] it _rains_, we_'ll play_."
     },
     {
      "en": "Don't call me unless it's urgent.",
-     "ru": "Не звони, если только не срочно."
+     "ru": "Не звони, если только не срочно.",
+     "marked": "_Don't call_ me [unless] it_'s_ urgent."
     }
    ],
    "note": "Ошибка: unless you don't come.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv086b",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "B",
    "title": "provided / as long as / on condition that",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You can borrow it as long as you return it.",
-     "ru": "Можешь взять, если вернёшь."
+     "ru": "Можешь взять, если вернёшь.",
+     "marked": "You _can borrow_ it [as long as] you _return_ it."
     },
     {
      "en": "I'll lend you the money provided you pay it back.",
-     "ru": "Дам денег при условии, что вернёшь."
+     "ru": "Дам денег при условии, что вернёшь.",
+     "marked": "I_'ll lend_ you the money [provided] you _pay_ it back."
     },
     {
      "en": "They agreed on condition that we paid in cash.",
-     "ru": "Они согласились при условии оплаты наличными."
+     "ru": "Они согласились при условии оплаты наличными.",
+     "marked": "They _agreed_ [on condition that] we _paid_ in cash."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv086c",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "C",
    "title": "even if: даже если",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll go even if it rains.",
-     "ru": "Я пойду, даже если будет дождь."
+     "ru": "Я пойду, даже если будет дождь.",
+     "marked": "I_'ll go_ [even if] it _rains_."
     },
     {
      "en": "Even if I had the money, I wouldn't buy it.",
-     "ru": "Даже если бы у меня были деньги, я бы не купил."
+     "ru": "Даже если бы у меня были деньги, я бы не купил.",
+     "marked": "[Even if] I _had_ the money, I _wouldn't buy_ it."
     },
     {
      "en": "She won't forgive him even if he apologises.",
-     "ru": "Она не простит его, даже если он извинится."
+     "ru": "Она не простит его, даже если он извинится.",
+     "marked": "She _won't forgive_ him [even if] he _apologises_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv086d",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "D",
    "title": "whether … or not: в любом случае",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Whether you like it or not, we're going.",
-     "ru": "Нравится тебе или нет, мы идём."
+     "ru": "Нравится тебе или нет, мы идём.",
+     "marked": "[Whether] you _like_ it or not, we_'re going_."
     },
     {
      "en": "I'll call you whether I find it or not.",
-     "ru": "Я позвоню, найду я это или нет."
+     "ru": "Я позвоню, найду я это или нет.",
+     "marked": "I_'ll call_ you [whether] I _find_ it or not."
     },
     {
      "en": "Whether it rains or not, the game will go on.",
-     "ru": "Будет дождь или нет, игра состоится."
+     "ru": "Будет дождь или нет, игра состоится.",
+     "marked": "[Whether] it _rains_ or not, the game _will go_ on."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv086e",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "E",
    "title": "in case ≠ if",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Take an umbrella in case it rains.",
-     "ru": "Возьми зонт на случай дождя."
+     "ru": "Возьми зонт на случай дождя.",
+     "marked": "_Take_ an umbrella [in case] it _rains_."
     },
     {
      "en": "Take an umbrella if it rains.",
-     "ru": "Возьми зонт, если пойдёт дождь."
+     "ru": "Возьми зонт, если пойдёт дождь.",
+     "marked": "_Take_ an umbrella [if] it _rains_."
     },
     {
      "en": "I'll write down the address in case I forget.",
-     "ru": "Запишу адрес на случай, если забуду."
+     "ru": "Запишу адрес на случай, если забуду.",
+     "marked": "I_'ll write_ down the address [in case] I _forget_."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv086f",
+   "kind": "card",
+   "topic": "adv086",
    "letter": "F",
    "title": "В нереальных — if … not, не unless",
    "level": "C1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "If you hadn't called, I'd have missed it.",
-     "ru": "Если бы ты не позвонил, я бы пропустил."
+     "ru": "Если бы ты не позвонил, я бы пропустил.",
+     "marked": "[If] you _hadn't called_, I_'d have missed_ it."
     },
     {
      "en": "If she didn't work so hard, she'd be happier.",
-     "ru": "Если бы она не работала так много, была бы счастливее."
+     "ru": "Если бы она не работала так много, была бы счастливее.",
+     "marked": "[If] she didn't work so hard, she_'d be_ happier."
     },
     {
      "en": "I wouldn't go unless I had to.",
-     "ru": "Я бы не пошёл, если бы не было нужно."
+     "ru": "Я бы не пошёл, если бы не было нужно.",
+     "marked": "I _wouldn't go_ [unless] I _had_ to."
     }
    ],
    "note": null,

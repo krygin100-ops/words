@@ -6,9 +6,56 @@
  "en": "future in the past",
  "section": "future",
  "file": "03_future/adv014_future_in_past.json",
+ "lesson": {
+  "id": "adv014",
+  "kind": "topic",
+  "title": "Будущее в прошедшем",
+  "form": "would · was going to · was about to",
+  "idea": "Будущее, если смотреть из прошлого.",
+  "rows": [
+   {
+    "label": "думал",
+    "card": "adv014a",
+    "en": "I knew you would like it.",
+    "marked": "I _knew_ you _would like_ it.",
+    "ru": "Я знал, что тебе понравится."
+   },
+   {
+    "label": "собирались",
+    "card": "adv014b",
+    "en": "They were going to get married in June.",
+    "marked": "They _were going to get married_ [in June].",
+    "ru": "Они собирались пожениться в июне."
+   },
+   {
+    "label": "вот-вот",
+    "card": "adv014c",
+    "en": "We were about to give up when we found it.",
+    "marked": "We _were about to give_ up [when] we _found_ it.",
+    "ru": "Мы уже были готовы сдаться, когда нашли это."
+   },
+   {
+    "label": "должен был",
+    "card": "adv014e",
+    "en": "I was supposed to call her, but I forgot.",
+    "marked": "I _was supposed to call_ her, but I _forgot_.",
+    "ru": "Я должен был ей позвонить, но забыл."
+   }
+  ],
+  "trap": {
+   "text": "will после said, knew, thought превращается в would.",
+   "text_marked": "will после said, knew, thought превращается в would.",
+   "en": "I knew you'd like it.",
+   "marked": "I _knew_ you_'d like_ it.",
+   "ru": "Я знал, что тебе понравится."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv014.png"
+ },
  "cards": [
   {
    "id": "adv014a",
+   "kind": "card",
+   "topic": "adv014",
    "letter": "A",
    "title": "would: будущее с точки зрения прошлого",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She said she would call.",
-     "ru": "Она сказала, что позвонит."
+     "ru": "Она сказала, что позвонит.",
+     "marked": "She _said_ she _would call_."
     },
     {
      "en": "I knew you would like it.",
-     "ru": "Я знал, что тебе понравится."
+     "ru": "Я знал, что тебе понравится.",
+     "marked": "I _knew_ you _would like_ it."
     },
     {
      "en": "We thought it would be easy.",
-     "ru": "Мы думали, что будет легко."
+     "ru": "Мы думали, что будет легко.",
+     "marked": "We _thought_ it _would be_ easy."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv014b",
+   "kind": "card",
+   "topic": "adv014",
    "letter": "B",
    "title": "was going to: тогда собирались",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I knew it was going to be a long day.",
-     "ru": "Я знал, что день будет долгим."
+     "ru": "Я знал, что день будет долгим.",
+     "marked": "I _knew_ it _was going to be_ a long day."
     },
     {
      "en": "They were going to get married in June.",
-     "ru": "Они собирались пожениться в июне."
+     "ru": "Они собирались пожениться в июне.",
+     "marked": "They _were going to get married_ [in June]."
     },
     {
      "en": "It looked like it was going to rain.",
-     "ru": "Было похоже, что пойдёт дождь."
+     "ru": "Было похоже, что пойдёт дождь.",
+     "marked": "It _looked_ like it was _going to rain_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv014c",
+   "kind": "card",
+   "topic": "adv014",
    "letter": "C",
    "title": "was about to: тогда вот-вот",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I was about to leave when the phone rang.",
-     "ru": "Я уже собирался уходить, когда зазвонил телефон."
+     "ru": "Я уже собирался уходить, когда зазвонил телефон.",
+     "marked": "I _was about to leave_ [when] the phone rang."
     },
     {
      "en": "She was about to say something, but stopped.",
-     "ru": "Она хотела что-то сказать, но замолчала."
+     "ru": "Она хотела что-то сказать, но замолчала.",
+     "marked": "She _was about to say_ something, but _stopped_."
     },
     {
      "en": "We were about to give up when we found it.",
-     "ru": "Мы уже были готовы сдаться, когда нашли это."
+     "ru": "Мы уже были готовы сдаться, когда нашли это.",
+     "marked": "We _were about to give_ up [when] we _found_ it."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv014d",
+   "kind": "card",
+   "topic": "adv014",
    "letter": "D",
    "title": "was V-ing: договорённость в прошлом",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She was leaving the next morning, so she went to bed early.",
-     "ru": "Она уезжала на следующее утро, поэтому легла рано."
+     "ru": "Она уезжала на следующее утро, поэтому легла рано.",
+     "marked": "She _was leaving_ the [next morning], so she _went_ to bed early."
     },
     {
      "en": "I couldn't come — I was working that evening.",
-     "ru": "Я не смог прийти — в тот вечер я работал."
+     "ru": "Я не смог прийти — в тот вечер я работал.",
+     "marked": "I _couldn't come_ — I _was working_ [that evening]."
     },
     {
      "en": "They were meeting at six, but he was late.",
-     "ru": "Они договорились встретиться в шесть, но он опоздал."
+     "ru": "Они договорились встретиться в шесть, но он опоздал.",
+     "marked": "They _were meeting_ [at six], but he _was_ late."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv014e",
+   "kind": "card",
+   "topic": "adv014",
    "letter": "E",
    "title": "was supposed to: должно было быть",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "The train was supposed to arrive at six.",
-     "ru": "Поезд должен был прийти в шесть."
+     "ru": "Поезд должен был прийти в шесть.",
+     "marked": "The train _was supposed to arrive_ [at six]."
     },
     {
      "en": "I was supposed to call her, but I forgot.",
-     "ru": "Я должен был ей позвонить, но забыл."
+     "ru": "Я должен был ей позвонить, но забыл.",
+     "marked": "I _was supposed to call_ her, but I _forgot_."
     },
     {
      "en": "It was supposed to be a surprise.",
-     "ru": "Это должно было быть сюрпризом."
+     "ru": "Это должно было быть сюрпризом.",
+     "marked": "It _was supposed to be_ a surprise."
     }
    ],
    "note": null,

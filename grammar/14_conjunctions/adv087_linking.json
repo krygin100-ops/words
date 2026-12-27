@@ -6,9 +6,56 @@
  "en": "connecting ideas",
  "section": "conj",
  "file": "14_conjunctions/adv087_linking.json",
+ "lesson": {
+  "id": "adv087",
+  "kind": "topic",
+  "title": "Связь идей в предложении и между предложениями",
+  "form": "otherwise · anyway · instead · after all",
+  "idea": "Слова, которые склеивают разговор.",
+  "rows": [
+   {
+    "label": "иначе",
+    "card": "adv087e",
+    "en": "Hurry up, otherwise we'll be late.",
+    "marked": "Hurry up, [otherwise] we'll be late.",
+    "ru": "Поторопись, иначе мы опоздаем."
+   },
+   {
+    "label": "всё равно",
+    "card": "adv087g",
+    "en": "Anyway, I have to go.",
+    "marked": "[Anyway], I have to go.",
+    "ru": "Ну ладно, мне пора."
+   },
+   {
+    "label": "вместо",
+    "card": "adv087h",
+    "en": "Don't argue. Listen instead.",
+    "marked": "Don't argue. Listen [instead].",
+    "ru": "Не спорь. Лучше послушай."
+   },
+   {
+    "label": "всё-таки",
+    "card": "adv087f",
+    "en": "We didn't go after all.",
+    "marked": "We didn't go [after all].",
+    "ru": "Мы в итоге так и не поехали."
+   }
+  ],
+  "trap": {
+   "text": "after all — «ведь» или «всё-таки», а не «наконец».",
+   "text_marked": "after all — «ведь» или «всё-таки», а не «наконец».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv087.png"
+ },
  "cards": [
   {
    "id": "adv087a",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "A",
    "title": "Связки добавления",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The hotel was cheap. In addition, it was close.",
-     "ru": "Отель был дешёвым. К тому же близко."
+     "ru": "Отель был дешёвым. К тому же близко.",
+     "marked": "The hotel was cheap. [In addition], it was close."
     },
     {
      "en": "I don't like it. Besides, it's too expensive.",
-     "ru": "Мне не нравится. Кроме того, слишком дорого."
+     "ru": "Мне не нравится. Кроме того, слишком дорого.",
+     "marked": "I don't like it. [Besides], it's too expensive."
     },
     {
      "en": "What's more, it's free.",
-     "ru": "Более того, это бесплатно."
+     "ru": "Более того, это бесплатно.",
+     "marked": "[What's more], it's free."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv087b",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "B",
    "title": "Связки последовательности",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "First, mix the flour and eggs. Then add milk.",
-     "ru": "Сначала смешай муку и яйца. Потом добавь молоко."
+     "ru": "Сначала смешай муку и яйца. Потом добавь молоко.",
+     "marked": "[First], mix the flour and eggs. [Then] add milk."
     },
     {
      "en": "After that, we went home.",
-     "ru": "После этого мы пошли домой."
+     "ru": "После этого мы пошли домой.",
+     "marked": "[After that], we went home."
     },
     {
      "en": "Finally, the bus came.",
-     "ru": "Наконец пришёл автобус."
+     "ru": "Наконец пришёл автобус.",
+     "marked": "[Finally], the bus came."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv087c",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "C",
    "title": "Связки вывода и пояснения",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He's not coming. In other words, we're on our own.",
-     "ru": "Он не придёт. Иначе говоря, мы сами по себе."
+     "ru": "Он не придёт. Иначе говоря, мы сами по себе.",
+     "marked": "He's not coming. [In other words], we're on our own."
     },
     {
      "en": "Some fruit, for example apples, keep well.",
-     "ru": "Некоторые фрукты, например яблоки, хорошо хранятся."
+     "ru": "Некоторые фрукты, например яблоки, хорошо хранятся.",
+     "marked": "Some fruit, [for example] apples, keep well."
     },
     {
      "en": "In short, it was a disaster.",
-     "ru": "Короче, это была катастрофа."
+     "ru": "Короче, это была катастрофа.",
+     "marked": "[In short], it was a disaster."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv087d",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "D",
    "title": "Пунктуация связок",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It rained. However, we went out.",
-     "ru": "Шёл дождь. Однако мы вышли."
+     "ru": "Шёл дождь. Однако мы вышли.",
+     "marked": "It rained. [However], we went out."
     },
     {
      "en": "It rained; however, we went out.",
-     "ru": "То же."
+     "ru": "То же.",
+     "marked": "It rained; [however], we went out."
     },
     {
      "en": "✗ It rained, however we went out.",
-     "ru": "ошибка пунктуации"
+     "ru": "ошибка пунктуации",
+     "marked": "✗ It rained, however we went out."
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "adv087e",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "E",
    "title": "otherwise: иначе",
    "level": "B1",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "Hurry up, otherwise we'll be late.",
-     "ru": "Поторопись, иначе мы опоздаем."
+     "ru": "Поторопись, иначе мы опоздаем.",
+     "marked": "Hurry up, [otherwise] we'll be late."
     },
     {
      "en": "The room was small, but otherwise it was fine.",
-     "ru": "Комната маленькая, но в остальном всё отлично."
+     "ru": "Комната маленькая, но в остальном всё отлично.",
+     "marked": "The room was small, but [otherwise] it was fine."
     },
     {
      "en": "Unless you hear otherwise, it's at six.",
-     "ru": "Если не скажут другого, встреча в шесть."
+     "ru": "Если не скажут другого, встреча в шесть.",
+     "marked": "Unless you hear [otherwise], it's at six."
     }
    ],
    "note": null,
@@ -201,6 +271,8 @@
   },
   {
    "id": "adv087f",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "F",
    "title": "after all: ведь, всё-таки",
    "level": "B2",
@@ -209,15 +281,18 @@
    "examples": [
     {
      "en": "Let him try. After all, he's only a kid.",
-     "ru": "Пусть попробует. Он ведь всего лишь ребёнок."
+     "ru": "Пусть попробует. Он ведь всего лишь ребёнок.",
+     "marked": "Let him try. [After all], he's only a kid."
     },
     {
      "en": "We didn't go after all.",
-     "ru": "Мы в итоге так и не поехали."
+     "ru": "Мы в итоге так и не поехали.",
+     "marked": "We didn't go [after all]."
     },
     {
      "en": "So you came after all!",
-     "ru": "Так ты всё-таки пришёл!"
+     "ru": "Так ты всё-таки пришёл!",
+     "marked": "So you came [after all]!"
     }
    ],
    "note": "after all — не «после всего» и не «наконец». «Наконец» — finally.",
@@ -241,6 +316,8 @@
   },
   {
    "id": "adv087g",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "G",
    "title": "anyway, in any case: всё равно",
    "level": "B1",
@@ -249,15 +326,18 @@
    "examples": [
     {
      "en": "I don't like it, but I'll do it anyway.",
-     "ru": "Мне это не нравится, но я всё равно сделаю."
+     "ru": "Мне это не нравится, но я всё равно сделаю.",
+     "marked": "I don't like it, but I'll do it [anyway]."
     },
     {
      "en": "Anyway, I have to go.",
-     "ru": "Ну ладно, мне пора."
+     "ru": "Ну ладно, мне пора.",
+     "marked": "[Anyway], I have to go."
     },
     {
      "en": "Anyway, as I was saying…",
-     "ru": "Так вот, о чём это я…"
+     "ru": "Так вот, о чём это я…",
+     "marked": "[Anyway], as I was saying…"
     }
    ],
    "note": null,
@@ -281,6 +361,8 @@
   },
   {
    "id": "adv087h",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "H",
    "title": "instead, meanwhile: вместо этого, тем временем",
    "level": "B1",
@@ -289,15 +371,18 @@
    "examples": [
     {
      "en": "I didn't call. I sent a text instead.",
-     "ru": "Я не позвонил. Вместо этого написал сообщение."
+     "ru": "Я не позвонил. Вместо этого написал сообщение.",
+     "marked": "I didn't call. I sent a text [instead]."
     },
     {
      "en": "Don't argue. Listen instead.",
-     "ru": "Не спорь. Лучше послушай."
+     "ru": "Не спорь. Лучше послушай.",
+     "marked": "Don't argue. Listen [instead]."
     },
     {
      "en": "Wait here. In the meantime, I'll get some coffee.",
-     "ru": "Подожди тут. А я пока схожу за кофе."
+     "ru": "Подожди тут. А я пока схожу за кофе.",
+     "marked": "Wait here. [In the meantime], I'll get some coffee."
     }
    ],
    "note": null,
@@ -321,6 +406,8 @@
   },
   {
    "id": "adv087i",
+   "kind": "card",
+   "topic": "adv087",
    "letter": "I",
    "title": "however hard I try: как бы ни",
    "level": "B2",
@@ -329,15 +416,18 @@
    "examples": [
     {
      "en": "However hard I try, it doesn't work.",
-     "ru": "Как бы я ни старался, не получается."
+     "ru": "Как бы я ни старался, не получается.",
+     "marked": "[However] hard I try, it doesn't work."
     },
     {
      "en": "However much it costs, I want it.",
-     "ru": "Сколько бы это ни стоило, я это хочу."
+     "ru": "Сколько бы это ни стоило, я это хочу.",
+     "marked": "[However] much it costs, I want it."
     },
     {
      "en": "No matter how tired I am, I go running.",
-     "ru": "Как бы я ни устал, я иду бегать."
+     "ru": "Как бы я ни устал, я иду бегать.",
+     "marked": "[No matter how] tired I am, I go running."
     }
    ],
    "note": null,

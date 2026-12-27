@@ -6,9 +6,56 @@
  "en": "-ing clauses",
  "section": "verbforms",
  "file": "09_ing_to/gu068_ing_clauses.json",
+ "lesson": {
+  "id": "gu068",
+  "kind": "topic",
+  "title": "-ing-обороты",
+  "form": "-ing …, главная фраза",
+  "idea": "Два действия одного человека в одной фразе, как деепричастие.",
+  "rows": [
+   {
+    "label": "заодно",
+    "card": "gu068a",
+    "en": "He walked out, laughing.",
+    "marked": "He walked out, _laughing_.",
+    "ru": "Он вышел, смеясь."
+   },
+   {
+    "label": "пока",
+    "card": "gu068f",
+    "en": "I cut myself shaving.",
+    "marked": "I cut myself _shaving_.",
+    "ru": "Я порезался, когда брился."
+   },
+   {
+    "label": "сначала",
+    "card": "gu068c",
+    "en": "Having finished work, he went home.",
+    "marked": "_Having_ finished work, he went home.",
+    "ru": "Закончив работу, он пошёл домой."
+   },
+   {
+    "label": "потому что",
+    "card": "gu068d",
+    "en": "Feeling tired, I went to bed.",
+    "marked": "_Feeling_ tired, I went to bed.",
+    "ru": "Чувствуя усталость, я лёг спать."
+   }
+  ],
+  "trap": {
+   "text": "Кто делает, должен быть один: ✗ Walking home, it rained.",
+   "text_marked": "Кто делает, должен быть один: ✗ Walking home, it rained.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu068.png"
+ },
  "cards": [
   {
    "id": "gu068a",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "A",
    "title": "-ing-оборот: одновременно",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She sat by the window, reading a book.",
-     "ru": "Она сидела у окна с книгой."
+     "ru": "Она сидела у окна с книгой.",
+     "marked": "She sat by the window, _reading_ a book."
     },
     {
      "en": "He walked out, laughing.",
-     "ru": "Он вышел, смеясь."
+     "ru": "Он вышел, смеясь.",
+     "marked": "He walked out, _laughing_."
     },
     {
      "en": "I spent the evening watching TV.",
-     "ru": "Я провёл вечер за телевизором."
+     "ru": "Я провёл вечер за телевизором.",
+     "marked": "I spent the evening _watching_ TV."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu068b",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "B",
    "title": "-ing-оборот: одно сразу за другим",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Opening the door, she saw a stranger.",
-     "ru": "Открыв дверь, она увидела незнакомца."
+     "ru": "Открыв дверь, она увидела незнакомца.",
+     "marked": "_Opening_ the door, she saw a stranger."
     },
     {
      "en": "Taking out his phone, he called the police.",
-     "ru": "Достав телефон, он позвонил в полицию."
+     "ru": "Достав телефон, он позвонил в полицию.",
+     "marked": "_Taking_ out his phone, he called the police."
     },
     {
      "en": "Arriving home, I made some tea.",
-     "ru": "Придя домой, я заварил чай."
+     "ru": "Придя домой, я заварил чай.",
+     "marked": "_Arriving_ home, I made some tea."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu068c",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "C",
    "title": "Having done: сначала закончил",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Having finished work, he went home.",
-     "ru": "Закончив работу, он пошёл домой."
+     "ru": "Закончив работу, он пошёл домой.",
+     "marked": "_Having_ finished work, he went home."
     },
     {
      "en": "Having lived there, I know the area well.",
-     "ru": "Пожив там, я хорошо знаю район."
+     "ru": "Пожив там, я хорошо знаю район.",
+     "marked": "_Having_ lived there, I know the area well."
     },
     {
      "en": "Having lost the map, we asked for directions.",
-     "ru": "Потеряв карту, мы спросили дорогу."
+     "ru": "Потеряв карту, мы спросили дорогу.",
+     "marked": "_Having_ lost the map, we asked for directions."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu068d",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "D",
    "title": "-ing-оборот: причина",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Feeling tired, I went to bed.",
-     "ru": "Чувствуя усталость, я лёг спать."
+     "ru": "Чувствуя усталость, я лёг спать.",
+     "marked": "_Feeling_ tired, I went to bed."
     },
     {
      "en": "Not knowing what to do, she called her mum.",
-     "ru": "Не зная, что делать, она позвонила маме."
+     "ru": "Не зная, что делать, она позвонила маме.",
+     "marked": "Not _knowing_ what _to do_, she called her mum."
     },
     {
      "en": "Being a doctor, he knew what to do.",
-     "ru": "Будучи врачом, он знал, что делать."
+     "ru": "Будучи врачом, он знал, что делать.",
+     "marked": "_Being_ a doctor, he knew what _to do_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu068e",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "E",
    "title": "Ошибка: «висящий» оборот",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Walking home, I saw a fox.",
-     "ru": "Идя домой, я увидел лису."
+     "ru": "Идя домой, я увидел лису.",
+     "marked": "_Walking_ home, I saw a fox."
     },
     {
      "en": "Walking home, it started to rain. ✗ → As I was walking home, it started to rain.",
-     "ru": "Когда я шёл домой, начался дождь."
+     "ru": "Когда я шёл домой, начался дождь.",
+     "marked": "Walking home, it started to rain. ✗ → As I was walking home, it started to rain."
     },
     {
      "en": "Looking out of the window, we saw the sea.",
-     "ru": "Выглянув в окно, мы увидели море."
+     "ru": "Выглянув в окно, мы увидели море.",
+     "marked": "_Looking_ out of the window, we saw the sea."
     }
    ],
    "note": null,
@@ -205,6 +275,8 @@
   },
   {
    "id": "gu068f",
+   "kind": "card",
+   "topic": "gu068",
    "letter": "F",
    "title": "I cut myself shaving: пока делал",
    "level": "B1",
@@ -213,15 +285,18 @@
    "examples": [
     {
      "en": "I cut myself shaving.",
-     "ru": "Я порезался, когда брился."
+     "ru": "Я порезался, когда брился.",
+     "marked": "I cut myself _shaving_."
     },
     {
      "en": "She broke her leg skiing.",
-     "ru": "Она сломала ногу, катаясь на лыжах."
+     "ru": "Она сломала ногу, катаясь на лыжах.",
+     "marked": "She broke her leg skiing."
     },
     {
      "en": "Be careful when crossing the road.",
-     "ru": "Будь осторожен, переходя дорогу."
+     "ru": "Будь осторожен, переходя дорогу.",
+     "marked": "Be careful when _crossing_ the road."
     }
    ],
    "note": null,

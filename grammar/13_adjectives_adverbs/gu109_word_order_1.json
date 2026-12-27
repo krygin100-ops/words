@@ -6,9 +6,49 @@
  "en": "word order (1)",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu109_word_order_1.json",
+ "lesson": {
+  "id": "gu109",
+  "kind": "topic",
+  "title": "Порядок слов (1): дополнение, место, время",
+  "form": "кто → глагол → что → где → когда",
+  "idea": "Между глаголом и дополнением ничего не вставляем.",
+  "rows": [
+   {
+    "label": "очень люблю",
+    "card": "gu109a",
+    "en": "I like coffee very much.",
+    "marked": "I _like coffee_ [very much].",
+    "ru": "Я очень люблю кофе."
+   },
+   {
+    "label": "где, когда",
+    "card": "gu109b",
+    "en": "She was at home all day.",
+    "marked": "She was [at home] [all day].",
+    "ru": "Она весь день была дома."
+   },
+   {
+    "label": "когда вперёд",
+    "card": "gu109c",
+    "en": "Yesterday I saw Anna.",
+    "marked": "[Yesterday] I saw Anna.",
+    "ru": "Вчера я видел Анну."
+   }
+  ],
+  "trap": {
+   "text": "✗ I like very much coffee.",
+   "text_marked": "✗ I like very much coffee.",
+   "en": "I like coffee very much.",
+   "marked": "I _like coffee_ [very much].",
+   "ru": "Я очень люблю кофе."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu109.png"
+ },
  "cards": [
   {
    "id": "gu109a",
+   "kind": "card",
+   "topic": "gu109",
    "letter": "A",
    "title": "Глагол и дополнение — рядом",
    "level": "A2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "I like coffee very much.",
-     "ru": "Я очень люблю кофе."
+     "ru": "Я очень люблю кофе.",
+     "marked": "I _like coffee_ [very much]."
     },
     {
      "en": "She speaks English well.",
-     "ru": "Она хорошо говорит по-английски."
+     "ru": "Она хорошо говорит по-английски.",
+     "marked": "She speaks English well."
     },
     {
      "en": "He reads the news every morning.",
-     "ru": "Он читает новости каждое утро."
+     "ru": "Он читает новости каждое утро.",
+     "marked": "He reads the news every morning."
     }
    ],
    "note": "Ошибка: I like very much coffee. She speaks well English.",
@@ -49,6 +92,8 @@
   },
   {
    "id": "gu109b",
+   "kind": "card",
+   "topic": "gu109",
    "letter": "B",
    "title": "Место перед временем",
    "level": "A2",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "I'm going to Paris next week.",
-     "ru": "На следующей неделе я еду в Париж."
+     "ru": "На следующей неделе я еду в Париж.",
+     "marked": "I'm going to Paris next week."
     },
     {
      "en": "She was at home all day.",
-     "ru": "Она весь день была дома."
+     "ru": "Она весь день была дома.",
+     "marked": "She was [at home] [all day]."
     },
     {
      "en": "We arrived at the hotel at midnight.",
-     "ru": "Мы приехали в отель в полночь."
+     "ru": "Мы приехали в отель в полночь.",
+     "marked": "We arrived at the hotel at midnight."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "gu109c",
+   "kind": "card",
+   "topic": "gu109",
    "letter": "C",
    "title": "Время в начале — для акцента",
    "level": "B1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "Yesterday I saw Anna.",
-     "ru": "Вчера я видел Анну."
+     "ru": "Вчера я видел Анну.",
+     "marked": "[Yesterday] I saw Anna."
     },
     {
      "en": "Next year we're moving.",
-     "ru": "В следующем году мы переезжаем."
+     "ru": "В следующем году мы переезжаем.",
+     "marked": "Next year we're moving."
     },
     {
      "en": "In the morning she runs.",
-     "ru": "По утрам она бегает."
+     "ru": "По утрам она бегает.",
+     "marked": "In the morning she runs."
     }
    ],
    "note": null,

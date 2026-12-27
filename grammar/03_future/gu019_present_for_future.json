@@ -6,9 +6,56 @@
  "en": "present tenses for the future",
  "section": "future",
  "file": "03_future/gu019_present_for_future.json",
+ "lesson": {
+  "id": "gu019",
+  "kind": "topic",
+  "title": "Настоящие времена о будущем",
+  "form": "I'm meeting · The train leaves",
+  "idea": "Договорился — Continuous. Стоит в расписании — Simple.",
+  "rows": [
+   {
+    "label": "договорился",
+    "card": "gu019a",
+    "en": "We're flying to Rome on Friday.",
+    "marked": "We_'re flying_ to Rome [on Friday].",
+    "ru": "В пятницу мы летим в Рим."
+   },
+   {
+    "label": "расписание",
+    "card": "gu019b",
+    "en": "The train leaves at 7:15.",
+    "marked": "The train _leaves_ [at 7:15].",
+    "ru": "Поезд отправляется в 7:15."
+   },
+   {
+    "label": "уже иду",
+    "card": "gu019e",
+    "en": "I'm tired. I'm going to bed.",
+    "marked": "I_'m_ tired. I_'m going_ to bed.",
+    "ru": "Я устал. Иду спать."
+   },
+   {
+    "label": "мой график",
+    "card": "gu019f",
+    "en": "I start my new job on Monday.",
+    "marked": "I _start_ my new job [on Monday].",
+    "ru": "В понедельник я выхожу на новую работу."
+   }
+  ],
+  "trap": {
+   "text": "О назначенном не говорим will.",
+   "text_marked": "О назначенном не говорим will.",
+   "en": "I'm seeing the doctor tomorrow.",
+   "marked": "I_'m seeing_ the doctor [tomorrow].",
+   "ru": "Завтра я иду к врачу."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu019.png"
+ },
  "cards": [
   {
    "id": "gu019a",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "A",
    "title": "Present Continuous: уже договорились",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm meeting Anna for lunch tomorrow.",
-     "ru": "Завтра я обедаю с Анной."
+     "ru": "Завтра я обедаю с Анной.",
+     "marked": "I_'m meeting_ Anna for lunch [tomorrow]."
     },
     {
      "en": "We're flying to Rome on Friday.",
-     "ru": "В пятницу мы летим в Рим."
+     "ru": "В пятницу мы летим в Рим.",
+     "marked": "We_'re flying_ to Rome [on Friday]."
     },
     {
      "en": "What are you doing this weekend?",
-     "ru": "Что ты делаешь на выходных?"
+     "ru": "Что ты делаешь на выходных?",
+     "marked": "What _are_ you _doing_ [this weekend]?"
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu019b",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "B",
    "title": "Present Simple: расписание",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "The train leaves at 7:15.",
-     "ru": "Поезд отправляется в 7:15."
+     "ru": "Поезд отправляется в 7:15.",
+     "marked": "The train _leaves_ [at 7:15]."
     },
     {
      "en": "The film starts at eight.",
-     "ru": "Фильм начинается в восемь."
+     "ru": "Фильм начинается в восемь.",
+     "marked": "The film _starts_ [at eight]."
     },
     {
      "en": "What time does the shop open tomorrow?",
-     "ru": "Во сколько завтра открывается магазин?"
+     "ru": "Во сколько завтра открывается магазин?",
+     "marked": "What time does the shop open [tomorrow]?"
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu019c",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "C",
    "title": "Не путаем: договорённость и расписание",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "I'm leaving tomorrow. My flight leaves at 6 a.m.",
-     "ru": "Я уезжаю завтра. Мой рейс в 6 утра."
+     "ru": "Я уезжаю завтра. Мой рейс в 6 утра.",
+     "marked": "I_'m leaving_ [tomorrow]. My flight leaves [at 6] a.m."
     },
     {
      "en": "What time are you meeting them?",
-     "ru": "Во сколько ты с ними встречаешься?"
+     "ru": "Во сколько ты с ними встречаешься?",
+     "marked": "What time _are_ you _meeting_ them?"
     },
     {
      "en": "The concert begins at nine.",
-     "ru": "Концерт начинается в девять."
+     "ru": "Концерт начинается в девять.",
+     "marked": "The concert _begins_ [at nine]."
     }
    ],
    "note": null,
@@ -156,6 +216,8 @@
   },
   {
    "id": "gu019d",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "D",
    "title": "will для договорённостей — не подходит",
    "level": "B1",
@@ -164,15 +226,18 @@
    "examples": [
     {
      "en": "I'm having dinner with my parents tonight.",
-     "ru": "Сегодня вечером я ужинаю с родителями."
+     "ru": "Сегодня вечером я ужинаю с родителями.",
+     "marked": "I_'m having_ dinner with my parents [tonight]."
     },
     {
      "en": "She's starting her new job on Monday.",
-     "ru": "В понедельник она выходит на новую работу."
+     "ru": "В понедельник она выходит на новую работу.",
+     "marked": "She_'s starting_ her new job [on Monday]."
     },
     {
      "en": "Are you coming to the party?",
-     "ru": "Ты придёшь на вечеринку?"
+     "ru": "Ты придёшь на вечеринку?",
+     "marked": "_Are_ you _coming_ to the party?"
     }
    ],
    "note": null,
@@ -196,6 +261,8 @@
   },
   {
    "id": "gu019e",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "E",
    "title": "I'm coming! I'm leaving!: прямо сейчас ухожу",
    "level": "A2",
@@ -204,15 +271,18 @@
    "examples": [
     {
      "en": "Dinner's ready! — I'm coming!",
-     "ru": "Ужин готов! — Иду!"
+     "ru": "Ужин готов! — Иду!",
+     "marked": "Dinner's ready! — I_'m coming_!"
     },
     {
      "en": "I'm tired. I'm going to bed.",
-     "ru": "Я устал. Иду спать."
+     "ru": "Я устал. Иду спать.",
+     "marked": "I_'m_ tired. I_'m going_ to bed."
     },
     {
      "en": "I'm leaving now. Do you need anything?",
-     "ru": "Я выхожу. Тебе что-нибудь нужно?"
+     "ru": "Я выхожу. Тебе что-нибудь нужно?",
+     "marked": "I_'m leaving_ [now]. _Do_ you _need_ anything?"
     }
    ],
    "note": "«Иду!» — I'm coming, а не I go и не I'm going (to going — «ухожу»).",
@@ -236,6 +306,8 @@
   },
   {
    "id": "gu019f",
+   "kind": "card",
+   "topic": "gu019",
    "letter": "F",
    "title": "I start on Monday: мой график как расписание",
    "level": "B1",
@@ -244,15 +316,18 @@
    "examples": [
     {
      "en": "I start my new job on Monday.",
-     "ru": "В понедельник я выхожу на новую работу."
+     "ru": "В понедельник я выхожу на новую работу.",
+     "marked": "I _start_ my new job [on Monday]."
     },
     {
      "en": "What time do you finish tomorrow?",
-     "ru": "Во сколько ты завтра заканчиваешь?"
+     "ru": "Во сколько ты завтра заканчиваешь?",
+     "marked": "What time _do_ you _finish_ [tomorrow]?"
     },
     {
      "en": "We go on holiday on the 25th.",
-     "ru": "Мы уходим в отпуск двадцать пятого."
+     "ru": "Мы уходим в отпуск двадцать пятого.",
+     "marked": "We _go_ on holiday [on the 25th]."
     }
    ],
    "note": null,

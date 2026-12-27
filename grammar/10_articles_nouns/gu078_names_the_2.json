@@ -6,9 +6,56 @@
  "en": "names with the (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu078_names_the_2.json",
+ "lesson": {
+  "id": "gu078",
+  "kind": "topic",
+  "title": "Имена и названия с the и без (2)",
+  "form": "Main Street · the Ritz · the Tower of…",
+  "idea": "Улицы и вокзалы без the. Отели, музеи и всё с of — с the.",
+  "rows": [
+   {
+    "label": "улица",
+    "card": "gu078a",
+    "en": "The shop is on Main Street.",
+    "marked": "[The] shop is on Main Street.",
+    "ru": "Магазин на Мейн-стрит."
+   },
+   {
+    "label": "отель",
+    "card": "gu078b",
+    "en": "We stayed at the Ritz.",
+    "marked": "We stayed at [the] Ritz.",
+    "ru": "Мы остановились в «Рице»."
+   },
+   {
+    "label": "с of",
+    "card": "gu078c",
+    "en": "We visited the Statue of Liberty.",
+    "marked": "We visited [the] Statue of Liberty.",
+    "ru": "Мы посетили статую Свободы."
+   },
+   {
+    "label": "компания",
+    "card": "gu078d",
+    "en": "She works for Google.",
+    "marked": "She works for Google.",
+    "ru": "Она работает в Google."
+   }
+  ],
+  "trap": {
+   "text": "the University of Oxford, но Oxford University.",
+   "text_marked": "the University of Oxford, но Oxford University.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu078.png"
+ },
  "cards": [
   {
    "id": "gu078a",
+   "kind": "card",
+   "topic": "gu078",
    "letter": "A",
    "title": "Улицы, площади, аэропорты — без the",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The shop is on Main Street.",
-     "ru": "Магазин на Мейн-стрит."
+     "ru": "Магазин на Мейн-стрит.",
+     "marked": "[The] shop is on Main Street."
     },
     {
      "en": "Let's meet in Central Park.",
-     "ru": "Встретимся в Центральном парке."
+     "ru": "Встретимся в Центральном парке.",
+     "marked": "Let's meet in Central Park."
     },
     {
      "en": "We landed at Heathrow.",
-     "ru": "Мы приземлились в Хитроу."
+     "ru": "Мы приземлились в Хитроу.",
+     "marked": "We landed at Heathrow."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu078b",
+   "kind": "card",
+   "topic": "gu078",
    "letter": "B",
    "title": "Отели, музеи, театры — с the",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "We stayed at the Ritz.",
-     "ru": "Мы остановились в «Рице»."
+     "ru": "Мы остановились в «Рице».",
+     "marked": "We stayed at [the] Ritz."
     },
     {
      "en": "Have you been to the Met?",
-     "ru": "Ты был в Метрополитен-музее?"
+     "ru": "Ты был в Метрополитен-музее?",
+     "marked": "Have you been to [the] Met?"
     },
     {
      "en": "The Eiffel Tower is huge.",
-     "ru": "Эйфелева башня огромная."
+     "ru": "Эйфелева башня огромная.",
+     "marked": "[The] Eiffel Tower is huge."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu078c",
+   "kind": "card",
+   "topic": "gu078",
    "letter": "C",
    "title": "the … of — с the",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "She studied at the University of Michigan.",
-     "ru": "Она училась в Мичиганском университете."
+     "ru": "Она училась в Мичиганском университете.",
+     "marked": "She studied at [the] University of Michigan."
     },
     {
      "en": "The Tower of London is old.",
-     "ru": "Лондонский Тауэр очень старый."
+     "ru": "Лондонский Тауэр очень старый.",
+     "marked": "[The] Tower of London is old."
     },
     {
      "en": "We visited the Statue of Liberty.",
-     "ru": "Мы посетили статую Свободы."
+     "ru": "Мы посетили статую Свободы.",
+     "marked": "We visited [the] Statue of Liberty."
     }
    ],
    "note": "the University of Oxford, но Oxford University — без the.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu078d",
+   "kind": "card",
+   "topic": "gu078",
    "letter": "D",
    "title": "Компании и магазины — без the",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She works for Google.",
-     "ru": "Она работает в Google."
+     "ru": "Она работает в Google.",
+     "marked": "She works for Google."
     },
     {
      "en": "Let's grab lunch at McDonald's.",
-     "ru": "Пообедаем в «Макдоналдсе»."
+     "ru": "Пообедаем в «Макдоналдсе».",
+     "marked": "Let's grab lunch at McDonald's."
     },
     {
      "en": "I bought it at Target.",
-     "ru": "Я купил это в «Таргете»."
+     "ru": "Я купил это в «Таргете».",
+     "marked": "I bought it at Target."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu078e",
+   "kind": "card",
+   "topic": "gu078",
    "letter": "E",
    "title": "Газеты и организации — с the",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I read it in the Washington Post.",
-     "ru": "Я прочитал это в «Вашингтон пост»."
+     "ru": "Я прочитал это в «Вашингтон пост».",
+     "marked": "I read it in [the] Washington Post."
     },
     {
      "en": "She works for the United Nations.",
-     "ru": "Она работает в ООН."
+     "ru": "Она работает в ООН.",
+     "marked": "She works for [the] United Nations."
     },
     {
      "en": "The FBI is investigating.",
-     "ru": "Расследование ведёт ФБР."
+     "ru": "Расследование ведёт ФБР.",
+     "marked": "[The] FBI is investigating."
     }
    ],
    "note": null,

@@ -6,9 +6,49 @@
  "en": "modals in reporting",
  "section": "reported",
  "file": "07_reported/adv037_reporting_modals.json",
+ "lesson": {
+  "id": "adv037",
+  "kind": "topic",
+  "title": "Модальные в пересказе",
+  "form": "can → could · will → would · must → had to",
+  "idea": "Модальные в пересказе тоже уходят в прошлое.",
+  "rows": [
+   {
+    "label": "не сможет",
+    "card": "adv037a",
+    "en": "He said he couldn't come.",
+    "marked": "He _said_ he _couldn't come_.",
+    "ru": "Он сказал, что не сможет прийти."
+   },
+   {
+    "label": "не меняется",
+    "card": "adv037b",
+    "en": "He said he might be late.",
+    "marked": "He _said_ he _might be_ late.",
+    "ru": "Он сказал, что может опоздать."
+   },
+   {
+    "label": "предложил",
+    "card": "adv037c",
+    "en": "He asked if he should help.",
+    "marked": "He _asked_ [if] he _should help_.",
+    "ru": "Он спросил, не помочь ли."
+   }
+  ],
+  "trap": {
+   "text": "could, would, should, might дальше не сдвигаются.",
+   "text_marked": "could, would, should, might дальше не сдвигаются.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv037.png"
+ },
  "cards": [
   {
    "id": "adv037a",
+   "kind": "card",
+   "topic": "adv037",
    "letter": "A",
    "title": "Модальные в пересказе",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "\"You must leave.\" → He said I must / had to leave.",
-     "ru": "Он сказал, что я должен уйти."
+     "ru": "Он сказал, что я должен уйти.",
+     "marked": "\"You _must leave_.\" → He _said_ I _must_ / _had to leave_."
     },
     {
      "en": "\"It may rain.\" → She said it might rain.",
-     "ru": "Она сказала, что может пойти дождь."
+     "ru": "Она сказала, что может пойти дождь.",
+     "marked": "\"It _may rain_.\" → She _said_ it _might rain_."
     },
     {
      "en": "\"I can't come.\" → He said he couldn't come.",
-     "ru": "Он сказал, что не сможет прийти."
+     "ru": "Он сказал, что не сможет прийти.",
+     "marked": "\"I _can't come_.\" → He _said_ he _couldn't come_."
     }
    ],
    "note": null,
@@ -41,6 +84,8 @@
   },
   {
    "id": "adv037b",
+   "kind": "card",
+   "topic": "adv037",
    "letter": "B",
    "title": "could, would, should, might не меняются",
    "level": "B2",
@@ -49,15 +94,18 @@
    "examples": [
     {
      "en": "\"You should rest.\" → She said I should rest.",
-     "ru": "Она сказала, что мне стоит отдохнуть."
+     "ru": "Она сказала, что мне стоит отдохнуть.",
+     "marked": "\"You _should rest_.\" → She _said_ I _should rest_."
     },
     {
      "en": "\"I might be late.\" → He said he might be late.",
-     "ru": "Он сказал, что может опоздать."
+     "ru": "Он сказал, что может опоздать.",
+     "marked": "\"I _might be_ late.\" → He _said_ he _might be_ late."
     },
     {
      "en": "\"It would be nice.\" → She said it would be nice.",
-     "ru": "Она сказала, что было бы здорово."
+     "ru": "Она сказала, что было бы здорово.",
+     "marked": "\"It _would be_ nice.\" → She _said_ it _would be_ nice."
     }
    ],
    "note": null,
@@ -73,6 +121,8 @@
   },
   {
    "id": "adv037c",
+   "kind": "card",
+   "topic": "adv037",
    "letter": "C",
    "title": "Shall I…? в пересказе",
    "level": "C1",
@@ -81,15 +131,18 @@
    "examples": [
     {
      "en": "\"Shall I help?\" → He asked if he should help.",
-     "ru": "Он спросил, не помочь ли."
+     "ru": "Он спросил, не помочь ли.",
+     "marked": "\"_Shall_ I _help_?\" → He _asked_ [if] he _should help_."
     },
     {
      "en": "\"Shall I open the door?\" → She offered to open the door.",
-     "ru": "Она предложила открыть дверь."
+     "ru": "Она предложила открыть дверь.",
+     "marked": "\"_Shall_ I _open_ the door?\" → She _offered_ to open the door."
     },
     {
      "en": "\"What shall we do?\" → They asked what they should do.",
-     "ru": "Они спросили, что им делать."
+     "ru": "Они спросили, что им делать.",
+     "marked": "\"What _shall_ we _do_?\" → They _asked_ what they _should do_."
     }
    ],
    "note": null,

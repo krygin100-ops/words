@@ -6,9 +6,56 @@
  "en": "present and past: review",
  "section": "perfect",
  "file": "02_perfect/adv008_tenses_review.json",
+ "lesson": {
+  "id": "adv008",
+  "kind": "topic",
+  "title": "Настоящее и прошедшее: обзор и рассказ",
+  "form": "was doing · did · had done",
+  "idea": "В рассказе три слоя: фон, события и то, что было ещё раньше.",
+  "rows": [
+   {
+    "label": "раньше",
+    "card": "adv008a",
+    "en": "She was smiling. She had finally got the job.",
+    "marked": "She _was smiling_. She _had_ finally _got_ the job.",
+    "ru": "Она улыбалась. Наконец-то она получила эту работу."
+   },
+   {
+    "label": "вежливо",
+    "card": "adv008b",
+    "en": "I was hoping we could talk.",
+    "marked": "I _was hoping_ we _could talk_.",
+    "ru": "Я надеялся, что мы сможем поговорить."
+   },
+   {
+    "label": "раздражало",
+    "card": "adv008c",
+    "en": "She was always complaining about something.",
+    "marked": "She _was_ [always] _complaining_ about something.",
+    "ru": "Она вечно на что-то жаловалась."
+   },
+   {
+    "label": "сорвалось",
+    "card": "adv008d",
+    "en": "We were having a party, but we cancelled it.",
+    "marked": "We _were having_ a party, but we _cancelled_ it.",
+    "ru": "У нас должна была быть вечеринка, но мы её отменили."
+   }
+  ],
+  "trap": {
+   "text": "I was wondering — это про сейчас, просто вежливее.",
+   "text_marked": "I was wondering — это про сейчас, просто вежливее.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv008.png"
+ },
  "cards": [
   {
    "id": "adv008a",
+   "kind": "card",
+   "topic": "adv008",
    "letter": "A",
    "title": "Рассказ: фон, события, предыстория",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It was raining. I was waiting for the bus. I had missed the first one.",
-     "ru": "Шёл дождь. Я ждал автобус. Первый я пропустил."
+     "ru": "Шёл дождь. Я ждал автобус. Первый я пропустил.",
+     "marked": "It _was raining_. I _was waiting_ for the bus. I _had missed_ the first one."
     },
     {
      "en": "We were sitting in the café when Mark walked in. He had just come back from Asia.",
-     "ru": "Мы сидели в кафе, когда вошёл Марк. Он только что вернулся из Азии."
+     "ru": "Мы сидели в кафе, когда вошёл Марк. Он только что вернулся из Азии.",
+     "marked": "We _were sitting_ in the café [when] Mark _walked_ in. He _had_ [just] _come_ back from Asia."
     },
     {
      "en": "She was smiling. She had finally got the job.",
-     "ru": "Она улыбалась. Наконец-то она получила эту работу."
+     "ru": "Она улыбалась. Наконец-то она получила эту работу.",
+     "marked": "She _was smiling_. She _had_ finally _got_ the job."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv008b",
+   "kind": "card",
+   "topic": "adv008",
    "letter": "B",
    "title": "I was wondering: вежливая просьба",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I was wondering if you could help me.",
-     "ru": "Не могли бы вы мне помочь?"
+     "ru": "Не могли бы вы мне помочь?",
+     "marked": "I _was wondering_ if you _could help_ me."
     },
     {
      "en": "I was hoping we could talk.",
-     "ru": "Я надеялся, что мы сможем поговорить."
+     "ru": "Я надеялся, что мы сможем поговорить.",
+     "marked": "I _was hoping_ we _could talk_."
     },
     {
      "en": "I was thinking we could order pizza.",
-     "ru": "Я тут подумал: может, закажем пиццу?"
+     "ru": "Я тут подумал: может, закажем пиццу?",
+     "marked": "I _was thinking_ we _could order_ pizza."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv008c",
+   "kind": "card",
+   "topic": "adv008",
    "letter": "C",
    "title": "was always V-ing: раздражало",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "My brother was always taking my things.",
-     "ru": "Брат вечно брал мои вещи."
+     "ru": "Брат вечно брал мои вещи.",
+     "marked": "My brother _was_ [always] _taking_ my things."
     },
     {
      "en": "She was always complaining about something.",
-     "ru": "Она вечно на что-то жаловалась."
+     "ru": "Она вечно на что-то жаловалась.",
+     "marked": "She _was_ [always] _complaining_ about something."
     },
     {
      "en": "The neighbours were always arguing.",
-     "ru": "Соседи вечно ругались."
+     "ru": "Соседи вечно ругались.",
+     "marked": "The neighbours _were_ [always] _arguing_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv008d",
+   "kind": "card",
+   "topic": "adv008",
    "letter": "D",
    "title": "Past Continuous о плане, который не сбылся",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I was leaving at five, but my boss stopped me.",
-     "ru": "Я собирался уйти в пять, но начальник меня задержал."
+     "ru": "Я собирался уйти в пять, но начальник меня задержал.",
+     "marked": "I _was leaving_ [at five], but my boss _stopped_ me."
     },
     {
      "en": "We were having a party, but we cancelled it.",
-     "ru": "У нас должна была быть вечеринка, но мы её отменили."
+     "ru": "У нас должна была быть вечеринка, но мы её отменили.",
+     "marked": "We _were having_ a party, but we _cancelled_ it."
     },
     {
      "en": "She was flying to Rome, but the flight was cancelled.",
-     "ru": "Она должна была лететь в Рим, но рейс отменили."
+     "ru": "Она должна была лететь в Рим, но рейс отменили.",
+     "marked": "She _was flying_ to Rome, but the flight _was cancelled_."
     }
    ],
    "note": null,

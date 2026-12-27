@@ -6,9 +6,56 @@
  "en": "quick / quickly",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu100_adj_adv_1.json",
+ "lesson": {
+  "id": "gu100",
+  "kind": "topic",
+  "title": "Прилагательное или наречие (1)",
+  "form": "quick · quickly",
+  "idea": "Какой? Без -ly. Как делает? С -ly.",
+  "rows": [
+   {
+    "label": "как",
+    "card": "gu100a",
+    "en": "He spoke quietly.",
+    "marked": "He spoke _quietly_.",
+    "ru": "Он говорил тихо."
+   },
+   {
+    "label": "усилить",
+    "card": "gu100c",
+    "en": "It's really cold today.",
+    "marked": "It's [really] _cold_ today.",
+    "ru": "Сегодня очень холодно."
+   },
+   {
+    "label": "-ly, но какой",
+    "card": "gu100d",
+    "en": "What a lovely day!",
+    "marked": "What a _lovely_ day!",
+    "ru": "Какой чудесный день!"
+   },
+   {
+    "label": "как сделан",
+    "card": "gu100e",
+    "en": "He was badly injured.",
+    "marked": "He was _badly injured_.",
+    "ru": "Он был серьёзно ранен."
+   }
+  ],
+  "trap": {
+   "text": "friendly, lonely, lovely — это «какой», а не «как».",
+   "text_marked": "friendly, lonely, lovely — это «какой», а не «как».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu100.png"
+ },
  "cards": [
   {
    "id": "gu100a",
+   "kind": "card",
+   "topic": "gu100",
    "letter": "A",
    "title": "Наречие на -ly: как делает",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "She's a careful driver. She drives carefully.",
-     "ru": "Она осторожный водитель. Она водит осторожно."
+     "ru": "Она осторожный водитель. Она водит осторожно.",
+     "marked": "She's a _careful_ driver. She drives _carefully_."
     },
     {
      "en": "He spoke quietly.",
-     "ru": "Он говорил тихо."
+     "ru": "Он говорил тихо.",
+     "marked": "He spoke _quietly_."
     },
     {
      "en": "Please listen carefully.",
-     "ru": "Пожалуйста, слушайте внимательно."
+     "ru": "Пожалуйста, слушайте внимательно.",
+     "marked": "Please listen _carefully_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu100b",
+   "kind": "card",
+   "topic": "gu100",
    "letter": "B",
    "title": "Правописание -ly",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "They lived happily.",
-     "ru": "Они жили счастливо."
+     "ru": "Они жили счастливо.",
+     "marked": "They lived _happily_."
     },
     {
      "en": "Hold it gently.",
-     "ru": "Держи бережно."
+     "ru": "Держи бережно.",
+     "marked": "Hold it _gently_."
     },
     {
      "en": "Basically, it's free.",
-     "ru": "По сути, это бесплатно."
+     "ru": "По сути, это бесплатно.",
+     "marked": "_Basically_, it's _free_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu100c",
+   "kind": "card",
+   "topic": "gu100",
    "letter": "C",
    "title": "Наречие перед прилагательным",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's really cold today.",
-     "ru": "Сегодня очень холодно."
+     "ru": "Сегодня очень холодно.",
+     "marked": "It's [really] _cold_ today."
     },
     {
      "en": "She's incredibly talented.",
-     "ru": "Она невероятно талантлива."
+     "ru": "Она невероятно талантлива.",
+     "marked": "She's _incredibly talented_."
     },
     {
      "en": "The test was surprisingly easy.",
-     "ru": "Тест был на удивление лёгким."
+     "ru": "Тест был на удивление лёгким.",
+     "marked": "The test was _surprisingly easy_."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu100d",
+   "kind": "card",
+   "topic": "gu100",
    "letter": "D",
    "title": "Прилагательные на -ly: friendly, lonely",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She's very friendly.",
-     "ru": "Она очень дружелюбная."
+     "ru": "Она очень дружелюбная.",
+     "marked": "She's _very friendly_."
     },
     {
      "en": "He smiled in a friendly way.",
-     "ru": "Он дружелюбно улыбнулся."
+     "ru": "Он дружелюбно улыбнулся.",
+     "marked": "He smiled in a _friendly_ way."
     },
     {
      "en": "What a lovely day!",
-     "ru": "Какой чудесный день!"
+     "ru": "Какой чудесный день!",
+     "marked": "What a _lovely_ day!"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu100e",
+   "kind": "card",
+   "topic": "gu100",
    "letter": "E",
    "title": "badly injured, well organised: наречие + V3",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "He was badly injured.",
-     "ru": "Он был серьёзно ранен."
+     "ru": "Он был серьёзно ранен.",
+     "marked": "He was _badly injured_."
     },
     {
      "en": "The trip was perfectly planned.",
-     "ru": "Поездка была отлично спланирована."
+     "ru": "Поездка была отлично спланирована.",
+     "marked": "The trip was _perfectly_ planned."
     },
     {
      "en": "This is freshly made coffee.",
-     "ru": "Это свежесваренный кофе."
+     "ru": "Это свежесваренный кофе.",
+     "marked": "This is _freshly made_ coffee."
     }
    ],
    "note": null,

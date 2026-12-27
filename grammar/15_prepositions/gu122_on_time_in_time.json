@@ -6,9 +6,56 @@
  "en": "on time / in time",
  "section": "preps",
  "file": "15_prepositions/gu122_on_time_in_time.json",
+ "lesson": {
+  "id": "gu122",
+  "kind": "topic",
+  "title": "on time и in time; at the end и in the end",
+  "form": "on time · in time · in the end",
+  "idea": "on time — по расписанию. in time — успел.",
+  "rows": [
+   {
+    "label": "по часам",
+    "card": "gu122a",
+    "en": "Please be on time.",
+    "marked": "Please be [on] time.",
+    "ru": "Пожалуйста, не опаздывайте."
+   },
+   {
+    "label": "успел",
+    "card": "gu122b",
+    "en": "I arrived just in time.",
+    "marked": "I arrived just [in] time.",
+    "ru": "Я пришёл как раз вовремя."
+   },
+   {
+    "label": "в итоге",
+    "card": "gu122c",
+    "en": "In the end, we stayed home.",
+    "marked": "[In] the end, we stayed home.",
+    "ru": "В итоге мы остались дома."
+   },
+   {
+    "label": "в конце",
+    "card": "gu122c",
+    "en": "Pay at the end of the month.",
+    "marked": "Pay [at] the end [of] the month.",
+    "ru": "Заплати в конце месяца."
+   }
+  ],
+  "trap": {
+   "text": "in the end — «в итоге», at the end of — «в конце чего-то».",
+   "text_marked": "in the end — «в итоге», at the end of — «в конце чего-то».",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu122.png"
+ },
  "cards": [
   {
    "id": "gu122a",
+   "kind": "card",
+   "topic": "gu122",
    "letter": "A",
    "title": "on time: точно вовремя",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The train arrived on time.",
-     "ru": "Поезд пришёл по расписанию."
+     "ru": "Поезд пришёл по расписанию.",
+     "marked": "The train arrived [on] time."
     },
     {
      "en": "Please be on time.",
-     "ru": "Пожалуйста, не опаздывайте."
+     "ru": "Пожалуйста, не опаздывайте.",
+     "marked": "Please be [on] time."
     },
     {
      "en": "She's never on time.",
-     "ru": "Она никогда не приходит вовремя."
+     "ru": "Она никогда не приходит вовремя.",
+     "marked": "She's never [on] time."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu122b",
+   "kind": "card",
+   "topic": "gu122",
    "letter": "B",
    "title": "in time: успеть заранее",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "We got there in time for dinner.",
-     "ru": "Мы успели к ужину."
+     "ru": "Мы успели к ужину.",
+     "marked": "We got there [in] time [for] dinner."
     },
     {
      "en": "Will you finish in time?",
-     "ru": "Успеешь закончить?"
+     "ru": "Успеешь закончить?",
+     "marked": "Will you finish [in] time?"
     },
     {
      "en": "I arrived just in time.",
-     "ru": "Я пришёл как раз вовремя."
+     "ru": "Я пришёл как раз вовремя.",
+     "marked": "I arrived just [in] time."
     }
    ],
    "note": null,
@@ -107,6 +162,8 @@
   },
   {
    "id": "gu122c",
+   "kind": "card",
+   "topic": "gu122",
    "letter": "C",
    "title": "at the end / in the end",
    "level": "B1",
@@ -115,15 +172,18 @@
    "examples": [
     {
      "en": "At the end of the film, everyone cried.",
-     "ru": "В конце фильма все плакали."
+     "ru": "В конце фильма все плакали.",
+     "marked": "[At] the end [of] the film, everyone cried."
     },
     {
      "en": "In the end, we stayed home.",
-     "ru": "В итоге мы остались дома."
+     "ru": "В итоге мы остались дома.",
+     "marked": "[In] the end, we stayed home."
     },
     {
      "en": "Pay at the end of the month.",
-     "ru": "Заплати в конце месяца."
+     "ru": "Заплати в конце месяца.",
+     "marked": "Pay [at] the end [of] the month."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu122d",
+   "kind": "card",
+   "topic": "gu122",
    "letter": "D",
    "title": "at the beginning / in the beginning",
    "level": "B1",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "At the beginning of the year, I started running.",
-     "ru": "В начале года я начал бегать."
+     "ru": "В начале года я начал бегать.",
+     "marked": "[At] the beginning [of] the year, I started running."
     },
     {
      "en": "In the beginning, it was hard.",
-     "ru": "Поначалу было трудно."
+     "ru": "Поначалу было трудно.",
+     "marked": "[In] the beginning, it was hard."
     },
     {
      "en": "Sign at the beginning of the form.",
-     "ru": "Подпишитесь в начале формы."
+     "ru": "Подпишитесь в начале формы.",
+     "marked": "Sign [at] the beginning [of] the form."
     }
    ],
    "note": null,

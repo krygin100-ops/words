@@ -6,9 +6,56 @@
  "en": "may / might",
  "section": "modals",
  "file": "04_modals/adv017_may_might.json",
+ "lesson": {
+  "id": "adv017",
+  "kind": "topic",
+  "title": "may и might",
+  "form": "may · might · could",
+  "idea": "Все три — «возможно». may чуть официальнее.",
+  "rows": [
+   {
+    "label": "возможно",
+    "card": "adv017a",
+    "en": "It might be a good idea.",
+    "marked": "It _might be_ a good idea.",
+    "ru": "Может, это и неплохая мысль."
+   },
+   {
+    "label": "вполне",
+    "card": "adv017b",
+    "en": "She may well be right.",
+    "marked": "She _may_ well _be_ right.",
+    "ru": "Вполне возможно, она права."
+   },
+   {
+    "label": "пусть и",
+    "card": "adv017d",
+    "en": "You may not agree, but I'm right.",
+    "marked": "You _may not agree_, but I_'m_ right.",
+    "ru": "Ты можешь не соглашаться, но я прав."
+   },
+   {
+    "label": "может, шутила",
+    "card": "adv017f",
+    "en": "She may have been joking.",
+    "marked": "She _may have been joking_.",
+    "ru": "Может, она шутила."
+   }
+  ],
+  "trap": {
+   "text": "В вопросе не May it be…?",
+   "text_marked": "В вопросе не May it be…?",
+   "en": "Could it be a mistake?",
+   "marked": "_Could_ it _be_ a mistake?",
+   "ru": "Может, это ошибка?"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv017.png"
+ },
  "cards": [
   {
    "id": "adv017a",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "A",
    "title": "may / might / could: степень уверенности",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The results may be ready on Monday.",
-     "ru": "Результаты, возможно, будут готовы в понедельник."
+     "ru": "Результаты, возможно, будут готовы в понедельник.",
+     "marked": "The results _may be_ ready on Monday."
     },
     {
      "en": "It might be a good idea.",
-     "ru": "Может, это и неплохая мысль."
+     "ru": "Может, это и неплохая мысль.",
+     "marked": "It _might be_ a good idea."
     },
     {
      "en": "That could be the reason.",
-     "ru": "Возможно, в этом причина."
+     "ru": "Возможно, в этом причина.",
+     "marked": "That _could be_ the reason."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv017b",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "B",
    "title": "may / might well: вполне возможно",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She may well be right.",
-     "ru": "Вполне возможно, она права."
+     "ru": "Вполне возможно, она права.",
+     "marked": "She _may_ well _be_ right."
     },
     {
      "en": "It could well rain this afternoon.",
-     "ru": "Днём вполне может пойти дождь."
+     "ru": "Днём вполне может пойти дождь.",
+     "marked": "It _could_ well _rain_ this afternoon."
     },
     {
      "en": "They might well say no.",
-     "ru": "Они вполне могут отказать."
+     "ru": "Они вполне могут отказать.",
+     "marked": "They _might_ well _say_ no."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv017c",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "C",
    "title": "Вопрос о возможности: могу ли",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Could it be a mistake?",
-     "ru": "Может, это ошибка?"
+     "ru": "Может, это ошибка?",
+     "marked": "_Could_ it _be_ a mistake?"
     },
     {
      "en": "Do you think she might be ill?",
-     "ru": "Думаешь, она, может, заболела?"
+     "ru": "Думаешь, она, может, заболела?",
+     "marked": "_Do_ you _think_ she _might be_ ill?"
     },
     {
      "en": "Is it likely to rain?",
-     "ru": "Велика ли вероятность дождя?"
+     "ru": "Велика ли вероятность дождя?",
+     "marked": "_Is_ it _likely to rain_?"
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv017d",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "D",
    "title": "may: «хотя» в уступке",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He may be rich, but he's not happy.",
-     "ru": "Пусть он и богат, но не счастлив."
+     "ru": "Пусть он и богат, но не счастлив.",
+     "marked": "He _may be_ rich, but he_'s not_ happy."
     },
     {
      "en": "It may be expensive, but it's worth it.",
-     "ru": "Может, это и дорого, но оно того стоит."
+     "ru": "Может, это и дорого, но оно того стоит.",
+     "marked": "It _may be_ expensive, but it_'s_ worth it."
     },
     {
      "en": "You may not agree, but I'm right.",
-     "ru": "Ты можешь не соглашаться, но я прав."
+     "ru": "Ты можешь не соглашаться, но я прав.",
+     "marked": "You _may not agree_, but I_'m_ right."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv017e",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "E",
    "title": "may: официальное разрешение и помощь",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "May I come in?",
-     "ru": "Разрешите войти?"
+     "ru": "Разрешите войти?",
+     "marked": "_May_ I _come_ in?"
     },
     {
      "en": "You may leave now.",
-     "ru": "Можете идти."
+     "ru": "Можете идти.",
+     "marked": "You _may leave_ now."
     },
     {
      "en": "May I help you?",
-     "ru": "Чем могу помочь?"
+     "ru": "Чем могу помочь?",
+     "marked": "_May_ I _help_ you?"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv017f",
+   "kind": "card",
+   "topic": "adv017",
    "letter": "F",
    "title": "may / might have been V-ing",
    "level": "C1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "He might have been sleeping when you called.",
-     "ru": "Возможно, он спал, когда ты звонил."
+     "ru": "Возможно, он спал, когда ты звонил.",
+     "marked": "He _might have been sleeping_ when you _called_."
     },
     {
      "en": "She may have been joking.",
-     "ru": "Может, она шутила."
+     "ru": "Может, она шутила.",
+     "marked": "She _may have been joking_."
     },
     {
      "en": "They might have been waiting for hours.",
-     "ru": "Возможно, они ждали несколько часов."
+     "ru": "Возможно, они ждали несколько часов.",
+     "marked": "They _might have been waiting_ for hours."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "verb + wh-clause",
  "section": "reported",
  "file": "07_reported/adv034_verb_wh.json",
+ "lesson": {
+  "id": "adv034",
+  "kind": "topic",
+  "title": "Глагол + wh-придаточное: if, whether",
+  "form": "asked if · where I lived · whether to",
+  "idea": "Вопрос внутри фразы — уже не вопрос: порядок прямой.",
+  "rows": [
+   {
+    "label": "ли",
+    "card": "adv034a",
+    "en": "She asked if I was tired.",
+    "marked": "She _asked_ [if] I _was_ tired.",
+    "ru": "Она спросила, устал ли я."
+   },
+   {
+    "label": "где",
+    "card": "adv034b",
+    "en": "He asked where I lived.",
+    "marked": "He _asked_ where I _lived_.",
+    "ru": "Он спросил, где я живу."
+   },
+   {
+    "label": "идти ли",
+    "card": "adv034c",
+    "en": "I can't decide whether to go.",
+    "marked": "I _can't decide_ [whether] to go.",
+    "ru": "Не могу решить, идти ли."
+   },
+   {
+    "label": "то, как",
+    "card": "adv034e",
+    "en": "I like the way you cook.",
+    "marked": "I _like_ the way you _cook_.",
+    "ru": "Мне нравится, как ты готовишь."
+   }
+  ],
+  "trap": {
+   "text": "✗ where did I live.",
+   "text_marked": "✗ where did I live.",
+   "en": "He asked where I lived.",
+   "marked": "He asked [where] I _lived_.",
+   "ru": "Он спросил, где я живу."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv034.png"
+ },
  "cards": [
   {
    "id": "adv034a",
+   "kind": "card",
+   "topic": "adv034",
    "letter": "A",
    "title": "Косвенный вопрос да / нет: if / whether",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "\"Are you tired?\" → She asked if I was tired.",
-     "ru": "Она спросила, устал ли я."
+     "ru": "Она спросила, устал ли я.",
+     "marked": "\"_Are_ you tired?\" → She _asked_ [if] I _was_ tired."
     },
     {
      "en": "\"Do you like it?\" → He asked whether I liked it.",
-     "ru": "Он спросил, нравится ли мне."
+     "ru": "Он спросил, нравится ли мне.",
+     "marked": "\"Do you like it?\" → He _asked_ [whether] I _liked_ it."
     },
     {
      "en": "\"Can you help?\" → They asked if I could help.",
-     "ru": "Они спросили, смогу ли я помочь."
+     "ru": "Они спросили, смогу ли я помочь.",
+     "marked": "\"_Can_ you _help_?\" → They _asked_ [if] I _could help_."
     }
    ],
    "note": null,
@@ -41,6 +91,8 @@
   },
   {
    "id": "adv034b",
+   "kind": "card",
+   "topic": "adv034",
    "letter": "B",
    "title": "Косвенный wh-вопрос",
    "level": "B1",
@@ -49,15 +101,18 @@
    "examples": [
     {
      "en": "\"Where do you live?\" → He asked where I lived.",
-     "ru": "Он спросил, где я живу."
+     "ru": "Он спросил, где я живу.",
+     "marked": "\"Where do you live?\" → He _asked_ where I _lived_."
     },
     {
      "en": "\"What time is it?\" → She asked what time it was.",
-     "ru": "Она спросила, который час."
+     "ru": "Она спросила, который час.",
+     "marked": "\"What time _is_ it?\" → She _asked_ what time it _was_."
     },
     {
      "en": "\"Why did you leave?\" → They asked why I had left.",
-     "ru": "Они спросили, почему я ушёл."
+     "ru": "Они спросили, почему я ушёл.",
+     "marked": "\"Why _did_ you _leave_?\" → They _asked_ why I _had left_."
     }
    ],
    "note": "Ошибка: He asked where did I live.",
@@ -73,6 +128,8 @@
   },
   {
    "id": "adv034c",
+   "kind": "card",
+   "topic": "adv034",
    "letter": "C",
    "title": "whether, а не if: когда обязательно",
    "level": "B2",
@@ -81,15 +138,18 @@
    "examples": [
     {
      "en": "I can't decide whether to go.",
-     "ru": "Не могу решить, идти ли."
+     "ru": "Не могу решить, идти ли.",
+     "marked": "I _can't decide_ [whether] to go."
     },
     {
      "en": "It depends on whether they agree.",
-     "ru": "Это зависит от того, согласятся ли они."
+     "ru": "Это зависит от того, согласятся ли они.",
+     "marked": "It _depends_ on [whether] they _agree_."
     },
     {
      "en": "Whether he comes or not doesn't matter.",
-     "ru": "Придёт он или нет — неважно."
+     "ru": "Придёт он или нет — неважно.",
+     "marked": "[Whether] he _comes_ or _not doesn't matter_."
     }
    ],
    "note": null,
@@ -113,6 +173,8 @@
   },
   {
    "id": "adv034d",
+   "kind": "card",
+   "topic": "adv034",
    "letter": "D",
    "title": "wonder, want to know, not sure",
    "level": "B2",
@@ -121,15 +183,18 @@
    "examples": [
     {
      "en": "I wonder if she's home.",
-     "ru": "Интересно, дома ли она."
+     "ru": "Интересно, дома ли она.",
+     "marked": "I _wonder_ [if] she_'s_ home."
     },
     {
      "en": "I'd like to know why it's so expensive.",
-     "ru": "Хотелось бы знать, почему так дорого."
+     "ru": "Хотелось бы знать, почему так дорого.",
+     "marked": "I_'d like_ to know why it_'s_ so expensive."
     },
     {
      "en": "I'm not sure what he meant.",
-     "ru": "Не уверен, что он имел в виду."
+     "ru": "Не уверен, что он имел в виду.",
+     "marked": "I_'m not sure_ what he _meant_."
     }
    ],
    "note": null,
@@ -153,6 +218,8 @@
   },
   {
    "id": "adv034e",
+   "kind": "card",
+   "topic": "adv034",
    "letter": "E",
    "title": "how to, what to; не the way how",
    "level": "B2",
@@ -161,15 +228,18 @@
    "examples": [
     {
      "en": "Can you show me how to do it?",
-     "ru": "Покажешь, как это делается?"
+     "ru": "Покажешь, как это делается?",
+     "marked": "_Can_ you _show_ me how to do it?"
     },
     {
      "en": "I don't know what to say.",
-     "ru": "Не знаю, что сказать."
+     "ru": "Не знаю, что сказать.",
+     "marked": "I _don't know_ what _to say_."
     },
     {
      "en": "I like the way you cook. (не the way how)",
-     "ru": "Мне нравится, как ты готовишь."
+     "ru": "Мне нравится, как ты готовишь.",
+     "marked": "I _like_ the way you _cook_. (не the way how)"
     }
    ],
    "note": null,

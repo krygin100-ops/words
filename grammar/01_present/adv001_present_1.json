@@ -6,9 +6,56 @@
  "en": "present continuous / simple (1)",
  "section": "present",
  "file": "01_present/adv001_present_1.json",
+ "lesson": {
+  "id": "adv001",
+  "kind": "topic",
+  "title": "Present Continuous и Simple (1): state-глаголы, перформативы",
+  "form": "I'm hoping · I hear · I must admit",
+  "idea": "-ing с глаголами состояния меняет оттенок: временно, мягче, вежливее.",
+  "rows": [
+   {
+    "label": "нарастает",
+    "card": "adv001a",
+    "en": "I'm realising how lucky I am.",
+    "marked": "I_'m realising_ how lucky I _am_.",
+    "ru": "Я начинаю понимать, как мне повезло."
+   },
+   {
+    "label": "вежливо",
+    "card": "adv001b",
+    "en": "I'm hoping you can help me.",
+    "marked": "I_'m hoping_ you _can help_ me.",
+    "ru": "Надеюсь, вы сможете мне помочь."
+   },
+   {
+    "label": "слышал, что",
+    "card": "adv001c",
+    "en": "I hear you're moving to Boston.",
+    "marked": "I _hear_ you're moving to Boston.",
+    "ru": "Слышал, ты переезжаешь в Бостон."
+   },
+   {
+    "label": "жду",
+    "card": "adv001h",
+    "en": "I'm expecting a call.",
+    "marked": "I_'m expecting_ a call.",
+    "ru": "Я жду звонка."
+   }
+  ],
+  "trap": {
+   "text": "consider: I'm considering — обдумываю, I consider — считаю.",
+   "text_marked": "consider: _I'm considering_ — обдумываю, _I consider_ — считаю.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv001.png"
+ },
  "cards": [
   {
    "id": "adv001a",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "A",
    "title": "State-глаголы в Continuous: постепенно",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm understanding the rules better now.",
-     "ru": "Теперь я лучше понимаю правила."
+     "ru": "Теперь я лучше понимаю правила.",
+     "marked": "I_'m understanding_ the rules _better_ [now]."
     },
     {
      "en": "I'm realising how lucky I am.",
-     "ru": "Я начинаю понимать, как мне повезло."
+     "ru": "Я начинаю понимать, как мне повезло.",
+     "marked": "I_'m realising_ how lucky I _am_."
     },
     {
      "en": "She's resembling her mother more every year.",
-     "ru": "С каждым годом она всё больше похожа на мать."
+     "ru": "С каждым годом она всё больше похожа на мать.",
+     "marked": "She_'s resembling_ her mother more [every year]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv001b",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "B",
    "title": "Continuous для вежливости",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I'm hoping you can help me.",
-     "ru": "Надеюсь, вы сможете мне помочь."
+     "ru": "Надеюсь, вы сможете мне помочь.",
+     "marked": "I_'m hoping_ you _can help_ me."
     },
     {
      "en": "I'm wondering if you have a minute.",
-     "ru": "Не найдётся ли у вас минутки?"
+     "ru": "Не найдётся ли у вас минутки?",
+     "marked": "I_'m wondering_ if you _have_ a minute."
     },
     {
      "en": "Are you wanting a table for two?",
-     "ru": "Вам столик на двоих?"
+     "ru": "Вам столик на двоих?",
+     "marked": "_Are_ you _wanting_ a table for two?"
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv001c",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "C",
    "title": "I hear / I'm told: я слышал",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I hear you're moving to Boston.",
-     "ru": "Слышал, ты переезжаешь в Бостон."
+     "ru": "Слышал, ты переезжаешь в Бостон.",
+     "marked": "I _hear_ you're moving to Boston."
     },
     {
      "en": "I see the price has gone up again.",
-     "ru": "Смотрю, цена опять выросла."
+     "ru": "Смотрю, цена опять выросла.",
+     "marked": "I _see_ the price _has gone_ up again."
     },
     {
      "en": "I understand you're the new manager.",
-     "ru": "Насколько я понимаю, вы новый менеджер."
+     "ru": "Насколько я понимаю, вы новый менеджер.",
+     "marked": "I _understand_ you_'re_ the new manager."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv001d",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "D",
    "title": "It says / she tells me",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The sign says \"No parking\".",
-     "ru": "На знаке написано «Парковка запрещена»."
+     "ru": "На знаке написано «Парковка запрещена».",
+     "marked": "The sign _says_ \"No parking\"."
     },
     {
      "en": "The article says prices will fall.",
-     "ru": "В статье сказано, что цены упадут."
+     "ru": "В статье сказано, что цены упадут.",
+     "marked": "The article _says_ prices _will fall_."
     },
     {
      "en": "My doctor tells me I need more sleep.",
-     "ru": "Мой врач говорит, что мне нужно больше спать."
+     "ru": "Мой врач говорит, что мне нужно больше спать.",
+     "marked": "My doctor _tells_ me I _need_ more sleep."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv001e",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "E",
    "title": "Continuous о повторении в отрезке",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I'm getting up at six this week.",
-     "ru": "На этой неделе я встаю в шесть."
+     "ru": "На этой неделе я встаю в шесть.",
+     "marked": "I_'m getting_ up [at six] [this week]."
     },
     {
      "en": "He's taking the bus while his car is in the shop.",
-     "ru": "Пока машина в ремонте, он ездит на автобусе."
+     "ru": "Пока машина в ремонте, он ездит на автобусе.",
+     "marked": "He_'s taking_ the bus [while] his car _is_ in the shop."
     },
     {
      "en": "She's visiting her grandma every day this month.",
-     "ru": "В этом месяце она навещает бабушку каждый день."
+     "ru": "В этом месяце она навещает бабушку каждый день.",
+     "marked": "She_'s visiting_ her grandma [every day] [this month]."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv001f",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "F",
    "title": "consider: обдумывать — только Continuous",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I'm considering moving abroad.",
-     "ru": "Я подумываю о переезде за границу."
+     "ru": "Я подумываю о переезде за границу.",
+     "marked": "I_'m considering_ moving abroad."
     },
     {
      "en": "I consider him a friend.",
-     "ru": "Я считаю его другом."
+     "ru": "Я считаю его другом.",
+     "marked": "I _consider_ him a friend."
     },
     {
      "en": "We're considering your offer.",
-     "ru": "Мы рассматриваем ваше предложение."
+     "ru": "Мы рассматриваем ваше предложение.",
+     "marked": "We_'re considering_ your offer."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "adv001g",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "G",
    "title": "Перформативы с модальными — мягче",
    "level": "B2",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I must admit I was wrong.",
-     "ru": "Должен признать, я был неправ."
+     "ru": "Должен признать, я был неправ.",
+     "marked": "I _must admit_ I _was_ wrong."
     },
     {
      "en": "I'd suggest waiting a bit.",
-     "ru": "Я бы предложил немного подождать."
+     "ru": "Я бы предложил немного подождать.",
+     "marked": "I_'d suggest_ waiting a bit."
     },
     {
      "en": "I have to say, it's not great.",
-     "ru": "Должен сказать, это не очень."
+     "ru": "Должен сказать, это не очень.",
+     "marked": "I _have to say_, it_'s not_ great."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "adv001h",
+   "kind": "card",
+   "topic": "adv001",
    "letter": "H",
    "title": "I'm expecting a call: состояние или действие",
    "level": "B2",
@@ -297,15 +379,18 @@
    "examples": [
     {
      "en": "I'm expecting a call.",
-     "ru": "Я жду звонка."
+     "ru": "Я жду звонка.",
+     "marked": "I_'m expecting_ a call."
     },
     {
      "en": "She's expecting.",
-     "ru": "Она ждёт ребёнка."
+     "ru": "Она ждёт ребёнка.",
+     "marked": "She_'s expecting_."
     },
     {
      "en": "I'm weighing the bags. They weigh twenty kilos.",
-     "ru": "Я взвешиваю сумки. Они весят двадцать килограммов."
+     "ru": "Я взвешиваю сумки. Они весят двадцать килограммов.",
+     "marked": "I_'m weighing_ the bags. They _weigh_ twenty kilos."
     }
    ],
    "note": null,

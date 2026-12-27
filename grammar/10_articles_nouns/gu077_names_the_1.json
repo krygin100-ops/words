@@ -6,9 +6,56 @@
  "en": "names with the (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu077_names_the_1.json",
+ "lesson": {
+  "id": "gu077",
+  "kind": "topic",
+  "title": "Имена и названия с the и без (1)",
+  "form": "Paris · the USA · the Nile",
+  "idea": "Имена без the. Реки, моря, горы и страны во мн. ч. — с the.",
+  "rows": [
+   {
+    "label": "город",
+    "card": "gu077a",
+    "en": "I live in Chicago.",
+    "marked": "I live in Chicago.",
+    "ru": "Я живу в Чикаго."
+   },
+   {
+    "label": "страна мн.ч.",
+    "card": "gu077b",
+    "en": "He's from the Philippines.",
+    "marked": "He's from [the] Philippines.",
+    "ru": "Он с Филиппин."
+   },
+   {
+    "label": "река",
+    "card": "gu077c",
+    "en": "The Nile is very long.",
+    "marked": "[The] Nile is very long.",
+    "ru": "Нил очень длинный."
+   },
+   {
+    "label": "север",
+    "card": "gu077d",
+    "en": "I live in the north of England.",
+    "marked": "I live in [the] north of England.",
+    "ru": "Я живу на севере Англии."
+   }
+  ],
+  "trap": {
+   "text": "Одно озеро и одна гора — без the: Lake Baikal, Mount Elbrus.",
+   "text_marked": "Одно озеро и одна гора — без the: Lake Baikal, Mount Elbrus.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu077.png"
+ },
  "cards": [
   {
    "id": "gu077a",
+   "kind": "card",
+   "topic": "gu077",
    "letter": "A",
    "title": "Имена и города — без the",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I live in Chicago.",
-     "ru": "Я живу в Чикаго."
+     "ru": "Я живу в Чикаго.",
+     "marked": "I live in Chicago."
     },
     {
      "en": "She's from California.",
-     "ru": "Она из Калифорнии."
+     "ru": "Она из Калифорнии.",
+     "marked": "She's from California."
     },
     {
      "en": "We climbed Mount Fuji.",
-     "ru": "Мы поднялись на Фудзи."
+     "ru": "Мы поднялись на Фудзи.",
+     "marked": "We climbed Mount Fuji."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu077b",
+   "kind": "card",
+   "topic": "gu077",
    "letter": "B",
    "title": "Страны с the",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I've never been to the USA.",
-     "ru": "Я никогда не был в США."
+     "ru": "Я никогда не был в США.",
+     "marked": "I've never been to [the] USA."
     },
     {
      "en": "She lives in the Netherlands.",
-     "ru": "Она живёт в Нидерландах."
+     "ru": "Она живёт в Нидерландах.",
+     "marked": "She lives in [the] Netherlands."
     },
     {
      "en": "He's from the Philippines.",
-     "ru": "Он с Филиппин."
+     "ru": "Он с Филиппин.",
+     "marked": "He's from [the] Philippines."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu077c",
+   "kind": "card",
+   "topic": "gu077",
    "letter": "C",
    "title": "Реки, моря, океаны — с the",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The Nile is very long.",
-     "ru": "Нил очень длинный."
+     "ru": "Нил очень длинный.",
+     "marked": "[The] Nile is very long."
     },
     {
      "en": "We sailed across the Atlantic.",
-     "ru": "Мы переплыли Атлантику."
+     "ru": "Мы переплыли Атлантику.",
+     "marked": "We sailed across [the] Atlantic."
     },
     {
      "en": "They went skiing in the Rockies.",
-     "ru": "Они катались на лыжах в Скалистых горах."
+     "ru": "Они катались на лыжах в Скалистых горах.",
+     "marked": "They went skiing in [the] Rockies."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu077d",
+   "kind": "card",
+   "topic": "gu077",
    "letter": "D",
    "title": "the north, но northern Italy",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "I live in the north of England.",
-     "ru": "Я живу на севере Англии."
+     "ru": "Я живу на севере Англии.",
+     "marked": "I live in [the] north of England."
     },
     {
      "en": "They travelled around southern Spain.",
-     "ru": "Они путешествовали по югу Испании."
+     "ru": "Они путешествовали по югу Испании.",
+     "marked": "They travelled around southern Spain."
     },
     {
      "en": "The Middle East / South America",
-     "ru": "Ближний Восток / Южная Америка"
+     "ru": "Ближний Восток / Южная Америка",
+     "marked": "[The] Middle East / South America"
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu077e",
+   "kind": "card",
+   "topic": "gu077",
    "letter": "E",
    "title": "Mr Smith, the Smiths",
    "level": "B1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "Doctor Lee will see you now.",
-     "ru": "Доктор Ли вас сейчас примет."
+     "ru": "Доктор Ли вас сейчас примет.",
+     "marked": "Doctor Lee will see you now."
     },
     {
      "en": "The Johnsons are coming for dinner.",
-     "ru": "К ужину придут Джонсоны."
+     "ru": "К ужину придут Джонсоны.",
+     "marked": "[The] Johnsons are coming for dinner."
     },
     {
      "en": "President Lincoln was born in Kentucky.",
-     "ru": "Президент Линкольн родился в Кентукки."
+     "ru": "Президент Линкольн родился в Кентукки.",
+     "marked": "President Lincoln was born in Kentucky."
     }
    ],
    "note": null,

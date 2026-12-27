@@ -6,9 +6,56 @@
  "en": "-ing or to (3)",
  "section": "verbforms",
  "file": "09_ing_to/gu058_ing_or_to_3.json",
+ "lesson": {
+  "id": "gu058",
+  "kind": "topic",
+  "title": "-ing или to (3): like, would like",
+  "form": "like -ing · would like to",
+  "idea": "like — вообще. would like — хочу сейчас.",
+  "rows": [
+   {
+    "label": "вообще",
+    "card": "gu058a",
+    "en": "I like swimming.",
+    "marked": "I like _swimming_.",
+    "ru": "Я люблю плавать."
+   },
+   {
+    "label": "хочу сейчас",
+    "card": "gu058c",
+    "en": "I'd like to order, please.",
+    "marked": "I'd like _to order_, please.",
+    "ru": "Я хотел бы сделать заказ."
+   },
+   {
+    "label": "считаю верным",
+    "card": "gu058b",
+    "en": "I like to be early.",
+    "marked": "I like _to be_ early.",
+    "ru": "Я предпочитаю приходить заранее."
+   },
+   {
+    "label": "не вышло",
+    "card": "gu058d",
+    "en": "I'd like to have seen the show.",
+    "marked": "I'd like _to have_ seen the show.",
+    "ru": "Я бы хотел посмотреть то шоу (но не получилось)."
+   }
+  ],
+  "trap": {
+   "text": "✗ I'd like going.",
+   "text_marked": "✗ I'd like going.",
+   "en": "I'd like to go.",
+   "marked": "I'_d like to_ go.",
+   "ru": "Я бы хотел пойти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu058.png"
+ },
  "cards": [
   {
    "id": "gu058a",
+   "kind": "card",
+   "topic": "gu058",
    "letter": "A",
    "title": "like / love / hate + -ing или to",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I like swimming. = I like to swim.",
-     "ru": "Я люблю плавать."
+     "ru": "Я люблю плавать.",
+     "marked": "I like _swimming_. = I like _to swim_."
     },
     {
      "en": "She hates getting up early.",
-     "ru": "Она ненавидит рано вставать."
+     "ru": "Она ненавидит рано вставать.",
+     "marked": "She hates _getting_ up early."
     },
     {
      "en": "I love to travel.",
-     "ru": "Я обожаю путешествовать."
+     "ru": "Я обожаю путешествовать.",
+     "marked": "I love _to travel_."
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "gu058b",
+   "kind": "card",
+   "topic": "gu058",
    "letter": "B",
    "title": "like to: считаю правильным",
    "level": "B2",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "I like to pay my bills on time.",
-     "ru": "Я предпочитаю оплачивать счета вовремя."
+     "ru": "Я предпочитаю оплачивать счета вовремя.",
+     "marked": "I like _to pay_ my bills on time."
     },
     {
      "en": "She likes to check everything twice.",
-     "ru": "Она любит всё перепроверять."
+     "ru": "Она любит всё перепроверять.",
+     "marked": "She likes _to check_ everything twice."
     },
     {
      "en": "I like to be early.",
-     "ru": "Я предпочитаю приходить заранее."
+     "ru": "Я предпочитаю приходить заранее.",
+     "marked": "I like _to be_ early."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu058c",
+   "kind": "card",
+   "topic": "gu058",
    "letter": "C",
    "title": "would like / would love + to",
    "level": "A2",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "I'd like to order, please.",
-     "ru": "Я хотел бы сделать заказ."
+     "ru": "Я хотел бы сделать заказ.",
+     "marked": "I'd like _to order_, please."
     },
     {
      "en": "Would you like to come with us?",
-     "ru": "Хочешь пойти с нами?"
+     "ru": "Хочешь пойти с нами?",
+     "marked": "Would you like _to come_ with us?"
     },
     {
      "en": "I'd love to see you again.",
-     "ru": "Я был бы рад увидеть тебя снова."
+     "ru": "Я был бы рад увидеть тебя снова.",
+     "marked": "I'd love _to see_ you again."
     }
    ],
    "note": "Ошибка: I'd like going. Правильно: I'd like to go.",
@@ -125,6 +185,8 @@
   },
   {
    "id": "gu058d",
+   "kind": "card",
+   "topic": "gu058",
    "letter": "D",
    "title": "would like to have done: хотел бы, но не вышло",
    "level": "B2",
@@ -133,15 +195,18 @@
    "examples": [
     {
      "en": "I'd like to have seen the show.",
-     "ru": "Я бы хотел посмотреть то шоу (но не получилось)."
+     "ru": "Я бы хотел посмотреть то шоу (но не получилось).",
+     "marked": "I'd like _to have_ seen the show."
     },
     {
      "en": "She'd love to have met him.",
-     "ru": "Она очень хотела бы с ним познакомиться (но не довелось)."
+     "ru": "Она очень хотела бы с ним познакомиться (но не довелось).",
+     "marked": "She'd love _to have_ met him."
     },
     {
      "en": "We would have liked to stay longer.",
-     "ru": "Мы бы хотели остаться подольше."
+     "ru": "Мы бы хотели остаться подольше.",
+     "marked": "We would have liked _to stay_ longer."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "gu058e",
+   "kind": "card",
+   "topic": "gu058",
    "letter": "E",
    "title": "begin / start / continue + -ing или to",
    "level": "A2",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "It started raining. = It started to rain.",
-     "ru": "Начался дождь."
+     "ru": "Начался дождь.",
+     "marked": "It started _raining_. = It started _to rain_."
     },
     {
      "en": "She began to cry.",
-     "ru": "Она заплакала."
+     "ru": "Она заплакала.",
+     "marked": "She began _to cry_."
     },
     {
      "en": "Prices continue to rise.",
-     "ru": "Цены продолжают расти."
+     "ru": "Цены продолжают расти.",
+     "marked": "Prices continue _to rise_."
     }
    ],
    "note": "После начинающегося -ing лучше to: It's starting to rain (не starting raining).",

@@ -6,9 +6,56 @@
  "en": "countable / uncountable (2)",
  "section": "articles",
  "file": "10_articles_nouns/gu070_countable_2.json",
+ "lesson": {
+  "id": "gu070",
+  "kind": "topic",
+  "title": "Исчисляемые и неисчисляемые (2)",
+  "form": "advice, news, work — без a и -s",
+  "idea": "Много слов, которые по-русски считаются, а по-английски нет.",
+  "rows": [
+   {
+    "label": "новость",
+    "card": "gu070c",
+    "en": "I have some news for you.",
+    "marked": "I have [some] news for you.",
+    "ru": "У меня для тебя новость."
+   },
+   {
+    "label": "работа",
+    "card": "gu070d",
+    "en": "I have a lot of work today.",
+    "marked": "I have [a] lot of work today.",
+    "ru": "У меня сегодня много работы."
+   },
+   {
+    "label": "место",
+    "card": "gu070b",
+    "en": "Is there room for me?",
+    "marked": "Is there room for me?",
+    "ru": "Есть место для меня?"
+   },
+   {
+    "label": "волосок",
+    "card": "gu070e",
+    "en": "There's a hair in my soup!",
+    "marked": "There's [a] hair in my soup!",
+    "ru": "У меня волос в супе!"
+   }
+  ],
+  "trap": {
+   "text": "✗ an advice, ✗ informations.",
+   "text_marked": "✗ an advice, ✗ informations.",
+   "en": "some advice",
+   "marked": "some [advice]",
+   "ru": "совет, советы"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu070.png"
+ },
  "cards": [
   {
    "id": "gu070a",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "A",
    "title": "Слова, которые бывают и теми, и другими",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'd like a coffee, please.",
-     "ru": "Мне кофе, пожалуйста (одну чашку)."
+     "ru": "Мне кофе, пожалуйста (одну чашку).",
+     "marked": "I'd like [a] coffee, please."
     },
     {
      "en": "I don't drink coffee.",
-     "ru": "Я не пью кофе."
+     "ru": "Я не пью кофе.",
+     "marked": "I don't drink coffee."
     },
     {
      "en": "I need some paper. / I bought a paper.",
-     "ru": "Мне нужна бумага. / Я купил газету."
+     "ru": "Мне нужна бумага. / Я купил газету.",
+     "marked": "I need [some] paper. / I bought [a] paper."
     }
    ],
    "note": null,
@@ -45,6 +95,8 @@
   },
   {
    "id": "gu070b",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "B",
    "title": "room, time, experience",
    "level": "B1",
@@ -53,15 +105,18 @@
    "examples": [
     {
      "en": "Is there room for me?",
-     "ru": "Есть место для меня?"
+     "ru": "Есть место для меня?",
+     "marked": "Is there room for me?"
     },
     {
      "en": "I've been there three times.",
-     "ru": "Я был там три раза."
+     "ru": "Я был там три раза.",
+     "marked": "I've been there [three] times."
     },
     {
      "en": "It was an amazing experience.",
-     "ru": "Это были потрясающие впечатления."
+     "ru": "Это были потрясающие впечатления.",
+     "marked": "It was [an] amazing experience."
     }
    ],
    "note": null,
@@ -85,6 +140,8 @@
   },
   {
    "id": "gu070c",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "C",
    "title": "Неисчисляемые, которые в русском исчисляемые",
    "level": "B1",
@@ -93,15 +150,18 @@
    "examples": [
     {
      "en": "I have some news for you.",
-     "ru": "У меня для тебя новость."
+     "ru": "У меня для тебя новость.",
+     "marked": "I have [some] news for you."
     },
     {
      "en": "How much luggage do you have?",
-     "ru": "Сколько у тебя багажа?"
+     "ru": "Сколько у тебя багажа?",
+     "marked": "How much luggage do you have?"
     },
     {
      "en": "We bought new furniture.",
-     "ru": "Мы купили новую мебель."
+     "ru": "Мы купили новую мебель.",
+     "marked": "We bought new furniture."
     }
    ],
    "note": null,
@@ -134,6 +194,8 @@
   },
   {
    "id": "gu070d",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "D",
    "title": "work и job, travel и trip",
    "level": "B1",
@@ -142,15 +204,18 @@
    "examples": [
     {
      "en": "I have a lot of work today.",
-     "ru": "У меня сегодня много работы."
+     "ru": "У меня сегодня много работы.",
+     "marked": "I have [a] lot of work today."
     },
     {
      "en": "She got a new job.",
-     "ru": "Она нашла новую работу."
+     "ru": "Она нашла новую работу.",
+     "marked": "She got [a] new job."
     },
     {
      "en": "How was your trip?",
-     "ru": "Как съездил?"
+     "ru": "Как съездил?",
+     "marked": "How was your trip?"
     }
    ],
    "note": null,
@@ -174,6 +239,8 @@
   },
   {
    "id": "gu070e",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "E",
    "title": "a hair, a noise, a light: штука или вообще",
    "level": "B1",
@@ -182,19 +249,23 @@
    "examples": [
     {
      "en": "There's a hair in my soup!",
-     "ru": "У меня волос в супе!"
+     "ru": "У меня волос в супе!",
+     "marked": "There's [a] hair in my soup!"
     },
     {
      "en": "She has long black hair.",
-     "ru": "У неё длинные чёрные волосы."
+     "ru": "У неё длинные чёрные волосы.",
+     "marked": "She has long black hair."
     },
     {
      "en": "Did you hear a noise?",
-     "ru": "Ты слышал какой-то звук?"
+     "ru": "Ты слышал какой-то звук?",
+     "marked": "Did you hear [a] noise?"
     },
     {
      "en": "Don't make so much noise.",
-     "ru": "Не шуми так."
+     "ru": "Не шуми так.",
+     "marked": "Don't make so much noise."
     }
    ],
    "note": null,
@@ -222,6 +293,8 @@
   },
   {
    "id": "gu070f",
+   "kind": "card",
+   "topic": "gu070",
    "letter": "F",
    "title": "weather, traffic, luck, behaviour — без a",
    "level": "B1",
@@ -230,15 +303,18 @@
    "examples": [
     {
      "en": "What terrible weather!",
-     "ru": "Какая ужасная погода!"
+     "ru": "Какая ужасная погода!",
+     "marked": "What terrible weather!"
     },
     {
      "en": "There's heavy traffic today.",
-     "ru": "Сегодня сильное движение на дорогах."
+     "ru": "Сегодня сильное движение на дорогах.",
+     "marked": "There's heavy traffic today."
     },
     {
      "en": "You need permission to take photos.",
-     "ru": "Чтобы фотографировать, нужно разрешение."
+     "ru": "Чтобы фотографировать, нужно разрешение.",
+     "marked": "You need permission to take photos."
     }
    ],
    "note": "Нельзя: a bad weather, a good luck.",

@@ -6,9 +6,56 @@
  "en": "reasons",
  "section": "conj",
  "file": "14_conjunctions/adv080_reasons.json",
+ "lesson": {
+  "id": "adv080",
+  "kind": "topic",
+  "title": "Причина: as, because, for, with",
+  "form": "because · because of · so · due to",
+  "idea": "Почему и поэтому. С of — слово, без of — целая фраза.",
+  "rows": [
+   {
+    "label": "из-за",
+    "card": "adv080a",
+    "en": "I stayed home because of the rain.",
+    "marked": "I stayed home [because of] the rain.",
+    "ru": "Я остался дома из-за дождя."
+   },
+   {
+    "label": "поэтому",
+    "card": "adv080b",
+    "en": "She was tired, so she went to bed.",
+    "marked": "She was tired, [so] she went to bed.",
+    "ru": "Она устала, поэтому легла спать."
+   },
+   {
+    "label": "благодаря",
+    "card": "adv080c",
+    "en": "Thanks to you, we won.",
+    "marked": "[Thanks to] you, we won.",
+    "ru": "Благодаря тебе мы победили."
+   },
+   {
+    "label": "вот почему",
+    "card": "adv080d",
+    "en": "I was tired. That's why I left early.",
+    "marked": "I was tired. [That's why] I left early.",
+    "ru": "Я устал. Вот почему я ушёл рано."
+   }
+  ],
+  "trap": {
+   "text": "✗ because of I was sick.",
+   "text_marked": "✗ because of I was sick.",
+   "en": "because I was sick",
+   "marked": "[because] I was sick",
+   "ru": "потому что болел"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv080.png"
+ },
  "cards": [
   {
    "id": "adv080a",
+   "kind": "card",
+   "topic": "adv080",
    "letter": "A",
    "title": "because / because of",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I stayed home because I was sick.",
-     "ru": "Я остался дома, потому что заболел."
+     "ru": "Я остался дома, потому что заболел.",
+     "marked": "I stayed home [because] I was sick."
     },
     {
      "en": "I stayed home because of the rain.",
-     "ru": "Я остался дома из-за дождя."
+     "ru": "Я остался дома из-за дождя.",
+     "marked": "I stayed home [because of] the rain."
     },
     {
      "en": "The flight was delayed because of fog.",
-     "ru": "Рейс задержали из-за тумана."
+     "ru": "Рейс задержали из-за тумана.",
+     "marked": "The flight was delayed [because of] fog."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv080b",
+   "kind": "card",
+   "topic": "adv080",
    "letter": "B",
    "title": "so / so that: поэтому",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "It was late, so we went home.",
-     "ru": "Было поздно, поэтому мы пошли домой."
+     "ru": "Было поздно, поэтому мы пошли домой.",
+     "marked": "It was late, [so] we went home."
     },
     {
      "en": "I left early so that I wouldn't be late.",
-     "ru": "Я вышел рано, чтобы не опоздать."
+     "ru": "Я вышел рано, чтобы не опоздать.",
+     "marked": "I left early [so that] I wouldn't be late."
     },
     {
      "en": "She was tired, so she went to bed.",
-     "ru": "Она устала, поэтому легла спать."
+     "ru": "Она устала, поэтому легла спать.",
+     "marked": "She was tired, [so] she went to bed."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv080c",
+   "kind": "card",
+   "topic": "adv080",
    "letter": "C",
    "title": "due to, owing to, thanks to",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "The game was cancelled due to rain.",
-     "ru": "Игру отменили из-за дождя."
+     "ru": "Игру отменили из-за дождя.",
+     "marked": "The game was cancelled [due to] rain."
     },
     {
      "en": "Thanks to you, we won.",
-     "ru": "Благодаря тебе мы победили."
+     "ru": "Благодаря тебе мы победили.",
+     "marked": "[Thanks to] you, we won."
     },
     {
      "en": "Owing to illness, he missed school.",
-     "ru": "Из-за болезни он пропустил школу."
+     "ru": "Из-за болезни он пропустил школу.",
+     "marked": "[Owing to] illness, he missed school."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv080d",
+   "kind": "card",
+   "topic": "adv080",
    "letter": "D",
    "title": "therefore, as a result, that's why",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He was sick. Therefore, he didn't come.",
-     "ru": "Он болел. Поэтому не пришёл."
+     "ru": "Он болел. Поэтому не пришёл.",
+     "marked": "He was sick. [Therefore], he didn't come."
     },
     {
      "en": "Prices rose. As a result, sales fell.",
-     "ru": "Цены выросли. В результате продажи упали."
+     "ru": "Цены выросли. В результате продажи упали.",
+     "marked": "Prices rose. [As a result], sales fell."
     },
     {
      "en": "I was tired. That's why I left early.",
-     "ru": "Я устал. Вот почему я ушёл рано."
+     "ru": "Я устал. Вот почему я ушёл рано.",
+     "marked": "I was tired. [That's why] I left early."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv080e",
+   "kind": "card",
+   "topic": "adv080",
    "letter": "E",
    "title": "seeing that / for / inasmuch as",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Seeing that you're here, help me.",
-     "ru": "Раз уж ты здесь, помоги мне."
+     "ru": "Раз уж ты здесь, помоги мне.",
+     "marked": "[Seeing that] you're here, help me."
     },
     {
      "en": "We stopped, for it was getting dark.",
-     "ru": "Мы остановились, ибо темнело."
+     "ru": "Мы остановились, ибо темнело.",
+     "marked": "We stopped, [for] it was getting dark."
     },
     {
      "en": "He's lucky inasmuch as he has a job.",
-     "ru": "Ему повезло в том смысле, что у него есть работа."
+     "ru": "Ему повезло в том смысле, что у него есть работа.",
+     "marked": "He's lucky [inasmuch as] he has a job."
     }
    ],
    "note": null,

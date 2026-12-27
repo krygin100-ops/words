@@ -6,9 +6,56 @@
  "en": "be used to",
  "section": "verbforms",
  "file": "09_ing_to/gu061_be_get_used_to.json",
+ "lesson": {
+  "id": "gu061",
+  "kind": "topic",
+  "title": "be / get used to doing",
+  "form": "be / get used to + -ing",
+  "idea": "be used to — уже привык. get used to — привыкаю.",
+  "rows": [
+   {
+    "label": "привыкла",
+    "card": "gu061a",
+    "en": "She's used to the noise.",
+    "marked": "She's used [to] the noise.",
+    "ru": "Она привыкла к шуму."
+   },
+   {
+    "label": "привыкаю",
+    "card": "gu061b",
+    "en": "I'm getting used to it.",
+    "marked": "I'm getting used [to] it.",
+    "ru": "Я привыкаю."
+   },
+   {
+    "label": "не привык",
+    "card": "gu061c",
+    "en": "I wasn't used to working nights.",
+    "marked": "I wasn't used [to] _working_ nights.",
+    "ru": "Я не привык работать по ночам."
+   },
+   {
+    "label": "а это раньше",
+    "card": "gu061d",
+    "en": "I used to work hard.",
+    "marked": "I _used to work_ hard.",
+    "ru": "Раньше я много работал."
+   }
+  ],
+  "trap": {
+   "text": "✗ I'm used to work.",
+   "text_marked": "✗ I'm used to work.",
+   "en": "I'm used to working.",
+   "marked": "I'm used [to] _working_.",
+   "ru": "Я привык работать."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu061.png"
+ },
  "cards": [
   {
    "id": "gu061a",
+   "kind": "card",
+   "topic": "gu061",
    "letter": "A",
    "title": "be used to + -ing: привык",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm used to getting up early.",
-     "ru": "Я привык рано вставать."
+     "ru": "Я привык рано вставать.",
+     "marked": "I'm used [to] _getting_ up early."
     },
     {
      "en": "She's used to the noise.",
-     "ru": "Она привыкла к шуму."
+     "ru": "Она привыкла к шуму.",
+     "marked": "She's used [to] the noise."
     },
     {
      "en": "We're not used to this weather.",
-     "ru": "Мы не привыкли к такой погоде."
+     "ru": "Мы не привыкли к такой погоде.",
+     "marked": "We're not used to this weather."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu061b",
+   "kind": "card",
+   "topic": "gu061",
    "letter": "B",
    "title": "get used to + -ing: привыкаю",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "You'll get used to driving on the right.",
-     "ru": "Ты привыкнешь ездить по правой стороне."
+     "ru": "Ты привыкнешь ездить по правой стороне.",
+     "marked": "You'll get used [to] _driving_ on the right."
     },
     {
      "en": "It took me a year to get used to the food.",
-     "ru": "Мне понадобился год, чтобы привыкнуть к еде."
+     "ru": "Мне понадобился год, чтобы привыкнуть к еде.",
+     "marked": "It took me a year _to get_ used to the food."
     },
     {
      "en": "I'm getting used to it.",
-     "ru": "Я привыкаю."
+     "ru": "Я привыкаю.",
+     "marked": "I'm getting used [to] it."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu061c",
+   "kind": "card",
+   "topic": "gu061",
    "letter": "C",
    "title": "Во всех временах",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "I wasn't used to working nights.",
-     "ru": "Я не привык работать по ночам."
+     "ru": "Я не привык работать по ночам.",
+     "marked": "I wasn't used [to] _working_ nights."
     },
     {
      "en": "He soon got used to living alone.",
-     "ru": "Он быстро привык жить один."
+     "ru": "Он быстро привык жить один.",
+     "marked": "He soon got used [to] _living_ alone."
     },
     {
      "en": "You'll never get used to it.",
-     "ru": "Ты никогда к этому не привыкнешь."
+     "ru": "Ты никогда к этому не привыкнешь.",
+     "marked": "You'll never get used to it."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu061d",
+   "kind": "card",
+   "topic": "gu061",
    "letter": "D",
    "title": "Ловушка: to — это предлог",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I'm used to working hard.",
-     "ru": "Я привык много работать."
+     "ru": "Я привык много работать.",
+     "marked": "I'm used [to] _working_ hard."
     },
     {
      "en": "I used to work hard.",
-     "ru": "Раньше я много работал."
+     "ru": "Раньше я много работал.",
+     "marked": "I _used to work_ hard."
     },
     {
      "en": "She's used to being alone.",
-     "ru": "Она привыкла быть одна."
+     "ru": "Она привыкла быть одна.",
+     "marked": "She's used [to] _being_ alone."
     }
    ],
    "note": "Ошибка: I'm used to work hard.",

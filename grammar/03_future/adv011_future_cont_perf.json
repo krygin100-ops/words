@@ -6,9 +6,56 @@
  "en": "future continuous / perfect",
  "section": "future",
  "file": "03_future/adv011_future_cont_perf.json",
+ "lesson": {
+  "id": "adv011",
+  "kind": "topic",
+  "title": "Углубление: Future Continuous и Future Perfect",
+  "form": "will be doing · will have done",
+  "idea": "Не только будущее, но и догадка о том, что сейчас.",
+  "rows": [
+   {
+    "label": "так и будет",
+    "card": "adv011a",
+    "en": "We'll be driving past your house.",
+    "marked": "We_'ll be driving_ past your house.",
+    "ru": "Мы будем проезжать мимо твоего дома."
+   },
+   {
+    "label": "сейчас",
+    "card": "adv011b",
+    "en": "They'll be landing about now.",
+    "marked": "They_'ll be landing_ about [now].",
+    "ru": "Они, наверное, как раз садятся."
+   },
+   {
+    "label": "уже",
+    "card": "adv011c",
+    "en": "They'll have arrived by now.",
+    "marked": "They_'ll have arrived_ [by now].",
+    "ru": "Они уже, наверное, приехали."
+   },
+   {
+    "label": "весь день",
+    "card": "adv011d",
+    "en": "They'll have been travelling all day.",
+    "marked": "They_'ll have been travelling_ [all day].",
+    "ru": "Они, наверное, весь день в дороге."
+   }
+  ],
+  "trap": {
+   "text": "Will you be staying? — спрашиваю о планах, а не приглашаю.",
+   "text_marked": "Will you be staying? — спрашиваю о планах, а не приглашаю.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv011.png"
+ },
  "cards": [
   {
    "id": "adv011a",
+   "kind": "card",
+   "topic": "adv011",
    "letter": "A",
    "title": "will be V-ing о будущей рутине",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'll be seeing her at work tomorrow — I'll tell her.",
-     "ru": "Я завтра и так увижу её на работе — скажу ей."
+     "ru": "Я завтра и так увижу её на работе — скажу ей.",
+     "marked": "I_'ll be seeing_ her at work [tomorrow] — I_'ll tell_ her."
     },
     {
      "en": "We'll be driving past your house.",
-     "ru": "Мы будем проезжать мимо твоего дома."
+     "ru": "Мы будем проезжать мимо твоего дома.",
+     "marked": "We_'ll be driving_ past your house."
     },
     {
      "en": "I'll be working late all week.",
-     "ru": "Всю неделю я буду задерживаться на работе."
+     "ru": "Всю неделю я буду задерживаться на работе.",
+     "marked": "I_'ll be working_ late [all week]."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv011b",
+   "kind": "card",
+   "topic": "adv011",
    "letter": "B",
    "title": "will be V-ing: догадка о сейчас",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Don't call — she'll be putting the kids to bed.",
-     "ru": "Не звони — она наверняка укладывает детей."
+     "ru": "Не звони — она наверняка укладывает детей.",
+     "marked": "Don't call — she_'ll be putting_ the kids to bed."
     },
     {
      "en": "They'll be landing about now.",
-     "ru": "Они, наверное, как раз садятся."
+     "ru": "Они, наверное, как раз садятся.",
+     "marked": "They_'ll be landing_ about [now]."
     },
     {
      "en": "He'll be watching the game.",
-     "ru": "Он наверняка смотрит матч."
+     "ru": "Он наверняка смотрит матч.",
+     "marked": "He_'ll be watching_ the game."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv011c",
+   "kind": "card",
+   "topic": "adv011",
    "letter": "C",
    "title": "will have V3: догадка о прошлом",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You'll have heard that Ben is leaving.",
-     "ru": "Ты, наверное, уже слышал, что Бен уходит."
+     "ru": "Ты, наверное, уже слышал, что Бен уходит.",
+     "marked": "You_'ll have heard_ that Ben is leaving."
     },
     {
      "en": "They'll have arrived by now.",
-     "ru": "Они уже, наверное, приехали."
+     "ru": "Они уже, наверное, приехали.",
+     "marked": "They_'ll have arrived_ [by now]."
     },
     {
      "en": "She'll have forgotten all about it.",
-     "ru": "Она наверняка уже обо всём забыла."
+     "ru": "Она наверняка уже обо всём забыла.",
+     "marked": "She_'ll have forgotten_ all about it."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv011d",
+   "kind": "card",
+   "topic": "adv011",
    "letter": "D",
    "title": "will have been V-ing: догадка о прошлом",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "You'll have been waiting for ages — sorry!",
-     "ru": "Ты, наверное, давно ждёшь — прости!"
+     "ru": "Ты, наверное, давно ждёшь — прости!",
+     "marked": "You_'ll have been waiting_ [for ages] — sorry!"
     },
     {
      "en": "They'll have been travelling all day.",
-     "ru": "Они, наверное, весь день в дороге."
+     "ru": "Они, наверное, весь день в дороге.",
+     "marked": "They_'ll have been travelling_ [all day]."
     },
     {
      "en": "She'll have been working on it for months.",
-     "ru": "Она, должно быть, месяцами над этим работала."
+     "ru": "Она, должно быть, месяцами над этим работала.",
+     "marked": "She_'ll have been working_ on it [for months]."
     }
    ],
    "note": null,

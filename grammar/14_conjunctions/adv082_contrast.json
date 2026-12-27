@@ -6,9 +6,56 @@
  "en": "contrast",
  "section": "conj",
  "file": "14_conjunctions/adv082_contrast.json",
+ "lesson": {
+  "id": "adv082",
+  "kind": "topic",
+  "title": "Контраст: although, even though, whereas",
+  "form": "but · however · while · still",
+  "idea": "Но, однако, тогда как, и всё же.",
+  "rows": [
+   {
+    "label": "но",
+    "card": "adv082a",
+    "en": "It's cheap, but it's good.",
+    "marked": "It's cheap, [but] it's good.",
+    "ru": "Это дёшево, но хорошо."
+   },
+   {
+    "label": "тогда как",
+    "card": "adv082b",
+    "en": "He's tall, whereas his brother is short.",
+    "marked": "He's tall, [whereas] his brother is short.",
+    "ru": "Он высокий, а брат низкий."
+   },
+   {
+    "label": "и всё же",
+    "card": "adv082c",
+    "en": "He's rude. Still, I like him.",
+    "marked": "He's rude. [Still], I like him.",
+    "ru": "Он грубый. И всё же он мне нравится."
+   },
+   {
+    "label": "хотя",
+    "card": "adv082e",
+    "en": "Even though it was late, we stayed.",
+    "marked": "[Even though] it was late, we stayed.",
+    "ru": "Хотя было поздно, мы остались."
+   }
+  ],
+  "trap": {
+   "text": "however начинает новую фразу, перед ним точка, а не запятая.",
+   "text_marked": "however начинает новую фразу, перед ним точка, а не запятая.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv082.png"
+ },
  "cards": [
   {
    "id": "adv082a",
+   "kind": "card",
+   "topic": "adv082",
    "letter": "A",
    "title": "but, however: но, однако",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's cheap, but it's good.",
-     "ru": "Это дёшево, но хорошо."
+     "ru": "Это дёшево, но хорошо.",
+     "marked": "It's cheap, [but] it's good."
     },
     {
      "en": "It's cheap. However, it's not very good.",
-     "ru": "Это дёшево. Однако не очень хорошо."
+     "ru": "Это дёшево. Однако не очень хорошо.",
+     "marked": "It's cheap. [However], it's not very good."
     },
     {
      "en": "I wanted to go. However, I was too tired.",
-     "ru": "Я хотел пойти. Однако слишком устал."
+     "ru": "Я хотел пойти. Однако слишком устал.",
+     "marked": "I wanted to go. [However], I was too tired."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv082b",
+   "kind": "card",
+   "topic": "adv082",
    "letter": "B",
    "title": "while / whereas: тогда как",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I like tea, whereas my wife prefers coffee.",
-     "ru": "Я люблю чай, а жена предпочитает кофе."
+     "ru": "Я люблю чай, а жена предпочитает кофе.",
+     "marked": "I like tea, [whereas] my wife prefers coffee."
     },
     {
      "en": "While some people love it, others hate it.",
-     "ru": "Одни это обожают, другие ненавидят."
+     "ru": "Одни это обожают, другие ненавидят.",
+     "marked": "[While] some people love it, others hate it."
     },
     {
      "en": "He's tall, whereas his brother is short.",
-     "ru": "Он высокий, а брат низкий."
+     "ru": "Он высокий, а брат низкий.",
+     "marked": "He's tall, [whereas] his brother is short."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv082c",
+   "kind": "card",
+   "topic": "adv082",
    "letter": "C",
    "title": "on the other hand / nevertheless",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "It's expensive. On the other hand, it lasts.",
-     "ru": "Это дорого. Зато надолго."
+     "ru": "Это дорого. Зато надолго.",
+     "marked": "It's expensive. [On the other hand], it lasts."
     },
     {
      "en": "It was risky. Nevertheless, we did it.",
-     "ru": "Это было рискованно. Тем не менее мы это сделали."
+     "ru": "Это было рискованно. Тем не менее мы это сделали.",
+     "marked": "It was risky. [Nevertheless], we did it."
     },
     {
      "en": "He's rude. Still, I like him.",
-     "ru": "Он грубый. И всё же он мне нравится."
+     "ru": "Он грубый. И всё же он мне нравится.",
+     "marked": "He's rude. [Still], I like him."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv082d",
+   "kind": "card",
+   "topic": "adv082",
    "letter": "D",
    "title": "Прилагательное + though",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Tired though she was, she kept going.",
-     "ru": "Хоть она и устала, но продолжала."
+     "ru": "Хоть она и устала, но продолжала.",
+     "marked": "Tired [though] she was, she kept going."
     },
     {
      "en": "Strange though it seems, it's true.",
-     "ru": "Как ни странно, это правда."
+     "ru": "Как ни странно, это правда.",
+     "marked": "Strange [though] it seems, it's true."
     },
     {
      "en": "Rich though he is, he isn't happy.",
-     "ru": "Хоть он и богат, но не счастлив."
+     "ru": "Хоть он и богат, но не счастлив.",
+     "marked": "Rich [though] he is, he isn't happy."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv082e",
+   "kind": "card",
+   "topic": "adv082",
    "letter": "E",
    "title": "even though, но не even although",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Even though it was late, we stayed.",
-     "ru": "Хотя было поздно, мы остались."
+     "ru": "Хотя было поздно, мы остались.",
+     "marked": "[Even though] it was late, we stayed."
     },
     {
      "en": "Even if you hurry, you'll miss it.",
-     "ru": "Даже если поторопишься, не успеешь."
+     "ru": "Даже если поторопишься, не успеешь.",
+     "marked": "[Even if] you hurry, you'll miss it."
     },
     {
      "en": "I'll go even though I don't want to.",
-     "ru": "Я пойду, хотя и не хочу."
+     "ru": "Я пойду, хотя и не хочу.",
+     "marked": "I'll go [even though] I don't want to."
     }
    ],
    "note": null,

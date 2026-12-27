@@ -6,9 +6,56 @@
  "en": "may / might (2)",
  "section": "modals",
  "file": "04_modals/gu030_may_might_2.json",
+ "lesson": {
+  "id": "gu030",
+  "kind": "topic",
+  "title": "may и might: возможно (2)",
+  "form": "might · might as well",
+  "idea": "might смягчает: вдруг, может, почему бы и нет.",
+  "rows": [
+   {
+    "label": "можно и…",
+    "card": "gu030a",
+    "en": "The bus isn't coming. We might as well walk.",
+    "marked": "The bus _isn't coming_. We _might_ as well _walk_.",
+    "ru": "Автобуса нет. Можно и пешком пойти."
+   },
+   {
+    "label": "вдруг",
+    "card": "gu030b",
+    "en": "Take an umbrella — it might rain.",
+    "marked": "Take an umbrella — it _might rain_.",
+    "ru": "Возьми зонт — может пойти дождь."
+   },
+   {
+    "label": "мягкий совет",
+    "card": "gu030c",
+    "en": "You might want to check that again.",
+    "marked": "You _might want_ to check that again.",
+    "ru": "Вам, возможно, стоит проверить это ещё раз."
+   },
+   {
+    "label": "придётся",
+    "card": "gu030e",
+    "en": "We might have to wait.",
+    "marked": "We _might have to wait_.",
+    "ru": "Возможно, нам придётся подождать."
+   }
+  ],
+  "trap": {
+   "text": "Два модальных подряд нельзя: не might can.",
+   "text_marked": "Два модальных подряд нельзя: не might can.",
+   "en": "I might be able to help.",
+   "marked": "I _might be able to_ help.",
+   "ru": "Возможно, я смогу помочь."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu030.png"
+ },
  "cards": [
   {
    "id": "gu030a",
+   "kind": "card",
+   "topic": "gu030",
    "letter": "A",
    "title": "might as well: можно и…",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The bus isn't coming. We might as well walk.",
-     "ru": "Автобуса нет. Можно и пешком пойти."
+     "ru": "Автобуса нет. Можно и пешком пойти.",
+     "marked": "The bus _isn't coming_. We _might_ as well _walk_."
     },
     {
      "en": "We've got nothing to do — we may as well go home.",
-     "ru": "Делать нечего — можно и домой пойти."
+     "ru": "Делать нечего — можно и домой пойти.",
+     "marked": "We_'ve got_ nothing _to do_ — we _may_ as well _go_ home."
     },
     {
      "en": "You might as well tell me the truth.",
-     "ru": "Ты уж лучше скажи мне правду."
+     "ru": "Ты уж лучше скажи мне правду.",
+     "marked": "You _might_ as well _tell_ me the truth."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu030b",
+   "kind": "card",
+   "topic": "gu030",
    "letter": "B",
    "title": "might: на случай, если",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Take an umbrella — it might rain.",
-     "ru": "Возьми зонт — может пойти дождь."
+     "ru": "Возьми зонт — может пойти дождь.",
+     "marked": "Take an umbrella — it _might rain_."
     },
     {
      "en": "I'll write it down, I might forget.",
-     "ru": "Запишу, а то вдруг забуду."
+     "ru": "Запишу, а то вдруг забуду.",
+     "marked": "I_'ll write_ it down, I _might forget_."
     },
     {
      "en": "Call first, they might be closed.",
-     "ru": "Сначала позвони, они могут быть закрыты."
+     "ru": "Сначала позвони, они могут быть закрыты.",
+     "marked": "Call first, they _might be closed_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu030c",
+   "kind": "card",
+   "topic": "gu030",
    "letter": "C",
    "title": "might: вежливая просьба или совет",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You might want to check that again.",
-     "ru": "Вам, возможно, стоит проверить это ещё раз."
+     "ru": "Вам, возможно, стоит проверить это ещё раз.",
+     "marked": "You _might want_ to check that again."
     },
     {
      "en": "Might I ask a question?",
-     "ru": "Позвольте задать вопрос?"
+     "ru": "Позвольте задать вопрос?",
+     "marked": "_Might_ I _ask_ a question?"
     },
     {
      "en": "You might try calling the office.",
-     "ru": "Можешь попробовать позвонить в офис."
+     "ru": "Можешь попробовать позвонить в офис.",
+     "marked": "You _might try_ calling the office."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu030d",
+   "kind": "card",
+   "topic": "gu030",
    "letter": "D",
    "title": "might, а не may, в нереальном",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "If I were you, I might try again.",
-     "ru": "На твоём месте я бы, может, попробовал ещё раз."
+     "ru": "На твоём месте я бы, может, попробовал ещё раз.",
+     "marked": "If I _were_ you, I _might try_ again."
     },
     {
      "en": "If she knew, she might be angry.",
-     "ru": "Если бы она знала, она могла бы разозлиться."
+     "ru": "Если бы она знала, она могла бы разозлиться.",
+     "marked": "If she _knew_, she _might be_ angry."
     },
     {
      "en": "If you'd asked, he might have helped.",
-     "ru": "Если бы ты попросил, он, может, и помог бы."
+     "ru": "Если бы ты попросил, он, может, и помог бы.",
+     "marked": "If you_'d asked_, he _might have helped_."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu030e",
+   "kind": "card",
+   "topic": "gu030",
    "letter": "E",
    "title": "might have to, might be able to",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "We might have to wait.",
-     "ru": "Возможно, нам придётся подождать."
+     "ru": "Возможно, нам придётся подождать.",
+     "marked": "We _might have to wait_."
     },
     {
      "en": "I might be able to help you.",
-     "ru": "Возможно, я смогу тебе помочь."
+     "ru": "Возможно, я смогу тебе помочь.",
+     "marked": "I _might be able to help_ you."
     },
     {
      "en": "You might not have to pay.",
-     "ru": "Может быть, платить и не придётся."
+     "ru": "Может быть, платить и не придётся.",
+     "marked": "You _might not have to pay_."
     }
    ],
    "note": null,

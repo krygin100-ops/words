@@ -6,9 +6,56 @@
  "en": "compound nouns",
  "section": "articles",
  "file": "10_articles_nouns/adv043_compound_nouns.json",
+ "lesson": {
+  "id": "adv043",
+  "kind": "topic",
+  "title": "Составные существительные",
+  "form": "a room key · a check-in",
+  "idea": "Существительные нанизываем подряд. Читай с конца.",
+  "rows": [
+   {
+    "label": "цепочка",
+    "card": "adv043a",
+    "en": "a hotel room key",
+    "marked": "a _hotel room_ key",
+    "ru": "ключ от гостиничного номера"
+   },
+   {
+    "label": "из глагола",
+    "card": "adv043b",
+    "en": "Check-in starts at 2 p.m.",
+    "marked": "Check-in starts at 2 p.m.",
+    "ru": "Заселение начинается в 14:00."
+   },
+   {
+    "label": "где -s",
+    "card": "adv043c",
+    "en": "Two passers-by helped me.",
+    "marked": "Two passers-by helped me.",
+    "ru": "Мне помогли два прохожих."
+   },
+   {
+    "label": "чья",
+    "card": "adv043d",
+    "en": "I bought a children's book.",
+    "marked": "I bought a children's book.",
+    "ru": "Я купил детскую книгу."
+   }
+  ],
+  "trap": {
+   "text": "Чужое — 's, тип вещи — без: a children's book, a car door.",
+   "text_marked": "Чужое — 's, тип вещи — без: a children's book, a car door.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv043.png"
+ },
  "cards": [
   {
    "id": "adv043a",
+   "kind": "card",
+   "topic": "adv043",
    "letter": "A",
    "title": "Длинные цепочки существительных",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "a hotel room key",
-     "ru": "ключ от гостиничного номера"
+     "ru": "ключ от гостиничного номера",
+     "marked": "a _hotel room_ key"
     },
     {
      "en": "a computer repair shop",
-     "ru": "мастерская по ремонту компьютеров"
+     "ru": "мастерская по ремонту компьютеров",
+     "marked": "a _computer repair_ shop"
     },
     {
      "en": "a car insurance policy",
-     "ru": "полис автострахования"
+     "ru": "полис автострахования",
+     "marked": "a _car insurance_ policy"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv043b",
+   "kind": "card",
+   "topic": "adv043",
    "letter": "B",
    "title": "Составные из глагола и частицы",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "We had a breakdown on the highway.",
-     "ru": "У нас сломалась машина на шоссе."
+     "ru": "У нас сломалась машина на шоссе.",
+     "marked": "We had a breakdown on the highway."
     },
     {
      "en": "Check-in starts at 2 p.m.",
-     "ru": "Заселение начинается в 14:00."
+     "ru": "Заселение начинается в 14:00.",
+     "marked": "Check-in starts at 2 p.m."
     },
     {
      "en": "That was a great workout.",
-     "ru": "Отличная была тренировка."
+     "ru": "Отличная была тренировка.",
+     "marked": "That was a great workout."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv043c",
+   "kind": "card",
+   "topic": "adv043",
    "letter": "C",
    "title": "Множественное составных слов",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Two passers-by helped me.",
-     "ru": "Мне помогли два прохожих."
+     "ru": "Мне помогли два прохожих.",
+     "marked": "Two passers-by helped me."
     },
     {
      "en": "Both my sisters-in-law are nurses.",
-     "ru": "Обе мои невестки — медсёстры."
+     "ru": "Обе мои невестки — медсёстры.",
+     "marked": "Both my sisters-in-law are nurses."
     },
     {
      "en": "The grown-ups are talking.",
-     "ru": "Взрослые разговаривают."
+     "ru": "Взрослые разговаривают.",
+     "marked": "The _grown_-ups are talking."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv043d",
+   "kind": "card",
+   "topic": "adv043",
    "letter": "D",
    "title": "noun + noun или noun's noun или noun + of",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "The car door won't open.",
-     "ru": "Дверь машины не открывается."
+     "ru": "Дверь машины не открывается.",
+     "marked": "The _car_ door won't open."
     },
     {
      "en": "I bought a children's book.",
-     "ru": "Я купил детскую книгу."
+     "ru": "Я купил детскую книгу.",
+     "marked": "I bought a children's book."
     },
     {
      "en": "She drank a cup of tea.",
-     "ru": "Она выпила чашку чая."
+     "ru": "Она выпила чашку чая.",
+     "marked": "She drank a cup of tea."
     }
    ],
    "note": null,

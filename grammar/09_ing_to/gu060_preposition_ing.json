@@ -6,9 +6,56 @@
  "en": "preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu060_preposition_ing.json",
+ "lesson": {
+  "id": "gu060",
+  "kind": "topic",
+  "title": "Предлог + -ing",
+  "form": "предлог + -ing",
+  "idea": "После любого предлога глагол получает -ing.",
+  "rows": [
+   {
+    "label": "for",
+    "card": "gu060a",
+    "en": "Thanks for helping me.",
+    "marked": "Thanks [for] _helping_ me.",
+    "ru": "Спасибо, что помог."
+   },
+   {
+    "label": "by: как",
+    "card": "gu060c",
+    "en": "She paid by using her phone.",
+    "marked": "She paid [by] _using_ her phone.",
+    "ru": "Она заплатила телефоном."
+   },
+   {
+    "label": "without",
+    "card": "gu060d",
+    "en": "He left without paying.",
+    "marked": "He left [without] _paying_.",
+    "ru": "Он ушёл не заплатив."
+   },
+   {
+    "label": "to — предлог",
+    "card": "gu060f",
+    "en": "I object to paying that much.",
+    "marked": "I object [to] _paying_ that much.",
+    "ru": "Я против того, чтобы платить так много."
+   }
+  ],
+  "trap": {
+   "text": "✗ looking forward to see.",
+   "text_marked": "✗ looking forward to see.",
+   "en": "I'm looking forward to seeing you.",
+   "marked": "I'm looking forward [to] _seeing_ you.",
+   "ru": "Жду встречи."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu060.png"
+ },
  "cards": [
   {
    "id": "gu060a",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "A",
    "title": "После предлога — только -ing",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm interested in learning Spanish.",
-     "ru": "Мне интересно выучить испанский."
+     "ru": "Мне интересно выучить испанский.",
+     "marked": "I'm interested [in] _learning_ Spanish."
     },
     {
      "en": "Thanks for helping me.",
-     "ru": "Спасибо, что помог."
+     "ru": "Спасибо, что помог.",
+     "marked": "Thanks [for] _helping_ me."
     },
     {
      "en": "She left without saying goodbye.",
-     "ru": "Она ушла, не попрощавшись."
+     "ru": "Она ушла, не попрощавшись.",
+     "marked": "She left [without] _saying_ goodbye."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu060b",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "B",
    "title": "before / after + -ing",
    "level": "B1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "Wash your hands before eating.",
-     "ru": "Мой руки перед едой."
+     "ru": "Мой руки перед едой.",
+     "marked": "Wash your hands [before] _eating_."
     },
     {
      "en": "After finishing work, she went home.",
-     "ru": "Закончив работу, она пошла домой."
+     "ru": "Закончив работу, она пошла домой.",
+     "marked": "[After] _finishing_ work, she went home."
     },
     {
      "en": "Think before speaking.",
-     "ru": "Думай, прежде чем говорить."
+     "ru": "Думай, прежде чем говорить.",
+     "marked": "Think [before] _speaking_."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu060c",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "C",
    "title": "by + -ing: каким способом",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "You can improve by practising every day.",
-     "ru": "Улучшить можно, занимаясь каждый день."
+     "ru": "Улучшить можно, занимаясь каждый день.",
+     "marked": "You can improve [by] _practising_ every day."
     },
     {
      "en": "She paid by using her phone.",
-     "ru": "Она заплатила телефоном."
+     "ru": "Она заплатила телефоном.",
+     "marked": "She paid [by] _using_ her phone."
     },
     {
      "en": "He got in by breaking a window.",
-     "ru": "Он залез внутрь, разбив окно."
+     "ru": "Он залез внутрь, разбив окно.",
+     "marked": "He got in [by] _breaking_ a window."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu060d",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "D",
    "title": "without + -ing",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "He left without paying.",
-     "ru": "Он ушёл не заплатив."
+     "ru": "Он ушёл не заплатив.",
+     "marked": "He left [without] _paying_."
     },
     {
      "en": "She did it without thinking.",
-     "ru": "Она сделала это не думая."
+     "ru": "Она сделала это не думая.",
+     "marked": "She did it [without] _thinking_."
     },
     {
      "en": "Don't go without telling me.",
-     "ru": "Не уходи, не сказав мне."
+     "ru": "Не уходи, не сказав мне.",
+     "marked": "Don't go [without] _telling_ me."
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu060e",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "E",
    "title": "instead of / apart from + -ing",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "Instead of complaining, do something.",
-     "ru": "Вместо того чтобы жаловаться, сделай что-нибудь."
+     "ru": "Вместо того чтобы жаловаться, сделай что-нибудь.",
+     "marked": "Instead [of] _complaining_, do something."
     },
     {
      "en": "Apart from swimming, I also run.",
-     "ru": "Кроме плавания я ещё бегаю."
+     "ru": "Кроме плавания я ещё бегаю.",
+     "marked": "Apart from swimming, I also run."
     },
     {
      "en": "As well as teaching, she writes books.",
-     "ru": "Помимо преподавания она пишет книги."
+     "ru": "Помимо преподавания она пишет книги.",
+     "marked": "As well as teaching, she writes books."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu060f",
+   "kind": "card",
+   "topic": "gu060",
    "letter": "F",
    "title": "to как предлог: look forward to doing",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "I'm looking forward to seeing you.",
-     "ru": "С нетерпением жду встречи."
+     "ru": "С нетерпением жду встречи.",
+     "marked": "I'm looking forward [to] _seeing_ you."
     },
     {
      "en": "I object to paying that much.",
-     "ru": "Я против того, чтобы платить так много."
+     "ru": "Я против того, чтобы платить так много.",
+     "marked": "I object [to] _paying_ that much."
     },
     {
      "en": "I'm not used to working weekends.",
-     "ru": "Я не привык работать по выходным."
+     "ru": "Я не привык работать по выходным.",
+     "marked": "I'm not used to working weekends."
     }
    ],
    "note": null,

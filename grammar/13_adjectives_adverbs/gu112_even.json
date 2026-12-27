@@ -6,9 +6,56 @@
  "en": "even",
  "section": "adjadv",
  "file": "13_adjectives_adverbs/gu112_even.json",
+ "lesson": {
+  "id": "gu112",
+  "kind": "topic",
+  "title": "even",
+  "form": "even · not even · even if",
+  "idea": "«Даже»: стоит перед тем, что удивляет.",
+  "rows": [
+   {
+    "label": "даже",
+    "card": "gu112a",
+    "en": "Everyone came, even Tom.",
+    "marked": "Everyone came, [even] Tom.",
+    "ru": "Пришли все, даже Том."
+   },
+   {
+    "label": "ещё более",
+    "card": "gu112b",
+    "en": "Today is even hotter.",
+    "marked": "Today is [even] hotter.",
+    "ru": "Сегодня ещё жарче."
+   },
+   {
+    "label": "даже если",
+    "card": "gu112c",
+    "en": "I'll go even if it rains.",
+    "marked": "I'll go [even] if it rains.",
+    "ru": "Я пойду, даже если пойдёт дождь."
+   },
+   {
+    "label": "даже не",
+    "card": "gu112d",
+    "en": "Not even my mum knows.",
+    "marked": "[Not even] my mum knows.",
+    "ru": "Даже мама не знает."
+   }
+  ],
+  "trap": {
+   "text": "Перед целой фразой нужно if или though: ✗ Even it rains.",
+   "text_marked": "Перед целой фразой нужно if или though: ✗ Even it rains.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu112.png"
+ },
  "cards": [
   {
    "id": "gu112a",
+   "kind": "card",
+   "topic": "gu112",
    "letter": "A",
    "title": "even: даже",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Everyone came, even Tom.",
-     "ru": "Пришли все, даже Том."
+     "ru": "Пришли все, даже Том.",
+     "marked": "Everyone came, [even] Tom."
     },
     {
      "en": "She didn't even say hello.",
-     "ru": "Она даже не поздоровалась."
+     "ru": "Она даже не поздоровалась.",
+     "marked": "She didn't [even] say hello."
     },
     {
      "en": "Even my grandma has a smartphone.",
-     "ru": "Даже у моей бабушки смартфон."
+     "ru": "Даже у моей бабушки смартфон.",
+     "marked": "[Even] my grandma has a smartphone."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu112b",
+   "kind": "card",
+   "topic": "gu112",
    "letter": "B",
    "title": "even + сравнительная",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Today is even hotter.",
-     "ru": "Сегодня ещё жарче."
+     "ru": "Сегодня ещё жарче.",
+     "marked": "Today is [even] hotter."
     },
     {
      "en": "It's even better than I expected.",
-     "ru": "Это даже лучше, чем я ожидал."
+     "ru": "Это даже лучше, чем я ожидал.",
+     "marked": "It's [even] _better_ than I expected."
     },
     {
      "en": "The second film was even worse.",
-     "ru": "Второй фильм был ещё хуже."
+     "ru": "Второй фильм был ещё хуже.",
+     "marked": "The second film was [even] _worse_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu112c",
+   "kind": "card",
+   "topic": "gu112",
    "letter": "C",
    "title": "even if / even though / even so",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll go even if it rains.",
-     "ru": "Я пойду, даже если пойдёт дождь."
+     "ru": "Я пойду, даже если пойдёт дождь.",
+     "marked": "I'll go [even] if it rains."
     },
     {
      "en": "Even though I was tired, I finished.",
-     "ru": "Хотя я устал, я закончил."
+     "ru": "Хотя я устал, я закончил.",
+     "marked": "[Even] though I was tired, I finished."
     },
     {
      "en": "It was expensive. Even so, I bought it.",
-     "ru": "Было дорого. И всё же я купил."
+     "ru": "Было дорого. И всё же я купил.",
+     "marked": "It was expensive. [Even] [so], I bought it."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu112d",
+   "kind": "card",
+   "topic": "gu112",
    "letter": "D",
    "title": "not even, can't even: даже не",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He didn't even say goodbye.",
-     "ru": "Он даже не попрощался."
+     "ru": "Он даже не попрощался.",
+     "marked": "He didn't [even] say goodbye."
     },
     {
      "en": "I can't even boil an egg.",
-     "ru": "Я даже яйцо сварить не умею."
+     "ru": "Я даже яйцо сварить не умею.",
+     "marked": "I can't [even] boil an egg."
     },
     {
      "en": "Not even my mum knows.",
-     "ru": "Даже мама не знает."
+     "ru": "Даже мама не знает.",
+     "marked": "[Not even] my mum knows."
     }
    ],
    "note": null,

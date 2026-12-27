@@ -6,9 +6,56 @@
  "en": "prepositions after nouns",
  "section": "preps",
  "file": "15_prepositions/adv093_prep_after_nouns.json",
+ "lesson": {
+  "id": "adv093",
+  "kind": "topic",
+  "title": "Предлоги после существительных",
+  "form": "chance to · idea of -ing · respect for",
+  "idea": "После существительного предлог или to.",
+  "rows": [
+   {
+    "label": "незачем",
+    "card": "adv093b",
+    "en": "There's no need to worry.",
+    "marked": "There's no need to worry.",
+    "ru": "Не нужно волноваться."
+   },
+   {
+    "label": "идея",
+    "card": "adv093c",
+    "en": "I like the idea of travelling.",
+    "marked": "I like the idea [of] travelling.",
+    "ru": "Мне нравится идея путешествовать."
+   },
+   {
+    "label": "влияние",
+    "card": "adv093d",
+    "en": "It had no effect on me.",
+    "marked": "It had no effect [on] me.",
+    "ru": "На меня это никак не подействовало."
+   },
+   {
+    "label": "шанс",
+    "card": "adv093e",
+    "en": "I got a chance to see Rome.",
+    "marked": "I got a chance to see Rome.",
+    "ru": "Мне выпал случай увидеть Рим."
+   }
+  ],
+  "trap": {
+   "text": "Глагол без предлога, слово с ним: discuss it, но a discussion about it.",
+   "text_marked": "Глагол без предлога, слово с ним: discuss it, но a discussion [about] it.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv093.png"
+ },
  "cards": [
   {
    "id": "adv093a",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "A",
    "title": "Существительное с предлогом, глагол — без",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "We discussed the plan. / We had a discussion about the plan.",
-     "ru": "Мы обсудили план."
+     "ru": "Мы обсудили план.",
+     "marked": "We discussed the plan. / We had a discussion [about] the plan."
     },
     {
      "en": "They attacked the city. / There was an attack on the city.",
-     "ru": "Они атаковали город."
+     "ru": "Они атаковали город.",
+     "marked": "They attacked the city. / There was an attack [on] the city."
     },
     {
      "en": "She answered the letter. / Her answer to the letter was short.",
-     "ru": "Она ответила на письмо."
+     "ru": "Она ответила на письмо.",
+     "marked": "She answered the letter. / Her answer to the letter was short."
     }
    ],
    "note": null,
@@ -41,6 +91,8 @@
   },
   {
    "id": "adv093b",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "B",
    "title": "Существительное + to V",
    "level": "B2",
@@ -49,15 +101,18 @@
    "examples": [
     {
      "en": "It's a chance to start again.",
-     "ru": "Это шанс начать сначала."
+     "ru": "Это шанс начать сначала.",
+     "marked": "It's a chance to start again."
     },
     {
      "en": "He made no attempt to help.",
-     "ru": "Он даже не попытался помочь."
+     "ru": "Он даже не попытался помочь.",
+     "marked": "He made no attempt to help."
     },
     {
      "en": "There's no need to worry.",
-     "ru": "Не нужно волноваться."
+     "ru": "Не нужно волноваться.",
+     "marked": "There's no need to worry."
     }
    ],
    "note": null,
@@ -81,6 +136,8 @@
   },
   {
    "id": "adv093c",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "C",
    "title": "Существительное + of + -ing",
    "level": "B2",
@@ -89,15 +146,18 @@
    "examples": [
     {
      "en": "I like the idea of travelling.",
-     "ru": "Мне нравится идея путешествовать."
+     "ru": "Мне нравится идея путешествовать.",
+     "marked": "I like the idea [of] travelling."
     },
     {
      "en": "He has a habit of interrupting.",
-     "ru": "У него привычка перебивать."
+     "ru": "У него привычка перебивать.",
+     "marked": "He has a habit [of] interrupting."
     },
     {
      "en": "Is there any possibility of changing it?",
-     "ru": "Есть ли возможность это изменить?"
+     "ru": "Есть ли возможность это изменить?",
+     "marked": "Is there any possibility [of] changing it?"
     }
    ],
    "note": null,
@@ -121,6 +181,8 @@
   },
   {
    "id": "adv093d",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "D",
    "title": "respect for, effect on, lack of",
    "level": "B2",
@@ -129,15 +191,18 @@
    "examples": [
     {
      "en": "I have a lot of respect for her.",
-     "ru": "Я её очень уважаю."
+     "ru": "Я её очень уважаю.",
+     "marked": "I have a lot [of] respect [for] her."
     },
     {
      "en": "It had no effect on me.",
-     "ru": "На меня это никак не подействовало."
+     "ru": "На меня это никак не подействовало.",
+     "marked": "It had no effect [on] me."
     },
     {
      "en": "The problem is a lack of sleep.",
-     "ru": "Проблема в недосыпе."
+     "ru": "Проблема в недосыпе.",
+     "marked": "The problem is a lack [of] sleep."
     }
    ],
    "note": null,
@@ -161,6 +226,8 @@
   },
   {
    "id": "adv093e",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "E",
    "title": "a chance of или a chance to",
    "level": "B2",
@@ -169,15 +236,18 @@
    "examples": [
     {
      "en": "There's no chance of finding it now.",
-     "ru": "Теперь найти это нереально."
+     "ru": "Теперь найти это нереально.",
+     "marked": "There's no chance [of] finding it now."
     },
     {
      "en": "I got a chance to see Rome.",
-     "ru": "Мне выпал случай увидеть Рим."
+     "ru": "Мне выпал случай увидеть Рим.",
+     "marked": "I got a chance to see Rome."
     },
     {
      "en": "Is there any chance of getting a table?",
-     "ru": "А есть ли шанс получить столик?"
+     "ru": "А есть ли шанс получить столик?",
+     "marked": "Is there any chance [of] getting a table?"
     }
    ],
    "note": null,
@@ -201,6 +271,8 @@
   },
   {
    "id": "adv093f",
+   "kind": "card",
+   "topic": "adv093",
    "letter": "F",
    "title": "I have no intention of…",
    "level": "B2",
@@ -209,15 +281,18 @@
    "examples": [
     {
      "en": "I have no intention of leaving.",
-     "ru": "Я не намерен уходить."
+     "ru": "Я не намерен уходить.",
+     "marked": "I have no intention [of] leaving."
     },
     {
      "en": "We can't take the risk of losing him.",
-     "ru": "Мы не можем рисковать потерять его."
+     "ru": "Мы не можем рисковать потерять его.",
+     "marked": "We can't take the risk [of] losing him."
     },
     {
      "en": "I'm not in the habit of being late.",
-     "ru": "У меня нет привычки опаздывать."
+     "ru": "У меня нет привычки опаздывать.",
+     "marked": "I'm not [in] the habit [of] being late."
     }
    ],
    "note": null,

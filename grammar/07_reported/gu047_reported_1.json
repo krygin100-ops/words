@@ -6,9 +6,56 @@
  "en": "reported speech (1)",
  "section": "reported",
  "file": "07_reported/gu047_reported_1.json",
+ "lesson": {
+  "id": "gu047",
+  "kind": "topic",
+  "title": "Косвенная речь: сдвиг времён",
+  "form": "He said he was · would · had",
+  "idea": "Пересказываем чужие слова: время уходит на шаг назад.",
+  "rows": [
+   {
+    "label": "опоздает",
+    "card": "gu047c",
+    "en": "She said she'd be late.",
+    "marked": "She _said_ she_'d be_ late.",
+    "ru": "Она сказала, что опоздает."
+   },
+   {
+    "label": "занят",
+    "card": "gu047c",
+    "en": "I told him I was busy.",
+    "marked": "I [told] him I _was_ busy.",
+    "ru": "Я сказал ему, что занят."
+   },
+   {
+    "label": "сделает",
+    "card": "gu047b",
+    "en": "He said he would help me.",
+    "marked": "He _said_ he _would help_ me.",
+    "ru": "Он сказал, что поможет мне."
+   },
+   {
+    "label": "завтра",
+    "card": "gu047e",
+    "en": "He said he'd do it the next day.",
+    "marked": "He _said_ he_'d do_ it the next day.",
+    "ru": "Он сказал, что сделает на следующий день."
+   }
+  ],
+  "trap": {
+   "text": "По-русски «сказала, что устала», по-английски was.",
+   "text_marked": "По-русски «сказала, что устала», по-английски was.",
+   "en": "She said she was tired.",
+   "marked": "She said she _was_ tired.",
+   "ru": "Она сказала, что устала."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu047.png"
+ },
  "cards": [
   {
    "id": "gu047a",
+   "kind": "card",
+   "topic": "gu047",
    "letter": "A",
    "title": "Пересказ: время на шаг назад",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "\"I'm tired.\" → She said she was tired.",
-     "ru": "«Я устала». → Она сказала, что устала."
+     "ru": "«Я устала». → Она сказала, что устала.",
+     "marked": "\"I_'m_ tired.\" → She _said_ she _was_ tired."
     },
     {
      "en": "\"I live in Miami.\" → He said he lived in Miami.",
-     "ru": "«Я живу в Майами». → Он сказал, что живёт в Майами."
+     "ru": "«Я живу в Майами». → Он сказал, что живёт в Майами.",
+     "marked": "\"I _live_ in Miami.\" → He _said_ he _lived_ in Miami."
     },
     {
      "en": "\"I don't know.\" → She said she didn't know.",
-     "ru": "«Я не знаю». → Она сказала, что не знает."
+     "ru": "«Я не знаю». → Она сказала, что не знает.",
+     "marked": "\"I _don't know_.\" → She _said_ she _didn't know_."
     }
    ],
    "note": "В русском время не меняем, в английском меняем.",
@@ -50,6 +100,8 @@
   },
   {
    "id": "gu047b",
+   "kind": "card",
+   "topic": "gu047",
    "letter": "B",
    "title": "Таблица сдвига",
    "level": "B1",
@@ -58,15 +110,18 @@
    "examples": [
     {
      "en": "\"I'll help you.\" → He said he would help me.",
-     "ru": "«Я тебе помогу». → Он сказал, что поможет мне."
+     "ru": "«Я тебе помогу». → Он сказал, что поможет мне.",
+     "marked": "\"I_'ll help_ you.\" → He _said_ he _would help_ me."
     },
     {
      "en": "\"I've lost my keys.\" → She said she had lost her keys.",
-     "ru": "«Я потеряла ключи». → Она сказала, что потеряла ключи."
+     "ru": "«Я потеряла ключи». → Она сказала, что потеряла ключи.",
+     "marked": "\"I_'ve lost_ my keys.\" → She _said_ she _had lost_ her keys."
     },
     {
      "en": "\"I can swim.\" → He said he could swim.",
-     "ru": "«Я умею плавать». → Он сказал, что умеет плавать."
+     "ru": "«Я умею плавать». → Он сказал, что умеет плавать.",
+     "marked": "\"I _can swim_.\" → He _said_ he _could swim_."
     }
    ],
    "note": null,
@@ -91,6 +146,8 @@
   },
   {
    "id": "gu047c",
+   "kind": "card",
+   "topic": "gu047",
    "letter": "C",
    "title": "that можно опустить",
    "level": "A2",
@@ -99,15 +156,18 @@
    "examples": [
     {
      "en": "She said she'd be late.",
-     "ru": "Она сказала, что опоздает."
+     "ru": "Она сказала, что опоздает.",
+     "marked": "She _said_ she_'d be_ late."
     },
     {
      "en": "I told him I was busy.",
-     "ru": "Я сказал ему, что занят."
+     "ru": "Я сказал ему, что занят.",
+     "marked": "I [told] him I _was_ busy."
     },
     {
      "en": "I thought you knew.",
-     "ru": "Я думал, ты знаешь."
+     "ru": "Я думал, ты знаешь.",
+     "marked": "I _thought_ you _knew_."
     }
    ],
    "note": null,
@@ -131,6 +191,8 @@
   },
   {
    "id": "gu047d",
+   "kind": "card",
+   "topic": "gu047",
    "letter": "D",
    "title": "Местоимения меняются по смыслу",
    "level": "A2",
@@ -139,15 +201,18 @@
    "examples": [
     {
      "en": "\"I love your dress.\" → She said she loved my dress.",
-     "ru": "«Мне нравится твоё платье». → Она сказала, что ей нравится моё платье."
+     "ru": "«Мне нравится твоё платье». → Она сказала, что ей нравится моё платье.",
+     "marked": "\"I _love_ your dress.\" → She _said_ she _loved_ my dress."
     },
     {
      "en": "\"We'll call you.\" → They said they'd call me.",
-     "ru": "«Мы вам позвоним». → Они сказали, что позвонят мне."
+     "ru": "«Мы вам позвоним». → Они сказали, что позвонят мне.",
+     "marked": "\"We_'ll call_ you.\" → They _said_ they_'d call_ me."
     },
     {
      "en": "\"Is this your bag?\" → He asked if it was my bag.",
-     "ru": "«Это твоя сумка?» → Он спросил, моя ли это сумка."
+     "ru": "«Это твоя сумка?» → Он спросил, моя ли это сумка.",
+     "marked": "\"_Is_ this your bag?\" → He _asked_ [if] it _was_ my bag."
     }
    ],
    "note": null,
@@ -163,6 +228,8 @@
   },
   {
    "id": "gu047e",
+   "kind": "card",
+   "topic": "gu047",
    "letter": "E",
    "title": "Слова времени и места",
    "level": "B1",
@@ -171,15 +238,18 @@
    "examples": [
     {
      "en": "\"I'll do it tomorrow.\" → He said he'd do it the next day.",
-     "ru": "«Сделаю завтра». → Он сказал, что сделает на следующий день."
+     "ru": "«Сделаю завтра». → Он сказал, что сделает на следующий день.",
+     "marked": "\"I_'ll do_ it tomorrow.\" → He _said_ he_'d do_ it the next day."
     },
     {
      "en": "\"I saw her yesterday.\" → She said she had seen her the day before.",
-     "ru": "«Я видела её вчера». → Она сказала, что видела её накануне."
+     "ru": "«Я видела её вчера». → Она сказала, что видела её накануне.",
+     "marked": "\"I _saw_ her yesterday.\" → She _said_ she _had seen_ her the day before."
     },
     {
      "en": "\"I like it here.\" → He said he liked it there.",
-     "ru": "«Мне здесь нравится». → Он сказал, что ему там нравится."
+     "ru": "«Мне здесь нравится». → Он сказал, что ему там нравится.",
+     "marked": "\"I _like_ it here.\" → He _said_ he _liked_ it there."
     }
    ],
    "note": null,

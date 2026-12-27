@@ -6,9 +6,56 @@
  "en": "must / have to",
  "section": "modals",
  "file": "04_modals/adv018_must_have_to.json",
+ "lesson": {
+  "id": "adv018",
+  "kind": "topic",
+  "title": "must и have (got) to",
+  "form": "must · have to · have got to",
+  "idea": "Не только «должен», но и «наверняка».",
+  "rows": [
+   {
+    "label": "я решил",
+    "card": "adv018a",
+    "en": "I must lose some weight.",
+    "marked": "I _must lose_ some weight.",
+    "ru": "Мне надо похудеть (я так решил)."
+   },
+   {
+    "label": "надо бы",
+    "card": "adv018c",
+    "en": "We must get together soon.",
+    "marked": "We _must get_ together soon.",
+    "ru": "Надо бы скоро встретиться."
+   },
+   {
+    "label": "наверняка",
+    "card": "adv018e",
+    "en": "There's got to be a way.",
+    "marked": "There_'s got to be_ a way.",
+    "ru": "Должен же быть какой-то способ."
+   },
+   {
+    "label": "упрёк",
+    "card": "adv018f",
+    "en": "Do you have to do that now?",
+    "marked": "_Do_ you _have to do_ that now?",
+    "ru": "Тебе обязательно это делать сейчас?"
+   }
+  ],
+  "trap": {
+   "text": "have to бывает и догадкой: You must have to get up early.",
+   "text_marked": "have to бывает и догадкой: You _must have to_ get up early.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv018.png"
+ },
  "cards": [
   {
    "id": "adv018a",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "A",
    "title": "must и have to: внутреннее и внешнее",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I must lose some weight.",
-     "ru": "Мне надо похудеть (я так решил)."
+     "ru": "Мне надо похудеть (я так решил).",
+     "marked": "I _must lose_ some weight."
     },
     {
      "en": "I have to lose weight — doctor's orders.",
-     "ru": "Мне надо похудеть — велел врач."
+     "ru": "Мне надо похудеть — велел врач.",
+     "marked": "I _have to lose_ weight — doctor's orders."
     },
     {
      "en": "I must remember to call him.",
-     "ru": "Надо не забыть ему позвонить."
+     "ru": "Надо не забыть ему позвонить.",
+     "marked": "I _must remember_ to call him."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv018b",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "B",
    "title": "must в письменных правилах",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Visitors must sign in at reception.",
-     "ru": "Посетители должны зарегистрироваться на ресепшене."
+     "ru": "Посетители должны зарегистрироваться на ресепшене.",
+     "marked": "Visitors _must sign_ in at reception."
     },
     {
      "en": "Dogs must be kept on a lead.",
-     "ru": "Собак нужно держать на поводке."
+     "ru": "Собак нужно держать на поводке.",
+     "marked": "Dogs _must be kept_ on a lead."
     },
     {
      "en": "Liquids must not exceed 100 ml.",
-     "ru": "Объём жидкостей не должен превышать 100 мл."
+     "ru": "Объём жидкостей не должен превышать 100 мл.",
+     "marked": "Liquids _must not exceed_ 100 ml."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv018c",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "C",
    "title": "must для сильной рекомендации",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "You must try the pancakes here.",
-     "ru": "Обязательно попробуй здесь блины."
+     "ru": "Обязательно попробуй здесь блины.",
+     "marked": "You _must try_ the pancakes here."
     },
     {
      "en": "We must get together soon.",
-     "ru": "Надо бы скоро встретиться."
+     "ru": "Надо бы скоро встретиться.",
+     "marked": "We _must get_ together soon."
     },
     {
      "en": "You must come and visit us.",
-     "ru": "Обязательно приезжай к нам в гости."
+     "ru": "Обязательно приезжай к нам в гости.",
+     "marked": "You _must come_ and _visit_ us."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv018d",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "D",
    "title": "must have to, must have had to: видимо, пришлось",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He must have had to work late.",
-     "ru": "Наверное, ему пришлось задержаться на работе."
+     "ru": "Наверное, ему пришлось задержаться на работе.",
+     "marked": "He _must have had to work_ late."
     },
     {
      "en": "You must have to get up early.",
-     "ru": "Тебе, наверное, приходится рано вставать."
+     "ru": "Тебе, наверное, приходится рано вставать.",
+     "marked": "You _must have to get_ up early."
     },
     {
      "en": "She must have had to leave suddenly.",
-     "ru": "Видимо, ей пришлось срочно уехать."
+     "ru": "Видимо, ей пришлось срочно уехать.",
+     "marked": "She _must have had to leave_ suddenly."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv018e",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "E",
    "title": "You've got to be kidding!: уверен на все сто",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "You've got to be kidding!",
-     "ru": "Ты, должно быть, шутишь!"
+     "ru": "Ты, должно быть, шутишь!",
+     "marked": "You_'ve got to be kidding_!"
     },
     {
      "en": "There's got to be a way.",
-     "ru": "Должен же быть какой-то способ."
+     "ru": "Должен же быть какой-то способ.",
+     "marked": "There_'s got to be_ a way."
     },
     {
      "en": "This has got to be a mistake.",
-     "ru": "Это наверняка ошибка."
+     "ru": "Это наверняка ошибка.",
+     "marked": "This _has got to be_ a mistake."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv018f",
+   "kind": "card",
+   "topic": "adv018",
    "letter": "F",
    "title": "Do you have to…?: упрёк",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Do you have to make so much noise?",
-     "ru": "Обязательно так шуметь?"
+     "ru": "Обязательно так шуметь?",
+     "marked": "_Do_ you _have to make_ so much noise?"
     },
     {
      "en": "Do you have to do that now?",
-     "ru": "Тебе обязательно это делать сейчас?"
+     "ru": "Тебе обязательно это делать сейчас?",
+     "marked": "_Do_ you _have to do_ that now?"
     },
     {
      "en": "Does he have to be so rude?",
-     "ru": "Ему непременно надо так хамить?"
+     "ru": "Ему непременно надо так хамить?",
+     "marked": "_Does_ he _have to be_ so rude?"
     }
    ],
    "note": null,

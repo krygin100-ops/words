@@ -6,9 +6,56 @@
  "en": "a / an / some",
  "section": "articles",
  "file": "10_articles_nouns/gu071_a_an_some.json",
+ "lesson": {
+  "id": "gu071",
+  "kind": "topic",
+  "title": "a / an и some",
+  "form": "a / an · some",
+  "idea": "a — один какой-то. some — несколько или немного.",
+  "rows": [
+   {
+    "label": "один",
+    "card": "gu071a",
+    "en": "I saw a dog.",
+    "marked": "I saw [a] dog.",
+    "ru": "Я видел собаку."
+   },
+   {
+    "label": "профессия",
+    "card": "gu071b",
+    "en": "My dad is a doctor.",
+    "marked": "My dad is [a] doctor.",
+    "ru": "Мой папа врач."
+   },
+   {
+    "label": "немного",
+    "card": "gu071d",
+    "en": "We need some bread.",
+    "marked": "We need [some] bread.",
+    "ru": "Нам нужен хлеб."
+   },
+   {
+    "label": "какой!",
+    "card": "gu071g",
+    "en": "What a pity!",
+    "marked": "What [a] pity!",
+    "ru": "Как жаль!"
+   }
+  ],
+  "trap": {
+   "text": "Профессия с a: не I'm teacher.",
+   "text_marked": "Профессия с a: не I'm teacher.",
+   "en": "I'm a teacher.",
+   "marked": "I'm [a] teacher.",
+   "ru": "Я учитель."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu071.png"
+ },
  "cards": [
   {
    "id": "gu071a",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "A",
    "title": "a / an: один из многих, впервые",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I saw a dog.",
-     "ru": "Я видел собаку."
+     "ru": "Я видел собаку.",
+     "marked": "I saw [a] dog."
     },
     {
      "en": "She's an engineer.",
-     "ru": "Она инженер."
+     "ru": "Она инженер.",
+     "marked": "She's [an] engineer."
     },
     {
      "en": "It's an hour away. / a university",
-     "ru": "Это в часе езды. / университет"
+     "ru": "Это в часе езды. / университет",
+     "marked": "It's [an] hour away. / [a] university"
     }
    ],
    "note": "an hour (h не читается), a university (звук «ю»).",
@@ -54,6 +104,8 @@
   },
   {
    "id": "gu071b",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "B",
    "title": "a / an с профессией",
    "level": "A1",
@@ -62,15 +114,18 @@
    "examples": [
     {
      "en": "My dad is a doctor.",
-     "ru": "Мой папа врач."
+     "ru": "Мой папа врач.",
+     "marked": "My dad is [a] doctor."
     },
     {
      "en": "I want to be an actor.",
-     "ru": "Я хочу быть актёром."
+     "ru": "Я хочу быть актёром.",
+     "marked": "I want to be [an] actor."
     },
     {
      "en": "She works as a teacher.",
-     "ru": "Она работает учителем."
+     "ru": "Она работает учителем.",
+     "marked": "She works as [a] teacher."
     }
    ],
    "note": null,
@@ -103,6 +158,8 @@
   },
   {
    "id": "gu071c",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "C",
    "title": "a / an: что это такое",
    "level": "A2",
@@ -111,15 +168,18 @@
    "examples": [
     {
      "en": "What's that? — It's a fridge.",
-     "ru": "Что это? — Холодильник."
+     "ru": "Что это? — Холодильник.",
+     "marked": "What's that? — It's [a] fridge."
     },
     {
      "en": "A dolphin is a mammal.",
-     "ru": "Дельфин — млекопитающее."
+     "ru": "Дельфин — млекопитающее.",
+     "marked": "[A] dolphin is [a] mammal."
     },
     {
      "en": "That's a great idea.",
-     "ru": "Отличная идея."
+     "ru": "Отличная идея.",
+     "marked": "That's [a] great idea."
     }
    ],
    "note": null,
@@ -143,6 +203,8 @@
   },
   {
    "id": "gu071d",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "D",
    "title": "some с мн. ч. и неисчисляемыми",
    "level": "A1",
@@ -151,15 +213,18 @@
    "examples": [
     {
      "en": "I bought some apples.",
-     "ru": "Я купил яблок."
+     "ru": "Я купил яблок.",
+     "marked": "I bought [some] apples."
     },
     {
      "en": "We need some bread.",
-     "ru": "Нам нужен хлеб."
+     "ru": "Нам нужен хлеб.",
+     "marked": "We need [some] bread."
     },
     {
      "en": "There are some people outside.",
-     "ru": "На улице какие-то люди."
+     "ru": "На улице какие-то люди.",
+     "marked": "There are [some] people outside."
     }
    ],
    "note": null,
@@ -183,6 +248,8 @@
   },
   {
    "id": "gu071e",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "E",
    "title": "Без some: в общем смысле",
    "level": "A2",
@@ -191,15 +258,18 @@
    "examples": [
     {
      "en": "I like apples.",
-     "ru": "Я люблю яблоки."
+     "ru": "Я люблю яблоки.",
+     "marked": "I like apples."
     },
     {
      "en": "Bread is cheap here.",
-     "ru": "Хлеб здесь дешёвый."
+     "ru": "Хлеб здесь дешёвый.",
+     "marked": "Bread is cheap here."
     },
     {
      "en": "Dogs are loyal.",
-     "ru": "Собаки преданные."
+     "ru": "Собаки преданные.",
+     "marked": "Dogs are loyal."
     }
    ],
    "note": null,
@@ -223,6 +293,8 @@
   },
   {
    "id": "gu071f",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "F",
    "title": "Во мн. ч. — без some, когда описываем",
    "level": "A2",
@@ -231,15 +303,18 @@
    "examples": [
     {
      "en": "That's a nice table. Those are nice chairs.",
-     "ru": "Это красивый стол. Это красивые стулья."
+     "ru": "Это красивый стол. Это красивые стулья.",
+     "marked": "That's [a] nice table. Those are nice chairs."
     },
     {
      "en": "They're doctors.",
-     "ru": "Они врачи."
+     "ru": "Они врачи.",
+     "marked": "They're doctors."
     },
     {
      "en": "What are those? — They're old coins.",
-     "ru": "Что это? — Старые монеты."
+     "ru": "Что это? — Старые монеты.",
+     "marked": "What are those? — They're old coins."
     }
    ],
    "note": null,
@@ -263,6 +338,8 @@
   },
   {
    "id": "gu071g",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "G",
    "title": "What a day!: восклицания",
    "level": "A2",
@@ -271,19 +348,23 @@
    "examples": [
     {
      "en": "What a beautiful day!",
-     "ru": "Какой прекрасный день!"
+     "ru": "Какой прекрасный день!",
+     "marked": "What [a] beautiful day!"
     },
     {
      "en": "What a pity!",
-     "ru": "Как жаль!"
+     "ru": "Как жаль!",
+     "marked": "What [a] pity!"
     },
     {
      "en": "What nice people!",
-     "ru": "Какие приятные люди!"
+     "ru": "Какие приятные люди!",
+     "marked": "What nice people!"
     },
     {
      "en": "What a mess!",
-     "ru": "Ну и бардак!"
+     "ru": "Ну и бардак!",
+     "marked": "What [a] mess!"
     }
    ],
    "note": "Перед одним прилагательным — How: How strange!",
@@ -311,6 +392,8 @@
   },
   {
    "id": "gu071h",
+   "kind": "card",
+   "topic": "gu071",
    "letter": "H",
    "title": "I have a headache: a с болячками и внешностью",
    "level": "A2",
@@ -319,15 +402,18 @@
    "examples": [
     {
      "en": "I have a headache.",
-     "ru": "У меня болит голова."
+     "ru": "У меня болит голова.",
+     "marked": "I have [a] headache."
     },
     {
      "en": "I think I'm getting a cold.",
-     "ru": "Кажется, я простужаюсь."
+     "ru": "Кажется, я простужаюсь.",
+     "marked": "I think I'm getting [a] cold."
     },
     {
      "en": "He has a big nose and blue eyes.",
-     "ru": "У него большой нос и голубые глаза."
+     "ru": "У него большой нос и голубые глаза.",
+     "marked": "He has [a] big nose and blue eyes."
     }
    ],
    "note": null,

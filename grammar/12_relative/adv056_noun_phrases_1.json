@@ -6,9 +6,49 @@
  "en": "adding information (1)",
  "section": "relative",
  "file": "12_relative/adv056_noun_phrases_1.json",
+ "lesson": {
+  "id": "adv056",
+  "kind": "topic",
+  "title": "Дополнительная информация к существительному (1)",
+  "form": "Tom, my neighbour, …",
+  "idea": "Второе название через запятую поясняет первое.",
+  "rows": [
+   {
+    "label": "кто это",
+    "card": "adv056a",
+    "en": "Tom, my neighbour, fixed my car.",
+    "marked": "Tom, my neighbour, fixed my car.",
+    "ru": "Том, мой сосед, починил мне машину."
+   },
+   {
+    "label": "имя без запят.",
+    "card": "adv056b",
+    "en": "My friend Jake is a pilot.",
+    "marked": "My friend Jake is a pilot.",
+    "ru": "Мой друг Джейк — пилот."
+   },
+   {
+    "label": "а именно",
+    "card": "adv056c",
+    "en": "Only one person can help, namely you.",
+    "marked": "Only one person can help, [namely] you.",
+    "ru": "Помочь может только один человек, а именно ты."
+   }
+  ],
+  "trap": {
+   "text": "i.e. — то есть. e.g. — например.",
+   "text_marked": "i.e. — то есть. e.g. — например.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv056.png"
+ },
  "cards": [
   {
    "id": "adv056a",
+   "kind": "card",
+   "topic": "adv056",
    "letter": "A",
    "title": "Приложение: Tom, my neighbour, …",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Tom, my neighbour, fixed my car.",
-     "ru": "Том, мой сосед, починил мне машину."
+     "ru": "Том, мой сосед, починил мне машину.",
+     "marked": "Tom, my neighbour, fixed my car."
     },
     {
      "en": "Paris, the capital of France, is beautiful.",
-     "ru": "Париж, столица Франции, прекрасен."
+     "ru": "Париж, столица Франции, прекрасен.",
+     "marked": "Paris, the capital of France, is beautiful."
     },
     {
      "en": "My boss, a very kind man, gave me a day off.",
-     "ru": "Мой начальник, очень добрый человек, дал мне выходной."
+     "ru": "Мой начальник, очень добрый человек, дал мне выходной.",
+     "marked": "My boss, a very kind man, gave me a day off."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv056b",
+   "kind": "card",
+   "topic": "adv056",
    "letter": "B",
    "title": "Без артикля перед известной должностью",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "We met the actor Tom Hanks.",
-     "ru": "Мы встретили актёра Тома Хэнкса."
+     "ru": "Мы встретили актёра Тома Хэнкса.",
+     "marked": "We met the actor Tom Hanks."
     },
     {
      "en": "The writer Stephen King lives in Maine.",
-     "ru": "Писатель Стивен Кинг живёт в Мэне."
+     "ru": "Писатель Стивен Кинг живёт в Мэне.",
+     "marked": "The writer Stephen King lives in Maine."
     },
     {
      "en": "My friend Jake is a pilot.",
-     "ru": "Мой друг Джейк — пилот."
+     "ru": "Мой друг Джейк — пилот.",
+     "marked": "My friend Jake is a pilot."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv056c",
+   "kind": "card",
+   "topic": "adv056",
    "letter": "C",
    "title": "namely, that is, i.e.",
    "level": "C1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "Only one person can help, namely you.",
-     "ru": "Помочь может только один человек, а именно ты."
+     "ru": "Помочь может только один человек, а именно ты.",
+     "marked": "Only one person can help, [namely] you."
     },
     {
      "en": "Use the side door, that is, the one by the car park.",
-     "ru": "Пользуйтесь боковой дверью, то есть той, что у парковки."
+     "ru": "Пользуйтесь боковой дверью, то есть той, что у парковки.",
+     "marked": "Use the side door, [that] is, the one by the car park."
     },
     {
      "en": "Bring ID, i.e. a passport or driving licence.",
-     "ru": "Возьмите удостоверение, то есть паспорт или права."
+     "ru": "Возьмите удостоверение, то есть паспорт или права.",
+     "marked": "Bring ID, i.e. a passport or _driving_ licence."
     }
    ],
    "note": null,

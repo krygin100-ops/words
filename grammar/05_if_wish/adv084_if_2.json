@@ -6,9 +6,56 @@
  "en": "if (2)",
  "section": "if",
  "file": "05_if_wish/adv084_if_2.json",
+ "lesson": {
+  "id": "adv084",
+  "kind": "topic",
+  "title": "if (2)",
+  "form": "Had I known · if it weren't for · if so",
+  "idea": "Условия без обычного if.",
+  "rows": [
+   {
+    "label": "знай я",
+    "card": "adv084a",
+    "en": "Had I known, I would have come.",
+    "marked": "_Had_ I _known_, I _would have come_.",
+    "ru": "Знай я заранее, я бы пришёл."
+   },
+   {
+    "label": "если бы не",
+    "card": "adv084b",
+    "en": "If it weren't for you, I'd be lost.",
+    "marked": "[If] it _weren't_ for you, I_'d be lost_.",
+    "ru": "Если бы не ты, я бы пропал."
+   },
+   {
+    "label": "если вдруг",
+    "card": "adv084c",
+    "en": "If you happen to be in town, call me.",
+    "marked": "[If] you _happen_ to be in town, _call_ me.",
+    "ru": "Если вдруг окажешься в городе, звони."
+   },
+   {
+    "label": "если да",
+    "card": "adv084d",
+    "en": "Are you free tonight? If so, let's meet.",
+    "marked": "_Are_ you free tonight? [If] so, _let_'s meet.",
+    "ru": "Ты свободен вечером? Если да, давай встретимся."
+   }
+  ],
+  "trap": {
+   "text": "Had I known — это If I had known, просто официально.",
+   "text_marked": "Had I known — это If I had known, просто официально.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv084.png"
+ },
  "cards": [
   {
    "id": "adv084a",
+   "kind": "card",
+   "topic": "adv084",
    "letter": "A",
    "title": "Инверсия без if: Had I known",
    "level": "C1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Had I known, I would have come.",
-     "ru": "Знай я заранее, я бы пришёл."
+     "ru": "Знай я заранее, я бы пришёл.",
+     "marked": "_Had_ I _known_, I _would have come_."
     },
     {
      "en": "Were I in your position, I'd resign.",
-     "ru": "Будь я на вашем месте, я бы ушёл в отставку."
+     "ru": "Будь я на вашем месте, я бы ушёл в отставку.",
+     "marked": "_Were_ I in your position, I_'d resign_."
     },
     {
      "en": "Should you need help, call us.",
-     "ru": "Если понадобится помощь, звоните."
+     "ru": "Если понадобится помощь, звоните.",
+     "marked": "_Should_ you _need_ help, _call_ us."
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "adv084b",
+   "kind": "card",
+   "topic": "adv084",
    "letter": "B",
    "title": "if it weren't for / if it hadn't been for",
    "level": "C1",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "If it weren't for you, I'd be lost.",
-     "ru": "Если бы не ты, я бы пропал."
+     "ru": "Если бы не ты, я бы пропал.",
+     "marked": "[If] it _weren't_ for you, I_'d be lost_."
     },
     {
      "en": "If it hadn't been for the rain, we'd have won.",
-     "ru": "Если бы не дождь, мы бы выиграли."
+     "ru": "Если бы не дождь, мы бы выиграли.",
+     "marked": "[If] it _hadn't been_ for the rain, we_'d have won_."
     },
     {
      "en": "But for his help, we would have failed.",
-     "ru": "Если бы не его помощь, мы бы провалились."
+     "ru": "Если бы не его помощь, мы бы провалились.",
+     "marked": "[But for] his help, we _would have failed_."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "adv084c",
+   "kind": "card",
+   "topic": "adv084",
    "letter": "C",
    "title": "if … happen to: если вдруг",
    "level": "B2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "If you happen to see my keys, let me know.",
-     "ru": "Если вдруг увидишь мои ключи, скажи."
+     "ru": "Если вдруг увидишь мои ключи, скажи.",
+     "marked": "[If] you _happen_ to see my keys, _let_ me know."
     },
     {
      "en": "If you happen to be in town, call me.",
-     "ru": "Если вдруг окажешься в городе, звони."
+     "ru": "Если вдруг окажешься в городе, звони.",
+     "marked": "[If] you _happen_ to be in town, _call_ me."
     },
     {
      "en": "If anyone should ask, I'm at lunch.",
-     "ru": "Если кто спросит, я на обеде."
+     "ru": "Если кто спросит, я на обеде.",
+     "marked": "[If] anyone _should ask_, I_'m_ at lunch."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "adv084d",
+   "kind": "card",
+   "topic": "adv084",
    "letter": "D",
    "title": "if not и if so",
    "level": "B2",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "Are you free tonight? If so, let's meet.",
-     "ru": "Ты свободен вечером? Если да, давай встретимся."
+     "ru": "Ты свободен вечером? Если да, давай встретимся.",
+     "marked": "_Are_ you free tonight? [If] so, _let_'s meet."
     },
     {
      "en": "Are you busy? If not, come over.",
-     "ru": "Ты занят? Если нет, приходи."
+     "ru": "Ты занят? Если нет, приходи.",
+     "marked": "_Are_ you busy? [If] not, _come_ over."
     },
     {
      "en": "Is it ready? If not, I'll wait.",
-     "ru": "Готово? Если нет, я подожду."
+     "ru": "Готово? Если нет, я подожду.",
+     "marked": "_Is_ it ready? [If] not, I_'ll wait_."
     }
    ],
    "note": null,

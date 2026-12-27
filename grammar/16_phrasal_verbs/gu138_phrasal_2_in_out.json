@@ -6,9 +6,56 @@
  "en": "phrasal verbs (2)",
  "section": "phrasal",
  "file": "16_phrasal_verbs/gu138_phrasal_2_in_out.json",
+ "lesson": {
+  "id": "gu138",
+  "kind": "topic",
+  "title": "Фразовые: in / out",
+  "form": "in: внутрь · out: наружу",
+  "idea": "in — внутрь, вступить, вписать. out — наружу, выйти.",
+  "rows": [
+   {
+    "label": "съехать",
+    "card": "gu138a",
+    "en": "She moved out last month.",
+    "marked": "She _moved_ [out] last month.",
+    "ru": "Она съехала в прошлом месяце."
+   },
+   {
+    "label": "вписать",
+    "card": "gu138c",
+    "en": "Fill in your name here.",
+    "marked": "_Fill_ [in] your name here.",
+    "ru": "Впишите сюда своё имя."
+   },
+   {
+    "label": "заселиться",
+    "card": "gu138d",
+    "en": "Checkout is at 11.",
+    "marked": "Checkout is at 11.",
+    "ru": "Выезд в 11."
+   },
+   {
+    "label": "отвертеться",
+    "card": "gu138g",
+    "en": "I can't get out of it now.",
+    "marked": "I can't _get_ [out] of it now.",
+    "ru": "Теперь уже не отвертеться."
+   }
+  ],
+  "trap": {
+   "text": "По буквам это не переводится, запоминай картинкой.",
+   "text_marked": "По буквам это не переводится, запоминай картинкой.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu138.png"
+ },
  "cards": [
   {
    "id": "gu138a",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "A",
    "title": "in / out: внутрь и наружу",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Come in, please.",
-     "ru": "Входите, пожалуйста."
+     "ru": "Входите, пожалуйста.",
+     "marked": "_Come_ [in], please."
     },
     {
      "en": "She moved out last month.",
-     "ru": "Она съехала в прошлом месяце."
+     "ru": "Она съехала в прошлом месяце.",
+     "marked": "She _moved_ [out] last month."
     },
     {
      "en": "Let's eat out tonight.",
-     "ru": "Давай поужинаем в ресторане."
+     "ru": "Давай поужинаем в ресторане.",
+     "marked": "Let's _eat_ [out] tonight."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu138b",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "B",
    "title": "drop in / call in: зайти",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Drop in any time.",
-     "ru": "Заходи в любое время."
+     "ru": "Заходи в любое время.",
+     "marked": "_Drop_ [in] any time."
     },
     {
      "en": "I'll stop by after work.",
-     "ru": "Загляну после работы."
+     "ru": "Загляну после работы.",
+     "marked": "I'll _stop_ [by after] work."
     },
     {
      "en": "She dropped by to say hi.",
-     "ru": "Она заглянула поздороваться."
+     "ru": "Она заглянула поздороваться.",
+     "marked": "She _dropped_ [by] to say hi."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu138c",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "C",
    "title": "fill in / fill out: заполнить",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Please fill out this form.",
-     "ru": "Пожалуйста, заполните эту форму."
+     "ru": "Пожалуйста, заполните эту форму.",
+     "marked": "Please _fill_ [out] this form."
     },
     {
      "en": "Fill in your name here.",
-     "ru": "Впишите сюда своё имя."
+     "ru": "Впишите сюда своё имя.",
+     "marked": "_Fill_ [in] your name here."
     },
     {
      "en": "I filled out the application.",
-     "ru": "Я заполнил заявку."
+     "ru": "Я заполнил заявку.",
+     "marked": "I _filled_ [out] the application."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu138d",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "D",
    "title": "check in / check out",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "We checked in at 3 p.m.",
-     "ru": "Мы заселились в 15:00."
+     "ru": "Мы заселились в 15:00.",
+     "marked": "We _checked_ [in at] 3 p.m."
     },
     {
      "en": "Checkout is at 11.",
-     "ru": "Выезд в 11."
+     "ru": "Выезд в 11.",
+     "marked": "Checkout is at 11."
     },
     {
      "en": "Check out this video!",
-     "ru": "Зацени это видео!"
+     "ru": "Зацени это видео!",
+     "marked": "_Check_ [out] this video!"
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu138e",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "E",
    "title": "give in, hand in: сдаться, сдать",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "She finally gave in and said yes.",
-     "ru": "Она наконец уступила и согласилась."
+     "ru": "Она наконец уступила и согласилась.",
+     "marked": "She finally _gave_ [in] and said yes."
     },
     {
      "en": "Hand in your homework on Monday.",
-     "ru": "Сдайте домашку в понедельник."
+     "ru": "Сдайте домашку в понедельник.",
+     "marked": "Hand [in] your homework [on] Monday."
     },
     {
      "en": "Don't give in to pressure.",
-     "ru": "Не поддавайся давлению."
+     "ru": "Не поддавайся давлению.",
+     "marked": "Don't _give_ [in to] pressure."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu138f",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "F",
    "title": "join in, drop out",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Can I join in?",
-     "ru": "Можно с вами?"
+     "ru": "Можно с вами?",
+     "marked": "Can I _join_ [in]?"
     },
     {
      "en": "He dropped out of college.",
-     "ru": "Он бросил колледж."
+     "ru": "Он бросил колледж.",
+     "marked": "He _dropped_ [out] of college."
     },
     {
      "en": "Two players dropped out of the race.",
-     "ru": "Два участника сошли с дистанции."
+     "ru": "Два участника сошли с дистанции.",
+     "marked": "Two players _dropped_ [out] of the race."
     }
    ],
    "note": null,
@@ -249,6 +324,8 @@
   },
   {
    "id": "gu138g",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "G",
    "title": "get out of: отвертеться",
    "level": "B1",
@@ -257,15 +334,18 @@
    "examples": [
     {
      "en": "I can't get out of it now.",
-     "ru": "Теперь уже не отвертеться."
+     "ru": "Теперь уже не отвертеться.",
+     "marked": "I can't _get_ [out] of it now."
     },
     {
      "en": "He always gets out of doing the dishes.",
-     "ru": "Он вечно увиливает от мытья посуды."
+     "ru": "Он вечно увиливает от мытья посуды.",
+     "marked": "He always _gets_ [out] of doing the dishes."
     },
     {
      "en": "Stop trying to get out of it.",
-     "ru": "Хватит пытаться увильнуть."
+     "ru": "Хватит пытаться увильнуть.",
+     "marked": "Stop trying to _get_ [out] of it."
     }
    ],
    "note": null,
@@ -289,6 +369,8 @@
   },
   {
    "id": "gu138h",
+   "kind": "card",
+   "topic": "gu138",
    "letter": "H",
    "title": "plug in, let in, lock out, be taken in",
    "level": "B1",
@@ -297,19 +379,23 @@
    "examples": [
     {
      "en": "Have you plugged it in?",
-     "ru": "Ты включил его в розетку?"
+     "ru": "Ты включил его в розетку?",
+     "marked": "Have you _plugged_ it [in]?"
     },
     {
      "en": "Let me in!",
-     "ru": "Впусти меня!"
+     "ru": "Впусти меня!",
+     "marked": "Let me in!"
     },
     {
      "en": "I've locked myself out.",
-     "ru": "Я захлопнул дверь и не могу войти."
+     "ru": "Я захлопнул дверь и не могу войти.",
+     "marked": "I've _locked_ myself [out]."
     },
     {
      "en": "Don't be taken in by him.",
-     "ru": "Не дай ему себя провести."
+     "ru": "Не дай ему себя провести.",
+     "marked": "Don't be _taken_ [in] by him."
     }
    ],
    "note": null,

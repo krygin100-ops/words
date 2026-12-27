@@ -6,9 +6,56 @@
  "en": "can / could / be able to",
  "section": "modals",
  "file": "04_modals/adv015_can_could_allowed.json",
+ "lesson": {
+  "id": "adv015",
+  "kind": "topic",
+  "title": "can, could, be able to, be allowed to",
+  "form": "can · could · be allowed to",
+  "idea": "can — ещё и «бывает», а не только «могу».",
+  "rows": [
+   {
+    "label": "бывает",
+    "card": "adv015a",
+    "en": "Children can be cruel.",
+    "marked": "Children _can be_ cruel.",
+    "ru": "Дети бывают жестокими."
+   },
+   {
+    "label": "бывало",
+    "card": "adv015b",
+    "en": "The trip could take days.",
+    "marked": "The trip _could take_ days.",
+    "ru": "Поездка порой занимала несколько дней."
+   },
+   {
+    "label": "разрешено",
+    "card": "adv015c",
+    "en": "Are we allowed to park here?",
+    "marked": "_Are_ we _allowed to park_ here?",
+    "ru": "Здесь можно парковаться?"
+   },
+   {
+    "label": "едва мог",
+    "card": "adv015f",
+    "en": "I could hardly believe it.",
+    "marked": "I _could_ hardly _believe_ it.",
+    "ru": "Я едва мог в это поверить."
+   }
+  ],
+  "trap": {
+   "text": "Разрешили один раз — не could: I was allowed to leave.",
+   "text_marked": "Разрешили один раз — не could: I _was allowed to_ leave.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv015.png"
+ },
  "cards": [
   {
    "id": "adv015a",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "A",
    "title": "can о том, как бывает иногда",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Winters here can be very cold.",
-     "ru": "Зимы здесь бывают очень холодными."
+     "ru": "Зимы здесь бывают очень холодными.",
+     "marked": "Winters here _can be_ very cold."
     },
     {
      "en": "He can be really rude sometimes.",
-     "ru": "Иногда он бывает очень грубым."
+     "ru": "Иногда он бывает очень грубым.",
+     "marked": "He _can be_ really rude sometimes."
     },
     {
      "en": "Children can be cruel.",
-     "ru": "Дети бывают жестокими."
+     "ru": "Дети бывают жестокими.",
+     "marked": "Children _can be_ cruel."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv015b",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "B",
    "title": "could о том, как бывало",
    "level": "B2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "My father could be very strict.",
-     "ru": "Отец бывал очень строгим."
+     "ru": "Отец бывал очень строгим.",
+     "marked": "My father _could be_ very strict."
     },
     {
      "en": "The trip could take days.",
-     "ru": "Поездка порой занимала несколько дней."
+     "ru": "Поездка порой занимала несколько дней.",
+     "marked": "The trip _could take_ days."
     },
     {
      "en": "She could be very funny when she wanted.",
-     "ru": "Она бывала очень смешной, когда хотела."
+     "ru": "Она бывала очень смешной, когда хотела.",
+     "marked": "She _could be_ very funny when she _wanted_."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv015c",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "C",
    "title": "be allowed to: разрешение по правилам",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "We weren't allowed to use phones at school.",
-     "ru": "В школе нам нельзя было пользоваться телефонами."
+     "ru": "В школе нам нельзя было пользоваться телефонами.",
+     "marked": "We _weren't allowed to use_ phones at school."
     },
     {
      "en": "Are we allowed to park here?",
-     "ru": "Здесь можно парковаться?"
+     "ru": "Здесь можно парковаться?",
+     "marked": "_Are_ we _allowed to park_ here?"
     },
     {
      "en": "You'll be allowed to leave after the test.",
-     "ru": "После теста вам разрешат уйти."
+     "ru": "После теста вам разрешат уйти.",
+     "marked": "You_'ll be allowed to leave_ after the test."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv015d",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "D",
    "title": "could: разрешение в прошлом вообще",
    "level": "B2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "As a kid I could stay up late on Fridays.",
-     "ru": "В детстве по пятницам мне разрешали ложиться поздно."
+     "ru": "В детстве по пятницам мне разрешали ложиться поздно.",
+     "marked": "As a kid I _could stay_ up late on Fridays."
     },
     {
      "en": "Yesterday I was allowed to leave early.",
-     "ru": "Вчера меня отпустили пораньше."
+     "ru": "Вчера меня отпустили пораньше.",
+     "marked": "Yesterday I _was allowed to leave_ early."
     },
     {
      "en": "We couldn't go out after dark.",
-     "ru": "Нам нельзя было выходить после темноты."
+     "ru": "Нам нельзя было выходить после темноты.",
+     "marked": "We _couldn't go_ out after dark."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv015e",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "E",
    "title": "could или can о возможности",
    "level": "C1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "Owning a car can be expensive.",
-     "ru": "Содержать машину бывает дорого."
+     "ru": "Содержать машину бывает дорого.",
+     "marked": "_Owning_ a car _can be_ expensive."
     },
     {
      "en": "It could be expensive if something goes wrong.",
-     "ru": "Может выйти дорого, если что-то сломается."
+     "ru": "Может выйти дорого, если что-то сломается.",
+     "marked": "It _could be_ expensive if something _goes_ wrong."
     },
     {
      "en": "There can't be many people who don't know him.",
-     "ru": "Вряд ли найдутся люди, которые его не знают."
+     "ru": "Вряд ли найдутся люди, которые его не знают.",
+     "marked": "There _can't be_ many people who _don't know_ him."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "adv015f",
+   "kind": "card",
+   "topic": "adv015",
    "letter": "F",
    "title": "could hardly, could almost",
    "level": "B2",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I could hardly believe it.",
-     "ru": "Я едва мог в это поверить."
+     "ru": "Я едва мог в это поверить.",
+     "marked": "I _could_ hardly _believe_ it."
     },
     {
      "en": "I could almost touch the ceiling.",
-     "ru": "Я почти доставал до потолка."
+     "ru": "Я почти доставал до потолка.",
+     "marked": "I _could_ almost _touch_ the ceiling."
     },
     {
      "en": "All I could think about was food.",
-     "ru": "Я мог думать только о еде."
+     "ru": "Я мог думать только о еде.",
+     "marked": "All I _could think_ about _was_ food."
     }
    ],
    "note": null,

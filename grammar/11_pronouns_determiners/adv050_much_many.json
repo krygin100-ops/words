@@ -6,9 +6,56 @@
  "en": "much / many",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv050_much_many.json",
+ "lesson": {
+  "id": "adv050",
+  "kind": "topic",
+  "title": "much, many, a lot of, lots of",
+  "form": "quite a few · far too much",
+  "idea": "Сколько это «много»: оттенки.",
+  "rows": [
+   {
+    "label": "так много",
+    "card": "adv050b",
+    "en": "There were so many people!",
+    "marked": "There were [so many] people!",
+    "ru": "Там было так много людей!"
+   },
+   {
+    "label": "немало",
+    "card": "adv050c",
+    "en": "Quite a few people came.",
+    "marked": "[Quite a few] people came.",
+    "ru": "Пришло довольно много людей."
+   },
+   {
+    "label": "всего пара",
+    "card": "adv050c",
+    "en": "Only a few tickets are left.",
+    "marked": "[Only a few] tickets are left.",
+    "ru": "Осталось всего несколько билетов."
+   },
+   {
+    "label": "чересчур",
+    "card": "adv050e",
+    "en": "I ate far too much.",
+    "marked": "I ate [far too much].",
+    "ru": "Я слишком переел."
+   }
+  ],
+  "trap": {
+   "text": "quite a few — это много, а не мало.",
+   "text_marked": "quite a few — это много, а не мало.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv050.png"
+ },
  "cards": [
   {
    "id": "adv050a",
+   "kind": "card",
+   "topic": "adv050",
    "letter": "A",
    "title": "much / many в утверждении: официально",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "Much has changed since then.",
-     "ru": "С тех пор многое изменилось."
+     "ru": "С тех пор многое изменилось.",
+     "marked": "[Much] has changed since then."
     },
     {
      "en": "Many believe it's true.",
-     "ru": "Многие считают, что это правда."
+     "ru": "Многие считают, что это правда.",
+     "marked": "[Many] believe it's true."
     },
     {
      "en": "I have a lot of work. (разговор)",
-     "ru": "У меня много работы."
+     "ru": "У меня много работы.",
+     "marked": "I have a lot of work. (разговор)"
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv050b",
+   "kind": "card",
+   "topic": "adv050",
    "letter": "B",
    "title": "too much / so many / as much",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "You eat too much sugar.",
-     "ru": "Ты ешь слишком много сахара."
+     "ru": "Ты ешь слишком много сахара.",
+     "marked": "You eat [too much] sugar."
     },
     {
      "en": "There were so many people!",
-     "ru": "Там было так много людей!"
+     "ru": "Там было так много людей!",
+     "marked": "There were [so many] people!"
     },
     {
      "en": "Take as much as you want.",
-     "ru": "Бери сколько хочешь."
+     "ru": "Бери сколько хочешь.",
+     "marked": "Take [as much] as you want."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv050c",
+   "kind": "card",
+   "topic": "adv050",
    "letter": "C",
    "title": "quite a few / not many",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "Quite a few people came.",
-     "ru": "Пришло довольно много людей."
+     "ru": "Пришло довольно много людей.",
+     "marked": "[Quite a few] people came."
     },
     {
      "en": "Only a few tickets are left.",
-     "ru": "Осталось всего несколько билетов."
+     "ru": "Осталось всего несколько билетов.",
+     "marked": "[Only a few] tickets are left."
     },
     {
      "en": "I've been there quite a few times.",
-     "ru": "Я был там много раз."
+     "ru": "Я был там много раз.",
+     "marked": "I've been there [quite a few] times."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv050d",
+   "kind": "card",
+   "topic": "adv050",
    "letter": "D",
    "title": "a great deal of / a good many / many a",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "It took a great deal of effort.",
-     "ru": "Это потребовало огромных усилий."
+     "ru": "Это потребовало огромных усилий.",
+     "marked": "It took [a great deal of] effort."
     },
     {
      "en": "A good many people agreed.",
-     "ru": "Довольно многие согласились."
+     "ru": "Довольно многие согласились.",
+     "marked": "[A good many] people agreed."
     },
     {
      "en": "Many a time I've wondered why.",
-     "ru": "Не раз я задавался вопросом почему."
+     "ru": "Не раз я задавался вопросом почему.",
+     "marked": "[Many a] time I've wondered why."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "adv050e",
+   "kind": "card",
+   "topic": "adv050",
    "letter": "E",
    "title": "far too many / far too much",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "There are far too many cars.",
-     "ru": "Машин слишком уж много."
+     "ru": "Машин слишком уж много.",
+     "marked": "There are [far too many] cars."
     },
     {
      "en": "You spend far too much time online.",
-     "ru": "Ты проводишь слишком много времени в интернете."
+     "ru": "Ты проводишь слишком много времени в интернете.",
+     "marked": "You spend [far too much] time online."
     },
     {
      "en": "I ate far too much.",
-     "ru": "Я слишком переел."
+     "ru": "Я слишком переел.",
+     "marked": "I ate [far too much]."
     }
    ],
    "note": null,

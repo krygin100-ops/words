@@ -6,9 +6,56 @@
  "en": "countable / uncountable (1)",
  "section": "articles",
  "file": "10_articles_nouns/gu069_countable_1.json",
+ "lesson": {
+  "id": "gu069",
+  "kind": "topic",
+  "title": "Исчисляемые и неисчисляемые (1)",
+  "form": "a car, two cars · water, money",
+  "idea": "Можно посчитать штуками? Тогда a и -s. Нельзя — ни того ни другого.",
+  "rows": [
+   {
+    "label": "штуки",
+    "card": "gu069a",
+    "en": "I have a car.",
+    "marked": "I have [a] car.",
+    "ru": "У меня есть машина."
+   },
+   {
+    "label": "не штуки",
+    "card": "gu069b",
+    "en": "I need some water.",
+    "marked": "I need [some] water.",
+    "ru": "Мне нужно немного воды."
+   },
+   {
+    "label": "порции",
+    "card": "gu069c",
+    "en": "Can I have a glass of water?",
+    "marked": "Can I have [a] glass of water?",
+    "ru": "Можно стакан воды?"
+   },
+   {
+    "label": "глагол is",
+    "card": "gu069d",
+    "en": "Your hair looks great.",
+    "marked": "Your hair looks great.",
+    "ru": "Твои волосы отлично выглядят."
+   }
+  ],
+  "trap": {
+   "text": "Один предмет не бывает голым: ✗ I have car.",
+   "text_marked": "Один предмет не бывает голым: ✗ I have car.",
+   "en": "I have a car.",
+   "marked": "I have [a] car.",
+   "ru": "У меня есть машина."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu069.png"
+ },
  "cards": [
   {
    "id": "gu069a",
+   "kind": "card",
+   "topic": "gu069",
    "letter": "A",
    "title": "Исчисляемые: можно посчитать",
    "level": "A1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I have a car.",
-     "ru": "У меня есть машина."
+     "ru": "У меня есть машина.",
+     "marked": "I have [a] car."
     },
     {
      "en": "She bought three apples.",
-     "ru": "Она купила три яблока."
+     "ru": "Она купила три яблока.",
+     "marked": "She bought [three] apples."
     },
     {
      "en": "Is there a bank near here?",
-     "ru": "Здесь есть поблизости банк?"
+     "ru": "Здесь есть поблизости банк?",
+     "marked": "Is there [a] bank near here?"
     }
    ],
    "note": "Ошибка: I have car. Нельзя ед. ч. исчисляемого без a / the / my…",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu069b",
+   "kind": "card",
+   "topic": "gu069",
    "letter": "B",
    "title": "Неисчисляемые: нельзя посчитать",
    "level": "A1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I need some water.",
-     "ru": "Мне нужно немного воды."
+     "ru": "Мне нужно немного воды.",
+     "marked": "I need [some] water."
     },
     {
      "en": "Money isn't everything.",
-     "ru": "Деньги — не главное."
+     "ru": "Деньги — не главное.",
+     "marked": "Money isn't everything."
     },
     {
      "en": "Can you give me some advice?",
-     "ru": "Можешь дать мне совет?"
+     "ru": "Можешь дать мне совет?",
+     "marked": "Can you give me [some] advice?"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu069c",
+   "kind": "card",
+   "topic": "gu069",
    "letter": "C",
    "title": "Как посчитать неисчисляемое",
    "level": "A2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "Can I have a glass of water?",
-     "ru": "Можно стакан воды?"
+     "ru": "Можно стакан воды?",
+     "marked": "Can I have [a] glass of water?"
     },
     {
      "en": "She gave me a piece of advice.",
-     "ru": "Она дала мне один совет."
+     "ru": "Она дала мне один совет.",
+     "marked": "She gave me [a] piece of advice."
     },
     {
      "en": "I bought two loaves of bread.",
-     "ru": "Я купил две буханки хлеба."
+     "ru": "Я купил две буханки хлеба.",
+     "marked": "I bought [two] loaves of bread."
     }
    ],
    "note": null,
@@ -147,6 +207,8 @@
   },
   {
    "id": "gu069d",
+   "kind": "card",
+   "topic": "gu069",
    "letter": "D",
    "title": "Глагол с неисчисляемым — в ед. ч.",
    "level": "A2",
@@ -155,15 +217,18 @@
    "examples": [
     {
      "en": "The information is wrong.",
-     "ru": "Информация неверна."
+     "ru": "Информация неверна.",
+     "marked": "[The] information is wrong."
     },
     {
      "en": "Your hair looks great.",
-     "ru": "Твои волосы отлично выглядят."
+     "ru": "Твои волосы отлично выглядят.",
+     "marked": "Your hair looks great."
     },
     {
      "en": "The news was shocking.",
-     "ru": "Новость была шокирующей."
+     "ru": "Новость была шокирующей.",
+     "marked": "[The] news was shocking."
     }
    ],
    "note": "news, hair, money — ед. ч., хотя в русском «деньги», «волосы» — мн.",

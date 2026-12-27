@@ -6,9 +6,56 @@
  "en": "verb + object + to",
  "section": "verbforms",
  "file": "09_ing_to/gu055_verb_object_to.json",
+ "lesson": {
+  "id": "gu055",
+  "kind": "topic",
+  "title": "Глагол + кто-то + to …",
+  "form": "want him to do · let him do",
+  "idea": "«Чтобы он сделал»: человек и to. После let и make — без to.",
+  "rows": [
+   {
+    "label": "хочу, чтобы",
+    "card": "gu055a",
+    "en": "I want you to help me.",
+    "marked": "I want you _to help_ me.",
+    "ru": "Я хочу, чтобы ты мне помог."
+   },
+   {
+    "label": "велела",
+    "card": "gu055b",
+    "en": "She told me to wait.",
+    "marked": "She told me _to wait_.",
+    "ru": "Она велела мне подождать."
+   },
+   {
+    "label": "давай я",
+    "card": "gu055c",
+    "en": "Let me help you.",
+    "marked": "[Let] me _help_ you.",
+    "ru": "Давай я помогу."
+   },
+   {
+    "label": "уговорил",
+    "card": "gu055e",
+    "en": "I got him to fix my car.",
+    "marked": "I got him _to fix_ my car.",
+    "ru": "Я уговорил его починить мне машину."
+   }
+  ],
+  "trap": {
+   "text": "✗ I want that you help.",
+   "text_marked": "✗ I want that you help.",
+   "en": "I want you to help.",
+   "marked": "I want [you] _to help_.",
+   "ru": "Хочу, чтобы ты помог."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu055.png"
+ },
  "cards": [
   {
    "id": "gu055a",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "A",
    "title": "want somebody to do",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I want you to help me.",
-     "ru": "Я хочу, чтобы ты мне помог."
+     "ru": "Я хочу, чтобы ты мне помог.",
+     "marked": "I want you _to help_ me."
     },
     {
      "en": "She'd like us to come early.",
-     "ru": "Она хочет, чтобы мы пришли пораньше."
+     "ru": "Она хочет, чтобы мы пришли пораньше.",
+     "marked": "She'd like us _to come_ early."
     },
     {
      "en": "I didn't expect him to win.",
-     "ru": "Я не ожидал, что он выиграет."
+     "ru": "Я не ожидал, что он выиграет.",
+     "marked": "I didn't expect him _to win_."
     }
    ],
    "note": "Ошибка: I want that you help me.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu055b",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "B",
    "title": "tell / ask / advise somebody to",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "She told me to wait.",
-     "ru": "Она велела мне подождать."
+     "ru": "Она велела мне подождать.",
+     "marked": "She told me _to wait_."
     },
     {
      "en": "I advised him to see a doctor.",
-     "ru": "Я посоветовал ему сходить к врачу."
+     "ru": "Я посоветовал ему сходить к врачу.",
+     "marked": "I advised him _to see_ a doctor."
     },
     {
      "en": "Remind me to buy bread.",
-     "ru": "Напомни мне купить хлеб."
+     "ru": "Напомни мне купить хлеб.",
+     "marked": "Remind me _to buy_ bread."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu055c",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "C",
    "title": "make / let: без to",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "My mom made me clean my room.",
-     "ru": "Мама заставила меня убрать комнату."
+     "ru": "Мама заставила меня убрать комнату.",
+     "marked": "My mom [made] me _clean_ my room."
     },
     {
      "en": "Let me help you.",
-     "ru": "Давай я помогу."
+     "ru": "Давай я помогу.",
+     "marked": "[Let] me _help_ you."
     },
     {
      "en": "They didn't let us go in.",
-     "ru": "Нас не пустили внутрь."
+     "ru": "Нас не пустили внутрь.",
+     "marked": "They didn't [let] us go in."
     }
    ],
    "note": "Ошибка: She made me to clean. They let us to go.",
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu055d",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "D",
    "title": "help somebody (to) do",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Can you help me carry this?",
-     "ru": "Поможешь мне это донести?"
+     "ru": "Поможешь мне это донести?",
+     "marked": "Can you help me carry this?"
     },
     {
      "en": "She helped me (to) find a job.",
-     "ru": "Она помогла мне найти работу."
+     "ru": "Она помогла мне найти работу.",
+     "marked": "She helped me (to) find a job."
     },
     {
      "en": "This will help you relax.",
-     "ru": "Это поможет тебе расслабиться."
+     "ru": "Это поможет тебе расслабиться.",
+     "marked": "This will help you relax."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu055e",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "E",
    "title": "allow / force / get somebody to",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "They don't allow people to smoke here.",
-     "ru": "Здесь не разрешают курить."
+     "ru": "Здесь не разрешают курить.",
+     "marked": "They don't allow people _to smoke_ here."
     },
     {
      "en": "I got him to fix my car.",
-     "ru": "Я уговорил его починить мне машину."
+     "ru": "Я уговорил его починить мне машину.",
+     "marked": "I got him _to fix_ my car."
     },
     {
      "en": "She was forced to resign.",
-     "ru": "Её вынудили уйти в отставку."
+     "ru": "Её вынудили уйти в отставку.",
+     "marked": "She was forced _to resign_."
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu055f",
+   "kind": "card",
+   "topic": "gu055",
    "letter": "F",
    "title": "advise / allow: -ing или кто-то + to",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "I wouldn't advise going alone.",
-     "ru": "Не советую идти одному."
+     "ru": "Не советую идти одному.",
+     "marked": "I wouldn't advise _going_ alone."
     },
     {
      "en": "I wouldn't advise you to go alone.",
-     "ru": "Не советую тебе идти одному."
+     "ru": "Не советую тебе идти одному.",
+     "marked": "I wouldn't advise you _to go_ alone."
     },
     {
      "en": "They don't allow smoking. / They don't allow people to smoke.",
-     "ru": "Курить не разрешается."
+     "ru": "Курить не разрешается.",
+     "marked": "They don't allow smoking. / They don't allow people _to smoke_."
     }
    ],
    "note": null,

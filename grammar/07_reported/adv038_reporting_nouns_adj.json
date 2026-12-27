@@ -6,9 +6,49 @@
  "en": "reporting with nouns / adjectives",
  "section": "reported",
  "file": "07_reported/adv038_reporting_nouns_adj.json",
+ "lesson": {
+  "id": "adv038",
+  "kind": "topic",
+  "title": "Пересказ через существительные и прилагательные",
+  "form": "the idea that · a promise to · sure that",
+  "idea": "Мысль можно пересказать существительным или прилагательным.",
+  "rows": [
+   {
+    "label": "идея, что",
+    "card": "adv038a",
+    "en": "I like the idea that we could work from home.",
+    "marked": "I _like_ the idea [that] we _could work_ from home.",
+    "ru": "Мне нравится идея, что можно работать из дома."
+   },
+   {
+    "label": "обещание",
+    "card": "adv038b",
+    "en": "He made a promise to call.",
+    "marked": "He _made_ a promise _to call_.",
+    "ru": "Он пообещал позвонить."
+   },
+   {
+    "label": "не уверен",
+    "card": "adv038c",
+    "en": "I'm not sure whether she'll come.",
+    "marked": "I_'m not sure_ [whether] she_'ll come_.",
+    "ru": "Не уверен, придёт ли она."
+   }
+  ],
+  "trap": {
+   "text": "После существительного that не выбрасываем: the news that he left.",
+   "text_marked": "После существительного that не выбрасываем: the news [that] he left.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv038.png"
+ },
  "cards": [
   {
    "id": "adv038a",
+   "kind": "card",
+   "topic": "adv038",
    "letter": "A",
    "title": "Существительное + that: the idea that…",
    "level": "C1",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "The news that he'd resigned surprised everyone.",
-     "ru": "Новость о том, что он ушёл в отставку, всех удивила."
+     "ru": "Новость о том, что он ушёл в отставку, всех удивила.",
+     "marked": "The news [that] he_'d resigned_ surprised everyone."
     },
     {
      "en": "I like the idea that we could work from home.",
-     "ru": "Мне нравится идея, что можно работать из дома."
+     "ru": "Мне нравится идея, что можно работать из дома.",
+     "marked": "I _like_ the idea [that] we _could work_ from home."
     },
     {
      "en": "There's a rumour that the shop is closing.",
-     "ru": "Ходит слух, что магазин закрывается."
+     "ru": "Ходит слух, что магазин закрывается.",
+     "marked": "There_'s_ a rumour [that] the shop _is closing_."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv038b",
+   "kind": "card",
+   "topic": "adv038",
    "letter": "B",
    "title": "Существительное + to V: a promise to…",
    "level": "C1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "Her decision to quit shocked us.",
-     "ru": "Её решение уволиться нас потрясло."
+     "ru": "Её решение уволиться нас потрясло.",
+     "marked": "Her decision _to quit_ shocked us."
     },
     {
      "en": "He made a promise to call.",
-     "ru": "Он пообещал позвонить."
+     "ru": "Он пообещал позвонить.",
+     "marked": "He _made_ a promise _to call_."
     },
     {
      "en": "Thanks for the offer to help.",
-     "ru": "Спасибо за предложение помочь."
+     "ru": "Спасибо за предложение помочь.",
+     "marked": "Thanks for the offer _to help_."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv038c",
+   "kind": "card",
+   "topic": "adv038",
    "letter": "C",
    "title": "Прилагательное + that / wh-",
    "level": "C1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "I'm aware that it's late.",
-     "ru": "Я понимаю, что уже поздно."
+     "ru": "Я понимаю, что уже поздно.",
+     "marked": "I_'m_ aware [that] it_'s_ late."
     },
     {
      "en": "I'm not sure whether she'll come.",
-     "ru": "Не уверен, придёт ли она."
+     "ru": "Не уверен, придёт ли она.",
+     "marked": "I_'m not sure_ [whether] she_'ll come_."
     },
     {
      "en": "He was doubtful whether it would work.",
-     "ru": "Он сомневался, сработает ли это."
+     "ru": "Он сомневался, сработает ли это.",
+     "marked": "He _was_ doubtful [whether] it _would work_."
     }
    ],
    "note": null,

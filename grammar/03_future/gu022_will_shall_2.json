@@ -6,9 +6,56 @@
  "en": "will / shall (2)",
  "section": "future",
  "file": "03_future/gu022_will_shall_2.json",
+ "lesson": {
+  "id": "gu022",
+  "kind": "topic",
+  "title": "will: прогноз и мнение о будущем",
+  "form": "will + глагол",
+  "idea": "Думаю, что так будет. Это мнение, а не план.",
+  "rows": [
+   {
+    "label": "прогноз",
+    "card": "gu022a",
+    "en": "You'll love this place.",
+    "marked": "You_'ll love_ this place.",
+    "ru": "Тебе понравится это место."
+   },
+   {
+    "label": "не думаю",
+    "card": "gu022b",
+    "en": "I don't think he'll come.",
+    "marked": "I _don't think_ he_'ll come_.",
+    "ru": "Не думаю, что он придёт."
+   },
+   {
+    "label": "так будет",
+    "card": "gu022c",
+    "en": "It'll be dark soon.",
+    "marked": "It_'ll be_ dark [soon].",
+    "ru": "Скоро стемнеет."
+   },
+   {
+    "label": "наверняка",
+    "card": "gu022f",
+    "en": "That'll be the pizza guy.",
+    "marked": "That_'ll be_ the pizza guy.",
+    "ru": "Это, наверное, разносчик пиццы."
+   }
+  ],
+  "trap": {
+   "text": "Отрицание ставим к think.",
+   "text_marked": "Отрицание ставим к think.",
+   "en": "I don't think he'll come.",
+   "marked": "I _don't think_ he_'ll come_.",
+   "ru": "Не думаю, что он придёт."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu022.png"
+ },
  "cards": [
   {
    "id": "gu022a",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "A",
    "title": "will: прогноз и мнение",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I think it'll be a great party.",
-     "ru": "Думаю, вечеринка будет классной."
+     "ru": "Думаю, вечеринка будет классной.",
+     "marked": "I _think_ it_'ll be_ a great party."
     },
     {
      "en": "You'll love this place.",
-     "ru": "Тебе понравится это место."
+     "ru": "Тебе понравится это место.",
+     "marked": "You_'ll love_ this place."
     },
     {
      "en": "I'm sure she'll pass the exam.",
-     "ru": "Уверен, она сдаст экзамен."
+     "ru": "Уверен, она сдаст экзамен.",
+     "marked": "I_'m sure_ she_'ll pass_ the exam."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu022b",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "B",
    "title": "I don't think … will",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I don't think he'll come.",
-     "ru": "Не думаю, что он придёт."
+     "ru": "Не думаю, что он придёт.",
+     "marked": "I _don't think_ he_'ll come_."
     },
     {
      "en": "I don't think it'll rain.",
-     "ru": "Не думаю, что пойдёт дождь."
+     "ru": "Не думаю, что пойдёт дождь.",
+     "marked": "I _don't think_ it_'ll rain_."
     },
     {
      "en": "I don't think you'll need a coat.",
-     "ru": "Не думаю, что тебе понадобится пальто."
+     "ru": "Не думаю, что тебе понадобится пальто.",
+     "marked": "I _don't think_ you_'ll need_ a coat."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu022c",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "C",
    "title": "will о фактах будущего",
    "level": "A2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I'll be thirty next year.",
-     "ru": "В следующем году мне будет тридцать."
+     "ru": "В следующем году мне будет тридцать.",
+     "marked": "I_'ll be_ thirty [next year]."
     },
     {
      "en": "The sun will set at 8:40.",
-     "ru": "Солнце сядет в 8:40."
+     "ru": "Солнце сядет в 8:40.",
+     "marked": "The sun _will set_ [at 8:40]."
     },
     {
      "en": "It'll be dark soon.",
-     "ru": "Скоро стемнеет."
+     "ru": "Скоро стемнеет.",
+     "marked": "It_'ll be_ dark [soon]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu022d",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "D",
    "title": "Место probably",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "He'll probably be late.",
-     "ru": "Он, наверное, опоздает."
+     "ru": "Он, наверное, опоздает.",
+     "marked": "He_'ll_ probably _be_ late."
     },
     {
      "en": "She probably won't call.",
-     "ru": "Она, скорее всего, не позвонит."
+     "ru": "Она, скорее всего, не позвонит.",
+     "marked": "She probably _won't call_."
     },
     {
      "en": "It'll probably be cheaper online.",
-     "ru": "В интернете, наверное, будет дешевле."
+     "ru": "В интернете, наверное, будет дешевле.",
+     "marked": "It_'ll_ probably _be_ cheaper online."
     }
    ],
    "note": null,
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu022e",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "E",
    "title": "I shall / we shall",
    "level": "B2",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "I shall be late tonight.",
-     "ru": "Я сегодня задержусь."
+     "ru": "Я сегодня задержусь.",
+     "marked": "I _shall be_ late [tonight]."
     },
     {
      "en": "We shall see.",
-     "ru": "Посмотрим."
+     "ru": "Посмотрим.",
+     "marked": "We _shall see_."
     },
     {
      "en": "I'll call you tomorrow. (обычно в США)",
-     "ru": "Позвоню тебе завтра."
+     "ru": "Позвоню тебе завтра.",
+     "marked": "I_'ll call_ you [tomorrow]. (обычно в США)"
     }
    ],
    "note": null,
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu022f",
+   "kind": "card",
+   "topic": "gu022",
    "letter": "F",
    "title": "will о настоящем: наверное сейчас",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "Don't call her now — she'll be at work.",
-     "ru": "Не звони ей сейчас — она, наверное, на работе."
+     "ru": "Не звони ей сейчас — она, наверное, на работе.",
+     "marked": "Don't call her [now] — she_'ll be_ at work."
     },
     {
      "en": "That'll be the pizza guy.",
-     "ru": "Это, наверное, разносчик пиццы."
+     "ru": "Это, наверное, разносчик пиццы.",
+     "marked": "That_'ll be_ the pizza guy."
     },
     {
      "en": "You'll be hungry after the trip.",
-     "ru": "Ты, наверное, проголодался после поездки."
+     "ru": "Ты, наверное, проголодался после поездки.",
+     "marked": "You_'ll be_ hungry [after] the trip."
     }
    ],
    "note": null,

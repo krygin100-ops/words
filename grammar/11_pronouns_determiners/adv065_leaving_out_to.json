@@ -6,9 +6,49 @@
  "en": "leaving out to-infinitives",
  "section": "determiners",
  "file": "11_pronouns_determiners/adv065_leaving_out_to.json",
+ "lesson": {
+  "id": "adv065",
+  "kind": "topic",
+  "title": "to вместо глагола",
+  "form": "I'd love to · I used to",
+  "idea": "От второго глагола остаётся только to.",
+  "rows": [
+   {
+    "label": "с радостью",
+    "card": "adv065a",
+    "en": "Do you want to come? — I'd love to.",
+    "marked": "Do you want to come? — I'd love [to].",
+    "ru": "Хочешь пойти? — С удовольствием."
+   },
+   {
+    "label": "раньше",
+    "card": "adv065c",
+    "en": "Do you smoke? — I used to.",
+    "marked": "Do you smoke? — I used [to].",
+    "ru": "Ты куришь? — Раньше курил."
+   },
+   {
+    "label": "если хочешь",
+    "card": "adv065b",
+    "en": "Come over if you like.",
+    "marked": "Come over if you like.",
+    "ru": "Заходи, если хочешь."
+   }
+  ],
+  "trap": {
+   "text": "to на конце терять нельзя: не I'd love.",
+   "text_marked": "to на конце терять нельзя: не I'd love.",
+   "en": "I'd love to.",
+   "marked": "I'd love [to].",
+   "ru": "С удовольствием."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv065.png"
+ },
  "cards": [
   {
    "id": "adv065a",
+   "kind": "card",
+   "topic": "adv065",
    "letter": "A",
    "title": "to вместо глагола",
    "level": "B2",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Do you want to come? — I'd love to.",
-     "ru": "Хочешь пойти? — С удовольствием."
+     "ru": "Хочешь пойти? — С удовольствием.",
+     "marked": "Do you want to come? — I'd love [to]."
     },
     {
      "en": "I meant to call, but I forgot to.",
-     "ru": "Я собирался позвонить, но забыл."
+     "ru": "Я собирался позвонить, но забыл.",
+     "marked": "I meant to call, but I forgot [to]."
     },
     {
      "en": "You don't have to if you don't want to.",
-     "ru": "Не обязательно, если не хочешь."
+     "ru": "Не обязательно, если не хочешь.",
+     "marked": "You don't have to if you don't want to."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "adv065b",
+   "kind": "card",
+   "topic": "adv065",
    "letter": "B",
    "title": "Без to после like, want в придаточных",
    "level": "B2",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "Come over if you like.",
-     "ru": "Заходи, если хочешь."
+     "ru": "Заходи, если хочешь.",
+     "marked": "Come over if you like."
     },
     {
      "en": "Do it however you want.",
-     "ru": "Делай как хочешь."
+     "ru": "Делай как хочешь.",
+     "marked": "Do it however you want."
     },
     {
      "en": "Stay as long as you like.",
-     "ru": "Оставайся сколько угодно."
+     "ru": "Оставайся сколько угодно.",
+     "marked": "Stay as long as you like."
     }
    ],
    "note": null,
@@ -89,6 +137,8 @@
   },
   {
    "id": "adv065c",
+   "kind": "card",
+   "topic": "adv065",
    "letter": "C",
    "title": "Не опускаем to после глаголов типа be able, used",
    "level": "B2",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "Do you smoke? — I used to.",
-     "ru": "Ты куришь? — Раньше курил."
+     "ru": "Ты куришь? — Раньше курил.",
+     "marked": "Do you smoke? — I used [to]."
     },
     {
      "en": "I'd help, but I'm not able to.",
-     "ru": "Я бы помог, но не могу."
+     "ru": "Я бы помог, но не могу.",
+     "marked": "I'd help, but I'm not able to."
     },
     {
      "en": "She wanted to come, but she wasn't allowed to.",
-     "ru": "Она хотела прийти, но ей не разрешили."
+     "ru": "Она хотела прийти, но ей не разрешили.",
+     "marked": "She wanted to come, but she wasn't allowed to."
     }
    ],
    "note": null,

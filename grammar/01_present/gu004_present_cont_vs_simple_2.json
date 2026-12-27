@@ -6,9 +6,56 @@
  "en": "I am doing / I do (2)",
  "section": "present",
  "file": "01_present/gu004_present_cont_vs_simple_2.json",
+ "lesson": {
+  "id": "gu004",
+  "kind": "topic",
+  "title": "Глаголы состояния и другие тонкости",
+  "form": "know, want, like, need: без -ing",
+  "idea": "Это состояния, а не действия. Их не «делают», поэтому Simple даже про сейчас.",
+  "rows": [
+   {
+    "label": "состояние",
+    "card": "gu004a",
+    "en": "I don't understand this word.",
+    "marked": "I _don't understand_ this word.",
+    "ru": "Я не понимаю это слово."
+   },
+   {
+    "label": "процесс",
+    "card": "gu004b",
+    "en": "What are you thinking about?",
+    "marked": "What _are_ you _thinking_ about?",
+    "ru": "О чём ты думаешь?"
+   },
+   {
+    "label": "have: действие",
+    "card": "gu004d",
+    "en": "Are you having a good time?",
+    "marked": "_Are_ you _having_ a good time?",
+    "ru": "Хорошо проводишь время?"
+   },
+   {
+    "label": "ведёт себя",
+    "card": "gu004e",
+    "en": "You're being very quiet today.",
+    "marked": "You_'re being_ very quiet [today].",
+    "ru": "Ты сегодня какой-то тихий."
+   }
+  ],
+  "trap": {
+   "text": "✗ I'm knowing, ✗ It's depending.",
+   "text_marked": "✗ I'm knowing, ✗ It's depending.",
+   "en": "It depends.",
+   "marked": "It _depends_.",
+   "ru": "Зависит от обстоятельств."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu004.png"
+ },
  "cards": [
   {
    "id": "gu004a",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "A",
    "title": "Глаголы состояния не ставим в Continuous",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I don't understand this word.",
-     "ru": "Я не понимаю это слово."
+     "ru": "Я не понимаю это слово.",
+     "marked": "I _don't understand_ this word."
     },
     {
      "en": "Do you know where she is?",
-     "ru": "Ты знаешь, где она?"
+     "ru": "Ты знаешь, где она?",
+     "marked": "_Do_ you _know_ where she _is_?"
     },
     {
      "en": "This bag belongs to me.",
-     "ru": "Эта сумка принадлежит мне."
+     "ru": "Эта сумка принадлежит мне.",
+     "marked": "This bag _belongs_ to me."
     }
    ],
    "note": "Ошибка: I'm knowing / I'm wanting. Правильно: I know / I want.",
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu004b",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "B",
    "title": "think: мнение или процесс",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I think you're right.",
-     "ru": "Я думаю, ты прав."
+     "ru": "Я думаю, ты прав.",
+     "marked": "I _think_ you_'re_ right."
     },
     {
      "en": "What are you thinking about?",
-     "ru": "О чём ты думаешь?"
+     "ru": "О чём ты думаешь?",
+     "marked": "What _are_ you _thinking_ about?"
     },
     {
      "en": "I'm thinking of changing jobs.",
-     "ru": "Подумываю сменить работу."
+     "ru": "Подумываю сменить работу.",
+     "marked": "I_'m thinking_ of changing jobs."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu004c",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "C",
    "title": "see, hear, smell, taste",
    "level": "B1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "I can hear music upstairs.",
-     "ru": "Я слышу музыку наверху."
+     "ru": "Я слышу музыку наверху.",
+     "marked": "I _can hear_ music upstairs."
     },
     {
      "en": "This soup tastes great.",
-     "ru": "Этот суп очень вкусный."
+     "ru": "Этот суп очень вкусный.",
+     "marked": "This soup _tastes_ great."
     },
     {
      "en": "I'm seeing the doctor tomorrow.",
-     "ru": "Завтра я иду к врачу."
+     "ru": "Завтра я иду к врачу.",
+     "marked": "I_'m seeing_ the doctor [tomorrow]."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu004d",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "D",
    "title": "have: обладание или действие",
    "level": "A2",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "She has two brothers.",
-     "ru": "У неё два брата."
+     "ru": "У неё два брата.",
+     "marked": "She _has_ two brothers."
     },
     {
      "en": "We're having dinner — can I call you back?",
-     "ru": "Мы ужинаем — я перезвоню?"
+     "ru": "Мы ужинаем — я перезвоню?",
+     "marked": "We're having dinner — _can_ I _call_ you back?"
     },
     {
      "en": "Are you having a good time?",
-     "ru": "Хорошо проводишь время?"
+     "ru": "Хорошо проводишь время?",
+     "marked": "_Are_ you _having_ a good time?"
     }
    ],
    "note": "Ошибка: I'm having a car. Правильно: I have a car.",
@@ -169,6 +234,8 @@
   },
   {
    "id": "gu004e",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "E",
    "title": "is / is being",
    "level": "B1",
@@ -177,15 +244,18 @@
    "examples": [
     {
      "en": "You're being very quiet today.",
-     "ru": "Ты сегодня какой-то тихий."
+     "ru": "Ты сегодня какой-то тихий.",
+     "marked": "You_'re being_ very quiet [today]."
     },
     {
      "en": "He's being silly — ignore him.",
-     "ru": "Он дурачится — не обращай внимания."
+     "ru": "Он дурачится — не обращай внимания.",
+     "marked": "He's being silly — _ignore_ him."
     },
     {
      "en": "She's very kind.",
-     "ru": "Она очень добрая."
+     "ru": "Она очень добрая.",
+     "marked": "She_'s_ very kind."
     }
    ],
    "note": "Так говорят только о поведении. Нельзя: She's being tired.",
@@ -209,6 +279,8 @@
   },
   {
    "id": "gu004f",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "F",
    "title": "look, feel — можно и так, и так",
    "level": "B1",
@@ -217,15 +289,18 @@
    "examples": [
     {
      "en": "You look tired. = You're looking tired.",
-     "ru": "Ты выглядишь усталым."
+     "ru": "Ты выглядишь усталым.",
+     "marked": "You _look_ tired. = You_'re looking_ tired."
     },
     {
      "en": "I feel fine. = I'm feeling fine.",
-     "ru": "Я чувствую себя хорошо."
+     "ru": "Я чувствую себя хорошо.",
+     "marked": "I _feel_ fine. = I_'m feeling_ fine."
     },
     {
      "en": "How's your back? Is it feeling better?",
-     "ru": "Как спина? Получше?"
+     "ru": "Как спина? Получше?",
+     "marked": "How_'s_ your back? _Is_ it _feeling better_?"
     }
    ],
    "note": "С usually, always — только Simple: I usually feel tired in the evening.",
@@ -241,6 +316,8 @@
   },
   {
    "id": "gu004g",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "G",
    "title": "I'm loving it: разговорное исключение",
    "level": "B2",
@@ -249,15 +326,18 @@
    "examples": [
     {
      "en": "I'm loving this weather!",
-     "ru": "Обожаю эту погоду!"
+     "ru": "Обожаю эту погоду!",
+     "marked": "I_'m loving_ this weather!"
     },
     {
      "en": "I'm liking her more and more.",
-     "ru": "Она нравится мне всё больше."
+     "ru": "Она нравится мне всё больше.",
+     "marked": "I_'m liking_ her more and more."
     },
     {
      "en": "How are you liking your new job?",
-     "ru": "Как тебе новая работа?"
+     "ru": "Как тебе новая работа?",
+     "marked": "How _are_ you _liking_ your new job?"
     }
    ],
    "note": "В письменной и нейтральной речи безопаснее Simple: I love this weather.",
@@ -281,6 +361,8 @@
   },
   {
    "id": "gu004h",
+   "kind": "card",
+   "topic": "gu004",
    "letter": "H",
    "title": "Ещё глаголы без Continuous: depend, matter, cost",
    "level": "A2",
@@ -289,19 +371,23 @@
    "examples": [
     {
      "en": "It depends.",
-     "ru": "Зависит от обстоятельств."
+     "ru": "Зависит от обстоятельств.",
+     "marked": "It _depends_."
     },
     {
      "en": "It doesn't matter.",
-     "ru": "Это неважно."
+     "ru": "Это неважно.",
+     "marked": "It _doesn't matter_."
     },
     {
      "en": "How much does it cost?",
-     "ru": "Сколько это стоит?"
+     "ru": "Сколько это стоит?",
+     "marked": "How much _does_ it _cost_?"
     },
     {
      "en": "These shoes don't fit me.",
-     "ru": "Эти туфли мне не подходят по размеру."
+     "ru": "Эти туфли мне не подходят по размеру.",
+     "marked": "These shoes _don't fit_ me."
     }
    ],
    "note": "Русское «зависит» легко превратить в It's depending. Правильно только It depends.",

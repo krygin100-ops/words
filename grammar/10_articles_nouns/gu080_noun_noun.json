@@ -6,9 +6,49 @@
  "en": "noun + noun",
  "section": "articles",
  "file": "10_articles_nouns/gu080_noun_noun.json",
+ "lesson": {
+  "id": "gu080",
+  "kind": "topic",
+  "title": "Существительное + существительное",
+  "form": "bus stop · a ten-minute walk",
+  "idea": "Первое слово — какой, второе — что. Главное всегда в конце.",
+  "rows": [
+   {
+    "label": "какой + что",
+    "card": "gu080a",
+    "en": "Meet me at the bus stop.",
+    "marked": "Meet me at the _bus_ stop.",
+    "ru": "Встретимся на автобусной остановке."
+   },
+   {
+    "label": "с числом",
+    "card": "gu080b",
+    "en": "a five-minute walk",
+    "marked": "a five-_minute_ walk",
+    "ru": "пять минут пешком"
+   },
+   {
+    "label": "бокал для",
+    "card": "gu080c",
+    "en": "a wine glass",
+    "marked": "a _wine_ glass",
+    "ru": "бокал для вина"
+   }
+  ],
+  "trap": {
+   "text": "Первое слово без -s: a ten-minute walk, не ten-minutes.",
+   "text_marked": "Первое слово без -s: a [ten-minute] walk, не ten-minutes.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu080.png"
+ },
  "cards": [
   {
    "id": "gu080a",
+   "kind": "card",
+   "topic": "gu080",
    "letter": "A",
    "title": "Существительное + существительное",
    "level": "B1",
@@ -17,15 +57,18 @@
    "examples": [
     {
      "en": "Meet me at the bus stop.",
-     "ru": "Встретимся на автобусной остановке."
+     "ru": "Встретимся на автобусной остановке.",
+     "marked": "Meet me at the _bus_ stop."
     },
     {
      "en": "I need a phone charger.",
-     "ru": "Мне нужна зарядка для телефона."
+     "ru": "Мне нужна зарядка для телефона.",
+     "marked": "I need a _phone_ charger."
     },
     {
      "en": "She's a history teacher.",
-     "ru": "Она учитель истории."
+     "ru": "Она учитель истории.",
+     "marked": "She's a _history_ teacher."
     }
    ],
    "note": null,
@@ -49,6 +92,8 @@
   },
   {
    "id": "gu080b",
+   "kind": "card",
+   "topic": "gu080",
    "letter": "B",
    "title": "Первое слово — в ед. ч.",
    "level": "B1",
@@ -57,15 +102,18 @@
    "examples": [
     {
      "en": "a toothbrush, a car park, a book store",
-     "ru": "зубная щётка, парковка, книжный магазин"
+     "ru": "зубная щётка, парковка, книжный магазин",
+     "marked": "a toothbrush, a _car_ park, a _book_ store"
     },
     {
      "en": "a five-minute walk",
-     "ru": "пять минут пешком"
+     "ru": "пять минут пешком",
+     "marked": "a five-_minute_ walk"
     },
     {
      "en": "a two-hour meeting",
-     "ru": "двухчасовое совещание"
+     "ru": "двухчасовое совещание",
+     "marked": "a two-_hour_ meeting"
     }
    ],
    "note": "Ошибка: a five-minutes walk.",
@@ -89,6 +137,8 @@
   },
   {
    "id": "gu080c",
+   "kind": "card",
+   "topic": "gu080",
    "letter": "C",
    "title": "Порядок: главное слово в конце",
    "level": "B1",
@@ -97,15 +147,18 @@
    "examples": [
     {
      "en": "a garden chair / a chair in the garden",
-     "ru": "садовый стул / стул в саду"
+     "ru": "садовый стул / стул в саду",
+     "marked": "a _garden_ chair / a chair in the garden"
     },
     {
      "en": "a wine glass / a glass of wine",
-     "ru": "бокал для вина / бокал вина"
+     "ru": "бокал для вина / бокал вина",
+     "marked": "a _wine_ glass / a glass of wine"
     },
     {
      "en": "a race horse / a horse race",
-     "ru": "скаковая лошадь / скачки"
+     "ru": "скаковая лошадь / скачки",
+     "marked": "a _race_ horse / a _horse_ race"
     }
    ],
    "note": null,

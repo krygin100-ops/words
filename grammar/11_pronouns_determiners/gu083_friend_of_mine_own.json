@@ -6,9 +6,56 @@
  "en": "a friend of mine / my own",
  "section": "determiners",
  "file": "11_pronouns_determiners/gu083_friend_of_mine_own.json",
+ "lesson": {
+  "id": "gu083",
+  "kind": "topic",
+  "title": "a friend of mine, my own",
+  "form": "mine · a friend of mine · my own",
+  "idea": "Чьё это: моё, один из моих, моё собственное.",
+  "rows": [
+   {
+    "label": "чьё",
+    "card": "gu083b",
+    "en": "The choice is yours.",
+    "marked": "The choice is [yours].",
+    "ru": "Выбор за тобой."
+   },
+   {
+    "label": "один из",
+    "card": "gu083a",
+    "en": "A friend of mine lives in LA.",
+    "marked": "A friend [of mine] lives in LA.",
+    "ru": "Один мой друг живёт в Лос-Анджелесе."
+   },
+   {
+    "label": "собственный",
+    "card": "gu083c",
+    "en": "I want my own room.",
+    "marked": "I want [my own] room.",
+    "ru": "Я хочу свою комнату."
+   },
+   {
+    "label": "один",
+    "card": "gu083d",
+    "en": "I live on my own.",
+    "marked": "I live [on my own].",
+    "ru": "Я живу один."
+   }
+  ],
+  "trap": {
+   "text": "✗ a my friend.",
+   "text_marked": "✗ a my friend.",
+   "en": "a friend of mine",
+   "marked": "a friend of [mine]",
+   "ru": "один мой друг"
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu083.png"
+ },
  "cards": [
   {
    "id": "gu083a",
+   "kind": "card",
+   "topic": "gu083",
    "letter": "A",
    "title": "a friend of mine",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "A friend of mine lives in LA.",
-     "ru": "Один мой друг живёт в Лос-Анджелесе."
+     "ru": "Один мой друг живёт в Лос-Анджелесе.",
+     "marked": "A friend [of mine] lives in LA."
     },
     {
      "en": "Is he a colleague of yours?",
-     "ru": "Он твой коллега?"
+     "ru": "Он твой коллега?",
+     "marked": "Is he a colleague [of yours]?"
     },
     {
      "en": "That's a cousin of Tom's.",
-     "ru": "Это двоюродный брат Тома."
+     "ru": "Это двоюродный брат Тома.",
+     "marked": "That's a cousin of Tom's."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu083b",
+   "kind": "card",
+   "topic": "gu083",
    "letter": "B",
    "title": "mine, yours: без существительного",
    "level": "A2",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "Is this pen yours? — No, it's hers.",
-     "ru": "Это твоя ручка? — Нет, её."
+     "ru": "Это твоя ручка? — Нет, её.",
+     "marked": "Is this pen [yours]? — No, it's [hers]."
     },
     {
      "en": "Your car is newer than mine.",
-     "ru": "Твоя машина новее моей."
+     "ru": "Твоя машина новее моей.",
+     "marked": "Your car is newer than [mine]."
     },
     {
      "en": "The choice is yours.",
-     "ru": "Выбор за тобой."
+     "ru": "Выбор за тобой.",
+     "marked": "The choice is [yours]."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu083c",
+   "kind": "card",
+   "topic": "gu083",
    "letter": "C",
    "title": "my own: свой собственный",
    "level": "B1",
@@ -97,19 +154,23 @@
    "examples": [
     {
      "en": "I want my own room.",
-     "ru": "Я хочу свою комнату."
+     "ru": "Я хочу свою комнату.",
+     "marked": "I want [my own] room."
     },
     {
      "en": "She has her own business.",
-     "ru": "У неё свой бизнес."
+     "ru": "У неё свой бизнес.",
+     "marked": "She has [her own] business."
     },
     {
      "en": "I'd like a place of my own.",
-     "ru": "Хочу своё собственное жильё."
+     "ru": "Хочу своё собственное жильё.",
+     "marked": "I'd like a place of [my own]."
     },
     {
      "en": "Mind your own business.",
-     "ru": "Не лезь не в своё дело."
+     "ru": "Не лезь не в своё дело.",
+     "marked": "Mind [your own] business."
     }
    ],
    "note": null,
@@ -137,6 +198,8 @@
   },
   {
    "id": "gu083d",
+   "kind": "card",
+   "topic": "gu083",
    "letter": "D",
    "title": "on my own: один, сам",
    "level": "B1",
@@ -145,15 +208,18 @@
    "examples": [
     {
      "en": "I live on my own.",
-     "ru": "Я живу один."
+     "ru": "Я живу один.",
+     "marked": "I live [on my own]."
     },
     {
      "en": "He built the house on his own.",
-     "ru": "Он построил дом сам."
+     "ru": "Он построил дом сам.",
+     "marked": "He built the house [on his own]."
     },
     {
      "en": "You're on your own now.",
-     "ru": "Теперь ты сам по себе."
+     "ru": "Теперь ты сам по себе.",
+     "marked": "You're [on your own] now."
     }
    ],
    "note": null,
@@ -177,6 +243,8 @@
   },
   {
    "id": "gu083e",
+   "kind": "card",
+   "topic": "gu083",
    "letter": "E",
    "title": "own: сделать самому",
    "level": "B1",
@@ -185,15 +253,18 @@
    "examples": [
     {
      "en": "He cuts his own hair.",
-     "ru": "Он сам себя стрижёт."
+     "ru": "Он сам себя стрижёт.",
+     "marked": "He cuts [his own] hair."
     },
     {
      "en": "We grow our own vegetables.",
-     "ru": "Мы сами выращиваем овощи."
+     "ru": "Мы сами выращиваем овощи.",
+     "marked": "We grow [our own] vegetables."
     },
     {
      "en": "She makes her own clothes.",
-     "ru": "Она шьёт себе одежду сама."
+     "ru": "Она шьёт себе одежду сама.",
+     "marked": "She makes [her own] clothes."
     }
    ],
    "note": null,

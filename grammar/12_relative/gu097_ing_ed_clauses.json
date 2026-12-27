@@ -6,9 +6,56 @@
  "en": "-ing / -ed clauses",
  "section": "relative",
  "file": "12_relative/gu097_ing_ed_clauses.json",
+ "lesson": {
+  "id": "gu097",
+  "kind": "topic",
+  "title": "-ing и -ed обороты после существительного",
+  "form": "the man talking · the car stolen",
+  "idea": "«Который делает» — -ing. «Которого сделали» — третья форма.",
+  "rows": [
+   {
+    "label": "делает",
+    "card": "gu097a",
+    "en": "The woman talking to Tom is his sister.",
+    "marked": "The woman _talking_ to Tom is his sister.",
+    "ru": "Женщина, которая разговаривает с Томом, — его сестра."
+   },
+   {
+    "label": "сделали",
+    "card": "gu097b",
+    "en": "The car stolen last night was found.",
+    "marked": "The car stolen last night was found.",
+    "ru": "Машину, угнанную вчера ночью, нашли."
+   },
+   {
+    "label": "есть кто-то",
+    "card": "gu097c",
+    "en": "There's a car parked outside.",
+    "marked": "There's a car parked outside.",
+    "ru": "У дома стоит машина."
+   },
+   {
+    "label": "осталось",
+    "card": "gu097d",
+    "en": "We have five minutes left.",
+    "marked": "We have five minutes [left].",
+    "ru": "У нас осталось пять минут."
+   }
+  ],
+  "trap": {
+   "text": "✗ a man wait: There's a man waiting for you.",
+   "text_marked": "✗ a man wait: There's a man _waiting_ for you.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu097.png"
+ },
  "cards": [
   {
    "id": "gu097a",
+   "kind": "card",
+   "topic": "gu097",
    "letter": "A",
    "title": "-ing после существительного",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "The woman talking to Tom is his sister.",
-     "ru": "Женщина, которая разговаривает с Томом, — его сестра."
+     "ru": "Женщина, которая разговаривает с Томом, — его сестра.",
+     "marked": "The woman _talking_ to Tom is his sister."
     },
     {
      "en": "Anyone wanting tickets should hurry.",
-     "ru": "Все, кто хочет билеты, поторопитесь."
+     "ru": "Все, кто хочет билеты, поторопитесь.",
+     "marked": "Anyone _wanting_ tickets should hurry."
     },
     {
      "en": "I saw a boy crying in the street.",
-     "ru": "Я видел мальчика, плакавшего на улице."
+     "ru": "Я видел мальчика, плакавшего на улице.",
+     "marked": "I saw a boy _crying_ in the street."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu097b",
+   "kind": "card",
+   "topic": "gu097",
    "letter": "B",
    "title": "-ed / V3 после существительного",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The car stolen last night was found.",
-     "ru": "Машину, угнанную вчера ночью, нашли."
+     "ru": "Машину, угнанную вчера ночью, нашли.",
+     "marked": "The car stolen last night was found."
     },
     {
      "en": "Most of the people invited didn't come.",
-     "ru": "Большинство приглашённых не пришли."
+     "ru": "Большинство приглашённых не пришли.",
+     "marked": "Most of the people invited didn't come."
     },
     {
      "en": "The books written by him are popular.",
-     "ru": "Книги, написанные им, популярны."
+     "ru": "Книги, написанные им, популярны.",
+     "marked": "The books written by him are popular."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu097c",
+   "kind": "card",
+   "topic": "gu097",
    "letter": "C",
    "title": "there is … + -ing / V3",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "There's a man waiting for you.",
-     "ru": "Тебя ждёт какой-то мужчина."
+     "ru": "Тебя ждёт какой-то мужчина.",
+     "marked": "There's a man _waiting_ for you."
     },
     {
      "en": "There were two people injured.",
-     "ru": "Пострадали два человека."
+     "ru": "Пострадали два человека.",
+     "marked": "There were two people injured."
     },
     {
      "en": "There's a car parked outside.",
-     "ru": "У дома стоит машина."
+     "ru": "У дома стоит машина.",
+     "marked": "There's a car parked outside."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu097d",
+   "kind": "card",
+   "topic": "gu097",
    "letter": "D",
    "title": "left: оставшийся",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Is there any coffee left?",
-     "ru": "Кофе остался?"
+     "ru": "Кофе остался?",
+     "marked": "Is there any coffee [left]?"
     },
     {
      "en": "We have five minutes left.",
-     "ru": "У нас осталось пять минут."
+     "ru": "У нас осталось пять минут.",
+     "marked": "We have five minutes [left]."
     },
     {
      "en": "There's no money left.",
-     "ru": "Денег не осталось."
+     "ru": "Денег не осталось.",
+     "marked": "There's no money [left]."
     }
    ],
    "note": null,

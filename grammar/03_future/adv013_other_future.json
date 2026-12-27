@@ -6,9 +6,56 @@
  "en": "other future forms",
  "section": "future",
  "file": "03_future/adv013_other_future.json",
+ "lesson": {
+  "id": "adv013",
+  "kind": "topic",
+  "title": "Другие способы говорить о будущем",
+  "form": "likely · bound · set · due",
+  "idea": "Способы сказать о будущем без will.",
+  "rows": [
+   {
+    "label": "вероятно",
+    "card": "adv013a",
+    "en": "It's likely to rain later.",
+    "marked": "It_'s likely to rain_ later.",
+    "ru": "Позже, вероятно, пойдёт дождь."
+   },
+   {
+    "label": "точно",
+    "card": "adv013a",
+    "en": "Prices are bound to go up.",
+    "marked": "Prices _are bound to go_ up.",
+    "ru": "Цены обязательно вырастут."
+   },
+   {
+    "label": "планируем",
+    "card": "adv013c",
+    "en": "She hopes to study abroad.",
+    "marked": "She _hopes_ to study abroad.",
+    "ru": "Она надеется учиться за границей."
+   },
+   {
+    "label": "собираются",
+    "card": "adv013e",
+    "en": "The company is looking to hire 50 people.",
+    "marked": "The company _is looking_ to hire 50 people.",
+    "ru": "Компания планирует нанять 50 человек."
+   }
+  ],
+  "trap": {
+   "text": "due to + глагол — по расписанию, due to + слово — из-за.",
+   "text_marked": "due to + глагол — по расписанию, due to + слово — из-за.",
+   "en": null,
+   "marked": null,
+   "ru": null
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/adv013.png"
+ },
  "cards": [
   {
    "id": "adv013a",
+   "kind": "card",
+   "topic": "adv013",
    "letter": "A",
    "title": "be likely to · be sure to · be bound to",
    "level": "B2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "It's likely to rain later.",
-     "ru": "Позже, вероятно, пойдёт дождь."
+     "ru": "Позже, вероятно, пойдёт дождь.",
+     "marked": "It_'s likely to rain_ later."
     },
     {
      "en": "She's sure to win.",
-     "ru": "Она точно победит."
+     "ru": "Она точно победит.",
+     "marked": "She_'s sure to win_."
     },
     {
      "en": "Prices are bound to go up.",
-     "ru": "Цены обязательно вырастут."
+     "ru": "Цены обязательно вырастут.",
+     "marked": "Prices _are bound to go_ up."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "adv013b",
+   "kind": "card",
+   "topic": "adv013",
    "letter": "B",
    "title": "be set to: всё готово к",
    "level": "C1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "The film is set to break records.",
-     "ru": "Фильм, по всей видимости, побьёт рекорды."
+     "ru": "Фильм, по всей видимости, побьёт рекорды.",
+     "marked": "The film _is set to break_ records."
     },
     {
      "en": "Prices are set to rise again.",
-     "ru": "Цены снова вырастут."
+     "ru": "Цены снова вырастут.",
+     "marked": "Prices _are set to rise_ again."
     },
     {
      "en": "The team is set to sign a new player.",
-     "ru": "Команда готовится подписать нового игрока."
+     "ru": "Команда готовится подписать нового игрока.",
+     "marked": "The team _is set to sign_ a new player."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "adv013c",
+   "kind": "card",
+   "topic": "adv013",
    "letter": "C",
    "title": "intend / plan / aim / hope + to",
    "level": "B2",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "We plan to open a second café.",
-     "ru": "Мы планируем открыть второе кафе."
+     "ru": "Мы планируем открыть второе кафе.",
+     "marked": "We _plan_ to open a second café."
     },
     {
      "en": "I intend to finish by Friday.",
-     "ru": "Я намерен закончить к пятнице."
+     "ru": "Я намерен закончить к пятнице.",
+     "marked": "I _intend_ to finish [by Friday]."
     },
     {
      "en": "She hopes to study abroad.",
-     "ru": "Она надеется учиться за границей."
+     "ru": "Она надеется учиться за границей.",
+     "marked": "She _hopes_ to study abroad."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "adv013d",
+   "kind": "card",
+   "topic": "adv013",
    "letter": "D",
    "title": "Present Continuous и will: смена смысла",
    "level": "C1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "We're having a party on Saturday.",
-     "ru": "В субботу у нас вечеринка (уже решено)."
+     "ru": "В субботу у нас вечеринка (уже решено).",
+     "marked": "We_'re having_ a party [on Saturday]."
     },
     {
      "en": "Let's celebrate! We'll have a party!",
-     "ru": "Давайте отпразднуем! Устроим вечеринку!"
+     "ru": "Давайте отпразднуем! Устроим вечеринку!",
+     "marked": "_Let_'s celebrate! We_'ll have_ a party!"
     },
     {
      "en": "I'm visiting my mum on Sunday. / I'll visit my mum then.",
-     "ru": "В воскресенье я еду к маме. / Тогда я съезжу к маме."
+     "ru": "В воскресенье я еду к маме. / Тогда я съезжу к маме.",
+     "marked": "I_'m visiting_ my mum [on Sunday]. / I_'ll visit_ my mum then."
     }
    ],
    "note": null,
@@ -165,6 +230,8 @@
   },
   {
    "id": "adv013e",
+   "kind": "card",
+   "topic": "adv013",
    "letter": "E",
    "title": "be on the brink of / be looking to",
    "level": "C1",
@@ -173,15 +240,18 @@
    "examples": [
     {
      "en": "Scientists are on the brink of a breakthrough.",
-     "ru": "Учёные на пороге прорыва."
+     "ru": "Учёные на пороге прорыва.",
+     "marked": "Scientists _are_ on the brink of a breakthrough."
     },
     {
      "en": "The company is looking to hire 50 people.",
-     "ru": "Компания планирует нанять 50 человек."
+     "ru": "Компания планирует нанять 50 человек.",
+     "marked": "The company _is looking_ to hire 50 people."
     },
     {
      "en": "The country was on the brink of war.",
-     "ru": "Страна была на грани войны."
+     "ru": "Страна была на грани войны.",
+     "marked": "The country _was_ on the brink of war."
     }
    ],
    "note": null,

@@ -6,9 +6,56 @@
  "en": "should (1)",
  "section": "modals",
  "file": "04_modals/gu033_should_1.json",
+ "lesson": {
+  "id": "gu033",
+  "kind": "topic",
+  "title": "should: совет и ожидание",
+  "form": "should + глагол",
+  "idea": "Как правильно и как, скорее всего, будет.",
+  "rows": [
+   {
+    "label": "совет",
+    "card": "gu033a",
+    "en": "You should see a doctor.",
+    "marked": "You _should see_ a doctor.",
+    "ru": "Тебе стоит сходить к врачу."
+   },
+   {
+    "label": "ожидаю",
+    "card": "gu033c",
+    "en": "It should be a good game.",
+    "marked": "It _should be_ a good game.",
+    "ru": "Игра обещает быть хорошей."
+   },
+   {
+    "label": "зря сделал",
+    "card": "gu033d",
+    "en": "You shouldn't have said that.",
+    "marked": "You _shouldn't have said_ that.",
+    "ru": "Не надо было этого говорить."
+   },
+   {
+    "label": "а должен",
+    "card": "gu033g",
+    "en": "You should be sleeping!",
+    "marked": "You _should be sleeping_!",
+    "ru": "Ты уже спать должен!"
+   }
+  ],
+  "trap": {
+   "text": "О прошлом — should have + третья форма.",
+   "text_marked": "О прошлом — should have + третья форма.",
+   "en": "I should have called.",
+   "marked": "I _should have called_.",
+   "ru": "Надо было позвонить."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu033.png"
+ },
  "cards": [
   {
    "id": "gu033a",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "A",
    "title": "should: совет, как правильно",
    "level": "A2",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "You should see a doctor.",
-     "ru": "Тебе стоит сходить к врачу."
+     "ru": "Тебе стоит сходить к врачу.",
+     "marked": "You _should see_ a doctor."
     },
     {
      "en": "You shouldn't eat so much sugar.",
-     "ru": "Тебе не стоит есть столько сахара."
+     "ru": "Тебе не стоит есть столько сахара.",
+     "marked": "You _shouldn't eat_ so much sugar."
     },
     {
      "en": "What should I wear?",
-     "ru": "Что мне надеть?"
+     "ru": "Что мне надеть?",
+     "marked": "What _should_ I _wear_?"
     }
    ],
    "note": null,
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu033b",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "B",
    "title": "I think you should / I don't think you should",
    "level": "A2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "I think you should apologise.",
-     "ru": "Думаю, тебе стоит извиниться."
+     "ru": "Думаю, тебе стоит извиниться.",
+     "marked": "I _think_ you _should apologise_."
     },
     {
      "en": "I don't think you should go.",
-     "ru": "Не думаю, что тебе стоит идти."
+     "ru": "Не думаю, что тебе стоит идти.",
+     "marked": "I _don't think_ you _should go_."
     },
     {
      "en": "Do you think I should call her?",
-     "ru": "Как думаешь, мне ей позвонить?"
+     "ru": "Как думаешь, мне ей позвонить?",
+     "marked": "_Do_ you _think_ I _should call_ her?"
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu033c",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "C",
    "title": "should: ожидаю, что так будет",
    "level": "B1",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "She left an hour ago, so she should be here soon.",
-     "ru": "Она вышла час назад, так что скоро должна быть здесь."
+     "ru": "Она вышла час назад, так что скоро должна быть здесь.",
+     "marked": "She _left_ an hour ago, so she _should be_ here soon."
     },
     {
      "en": "The test shouldn't be too hard.",
-     "ru": "Тест не должен быть слишком сложным."
+     "ru": "Тест не должен быть слишком сложным.",
+     "marked": "The test _shouldn't be_ too hard."
     },
     {
      "en": "It should be a good game.",
-     "ru": "Игра обещает быть хорошей."
+     "ru": "Игра обещает быть хорошей.",
+     "marked": "It _should be_ a good game."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu033d",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "D",
    "title": "should have done: надо было",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I should have listened to you.",
-     "ru": "Надо было тебя послушать."
+     "ru": "Надо было тебя послушать.",
+     "marked": "I _should have listened_ to you."
     },
     {
      "en": "You shouldn't have said that.",
-     "ru": "Не надо было этого говорить."
+     "ru": "Не надо было этого говорить.",
+     "marked": "You _shouldn't have said_ that."
     },
     {
      "en": "We should have left earlier.",
-     "ru": "Надо было выйти раньше."
+     "ru": "Надо было выйти раньше.",
+     "marked": "We _should have left_ earlier."
     }
    ],
    "note": null,
@@ -187,6 +252,8 @@
   },
   {
    "id": "gu033e",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "E",
    "title": "ought to = should",
    "level": "B1",
@@ -195,15 +262,18 @@
    "examples": [
     {
      "en": "You ought to tell her.",
-     "ru": "Тебе следует ей сказать."
+     "ru": "Тебе следует ей сказать.",
+     "marked": "You _ought to tell_ her."
     },
     {
      "en": "We ought to be going.",
-     "ru": "Нам пора."
+     "ru": "Нам пора.",
+     "marked": "We _ought to be going_."
     },
     {
      "en": "He ought to have known better.",
-     "ru": "Ему следовало быть умнее."
+     "ru": "Ему следовало быть умнее.",
+     "marked": "He _ought to have known better_."
     }
    ],
    "note": null,
@@ -227,6 +297,8 @@
   },
   {
    "id": "gu033f",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "F",
    "title": "should: что-то не так",
    "level": "B1",
@@ -235,15 +307,18 @@
    "examples": [
     {
      "en": "Where's Tina? She should be here by now.",
-     "ru": "Где Тина? Она уже должна быть здесь."
+     "ru": "Где Тина? Она уже должна быть здесь.",
+     "marked": "Where_'s_ Tina? She _should be_ here by now."
     },
     {
      "en": "This can't be right. It should be ten dollars, not twenty.",
-     "ru": "Тут ошибка. Должно быть десять долларов, а не двадцать."
+     "ru": "Тут ошибка. Должно быть десять долларов, а не двадцать.",
+     "marked": "This _can't be_ right. It _should be_ ten dollars, not twenty."
     },
     {
      "en": "The light should be green.",
-     "ru": "Лампочка должна гореть зелёным."
+     "ru": "Лампочка должна гореть зелёным.",
+     "marked": "The light _should be_ green."
     }
    ],
    "note": null,
@@ -267,6 +342,8 @@
   },
   {
    "id": "gu033g",
+   "kind": "card",
+   "topic": "gu033",
    "letter": "G",
    "title": "should be doing, should have been doing",
    "level": "B2",
@@ -275,15 +352,18 @@
    "examples": [
     {
      "en": "You should be sleeping!",
-     "ru": "Ты уже спать должен!"
+     "ru": "Ты уже спать должен!",
+     "marked": "You _should be sleeping_!"
     },
     {
      "en": "He should have been watching the road.",
-     "ru": "Ему надо было следить за дорогой."
+     "ru": "Ему надо было следить за дорогой.",
+     "marked": "He _should have been watching_ the road."
     },
     {
      "en": "You shouldn't be driving. You're too tired.",
-     "ru": "Тебе нельзя за руль. Ты слишком устал."
+     "ru": "Тебе нельзя за руль. Ты слишком устал.",
+     "marked": "You _shouldn't be driving_. You_'re_ too tired."
     }
    ],
    "note": null,

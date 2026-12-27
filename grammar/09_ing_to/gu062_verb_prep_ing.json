@@ -6,9 +6,56 @@
  "en": "verb + preposition + -ing",
  "section": "verbforms",
  "file": "09_ing_to/gu062_verb_prep_ing.json",
+ "lesson": {
+  "id": "gu062",
+  "kind": "topic",
+  "title": "Глагол + предлог + -ing",
+  "form": "think of · insist on · feel like + -ing",
+  "idea": "Глагол тянет свой предлог, а предлог тянет -ing.",
+  "rows": [
+   {
+    "label": "подумываю",
+    "card": "gu062a",
+    "en": "I'm thinking of moving.",
+    "marked": "I'm thinking [of] _moving_.",
+    "ru": "Подумываю переехать."
+   },
+   {
+    "label": "спасибо, что",
+    "card": "gu062b",
+    "en": "Thanks for coming.",
+    "marked": "Thanks [for] _coming_.",
+    "ru": "Спасибо, что пришёл."
+   },
+   {
+    "label": "обвинили",
+    "card": "gu062c",
+    "en": "He was accused of stealing.",
+    "marked": "He was accused [of] _stealing_.",
+    "ru": "Его обвинили в краже."
+   },
+   {
+    "label": "хочется",
+    "card": "gu062d",
+    "en": "I don't feel like cooking tonight.",
+    "marked": "I don't feel [like] _cooking_ tonight.",
+    "ru": "Мне сегодня не хочется готовить."
+   }
+  ],
+  "trap": {
+   "text": "✗ I feel like to go.",
+   "text_marked": "✗ I feel like to go.",
+   "en": "I feel like going.",
+   "marked": "I _feel like going_.",
+   "ru": "Мне хочется пойти."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu062.png"
+ },
  "cards": [
   {
    "id": "gu062a",
+   "kind": "card",
+   "topic": "gu062",
    "letter": "A",
    "title": "Глагол + предлог + -ing",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I'm thinking of moving.",
-     "ru": "Подумываю переехать."
+     "ru": "Подумываю переехать.",
+     "marked": "I'm thinking [of] _moving_."
     },
     {
      "en": "She insisted on paying.",
-     "ru": "Она настояла на том, чтобы заплатить."
+     "ru": "Она настояла на том, чтобы заплатить.",
+     "marked": "She insisted [on] _paying_."
     },
     {
      "en": "I look forward to hearing from you.",
-     "ru": "Жду вашего ответа."
+     "ru": "Жду вашего ответа.",
+     "marked": "I look forward [to] _hearing_ from you."
     }
    ],
    "note": "look forward to + -ing: to — предлог.",
@@ -58,6 +108,8 @@
   },
   {
    "id": "gu062b",
+   "kind": "card",
+   "topic": "gu062",
    "letter": "B",
    "title": "Глагол + кого-то + предлог + -ing",
    "level": "B2",
@@ -66,15 +118,18 @@
    "examples": [
     {
      "en": "They accused him of lying.",
-     "ru": "Его обвинили во лжи."
+     "ru": "Его обвинили во лжи.",
+     "marked": "They accused him [of] _lying_."
     },
     {
      "en": "Thanks for coming.",
-     "ru": "Спасибо, что пришёл."
+     "ru": "Спасибо, что пришёл.",
+     "marked": "Thanks [for] _coming_."
     },
     {
      "en": "Nothing will stop me from going.",
-     "ru": "Ничто не помешает мне пойти."
+     "ru": "Ничто не помешает мне пойти.",
+     "marked": "Nothing will stop me [from] _going_."
     }
    ],
    "note": null,
@@ -98,6 +153,8 @@
   },
   {
    "id": "gu062c",
+   "kind": "card",
+   "topic": "gu062",
    "letter": "C",
    "title": "Пассив с предлогом + -ing",
    "level": "B2",
@@ -106,15 +163,18 @@
    "examples": [
     {
      "en": "He was accused of stealing.",
-     "ru": "Его обвинили в краже."
+     "ru": "Его обвинили в краже.",
+     "marked": "He was accused [of] _stealing_."
     },
     {
      "en": "We were prevented from leaving.",
-     "ru": "Нам помешали уйти."
+     "ru": "Нам помешали уйти.",
+     "marked": "We were prevented [from] _leaving_."
     },
     {
      "en": "She was blamed for losing the keys.",
-     "ru": "Её обвинили в том, что потеряла ключи."
+     "ru": "Её обвинили в том, что потеряла ключи.",
+     "marked": "She was blamed [for] _losing_ the keys."
     }
    ],
    "note": null,
@@ -138,6 +198,8 @@
   },
   {
    "id": "gu062d",
+   "kind": "card",
+   "topic": "gu062",
    "letter": "D",
    "title": "feel like doing: хочется",
    "level": "B1",
@@ -146,15 +208,18 @@
    "examples": [
     {
      "en": "I don't feel like cooking tonight.",
-     "ru": "Мне сегодня не хочется готовить."
+     "ru": "Мне сегодня не хочется готовить.",
+     "marked": "I don't feel [like] _cooking_ tonight."
     },
     {
      "en": "Do you feel like going for a walk?",
-     "ru": "Не хочешь прогуляться?"
+     "ru": "Не хочешь прогуляться?",
+     "marked": "Do you feel [like] _going_ for a walk?"
     },
     {
      "en": "I felt like crying.",
-     "ru": "Мне хотелось плакать."
+     "ru": "Мне хотелось плакать.",
+     "marked": "I felt [like] _crying_."
     }
    ],
    "note": "Не путай: I feel like a fool — «чувствую себя дураком».",

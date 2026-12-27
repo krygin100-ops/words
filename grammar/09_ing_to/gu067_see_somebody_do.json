@@ -6,9 +6,56 @@
  "en": "see somebody do",
  "section": "verbforms",
  "file": "09_ing_to/gu067_see_somebody_do.json",
+ "lesson": {
+  "id": "gu067",
+  "kind": "topic",
+  "title": "see somebody do / doing",
+  "form": "see him do · see him doing",
+  "idea": "do — видел целиком. doing — застал в процессе.",
+  "rows": [
+   {
+    "label": "целиком",
+    "card": "gu067a",
+    "en": "I saw him leave.",
+    "marked": "I saw him _leave_.",
+    "ru": "Я видел, как он ушёл."
+   },
+   {
+    "label": "в процессе",
+    "card": "gu067b",
+    "en": "I saw him crossing the street.",
+    "marked": "I saw him _crossing_ the street.",
+    "ru": "Я видел, как он переходил улицу."
+   },
+   {
+    "label": "застал",
+    "card": "gu067d",
+    "en": "I found him sleeping on the sofa.",
+    "marked": "I found him _sleeping_ on the sofa.",
+    "ru": "Я обнаружил его спящим на диване."
+   },
+   {
+    "label": "в пассиве",
+    "card": "gu067c",
+    "en": "She was heard shouting.",
+    "marked": "She was heard _shouting_.",
+    "ru": "Слышали, как она кричала."
+   }
+  ],
+  "trap": {
+   "text": "Без to: ✗ I saw him to leave.",
+   "text_marked": "Без to: ✗ I saw him to leave.",
+   "en": "I saw him leave.",
+   "marked": "I saw him _leave_.",
+   "ru": "Я видел, как он ушёл."
+  },
+  "image": "https://krygin100-ops.github.io/words/grammar/img/topics/gu067.png"
+ },
  "cards": [
   {
    "id": "gu067a",
+   "kind": "card",
+   "topic": "gu067",
    "letter": "A",
    "title": "see somebody do: видел целиком",
    "level": "B1",
@@ -17,15 +64,18 @@
    "examples": [
     {
      "en": "I saw him leave.",
-     "ru": "Я видел, как он ушёл."
+     "ru": "Я видел, как он ушёл.",
+     "marked": "I saw him _leave_."
     },
     {
      "en": "I heard her close the door.",
-     "ru": "Я слышал, как она закрыла дверь."
+     "ru": "Я слышал, как она закрыла дверь.",
+     "marked": "I heard her _close_ the door."
     },
     {
      "en": "We watched them play.",
-     "ru": "Мы смотрели, как они играют (всю игру)."
+     "ru": "Мы смотрели, как они играют (всю игру).",
+     "marked": "We watched them _play_."
     }
    ],
    "note": null,
@@ -49,6 +99,8 @@
   },
   {
    "id": "gu067b",
+   "kind": "card",
+   "topic": "gu067",
    "letter": "B",
    "title": "see somebody doing: видел в процессе",
    "level": "B1",
@@ -57,15 +109,18 @@
    "examples": [
     {
      "en": "I saw him crossing the street.",
-     "ru": "Я видел, как он переходил улицу."
+     "ru": "Я видел, как он переходил улицу.",
+     "marked": "I saw him _crossing_ the street."
     },
     {
      "en": "I heard someone singing.",
-     "ru": "Я слышал, как кто-то пел."
+     "ru": "Я слышал, как кто-то пел.",
+     "marked": "I heard someone _singing_."
     },
     {
      "en": "I felt something crawling on my arm.",
-     "ru": "Я почувствовал, как что-то ползёт по руке."
+     "ru": "Я почувствовал, как что-то ползёт по руке.",
+     "marked": "I felt something _crawling_ on my arm."
     }
    ],
    "note": null,
@@ -89,6 +144,8 @@
   },
   {
    "id": "gu067c",
+   "kind": "card",
+   "topic": "gu067",
    "letter": "C",
    "title": "Пассив: be seen to do",
    "level": "C1",
@@ -97,15 +154,18 @@
    "examples": [
     {
      "en": "He was seen to leave at 10.",
-     "ru": "Видели, как он ушёл в десять."
+     "ru": "Видели, как он ушёл в десять.",
+     "marked": "He was seen _to leave_ at 10."
     },
     {
      "en": "She was heard shouting.",
-     "ru": "Слышали, как она кричала."
+     "ru": "Слышали, как она кричала.",
+     "marked": "She was heard _shouting_."
     },
     {
      "en": "They were seen entering the bank.",
-     "ru": "Видели, как они заходили в банк."
+     "ru": "Видели, как они заходили в банк.",
+     "marked": "They were seen _entering_ the bank."
     }
    ],
    "note": null,
@@ -129,6 +189,8 @@
   },
   {
    "id": "gu067d",
+   "kind": "card",
+   "topic": "gu067",
    "letter": "D",
    "title": "notice, smell, find + somebody doing",
    "level": "B1",
@@ -137,15 +199,18 @@
    "examples": [
     {
      "en": "Can you smell something burning?",
-     "ru": "Чувствуешь, что-то горит?"
+     "ru": "Чувствуешь, что-то горит?",
+     "marked": "Can you smell something _burning_?"
     },
     {
      "en": "I found him sleeping on the sofa.",
-     "ru": "Я обнаружил его спящим на диване."
+     "ru": "Я обнаружил его спящим на диване.",
+     "marked": "I found him _sleeping_ on the sofa."
     },
     {
      "en": "She caught me looking at her phone.",
-     "ru": "Она застукала меня, когда я смотрел в её телефон."
+     "ru": "Она застукала меня, когда я смотрел в её телефон.",
+     "marked": "She caught me _looking_ at her phone."
     }
    ],
    "note": null,
