@@ -102,8 +102,22 @@ def load_prompts(path):
     return out
 
 
+def load_repeats(path):
+    """repeats.txt -> {card id: id of the card that already teaches the same rule}"""
+    out = {}
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if line and not line.startswith('//'):
+            cid, base = [x.strip() for x in line.split('=')]
+            assert cid not in out, cid
+            out[cid] = base
+    assert not set(out) & set(out.values()), 'chain in repeats.txt'
+    return out
+
+
 def main():
     units = {}
+    repeats = load_repeats(os.path.join(ROOT, 'src', 'repeats.txt'))
     manual = load_prompts(os.path.join(ROOT, 'src', 'prompts.txt'))
     images = load_images(os.path.join(ROOT, 'src', 'images.txt'))
     used = set()
@@ -139,7 +153,8 @@ def main():
                     card = dict(id=cid, letter=c['n'], title=c['title'], level=c['level'],
                                 form=' · '.join(c['form']) or None, rule=' '.join(c['rule']),
                                 examples=c['examples'], note=' '.join(c['note']) or None, image=img,
-                                prompts=manual.get(cid) or prompts(c['examples']), memory=images.get(cid))
+                                prompts=manual.get(cid) or prompts(c['examples']), memory=images.get(cid),
+                                repeats=repeats.get(cid))
                     assert card['prompts'], cid
                     used.add(cid)
                     cards.append(card)
@@ -156,6 +171,7 @@ def main():
                 json.dump(topic, open(os.path.join(ROOT, rel), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
                 topics.append(dict(id=tid, book=book, unit=u, title=title, en=label, file=rel, count=len(cards)))
         index.append(dict(id=sid, folder=folder, title=ru, en=en, count=sum(t['count'] for t in topics), topics=topics))
+    assert not (set(repeats) | set(repeats.values())) - used, 'unknown id in repeats.txt'
     json.dump(dict(base=BASE, total=total, sections=index), open(os.path.join(ROOT, 'index.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
     with open(os.path.join(ROOT, 'cards.csv'), 'w', newline='', encoding='utf-8') as fh:

@@ -44,7 +44,8 @@
      "en": "The problem seems to be the battery."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv021b",
@@ -83,7 +84,8 @@
      "en": "Her face turned red."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv021c",
@@ -122,7 +124,8 @@
      "en": "This soup tastes strange."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv021d",
@@ -161,7 +164,8 @@
      "en": "It seems as if it's going to rain."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv021e",
@@ -200,7 +204,8 @@
      "en": "It seems to be the right answer."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv021f",
@@ -235,7 +240,136 @@
      "en": "She became a doctor."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv021g",
+   "letter": "G",
+   "title": "go wrong, go crazy, go missing",
+   "level": "B2",
+   "form": "go + wrong · crazy · bad · blind · bald · missing · quiet",
+   "rule": "Резкая перемена, чаще к худшему, — go, а не get или become.",
+   "examples": [
+    {
+     "en": "Something went wrong.",
+     "ru": "Что-то пошло не так."
+    },
+    {
+     "en": "I'm going crazy here.",
+     "ru": "Я тут с ума схожу."
+    },
+    {
+     "en": "My passport has gone missing.",
+     "ru": "У меня пропал паспорт."
+    },
+    {
+     "en": "The milk's gone bad.",
+     "ru": "Молоко испортилось."
+    }
+   ],
+   "note": "Но: get ill, get old, get tired.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что-то пошло не так.",
+     "en": "Something went wrong."
+    },
+    {
+     "ru": "Я тут с ума схожу.",
+     "en": "I'm going crazy here."
+    },
+    {
+     "ru": "У меня пропал паспорт.",
+     "en": "My passport has gone missing."
+    },
+    {
+     "ru": "Молоко испортилось.",
+     "en": "The milk's gone bad."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv021h",
+   "letter": "H",
+   "title": "stay calm, keep quiet, end up alone",
+   "level": "B2",
+   "form": "stay / keep / remain + adj · end up + adj · turn out + adj · prove + adj",
+   "rule": "Ещё связки, после которых прилагательное: «оставаться каким» и «в итоге оказаться каким».",
+   "examples": [
+    {
+     "en": "Stay calm.",
+     "ru": "Сохраняй спокойствие."
+    },
+    {
+     "en": "Keep quiet about it.",
+     "ru": "Молчи об этом."
+    },
+    {
+     "en": "He ended up broke.",
+     "ru": "В итоге он остался без денег."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сохраняй спокойствие.",
+     "en": "Stay calm."
+    },
+    {
+     "ru": "Молчи об этом.",
+     "en": "Keep quiet about it."
+    },
+    {
+     "ru": "В итоге он остался без денег.",
+     "en": "He ended up broke."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv021i",
+   "letter": "I",
+   "title": "I've come to like it: постепенно",
+   "level": "B2",
+   "form": "come to / grow to / get to + V",
+   "rule": "«Со временем стал»: любить, понимать, ценить. become to — ошибка.",
+   "examples": [
+    {
+     "en": "I've come to like this city.",
+     "ru": "Со временем я полюбил этот город."
+    },
+    {
+     "en": "You'll get to know her.",
+     "ru": "Ты узнаешь её поближе."
+    },
+    {
+     "en": "I grew to respect him.",
+     "ru": "Со временем я стал его уважать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Со временем я полюбил этот город.",
+     "en": "I've come to like this city."
+    },
+    {
+     "ru": "Ты узнаешь её поближе.",
+     "en": "You'll get to know her."
+    },
+    {
+     "ru": "Со временем я стал его уважать.",
+     "en": "I grew to respect him."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

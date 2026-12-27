@@ -40,7 +40,8 @@
      "en": "He showed the photos to everyone."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv029b",
@@ -75,7 +76,8 @@
      "en": "Can you get some milk for me?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv029c",
@@ -114,7 +116,8 @@
      "en": "She suggested a plan to us."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv029d",
@@ -153,7 +156,56 @@
      "en": "She sent them to her parents."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv029e",
+   "letter": "E",
+   "title": "It cost me $50, You owe me one",
+   "level": "B1",
+   "form": "cost / owe / charge / lend / save + кому + что",
+   "rule": "Человек сразу после глагола, без to. У cost, charge и save по-другому и не скажешь.",
+   "examples": [
+    {
+     "en": "It cost me fifty dollars.",
+     "ru": "Мне это обошлось в пятьдесят долларов."
+    },
+    {
+     "en": "You owe me an apology.",
+     "ru": "Ты должен передо мной извиниться."
+    },
+    {
+     "en": "They charged me twice.",
+     "ru": "С меня взяли деньги дважды."
+    },
+    {
+     "en": "That'll save us an hour.",
+     "ru": "Это сэкономит нам час."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне это обошлось в пятьдесят долларов.",
+     "en": "It cost me fifty dollars."
+    },
+    {
+     "ru": "Ты должен передо мной извиниться.",
+     "en": "You owe me an apology."
+    },
+    {
+     "ru": "С меня взяли деньги дважды.",
+     "en": "They charged me twice."
+    },
+    {
+     "ru": "Это сэкономит нам час.",
+     "en": "That'll save us an hour."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -53,7 +53,8 @@
      "en": "It was Tom who did it.",
      "ru": "Это сделал Том."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "adv098b",
@@ -101,7 +102,8 @@
      "en": "What I need is sleep.",
      "ru": "Что мне нужно, так это сон."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "adv098c",
@@ -140,7 +142,8 @@
      "en": "The reason I called is to say sorry."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv098d",
@@ -175,7 +178,8 @@
      "en": "I didn't take your car."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv098e",
@@ -214,7 +218,8 @@
      "en": "Do come in."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu051e"
   },
   {
    "id": "adv098f",
@@ -253,7 +258,8 @@
      "en": "Our guide was Anna. She was born in Rome."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv098g",
@@ -292,7 +298,48 @@
      "en": "She did it herself."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv098h",
+   "letter": "H",
+   "title": "What I did was…, What happened was…",
+   "level": "B2",
+   "form": "What + кто + did was + V · What happened was (that)…",
+   "rule": "Разгон перед рассказом: выделяем само действие.",
+   "examples": [
+    {
+     "en": "What I did was call the police.",
+     "ru": "Я сделал вот что: вызвал полицию."
+    },
+    {
+     "en": "What happened was, I missed the train.",
+     "ru": "А вышло так: я опоздал на поезд."
+    },
+    {
+     "en": "What you should do is talk to her.",
+     "ru": "Что тебе надо сделать, так это поговорить с ней."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сделал вот что: вызвал полицию.",
+     "en": "What I did was call the police."
+    },
+    {
+     "ru": "А вышло так: я опоздал на поезд.",
+     "en": "What happened was, I missed the train."
+    },
+    {
+     "ru": "Что тебе надо сделать, так это поговорить с ней.",
+     "en": "What you should do is talk to her."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

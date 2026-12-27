@@ -53,7 +53,8 @@
      "en": "Every summer we would go to the lake.",
      "ru": "Каждое лето мы ездили на озеро."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "adv016b",
@@ -101,7 +102,8 @@
      "en": "I used to have a bike.",
      "ru": "У меня был велосипед."
     }
-   }
+   },
+   "repeats": "gu036g"
   },
   {
    "id": "adv016c",
@@ -140,7 +142,8 @@
      "en": "Kids will be kids."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv016d",
@@ -179,7 +182,8 @@
      "en": "You would say that, wouldn't you?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

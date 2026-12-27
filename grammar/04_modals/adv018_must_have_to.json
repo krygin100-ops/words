@@ -44,7 +44,8 @@
      "en": "I must remember to call him."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu031b"
   },
   {
    "id": "adv018b",
@@ -83,7 +84,8 @@
      "en": "Liquids must not exceed 100 ml."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv018c",
@@ -122,7 +124,128 @@
      "en": "You must come and visit us."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv018d",
+   "letter": "D",
+   "title": "must have to, must have had to: видимо, пришлось",
+   "level": "C1",
+   "form": "must have to + V (сейчас) · must have had to + V (тогда)",
+   "rule": "Догадка о чужой необходимости: первый must — «наверняка», have to — «нужно».",
+   "examples": [
+    {
+     "en": "He must have had to work late.",
+     "ru": "Наверное, ему пришлось задержаться на работе."
+    },
+    {
+     "en": "You must have to get up early.",
+     "ru": "Тебе, наверное, приходится рано вставать."
+    },
+    {
+     "en": "She must have had to leave suddenly.",
+     "ru": "Видимо, ей пришлось срочно уехать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Наверное, ему пришлось задержаться на работе.",
+     "en": "He must have had to work late."
+    },
+    {
+     "ru": "Тебе, наверное, приходится рано вставать.",
+     "en": "You must have to get up early."
+    },
+    {
+     "ru": "Видимо, ей пришлось срочно уехать.",
+     "en": "She must have had to leave suddenly."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv018e",
+   "letter": "E",
+   "title": "You've got to be kidding!: уверен на все сто",
+   "level": "B2",
+   "form": "have got to be = must be (разговорно)",
+   "rule": "have got to бывает не только о долге, но и о выводе: «это точно оно».",
+   "examples": [
+    {
+     "en": "You've got to be kidding!",
+     "ru": "Ты, должно быть, шутишь!"
+    },
+    {
+     "en": "There's got to be a way.",
+     "ru": "Должен же быть какой-то способ."
+    },
+    {
+     "en": "This has got to be a mistake.",
+     "ru": "Это наверняка ошибка."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты, должно быть, шутишь!",
+     "en": "You've got to be kidding!"
+    },
+    {
+     "ru": "Должен же быть какой-то способ.",
+     "en": "There's got to be a way."
+    },
+    {
+     "ru": "Это наверняка ошибка.",
+     "en": "This has got to be a mistake."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv018f",
+   "letter": "F",
+   "title": "Do you have to…?: упрёк",
+   "level": "B2",
+   "form": "Do you have to + V? (с ударением на have)",
+   "rule": "Вопрос только по форме. На деле просьба перестать.",
+   "examples": [
+    {
+     "en": "Do you have to make so much noise?",
+     "ru": "Обязательно так шуметь?"
+    },
+    {
+     "en": "Do you have to do that now?",
+     "ru": "Тебе обязательно это делать сейчас?"
+    },
+    {
+     "en": "Does he have to be so rude?",
+     "ru": "Ему непременно надо так хамить?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Обязательно так шуметь?",
+     "en": "Do you have to make so much noise?"
+    },
+    {
+     "ru": "Тебе обязательно это делать сейчас?",
+     "en": "Do you have to do that now?"
+    },
+    {
+     "ru": "Ему непременно надо так хамить?",
+     "en": "Does he have to be so rude?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

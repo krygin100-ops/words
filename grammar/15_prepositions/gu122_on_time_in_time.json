@@ -53,7 +53,8 @@
      "en": "Be on time.",
      "ru": "Приходи вовремя."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu122b",
@@ -101,7 +102,8 @@
      "en": "Just in time!",
      "ru": "Как раз вовремя!"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu122c",
@@ -140,7 +142,8 @@
      "en": "Pay at the end of the month."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu122d",
@@ -179,7 +182,8 @@
      "en": "Sign at the beginning of the form."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

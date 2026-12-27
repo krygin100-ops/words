@@ -53,7 +53,8 @@
      "en": "Shh! The baby is sleeping.",
      "ru": "Тсс! Малыш спит."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu001b",
@@ -101,7 +102,8 @@
      "en": "I'm reading a great book.",
      "ru": "Читаю отличную книгу."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu001c",
@@ -149,7 +151,8 @@
      "en": "It's getting dark.",
      "ru": "Темнеет."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu001d",
@@ -188,7 +191,8 @@
      "en": "What are you doing?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu001e",
@@ -219,7 +223,8 @@
      "en": "Is it raining? — No, it isn't."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu001f",
@@ -258,7 +263,8 @@
      "en": "He's lying to us."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

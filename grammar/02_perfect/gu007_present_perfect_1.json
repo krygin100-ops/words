@@ -49,7 +49,8 @@
      "en": "I've lost my keys!",
      "ru": "Я потерял ключи!"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu007b",
@@ -88,7 +89,8 @@
      "en": "Have you seen my phone?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu007c",
@@ -136,7 +138,8 @@
      "en": "I've just had lunch.",
      "ru": "Я только что пообедал."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu007d",
@@ -184,7 +187,8 @@
      "en": "I've already paid.",
      "ru": "Я уже заплатил."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu007e",
@@ -232,7 +236,8 @@
      "en": "I haven't decided yet.",
      "ru": "Я ещё не решил."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu007f",
@@ -280,7 +285,8 @@
      "en": "Where have you been?",
      "ru": "Где ты был?"
     }
-   }
+   },
+   "repeats": null
   }
  ]
 }

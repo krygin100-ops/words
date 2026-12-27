@@ -53,7 +53,8 @@
      "en": "Had I known…",
      "ru": "Знай я заранее…"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "adv084b",
@@ -92,7 +93,8 @@
      "en": "But for his help, we would have failed."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv084c",
@@ -131,7 +133,8 @@
      "en": "If anyone should ask, I'm at lunch."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv084d",
@@ -146,8 +149,8 @@
      "ru": "Ты свободен вечером? Если да, давай встретимся."
     },
     {
-     "en": "Check the price. If not too high, buy it.",
-     "ru": "Проверь цену. Если не слишком высокая, покупай."
+     "en": "Are you busy? If not, come over.",
+     "ru": "Ты занят? Если нет, приходи."
     },
     {
      "en": "Is it ready? If not, I'll wait.",
@@ -162,15 +165,16 @@
      "en": "Are you free tonight? If so, let's meet."
     },
     {
-     "ru": "Проверь цену. Если не слишком высокая, покупай.",
-     "en": "Check the price. If not too high, buy it."
+     "ru": "Ты занят? Если нет, приходи.",
+     "en": "Are you busy? If not, come over."
     },
     {
      "ru": "Готово? Если нет, я подожду.",
      "en": "Is it ready? If not, I'll wait."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

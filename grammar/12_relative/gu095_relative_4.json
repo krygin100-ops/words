@@ -53,7 +53,8 @@
      "en": "My mum, who is 70, still works.",
      "ru": "Моя мама — ей 70 — ещё работает."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu095b",
@@ -92,7 +93,8 @@
      "en": "Tom, who you met yesterday, is my boss."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu095c",
@@ -131,7 +133,8 @@
      "en": "Rome, which we visited in May, was hot."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu095d",
@@ -166,7 +169,8 @@
      "en": "My sister, who lives in LA, is a doctor."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

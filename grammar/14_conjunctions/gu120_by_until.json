@@ -53,7 +53,8 @@
      "en": "Reply by Friday.",
      "ru": "Ответь до пятницы."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu120b",
@@ -101,7 +102,8 @@
      "en": "I'll wait until six.",
      "ru": "Я подожду до шести."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu120c",
@@ -136,7 +138,8 @@
      "en": "I'll work until five."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu120d",
@@ -175,7 +178,8 @@
      "en": "We didn't know until later."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu120e",
@@ -223,7 +227,8 @@
      "en": "By the time we got there, it had closed.",
      "ru": "Когда мы добрались, там уже закрылось."
     }
-   }
+   },
+   "repeats": "gu015f"
   },
   {
    "id": "gu120f",
@@ -262,7 +267,8 @@
      "en": "By then it was too late."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

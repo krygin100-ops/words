@@ -44,7 +44,8 @@
      "en": "Are we late? — I'm afraid so."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu051c"
   },
   {
    "id": "adv062b",
@@ -83,7 +84,8 @@
      "en": "I don't expect so."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv062c",
@@ -122,7 +124,48 @@
      "en": "We're late. — So it seems."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv062d",
+   "letter": "D",
+   "title": "I doubt it, I know: без so",
+   "level": "B1",
+   "form": "I doubt it. · I know. · I'm sure (of it). · I bet.",
+   "rule": "После doubt, know, sure so не ставим.",
+   "examples": [
+    {
+     "en": "Will he come? — I doubt it.",
+     "ru": "Он придёт? — Сомневаюсь."
+    },
+    {
+     "en": "She's leaving. — I know.",
+     "ru": "Она уезжает. — Знаю."
+    },
+    {
+     "en": "Are they married? — I'm not sure.",
+     "ru": "Они женаты? — Не уверен."
+    }
+   ],
+   "note": "Нельзя: I doubt so. I know so говорят только в споре: «знаю точно».",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он придёт? — Сомневаюсь.",
+     "en": "Will he come? — I doubt it."
+    },
+    {
+     "ru": "Она уезжает. — Знаю.",
+     "en": "She's leaving. — I know."
+    },
+    {
+     "ru": "Они женаты? — Не уверен.",
+     "en": "Are they married? — I'm not sure."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

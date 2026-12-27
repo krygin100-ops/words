@@ -44,7 +44,8 @@
      "en": "She's resembling her mother more every year."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001b",
@@ -83,7 +84,8 @@
      "en": "Are you wanting a table for two?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001c",
@@ -122,7 +124,8 @@
      "en": "I understand you're the new manager."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001d",
@@ -161,7 +164,8 @@
      "en": "My doctor tells me I need more sleep."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001e",
@@ -200,7 +204,8 @@
      "en": "She's visiting her grandma every day this month."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001f",
@@ -239,7 +244,8 @@
      "en": "We're considering your offer."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv001g",
@@ -278,7 +284,48 @@
      "en": "I have to say, it's not great."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv001h",
+   "letter": "H",
+   "title": "I'm expecting a call: состояние или действие",
+   "level": "B2",
+   "form": "expect · weigh · fit · measure · appear: Simple (состояние) / -ing (действие)",
+   "rule": "Один глагол, два смысла. Если человек реально что-то делает или ждёт прямо сейчас, -ing можно.",
+   "examples": [
+    {
+     "en": "I'm expecting a call.",
+     "ru": "Я жду звонка."
+    },
+    {
+     "en": "She's expecting.",
+     "ru": "Она ждёт ребёнка."
+    },
+    {
+     "en": "I'm weighing the bags. They weigh twenty kilos.",
+     "ru": "Я взвешиваю сумки. Они весят двадцать килограммов."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я жду звонка.",
+     "en": "I'm expecting a call."
+    },
+    {
+     "ru": "Она ждёт ребёнка.",
+     "en": "She's expecting."
+    },
+    {
+     "ru": "Я взвешиваю сумки. Они весят двадцать килограммов.",
+     "en": "I'm weighing the bags. They weigh twenty kilos."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

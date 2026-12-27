@@ -53,7 +53,8 @@
      "en": "I waited for an hour.",
      "ru": "Я ждал час."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu119b",
@@ -101,7 +102,8 @@
      "en": "I fell asleep during the film.",
      "ru": "Я уснул во время фильма."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu119c",
@@ -140,7 +142,8 @@
      "en": "Don't text while you're driving."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu119d",
@@ -171,7 +174,8 @@
      "en": "During the meeting. While we were meeting."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

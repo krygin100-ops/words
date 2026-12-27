@@ -44,7 +44,8 @@
      "en": "Prices are getting higher and higher."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu106c"
   },
   {
    "id": "adv068b",
@@ -83,7 +84,8 @@
      "en": "Everything was perfect."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv068c",
@@ -122,7 +124,48 @@
      "en": "The idea is completely ridiculous."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv068d",
+   "letter": "D",
+   "title": "nice and warm: как следует",
+   "level": "B2",
+   "form": "nice and + adj · good and ready",
+   "rule": "nice and значит не «приятный и», а «хорошенько, как раз как надо».",
+   "examples": [
+    {
+     "en": "It's nice and warm in here.",
+     "ru": "Тут тепло и хорошо."
+    },
+    {
+     "en": "Come nice and early.",
+     "ru": "Приходи пораньше."
+    },
+    {
+     "en": "I'll go when I'm good and ready.",
+     "ru": "Пойду, когда сам сочту нужным."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тут тепло и хорошо.",
+     "en": "It's nice and warm in here."
+    },
+    {
+     "ru": "Приходи пораньше.",
+     "en": "Come nice and early."
+    },
+    {
+     "ru": "Пойду, когда сам сочту нужным.",
+     "en": "I'll go when I'm good and ready."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

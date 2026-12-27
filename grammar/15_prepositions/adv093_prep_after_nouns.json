@@ -36,7 +36,8 @@
      "en": "We had a discussion about the plan."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv093b",
@@ -75,7 +76,8 @@
      "en": "There's no need to worry."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv093c",
@@ -114,7 +116,128 @@
      "en": "Is there any possibility of changing it?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv093d",
+   "letter": "D",
+   "title": "respect for, effect on, lack of",
+   "level": "B2",
+   "form": "respect for · effect / influence on · lack of · interest in · trouble with · tax / ban on",
+   "rule": "Глагол идёт без предлога, а существительное его требует: respect him, но respect for him.",
+   "examples": [
+    {
+     "en": "I have a lot of respect for her.",
+     "ru": "Я её очень уважаю."
+    },
+    {
+     "en": "It had no effect on me.",
+     "ru": "На меня это никак не подействовало."
+    },
+    {
+     "en": "The problem is a lack of sleep.",
+     "ru": "Проблема в недосыпе."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я её очень уважаю.",
+     "en": "I have a lot of respect for her."
+    },
+    {
+     "ru": "На меня это никак не подействовало.",
+     "en": "It had no effect on me."
+    },
+    {
+     "ru": "Проблема в недосыпе.",
+     "en": "The problem is a lack of sleep."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv093e",
+   "letter": "E",
+   "title": "a chance of или a chance to",
+   "level": "B2",
+   "form": "chance of + V-ing (вероятность) · chance to + V (возможность)",
+   "rule": "of — насколько вероятно, to — появился случай сделать.",
+   "examples": [
+    {
+     "en": "There's no chance of finding it now.",
+     "ru": "Теперь найти это нереально."
+    },
+    {
+     "en": "I got a chance to see Rome.",
+     "ru": "Мне выпал случай увидеть Рим."
+    },
+    {
+     "en": "Is there any chance of getting a table?",
+     "ru": "А есть ли шанс получить столик?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Теперь найти это нереально.",
+     "en": "There's no chance of finding it now."
+    },
+    {
+     "ru": "Мне выпал случай увидеть Рим.",
+     "en": "I got a chance to see Rome."
+    },
+    {
+     "ru": "А есть ли шанс получить столик?",
+     "en": "Is there any chance of getting a table?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv093f",
+   "letter": "F",
+   "title": "I have no intention of…",
+   "level": "B2",
+   "form": "have no intention of + V-ing · take the risk of · be in the habit of + V-ing",
+   "rule": "Твёрдое «и не собираюсь».",
+   "examples": [
+    {
+     "en": "I have no intention of leaving.",
+     "ru": "Я не намерен уходить."
+    },
+    {
+     "en": "We can't take the risk of losing him.",
+     "ru": "Мы не можем рисковать потерять его."
+    },
+    {
+     "en": "I'm not in the habit of being late.",
+     "ru": "У меня нет привычки опаздывать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не намерен уходить.",
+     "en": "I have no intention of leaving."
+    },
+    {
+     "ru": "Мы не можем рисковать потерять его.",
+     "en": "We can't take the risk of losing him."
+    },
+    {
+     "ru": "У меня нет привычки опаздывать.",
+     "en": "I'm not in the habit of being late."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

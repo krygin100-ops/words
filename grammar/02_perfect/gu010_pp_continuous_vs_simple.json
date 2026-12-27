@@ -49,7 +49,8 @@
      "en": "I've been painting. I've painted it!",
      "ru": "Я красил. Я покрасил!"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu010b",
@@ -97,7 +98,8 @@
      "en": "I've written ten emails.",
      "ru": "Я написал десять писем."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu010c",
@@ -136,7 +138,8 @@
      "en": "He's been working in sales for a few months."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu010d",
@@ -175,7 +178,8 @@
      "en": "I've been thinking about what you said."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu010e",
@@ -214,7 +218,8 @@
      "en": "What have you been doing with yourself?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

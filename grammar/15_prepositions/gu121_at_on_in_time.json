@@ -53,7 +53,8 @@
      "en": "At eight o'clock.",
      "ru": "В восемь часов."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu121b",
@@ -101,7 +102,8 @@
      "en": "On Monday.",
      "ru": "В понедельник."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu121c",
@@ -149,7 +151,8 @@
      "en": "In July. In 2015.",
      "ru": "В июле. В 2015 году."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu121d",
@@ -188,7 +191,8 @@
      "en": "I go there every Friday."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu121e",
@@ -227,7 +231,8 @@
      "en": "See you in a week."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu121f",
@@ -266,7 +271,8 @@
      "en": "We visit my parents at Christmas."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu121g",
@@ -305,7 +311,8 @@
      "en": "They're getting married in six months' time."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

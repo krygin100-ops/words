@@ -44,7 +44,8 @@
      "en": "He didn't need to say anything."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu032c"
   },
   {
    "id": "adv019b",
@@ -83,7 +84,8 @@
      "en": "We needn't decide now."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv019c",
@@ -122,7 +124,48 @@
      "en": "The windows need cleaning."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu057b"
+  },
+  {
+   "id": "adv019d",
+   "letter": "D",
+   "title": "It doesn't have to be…: не обязательно так",
+   "level": "B2",
+   "form": "doesn't have to / needn't + V (= не обязательно бывает)",
+   "rule": "Не о чьём-то долге, а о том, что так бывает не всегда.",
+   "examples": [
+    {
+     "en": "It doesn't have to be expensive.",
+     "ru": "Это не обязательно должно быть дорого."
+    },
+    {
+     "en": "Learning doesn't have to be boring.",
+     "ru": "Учёба не обязана быть скучной."
+    },
+    {
+     "en": "It doesn't have to be perfect.",
+     "ru": "Не обязательно, чтобы было идеально."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это не обязательно должно быть дорого.",
+     "en": "It doesn't have to be expensive."
+    },
+    {
+     "ru": "Учёба не обязана быть скучной.",
+     "en": "Learning doesn't have to be boring."
+    },
+    {
+     "ru": "Не обязательно, чтобы было идеально.",
+     "en": "It doesn't have to be perfect."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -44,7 +44,8 @@
      "en": "That's a cousin of Tom's."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu083b",
@@ -83,7 +84,8 @@
      "en": "The choice is yours."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu083c",
@@ -130,7 +132,8 @@
      "en": "Mind your own business."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu083d",
@@ -169,7 +172,8 @@
      "en": "You're on your own now."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu082e"
   },
   {
    "id": "gu083e",
@@ -208,7 +212,8 @@
      "en": "She makes her own clothes."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

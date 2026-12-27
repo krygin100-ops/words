@@ -53,7 +53,8 @@
      "en": "In a car, on a bus.",
      "ru": "В машине, в автобусе."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu125b",
@@ -92,7 +93,8 @@
      "en": "Meet me at the corner of 5th and Main."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu125c",
@@ -131,7 +133,8 @@
      "en": "Write your name at the top."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu125d",
@@ -170,7 +173,8 @@
      "en": "We live on the third floor."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu125e",
@@ -209,7 +213,8 @@
      "en": "We changed planes at Dallas."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

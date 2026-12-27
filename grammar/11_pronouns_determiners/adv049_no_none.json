@@ -44,7 +44,8 @@
      "en": "Coffee? There's none."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv049b",
@@ -79,7 +80,8 @@
      "en": "None of us knows."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv049c",
@@ -118,7 +120,8 @@
      "en": "It's no bigger than a coin."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv049d",
@@ -157,7 +160,92 @@
      "en": "No student passed the test."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv049e",
+   "letter": "E",
+   "title": "not a single: ни одного",
+   "level": "B2",
+   "form": "not a single + ед. ч. · not one · not a word",
+   "rule": "Сильнее, чем no и not any: ни единого.",
+   "examples": [
+    {
+     "en": "I didn't sleep a single minute.",
+     "ru": "Я ни минуты не спал."
+    },
+    {
+     "en": "Not a single person called.",
+     "ru": "Ни один человек не позвонил."
+    },
+    {
+     "en": "He didn't say a word.",
+     "ru": "Он не сказал ни слова."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я ни минуты не спал.",
+     "en": "I didn't sleep a single minute."
+    },
+    {
+     "ru": "Ни один человек не позвонил.",
+     "en": "Not a single person called."
+    },
+    {
+     "ru": "Он не сказал ни слова.",
+     "en": "He didn't say a word."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv049f",
+   "letter": "F",
+   "title": "No wonder, No idea, No way",
+   "level": "A2",
+   "form": "No wonder · No idea · No way · No chance · No need · No rush",
+   "rule": "Готовые ответы из no и существительного. Полная фраза не нужна.",
+   "examples": [
+    {
+     "en": "No wonder you're tired.",
+     "ru": "Неудивительно, что ты устал."
+    },
+    {
+     "en": "Where is he? — No idea.",
+     "ru": "Где он? — Понятия не имею."
+    },
+    {
+     "en": "No way!",
+     "ru": "Да ладно! / Ни за что!"
+    },
+    {
+     "en": "No rush.",
+     "ru": "Не к спеху."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Неудивительно, что ты устал.",
+     "en": "No wonder you're tired."
+    },
+    {
+     "ru": "Где он? — Понятия не имею.",
+     "en": "Where is he? — No idea."
+    },
+    {
+     "ru": "Не к спеху.",
+     "en": "No rush."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

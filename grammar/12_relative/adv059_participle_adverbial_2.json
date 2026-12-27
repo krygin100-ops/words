@@ -44,7 +44,8 @@
      "en": "Before signing, read the contract."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv059b",
@@ -83,7 +84,8 @@
      "en": "She got fit by running every day."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu060c"
   },
   {
    "id": "adv059c",
@@ -122,7 +124,88 @@
      "en": "What with the rain and the traffic, we were late."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv059d",
+   "letter": "D",
+   "title": "if possible, when necessary",
+   "level": "B2",
+   "form": "if / when / whenever / where + possible / necessary · while in Paris",
+   "rule": "it is просто выпадает: if (it is) possible.",
+   "examples": [
+    {
+     "en": "Come early, if possible.",
+     "ru": "Приходи пораньше, если можно."
+    },
+    {
+     "en": "Ask for help when necessary.",
+     "ru": "Если нужно, проси о помощи."
+    },
+    {
+     "en": "If in doubt, ask.",
+     "ru": "Не уверен — спроси."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Приходи пораньше, если можно.",
+     "en": "Come early, if possible."
+    },
+    {
+     "ru": "Если нужно, проси о помощи.",
+     "en": "Ask for help when necessary."
+    },
+    {
+     "ru": "Не уверен — спроси.",
+     "en": "If in doubt, ask."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv059e",
+   "letter": "E",
+   "title": "without meaning to: сам того не желая",
+   "level": "B2",
+   "form": "without meaning to · without knowing it · without even + V-ing",
+   "rule": "Сделал, но не нарочно или не заметив.",
+   "examples": [
+    {
+     "en": "I hurt her without meaning to.",
+     "ru": "Я обидел её, сам того не желая."
+    },
+    {
+     "en": "He left without even saying goodbye.",
+     "ru": "Он ушёл, даже не попрощавшись."
+    },
+    {
+     "en": "You can do it without knowing it.",
+     "ru": "Можно это сделать и не заметить."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я обидел её, сам того не желая.",
+     "en": "I hurt her without meaning to."
+    },
+    {
+     "ru": "Он ушёл, даже не попрощавшись.",
+     "en": "He left without even saying goodbye."
+    },
+    {
+     "ru": "Можно это сделать и не заметить.",
+     "en": "You can do it without knowing it."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

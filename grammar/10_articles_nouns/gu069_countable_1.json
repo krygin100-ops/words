@@ -44,7 +44,8 @@
      "en": "Is there a bank near here?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu069b",
@@ -92,7 +93,8 @@
      "en": "I need some water.",
      "ru": "Мне нужна вода."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu069c",
@@ -140,7 +142,8 @@
      "en": "A glass of water, please.",
      "ru": "Стакан воды, пожалуйста."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu069d",
@@ -179,7 +182,8 @@
      "en": "The news was shocking."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

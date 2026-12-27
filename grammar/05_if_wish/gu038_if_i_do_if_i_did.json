@@ -53,7 +53,8 @@
      "en": "If you heat ice, it melts.",
      "ru": "Нагреешь лёд — растает."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu038b",
@@ -101,7 +102,8 @@
      "en": "If it rains, we'll stay home.",
      "ru": "Пойдёт дождь — останемся дома."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu038c",
@@ -149,7 +151,8 @@
      "en": "If I had money, I'd travel.",
      "ru": "Были бы деньги — я бы путешествовал."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu038d",
@@ -193,7 +196,8 @@
      "en": "If I won the lottery…",
      "ru": "Если бы я выиграл в лотерею…"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu038e",
@@ -232,7 +236,8 @@
      "en": "We'd go out if it weren't so cold."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

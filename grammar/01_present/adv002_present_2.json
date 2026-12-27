@@ -44,7 +44,8 @@
      "en": "You go straight on and take the second left."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv002b",
@@ -83,7 +84,8 @@
      "en": "A man goes to the doctor and says…"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv002c",
@@ -122,7 +124,8 @@
      "en": "Local girl wins national prize."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv002d",
@@ -161,7 +164,8 @@
      "en": "Cities are becoming more expensive."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv002e",
@@ -200,7 +204,88 @@
      "en": "On Sundays we're usually sleeping till ten."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv002f",
+   "letter": "F",
+   "title": "In the film, he plays…: пересказ фильма и книги",
+   "level": "B1",
+   "form": "In the film / book + Present Simple",
+   "rule": "Сюжет фильма, книги, сериала пересказываем в настоящем, хотя смотрели вчера.",
+   "examples": [
+    {
+     "en": "In the film, he plays a detective.",
+     "ru": "В фильме он играет детектива."
+    },
+    {
+     "en": "It's about a girl who loses her memory.",
+     "ru": "Это о девушке, которая теряет память."
+    },
+    {
+     "en": "At the end, they get married.",
+     "ru": "В конце они женятся."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В фильме он играет детектива.",
+     "en": "In the film, he plays a detective."
+    },
+    {
+     "ru": "Это о девушке, которая теряет память.",
+     "en": "It's about a girl who loses her memory."
+    },
+    {
+     "ru": "В конце они женятся.",
+     "en": "At the end, they get married."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv002g",
+   "letter": "G",
+   "title": "constantly, forever + -ing",
+   "level": "B2",
+   "form": "be + constantly / forever / continually + V-ing",
+   "rule": "То же, что always с -ing: слишком часто, и это уже раздражает или бросается в глаза.",
+   "examples": [
+    {
+     "en": "You're constantly changing your mind.",
+     "ru": "Ты постоянно меняешь решение."
+    },
+    {
+     "en": "He's forever losing things.",
+     "ru": "Он вечно всё теряет."
+    },
+    {
+     "en": "My phone is constantly dying.",
+     "ru": "У меня телефон постоянно садится."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты постоянно меняешь решение.",
+     "en": "You're constantly changing your mind."
+    },
+    {
+     "ru": "Он вечно всё теряет.",
+     "en": "He's forever losing things."
+    },
+    {
+     "ru": "У меня телефон постоянно садится.",
+     "en": "My phone is constantly dying."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

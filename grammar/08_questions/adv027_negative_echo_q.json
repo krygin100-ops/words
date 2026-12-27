@@ -44,7 +44,8 @@
      "en": "Wasn't it a great party?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv027b",
@@ -83,7 +84,8 @@
      "en": "Aren't you hungry? — No, I'm fine."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv027c",
@@ -122,7 +124,8 @@
      "en": "It costs $500. — It costs how much?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv027d",
@@ -161,7 +164,8 @@
      "en": "What's the point of waiting?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv027e",
@@ -200,7 +204,96 @@
      "en": "Why don't you ask her?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv027f",
+   "letter": "F",
+   "title": "What do you think happened?",
+   "level": "B1",
+   "form": "Wh- + do you think + (subject) + V (прямой порядок)",
+   "rule": "«Как ты думаешь, что…?» — do you think вклинивается сразу после вопросительного слова.",
+   "examples": [
+    {
+     "en": "What do you think happened?",
+     "ru": "Как ты думаешь, что произошло?"
+    },
+    {
+     "en": "Where do you think he is?",
+     "ru": "Где он, по-твоему?"
+    },
+    {
+     "en": "How long do you think it'll take?",
+     "ru": "Как думаешь, сколько это займёт?"
+    },
+    {
+     "en": "Who do you think will win?",
+     "ru": "Как ты думаешь, кто победит?"
+    }
+   ],
+   "note": "Нельзя: Do you think where he is? / Where do you think is he?",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как ты думаешь, что произошло?",
+     "en": "What do you think happened?"
+    },
+    {
+     "ru": "Где он, по-твоему?",
+     "en": "Where do you think he is?"
+    },
+    {
+     "ru": "Как думаешь, сколько это займёт?",
+     "en": "How long do you think it'll take?"
+    },
+    {
+     "ru": "Как ты думаешь, кто победит?",
+     "en": "Who do you think will win?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv027g",
+   "letter": "G",
+   "title": "Why not ask her?: а почему бы не",
+   "level": "B1",
+   "form": "Why not + V? · Why not?",
+   "rule": "Самый короткий совет: без you и без to.",
+   "examples": [
+    {
+     "en": "Why not ask her?",
+     "ru": "А почему бы её не спросить?"
+    },
+    {
+     "en": "Why not stay for dinner?",
+     "ru": "Почему бы тебе не остаться на ужин?"
+    },
+    {
+     "en": "Shall we go? — Why not?",
+     "ru": "Пойдём? — А почему бы и нет?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "А почему бы её не спросить?",
+     "en": "Why not ask her?"
+    },
+    {
+     "ru": "Почему бы тебе не остаться на ужин?",
+     "en": "Why not stay for dinner?"
+    },
+    {
+     "ru": "Пойдём? — А почему бы и нет?",
+     "en": "Shall we go? — Why not?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

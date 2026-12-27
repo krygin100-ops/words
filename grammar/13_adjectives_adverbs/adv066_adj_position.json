@@ -44,7 +44,8 @@
      "en": "I'm afraid."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv066b",
@@ -83,7 +84,8 @@
      "en": "He's a former teacher."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv066c",
@@ -122,7 +124,48 @@
      "en": "Talk to the person responsible."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv066d",
+   "letter": "D",
+   "title": "a complete idiot, a total mess",
+   "level": "B2",
+   "form": "complete / total / absolute / utter / real + сущ.",
+   "rule": "Усиливаем существительное прилагательным, very тут не поможет.",
+   "examples": [
+    {
+     "en": "I felt like a complete idiot.",
+     "ru": "Я чувствовал себя полным идиотом."
+    },
+    {
+     "en": "It was a total disaster.",
+     "ru": "Это был полный провал."
+    },
+    {
+     "en": "He's a real friend.",
+     "ru": "Он настоящий друг."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я чувствовал себя полным идиотом.",
+     "en": "I felt like a complete idiot."
+    },
+    {
+     "ru": "Это был полный провал.",
+     "en": "It was a total disaster."
+    },
+    {
+     "ru": "Он настоящий друг.",
+     "en": "He's a real friend."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

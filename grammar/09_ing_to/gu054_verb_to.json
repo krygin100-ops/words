@@ -44,7 +44,8 @@
      "en": "We managed to find a taxi."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu054b",
@@ -83,7 +84,8 @@
      "en": "She promised not to tell anyone."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu054c",
@@ -122,7 +124,8 @@
      "en": "I tend to eat too much."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu054d",
@@ -161,7 +164,8 @@
      "en": "They seem to have left."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu054e",
@@ -200,7 +204,8 @@
      "en": "We discussed where to go."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu050d"
   },
   {
    "id": "gu054f",
@@ -239,7 +244,8 @@
      "en": "How dare you!"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu054g",
@@ -286,7 +292,8 @@
      "en": "She claims to know him."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

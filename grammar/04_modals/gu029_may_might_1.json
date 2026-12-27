@@ -53,7 +53,8 @@
      "en": "I might be late.",
      "ru": "Может, я опоздаю."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu029b",
@@ -101,7 +102,8 @@
      "en": "He might not come.",
      "ru": "Он, может, и не придёт."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu029c",
@@ -149,7 +151,8 @@
      "en": "She might be sleeping.",
      "ru": "Может, она спит."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu029d",
@@ -197,7 +200,8 @@
      "en": "I might have left it at work.",
      "ru": "Может, я оставил его на работе."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu029e",
@@ -228,7 +232,8 @@
      "en": "The keys could be in the car."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu027a"
   },
   {
    "id": "gu029f",
@@ -267,7 +272,8 @@
      "en": "He might not have been feeling well."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

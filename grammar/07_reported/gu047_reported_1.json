@@ -45,7 +45,8 @@
      "en": "She said she was tired.",
      "ru": "Она сказала, что устала."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu047b",
@@ -85,7 +86,8 @@
      "en": "He said he would help.",
      "ru": "Он сказал, что поможет."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu047c",
@@ -124,7 +126,8 @@
      "en": "I thought you knew."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu047d",
@@ -155,7 +158,8 @@
      "en": "She said she loved my dress."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu047e",
@@ -186,7 +190,8 @@
      "en": "He said he'd do it the next day."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -44,7 +44,8 @@
      "en": "We've all been there."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu110d"
   },
   {
    "id": "adv051b",
@@ -79,7 +80,8 @@
      "en": "Everything went wrong."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu090f"
   },
   {
    "id": "adv051c",
@@ -118,7 +120,8 @@
      "en": "I ate the whole pizza."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu090c"
   },
   {
    "id": "adv051d",
@@ -157,7 +160,8 @@
      "en": "Each twin has their own room."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv051e",
@@ -196,7 +200,8 @@
      "en": "Practically every student passed."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv051f",
@@ -235,7 +240,8 @@
      "en": "Every single person was there."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv051g",
@@ -274,7 +280,48 @@
      "en": "Not everyone likes jazz."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv051h",
+   "letter": "H",
+   "title": "every now and then, every few days",
+   "level": "B1",
+   "form": "every now and then · every so often · every few days · every other day",
+   "rule": "Время от времени и «раз в несколько дней».",
+   "examples": [
+    {
+     "en": "We meet every now and then.",
+     "ru": "Мы время от времени видимся."
+    },
+    {
+     "en": "I water it every few days.",
+     "ru": "Я поливаю его раз в несколько дней."
+    },
+    {
+     "en": "Every so often he calls.",
+     "ru": "Время от времени он звонит."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы время от времени видимся.",
+     "en": "We meet every now and then."
+    },
+    {
+     "ru": "Я поливаю его раз в несколько дней.",
+     "en": "I water it every few days."
+    },
+    {
+     "ru": "Время от времени он звонит.",
+     "en": "Every so often he calls."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

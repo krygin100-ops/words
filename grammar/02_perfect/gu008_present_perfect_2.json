@@ -53,7 +53,8 @@
      "en": "Have you ever been to Japan?",
      "ru": "Ты когда-нибудь был в Японии?"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu008b",
@@ -101,7 +102,8 @@
      "en": "I've never seen snow.",
      "ru": "Я никогда не видел снега."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu008c",
@@ -149,7 +151,8 @@
      "en": "I've had three coffees today.",
      "ru": "Сегодня я выпил уже три кофе."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu008d",
@@ -197,7 +200,8 @@
      "en": "It's the best film I've ever seen.",
      "ru": "Лучший фильм, что я видел."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu008e",
@@ -245,7 +249,8 @@
      "en": "It's the first time I've driven.",
      "ru": "Я впервые за рулём."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu008f",
@@ -284,7 +289,8 @@
      "en": "Prices have gone up in the last few months."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu008g",
@@ -323,7 +329,8 @@
      "en": "How many times have I told you?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

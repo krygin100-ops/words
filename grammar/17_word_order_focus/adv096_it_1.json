@@ -44,7 +44,8 @@
      "en": "It's no use complaining."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv096b",
@@ -83,7 +84,8 @@
      "en": "I'd appreciate it if you called."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv096c",
@@ -122,7 +124,128 @@
      "en": "It's up to you."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv096d",
+   "letter": "D",
+   "title": "It occurred to me, It hit me",
+   "level": "B2",
+   "form": "It occurred to me that · It struck / hit me that · It dawned on me that",
+   "rule": "«Мне пришло в голову», «до меня дошло». Мысль сама нашла человека, поэтому it.",
+   "examples": [
+    {
+     "en": "It never occurred to me to ask.",
+     "ru": "Мне и в голову не пришло спросить."
+    },
+    {
+     "en": "Then it hit me: I'd left the keys inside.",
+     "ru": "И тут до меня дошло: я оставил ключи внутри."
+    },
+    {
+     "en": "It struck me that nobody was laughing.",
+     "ru": "Меня поразило, что никто не смеялся."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне и в голову не пришло спросить.",
+     "en": "It never occurred to me to ask."
+    },
+    {
+     "ru": "И тут до меня дошло: я оставил ключи внутри.",
+     "en": "Then it hit me: I'd left the keys inside."
+    },
+    {
+     "ru": "Меня поразило, что никто не смеялся.",
+     "en": "It struck me that nobody was laughing."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv096e",
+   "letter": "E",
+   "title": "It helps to talk, It hurts to laugh",
+   "level": "B2",
+   "form": "It helps / hurts / pays / upsets me + to V",
+   "rule": "it в начале, действие — в конце, и не только с прилагательными.",
+   "examples": [
+    {
+     "en": "It helps to talk about it.",
+     "ru": "Если поговорить об этом, становится легче."
+    },
+    {
+     "en": "It hurts to laugh.",
+     "ru": "Мне больно смеяться."
+    },
+    {
+     "en": "It breaks my heart to see that.",
+     "ru": "У меня сердце разрывается, когда я это вижу."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если поговорить об этом, становится легче.",
+     "en": "It helps to talk about it."
+    },
+    {
+     "ru": "Мне больно смеяться.",
+     "en": "It hurts to laugh."
+    },
+    {
+     "ru": "У меня сердце разрывается, когда я это вижу.",
+     "en": "It breaks my heart to see that."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv096f",
+   "letter": "F",
+   "title": "It's good, this cake: уточнение в хвосте",
+   "level": "B2",
+   "form": "It's + adj, + this / that + сущ. (разговорно)",
+   "rule": "Сначала оценка, потом уточняем, о чём речь. Так звучит живой разговор.",
+   "examples": [
+    {
+     "en": "It's really good, this cake.",
+     "ru": "Очень вкусно, торт этот."
+    },
+    {
+     "en": "He's a nice guy, your brother.",
+     "ru": "Хороший он парень, твой брат."
+    },
+    {
+     "en": "They're expensive, those shoes.",
+     "ru": "Дорогие они, эти туфли."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Очень вкусно, торт этот.",
+     "en": "It's really good, this cake."
+    },
+    {
+     "ru": "Хороший он парень, твой брат.",
+     "en": "He's a nice guy, your brother."
+    },
+    {
+     "ru": "Дорогие они, эти туфли.",
+     "en": "They're expensive, those shoes."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

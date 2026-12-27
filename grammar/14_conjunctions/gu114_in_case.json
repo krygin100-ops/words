@@ -53,7 +53,8 @@
      "en": "Take an umbrella in case it rains.",
      "ru": "Возьми зонт на случай дождя."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu114b",
@@ -101,7 +102,8 @@
      "en": "Just in case.",
      "ru": "На всякий случай."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu114c",
@@ -140,7 +142,8 @@
      "en": "I called in case you hadn't heard."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu114d",
@@ -179,7 +182,8 @@
      "en": "In case of emergency, call 911."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

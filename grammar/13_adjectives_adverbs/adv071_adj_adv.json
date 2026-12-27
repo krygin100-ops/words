@@ -44,7 +44,8 @@
      "en": "I highly recommend it."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv071b",
@@ -83,7 +84,8 @@
      "en": "English is widely spoken."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv071c",
@@ -122,7 +124,8 @@
      "en": "I'm doing good, thanks."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv071d",
@@ -161,7 +164,48 @@
      "en": "They answered in a bored way."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv071e",
+   "letter": "E",
+   "title": "mostly, shortly, directly",
+   "level": "B2",
+   "form": "most (больше всего) / mostly (в основном) · short / shortly (вскоре) · direct / directly (прямо, сразу)",
+   "rule": "Ещё пары, где -ly меняет смысл.",
+   "examples": [
+    {
+     "en": "We mostly stay at home.",
+     "ru": "Мы в основном сидим дома."
+    },
+    {
+     "en": "What do you like most?",
+     "ru": "Что тебе нравится больше всего?"
+    },
+    {
+     "en": "I'll be with you shortly.",
+     "ru": "Я скоро к вам подойду."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы в основном сидим дома.",
+     "en": "We mostly stay at home."
+    },
+    {
+     "ru": "Что тебе нравится больше всего?",
+     "en": "What do you like most?"
+    },
+    {
+     "ru": "Я скоро к вам подойду.",
+     "en": "I'll be with you shortly."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

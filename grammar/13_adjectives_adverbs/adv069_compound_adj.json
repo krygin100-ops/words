@@ -44,7 +44,8 @@
      "en": "That's so old-fashioned."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv069b",
@@ -83,7 +84,8 @@
      "en": "It's a two-hour drive."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu080b"
   },
   {
    "id": "adv069c",
@@ -122,7 +124,56 @@
      "en": "He's a well-paid lawyer."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv069d",
+   "letter": "D",
+   "title": "easy-going, home-made, last-minute",
+   "level": "B2",
+   "form": "easy-going · home-made · made-up · up-to-date · last-minute · second-hand",
+   "rule": "Частые составные прилагательные, которые лучше учить целиком.",
+   "examples": [
+    {
+     "en": "She's very easy-going.",
+     "ru": "С ней очень легко."
+    },
+    {
+     "en": "It's home-made.",
+     "ru": "Это домашнее."
+    },
+    {
+     "en": "We got a last-minute deal.",
+     "ru": "Мы взяли горящую путёвку."
+    },
+    {
+     "en": "I bought it second-hand.",
+     "ru": "Я купил это с рук."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С ней очень легко.",
+     "en": "She's very easy-going."
+    },
+    {
+     "ru": "Это домашнее.",
+     "en": "It's home-made."
+    },
+    {
+     "ru": "Мы взяли горящую путёвку.",
+     "en": "We got a last-minute deal."
+    },
+    {
+     "ru": "Я купил это с рук.",
+     "en": "I bought it second-hand."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

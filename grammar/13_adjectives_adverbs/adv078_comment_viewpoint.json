@@ -44,7 +44,8 @@
      "en": "Surprisingly, it worked."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv078b",
@@ -83,7 +84,8 @@
      "en": "Financially, it's a disaster."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv078c",
@@ -118,7 +120,88 @@
      "en": "She answered honestly."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv078d",
+   "letter": "D",
+   "title": "kindly offered, stupidly forgot",
+   "level": "B2",
+   "form": "subject + kindly / wisely / stupidly / rightly + V",
+   "rule": "Одним словом оцениваем поступок: «любезно», «по глупости».",
+   "examples": [
+    {
+     "en": "He kindly offered to help.",
+     "ru": "Он любезно предложил помочь."
+    },
+    {
+     "en": "I stupidly left my phone at home.",
+     "ru": "Я по глупости оставил телефон дома."
+    },
+    {
+     "en": "She wisely said nothing.",
+     "ru": "Она благоразумно промолчала."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он любезно предложил помочь.",
+     "en": "He kindly offered to help."
+    },
+    {
+     "ru": "Я по глупости оставил телефон дома.",
+     "en": "I stupidly left my phone at home."
+    },
+    {
+     "ru": "Она благоразумно промолчала.",
+     "en": "She wisely said nothing."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv078e",
+   "letter": "E",
+   "title": "as far as I know, as for me",
+   "level": "B1",
+   "form": "as far as I know · as far as … is concerned · as for · in terms of · in my view",
+   "rule": "Задаём рамку: насколько знаю, что касается, с точки зрения.",
+   "examples": [
+    {
+     "en": "As far as I know, he's single.",
+     "ru": "Насколько я знаю, он не женат."
+    },
+    {
+     "en": "As for me, I'm staying.",
+     "ru": "Что касается меня, я остаюсь."
+    },
+    {
+     "en": "As far as money is concerned, we're fine.",
+     "ru": "Что касается денег, у нас всё в порядке."
+    }
+   ],
+   "note": "as for me — «что до меня», а не «по-моему». «По-моему» — I think, in my opinion.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Насколько я знаю, он не женат.",
+     "en": "As far as I know, he's single."
+    },
+    {
+     "ru": "Что касается меня, я остаюсь.",
+     "en": "As for me, I'm staying."
+    },
+    {
+     "ru": "Что касается денег, у нас всё в порядке.",
+     "en": "As far as money is concerned, we're fine."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

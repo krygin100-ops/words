@@ -44,7 +44,8 @@
      "en": "I'm afraid we're closed."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv070b",
@@ -83,7 +84,8 @@
      "en": "It's strange that she didn't call."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv070c",
@@ -122,7 +124,8 @@
      "en": "It's likely to rain."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv070d",
@@ -161,7 +164,88 @@
      "en": "It makes me sad that he left."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv070e",
+   "letter": "E",
+   "title": "Nice to meet you и Nice meeting you",
+   "level": "B1",
+   "form": "It's nice to meet you (встретились) · It was nice meeting you (прощаемся)",
+   "rule": "to — в начале знакомства, -ing — когда расходитесь.",
+   "examples": [
+    {
+     "en": "Nice to meet you.",
+     "ru": "Приятно познакомиться."
+    },
+    {
+     "en": "It was nice meeting you.",
+     "ru": "Было приятно познакомиться."
+    },
+    {
+     "en": "It's been fun working with you.",
+     "ru": "С тобой было весело работать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Приятно познакомиться.",
+     "en": "Nice to meet you."
+    },
+    {
+     "ru": "Было приятно познакомиться.",
+     "en": "It was nice meeting you."
+    },
+    {
+     "ru": "С тобой было весело работать.",
+     "en": "It's been fun working with you."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv070f",
+   "letter": "F",
+   "title": "I feel bad about…: совестно",
+   "level": "B2",
+   "form": "feel bad / awful / guilty / stupid + about + V-ing / сущ.",
+   "rule": "feel bad чаще значит не «плохо себя чувствую», а «мне неловко, совестно».",
+   "examples": [
+    {
+     "en": "I feel bad about leaving early.",
+     "ru": "Мне неловко, что я ушёл рано."
+    },
+    {
+     "en": "Don't feel guilty about it.",
+     "ru": "Не вини себя за это."
+    },
+    {
+     "en": "I felt stupid asking that.",
+     "ru": "Мне было неудобно об этом спрашивать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне неловко, что я ушёл рано.",
+     "en": "I feel bad about leaving early."
+    },
+    {
+     "ru": "Не вини себя за это.",
+     "en": "Don't feel guilty about it."
+    },
+    {
+     "ru": "Мне было неудобно об этом спрашивать.",
+     "en": "I felt stupid asking that."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

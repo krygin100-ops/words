@@ -49,7 +49,8 @@
      "en": "I lost it, but I found it.",
      "ru": "Я потерял, но нашёл."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu013b",
@@ -88,7 +89,8 @@
      "en": "The police have arrested a man. They caught him at the airport."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu013c",
@@ -127,7 +129,8 @@
      "en": "When did you arrive?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu013d",
@@ -162,7 +165,8 @@
      "en": "My grandmother was a teacher."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

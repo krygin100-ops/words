@@ -44,7 +44,8 @@
      "en": "Share it between the two of you."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv089b",
@@ -83,7 +84,8 @@
      "en": "Besides, it's too late."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv089c",
@@ -122,7 +124,8 @@
      "en": "I have nothing to wear other than this."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv089d",
@@ -141,8 +144,8 @@
      "ru": "Между членами команды большое доверие."
     },
     {
-     "en": "We shared the cake among the kids.",
-     "ru": "Мы разделили торт между детьми."
+     "en": "You have to choose between these three phones.",
+     "ru": "Нужно выбрать один из этих трёх телефонов."
     }
    ],
    "note": null,
@@ -157,11 +160,52 @@
      "en": "There's a lot of trust between team members."
     },
     {
-     "ru": "Мы разделили торт между детьми.",
-     "en": "We shared the cake among the kids."
+     "ru": "Нужно выбрать один из этих трёх телефонов.",
+     "en": "You have to choose between these three phones."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv089e",
+   "letter": "E",
+   "title": "between you and me, among other things",
+   "level": "B2",
+   "form": "between you and me (между нами) · among other things (среди прочего) · choose between",
+   "rule": "Готовые выражения, которые всплывают в разговоре.",
+   "examples": [
+    {
+     "en": "Between you and me, he's wrong.",
+     "ru": "Между нами говоря, он не прав."
+    },
+    {
+     "en": "We talked about work, among other things.",
+     "ru": "Мы говорили, среди прочего, о работе."
+    },
+    {
+     "en": "It's hard to choose between them.",
+     "ru": "Между ними трудно выбрать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Между нами говоря, он не прав.",
+     "en": "Between you and me, he's wrong."
+    },
+    {
+     "ru": "Мы говорили, среди прочего, о работе.",
+     "en": "We talked about work, among other things."
+    },
+    {
+     "ru": "Между ними трудно выбрать.",
+     "en": "It's hard to choose between them."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -44,7 +44,8 @@
      "en": "Which one do you want?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv061b",
@@ -83,7 +84,8 @@
      "en": "I like this music more than that."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv061c",
@@ -122,7 +124,8 @@
      "en": "One can't be too careful."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv061d",
@@ -161,7 +164,56 @@
      "en": "I forgot my pen. Can I use yours?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu083b"
+  },
+  {
+   "id": "adv061e",
+   "letter": "E",
+   "title": "the one on the left, the ones I bought",
+   "level": "B1",
+   "form": "the one / the ones + уточнение",
+   "rule": "«Тот, который» и «те, которые». Без уточнения вместо ones говорим some.",
+   "examples": [
+    {
+     "en": "Which car is yours? — The one on the left.",
+     "ru": "Какая машина твоя? — Та, что слева."
+    },
+    {
+     "en": "I like the ones you bought.",
+     "ru": "Мне нравятся те, что ты купил."
+    },
+    {
+     "en": "She's the one I told you about.",
+     "ru": "Это та, о которой я тебе рассказывал."
+    },
+    {
+     "en": "We need cups. — I'll buy some.",
+     "ru": "Нам нужны чашки. — Я куплю."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какая машина твоя? — Та, что слева.",
+     "en": "Which car is yours? — The one on the left."
+    },
+    {
+     "ru": "Мне нравятся те, что ты купил.",
+     "en": "I like the ones you bought."
+    },
+    {
+     "ru": "Это та, о которой я тебе рассказывал.",
+     "en": "She's the one I told you about."
+    },
+    {
+     "ru": "Нам нужны чашки. — Я куплю.",
+     "en": "We need cups. — I'll buy some."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

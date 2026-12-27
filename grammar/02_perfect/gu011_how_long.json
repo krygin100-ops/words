@@ -53,7 +53,8 @@
      "en": "I've been here for two hours.",
      "ru": "Я здесь уже два часа."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu011b",
@@ -101,7 +102,8 @@
      "en": "I've known her for years.",
      "ru": "Я знаю её много лет."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu011c",
@@ -140,7 +142,8 @@
      "en": "We haven't had a holiday for two years."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu011d",
@@ -179,7 +182,8 @@
      "en": "I worked there for three years, then left."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

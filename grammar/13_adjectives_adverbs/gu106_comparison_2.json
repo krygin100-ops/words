@@ -53,7 +53,8 @@
      "en": "It's much better!",
      "ru": "Гораздо лучше!"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu106b",
@@ -92,7 +93,8 @@
      "en": "I can't walk any faster."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu106c",
@@ -131,7 +133,8 @@
      "en": "Prices keep going up and up."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu106d",
@@ -179,7 +182,8 @@
      "en": "The sooner, the better.",
      "ru": "Чем раньше, тем лучше."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu106e",
@@ -218,7 +222,8 @@
      "en": "This is the oldest building in town."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

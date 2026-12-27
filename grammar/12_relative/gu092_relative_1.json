@@ -53,7 +53,8 @@
      "en": "The man who called me…",
      "ru": "Человек, который мне звонил…"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu092b",
@@ -92,7 +93,8 @@
      "en": "This is the book which changed my life."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu092c",
@@ -140,7 +142,8 @@
      "en": "The bag that I lost…",
      "ru": "Сумка, которую я потерял…"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu092d",
@@ -179,7 +182,8 @@
      "en": "Is this what you wanted?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu092e",
@@ -218,7 +222,8 @@
      "en": "I know a guy who can fix it."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

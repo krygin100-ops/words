@@ -53,7 +53,8 @@
      "en": "I had my hair cut.",
      "ru": "Я подстригся."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu046b",
@@ -101,7 +102,8 @@
      "en": "I need to get my car fixed.",
      "ru": "Мне надо починить машину."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu046c",
@@ -140,7 +142,8 @@
      "en": "We had our flight cancelled."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu046d",
@@ -179,7 +182,8 @@
      "en": "I'll get it delivered."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

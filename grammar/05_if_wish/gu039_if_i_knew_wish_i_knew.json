@@ -53,7 +53,8 @@
      "en": "If I were you, I'd go.",
      "ru": "На твоём месте я бы пошёл."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu039b",
@@ -92,7 +93,8 @@
      "en": "I'd help you if I could."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu039c",
@@ -131,7 +133,8 @@
      "en": "We could go out if it stopped raining."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu039d",
@@ -179,7 +182,8 @@
      "en": "I wish I knew.",
      "ru": "Если бы я знал."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu039e",
@@ -218,7 +222,8 @@
      "en": "We could go out if it stopped raining."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu039c"
   }
  ]
 }

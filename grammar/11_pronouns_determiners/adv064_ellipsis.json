@@ -44,7 +44,8 @@
      "en": "We'll go out or stay in."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv064b",
@@ -83,7 +84,8 @@
      "en": "He said he'd come, and he did."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu051a"
   },
   {
    "id": "adv064c",
@@ -122,7 +124,48 @@
      "en": "Want some coffee?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv064d",
+   "letter": "D",
+   "title": "He might be, You should have: хвост из двух",
+   "level": "B2",
+   "form": "might be · should have · must have · could have (без остального)",
+   "rule": "В коротком ответе оставляем модальный и be или have, если они были в мысли.",
+   "examples": [
+    {
+     "en": "Is he at home? — He might be.",
+     "ru": "Он дома? — Может быть."
+    },
+    {
+     "en": "I didn't tell her. — You should have.",
+     "ru": "Я ей не сказал. — А надо было."
+    },
+    {
+     "en": "Did she forget? — She must have.",
+     "ru": "Она забыла? — Наверняка."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он дома? — Может быть.",
+     "en": "Is he at home? — He might be."
+    },
+    {
+     "ru": "Я ей не сказал. — А надо было.",
+     "en": "I didn't tell her. — You should have."
+    },
+    {
+     "ru": "Она забыла? — Наверняка.",
+     "en": "Did she forget? — She must have."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

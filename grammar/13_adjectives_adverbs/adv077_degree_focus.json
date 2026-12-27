@@ -44,7 +44,8 @@
      "en": "It's extremely cold."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077b",
@@ -83,7 +84,8 @@
      "en": "The room is a bit small."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077c",
@@ -122,7 +124,8 @@
      "en": "It's a bit cheaper here."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077d",
@@ -161,7 +164,8 @@
      "en": "She only had $5."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077e",
@@ -200,7 +204,8 @@
      "en": "It's just what I needed."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077f",
@@ -239,7 +244,8 @@
      "en": "She speaks French as well."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv077g",
@@ -278,7 +284,48 @@
      "en": "I very much doubt it."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv077h",
+   "letter": "H",
+   "title": "not too, not that, not really: не очень",
+   "level": "B1",
+   "form": "not too + adj · not that + adj · not really",
+   "rule": "В речи вместо not very говорят not too или not that: «не то чтобы».",
+   "examples": [
+    {
+     "en": "I'm not too sure.",
+     "ru": "Я не очень уверен."
+    },
+    {
+     "en": "It's not that far.",
+     "ru": "Это не так уж далеко."
+    },
+    {
+     "en": "Are you hungry? — Not really.",
+     "ru": "Ты голоден? — Не особо."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не очень уверен.",
+     "en": "I'm not too sure."
+    },
+    {
+     "ru": "Это не так уж далеко.",
+     "en": "It's not that far."
+    },
+    {
+     "ru": "Ты голоден? — Не особо.",
+     "en": "Are you hungry? — Not really."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

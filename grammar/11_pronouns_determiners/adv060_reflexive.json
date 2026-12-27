@@ -44,7 +44,8 @@
      "en": "He was talking to himself."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv060b",
@@ -83,7 +84,8 @@
      "en": "She expressed herself clearly."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv060c",
@@ -122,7 +124,56 @@
      "en": "She invited my wife and me."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv060d",
+   "letter": "D",
+   "title": "be yourself, not myself today",
+   "level": "B1",
+   "form": "be yourself · not be / feel oneself · keep to yourself · make yourself at home",
+   "rule": "Готовые сочетания с -self, которые дословно не переводятся.",
+   "examples": [
+    {
+     "en": "Just be yourself.",
+     "ru": "Просто будь собой."
+    },
+    {
+     "en": "I'm not myself today.",
+     "ru": "Я сегодня сам не свой."
+    },
+    {
+     "en": "Make yourself at home.",
+     "ru": "Чувствуй себя как дома."
+    },
+    {
+     "en": "Keep it to yourself.",
+     "ru": "Никому об этом не говори."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Просто будь собой.",
+     "en": "Just be yourself."
+    },
+    {
+     "ru": "Я сегодня сам не свой.",
+     "en": "I'm not myself today."
+    },
+    {
+     "ru": "Чувствуй себя как дома.",
+     "en": "Make yourself at home."
+    },
+    {
+     "ru": "Никому об этом не говори.",
+     "en": "Keep it to yourself."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

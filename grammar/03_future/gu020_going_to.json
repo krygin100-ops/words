@@ -53,7 +53,8 @@
      "en": "I'm going to quit.",
      "ru": "Я собираюсь уволиться."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu020b",
@@ -101,7 +102,8 @@
      "en": "Look! It's going to rain.",
      "ru": "Смотри! Сейчас пойдёт дождь."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu020c",
@@ -157,7 +159,8 @@
      "en": "I was going to call you!",
      "ru": "Я собирался тебе позвонить!"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu020d",
@@ -196,7 +199,8 @@
      "en": "What are you gonna do?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu020e",
@@ -235,7 +239,8 @@
      "en": "We're going to Spain in July."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

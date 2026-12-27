@@ -44,7 +44,8 @@
      "en": "A fire has destroyed a hotel. It started in the kitchen."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv003b",
@@ -83,7 +84,8 @@
      "en": "It was the third time he'd lost his phone that year."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv003c",
@@ -122,7 +124,8 @@
      "en": "Don't leave until you've signed the papers."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu025b"
   },
   {
    "id": "adv003d",
@@ -161,7 +164,48 @@
      "en": "She's written three novels."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv003e",
+   "letter": "E",
+   "title": "the minute, the moment: как только",
+   "level": "B2",
+   "form": "the minute / the moment + Present (о будущем) / Past (о прошлом)",
+   "rule": "Живее, чем as soon as. will после них тоже не ставим.",
+   "examples": [
+    {
+     "en": "Call me the minute you arrive.",
+     "ru": "Позвони мне сразу, как приедешь."
+    },
+    {
+     "en": "I'll tell you the moment I know.",
+     "ru": "Скажу тебе в ту же минуту, как узнаю."
+    },
+    {
+     "en": "The moment I saw her, I knew.",
+     "ru": "Как только я её увидел, я всё понял."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвони мне сразу, как приедешь.",
+     "en": "Call me the minute you arrive."
+    },
+    {
+     "ru": "Скажу тебе в ту же минуту, как узнаю.",
+     "en": "I'll tell you the moment I know."
+    },
+    {
+     "ru": "Как только я её увидел, я всё понял.",
+     "en": "The moment I saw her, I knew."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

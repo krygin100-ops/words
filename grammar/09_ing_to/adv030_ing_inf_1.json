@@ -44,7 +44,8 @@
      "en": "I meant to call, but I forgot."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv030b",
@@ -83,7 +84,8 @@
      "en": "What's this button supposed to do?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv030c",
@@ -122,7 +124,88 @@
      "en": "What do you propose to do?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv030d",
+   "letter": "D",
+   "title": "I'll have him call you: поручу",
+   "level": "B2",
+   "form": "have + кто + V (без to) = get + кто + to V",
+   "rule": "Поручить или попросить, и человек сделает. Обычно о тех, кто под рукой: коллегах, детях, мастерах.",
+   "examples": [
+    {
+     "en": "I'll have him call you.",
+     "ru": "Я скажу ему, чтобы он вам перезвонил."
+    },
+    {
+     "en": "Have her wait outside.",
+     "ru": "Попросите её подождать снаружи."
+    },
+    {
+     "en": "I'll get someone to help you.",
+     "ru": "Я найду, кто тебе поможет."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я скажу ему, чтобы он вам перезвонил.",
+     "en": "I'll have him call you."
+    },
+    {
+     "ru": "Попросите её подождать снаружи.",
+     "en": "Have her wait outside."
+    },
+    {
+     "ru": "Я найду, кто тебе поможет.",
+     "en": "I'll get someone to help you."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv030e",
+   "letter": "E",
+   "title": "when it comes to cooking: to + -ing",
+   "level": "B2",
+   "form": "when it comes to · get round to · admit to · be close to · dedicated to + V-ing",
+   "rule": "Ещё выражения, где to — предлог и дальше идёт -ing или существительное.",
+   "examples": [
+    {
+     "en": "When it comes to cooking, he's the best.",
+     "ru": "Когда дело доходит до готовки, ему нет равных."
+    },
+    {
+     "en": "I never got round to calling her.",
+     "ru": "Я так и не собрался ей позвонить."
+    },
+    {
+     "en": "We're close to finishing.",
+     "ru": "Мы почти закончили."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда дело доходит до готовки, ему нет равных.",
+     "en": "When it comes to cooking, he's the best."
+    },
+    {
+     "ru": "Я так и не собрался ей позвонить.",
+     "en": "I never got round to calling her."
+    },
+    {
+     "ru": "Мы почти закончили.",
+     "en": "We're close to finishing."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

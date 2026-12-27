@@ -53,7 +53,8 @@
      "en": "Never have I seen such a mess.",
      "ru": "Никогда не видел такого бардака."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "adv100b",
@@ -92,7 +93,8 @@
      "en": "Only after the meeting did we learn the truth."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv100c",
@@ -131,7 +133,8 @@
      "en": "In no way is this my fault."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv100d",
@@ -170,7 +173,88 @@
      "en": "So fast did he run that nobody caught him."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv100e",
+   "letter": "E",
+   "title": "Not until: только когда",
+   "level": "C1",
+   "form": "Not until + время / предложение + aux + subject + V",
+   "rule": "Инверсия во второй части, после not until порядок обычный.",
+   "examples": [
+    {
+     "en": "Not until midnight did they arrive.",
+     "ru": "Они приехали только в полночь."
+    },
+    {
+     "en": "Not until I saw it did I believe it.",
+     "ru": "Я поверил, только когда увидел это сам."
+    },
+    {
+     "en": "Not once did he say sorry.",
+     "ru": "Он ни разу не извинился."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они приехали только в полночь.",
+     "en": "Not until midnight did they arrive."
+    },
+    {
+     "ru": "Я поверил, только когда увидел это сам.",
+     "en": "Not until I saw it did I believe it."
+    },
+    {
+     "ru": "Он ни разу не извинился.",
+     "en": "Not once did he say sorry."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv100f",
+   "letter": "F",
+   "title": "Little did I know: знал бы я тогда",
+   "level": "C1",
+   "form": "Little did + кто + know / realise",
+   "rule": "little в начале значит «совсем не». Любимый оборот рассказчиков.",
+   "examples": [
+    {
+     "en": "Little did I know what was coming.",
+     "ru": "Знал бы я тогда, что будет дальше."
+    },
+    {
+     "en": "Little did she know, he was watching.",
+     "ru": "Она и не подозревала, что он наблюдает."
+    },
+    {
+     "en": "Little did we realise how hard it would be.",
+     "ru": "Мы и не догадывались, как это будет трудно."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Знал бы я тогда, что будет дальше.",
+     "en": "Little did I know what was coming."
+    },
+    {
+     "ru": "Она и не подозревала, что он наблюдает.",
+     "en": "Little did she know, he was watching."
+    },
+    {
+     "ru": "Мы и не догадывались, как это будет трудно.",
+     "en": "Little did we realise how hard it would be."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

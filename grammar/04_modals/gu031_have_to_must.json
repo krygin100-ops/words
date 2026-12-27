@@ -53,7 +53,8 @@
      "en": "I have to work on Saturday.",
      "ru": "Мне придётся работать в субботу."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu031b",
@@ -101,7 +102,8 @@
      "en": "I must call my mum.",
      "ru": "Надо позвонить маме."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu031c",
@@ -140,7 +142,8 @@
      "en": "I've had to cancel the trip."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu031d",
@@ -179,7 +182,8 @@
      "en": "You gotta see this!"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

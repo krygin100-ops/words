@@ -53,7 +53,8 @@
      "en": "I saw a man. The man was laughing.",
      "ru": "Я видел мужчину. Он смеялся."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu072b",
@@ -101,7 +102,8 @@
      "en": "Close the door.",
      "ru": "Закрой дверь."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu072c",
@@ -149,7 +151,8 @@
      "en": "The sun is shining.",
      "ru": "Светит солнце."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu072d",
@@ -188,7 +191,8 @@
      "en": "What's the name of this street?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu072e",
@@ -227,7 +231,8 @@
      "en": "She earns $40 an hour."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

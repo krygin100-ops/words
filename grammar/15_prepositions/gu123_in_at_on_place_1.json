@@ -53,7 +53,8 @@
      "en": "It's in my bag.",
      "ru": "Это у меня в сумке."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu123b",
@@ -101,7 +102,8 @@
      "en": "I'm at the bus stop.",
      "ru": "Я на остановке."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu123c",
@@ -149,7 +151,8 @@
      "en": "It's on the table.",
      "ru": "Это на столе."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu123d",
@@ -188,7 +191,8 @@
      "en": "Find it on the map."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

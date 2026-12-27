@@ -53,7 +53,8 @@
      "en": "I'm meeting Anna tomorrow.",
      "ru": "Завтра встречаюсь с Анной."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu019b",
@@ -101,7 +102,8 @@
      "en": "The train leaves at seven.",
      "ru": "Поезд уходит в семь."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu019c",
@@ -149,7 +151,8 @@
      "en": "I'm leaving. My flight leaves at six.",
      "ru": "Я уезжаю. Рейс в шесть."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu019d",
@@ -188,7 +191,8 @@
      "en": "Are you coming to the party?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu019e",
@@ -227,7 +231,8 @@
      "en": "I'm leaving now. Do you need anything?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu019f",
@@ -266,7 +271,8 @@
      "en": "We go on holiday on the 25th."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

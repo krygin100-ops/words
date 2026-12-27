@@ -44,7 +44,8 @@
      "en": "Children can be cruel."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv015b",
@@ -83,7 +84,8 @@
      "en": "She could be very funny when she wanted."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv015c",
@@ -122,7 +124,8 @@
      "en": "You'll be allowed to leave after the test."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv015d",
@@ -161,7 +164,8 @@
      "en": "We couldn't go out after dark."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv015e",
@@ -200,7 +204,48 @@
      "en": "There can't be many people who don't know him."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv015f",
+   "letter": "F",
+   "title": "could hardly, could almost",
+   "level": "B2",
+   "form": "could hardly + V (едва мог) · could almost / nearly + V (почти мог) · All I could + V",
+   "rule": "С hardly, almost и all — could, а не was able to, даже если это один конкретный случай.",
+   "examples": [
+    {
+     "en": "I could hardly believe it.",
+     "ru": "Я едва мог в это поверить."
+    },
+    {
+     "en": "I could almost touch the ceiling.",
+     "ru": "Я почти доставал до потолка."
+    },
+    {
+     "en": "All I could think about was food.",
+     "ru": "Я мог думать только о еде."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я едва мог в это поверить.",
+     "en": "I could hardly believe it."
+    },
+    {
+     "ru": "Я почти доставал до потолка.",
+     "en": "I could almost touch the ceiling."
+    },
+    {
+     "ru": "Я мог думать только о еде.",
+     "en": "All I could think about was food."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

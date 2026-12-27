@@ -44,7 +44,8 @@
      "en": "We searched the house from top to bottom."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv046b",
@@ -83,7 +84,8 @@
      "en": "It's ten minutes on foot."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu128a"
   },
   {
    "id": "adv046c",
@@ -122,7 +124,8 @@
      "en": "Biden was president then."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv046d",
@@ -161,7 +164,8 @@
      "en": "He was offered the post of manager."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv046e",
@@ -200,7 +204,88 @@
      "en": "She drives a Tesla."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv046f",
+   "letter": "F",
+   "title": "There was this guy…: зачин истории",
+   "level": "B2",
+   "form": "this + человек / вещь (= один, некий, в рассказе)",
+   "rule": "В разговоре this вместо a вводит нового героя: слушатель понимает, что сейчас будет история.",
+   "examples": [
+    {
+     "en": "There was this guy on the bus…",
+     "ru": "Ехал со мной в автобусе один тип…"
+    },
+    {
+     "en": "So this woman comes up to me…",
+     "ru": "И тут подходит ко мне одна женщина…"
+    },
+    {
+     "en": "I had this weird dream.",
+     "ru": "Мне приснился такой странный сон."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ехал со мной в автобусе один тип…",
+     "en": "There was this guy on the bus…"
+    },
+    {
+     "ru": "И тут подходит ко мне одна женщина…",
+     "en": "So this woman comes up to me…"
+    },
+    {
+     "ru": "Мне приснился такой странный сон.",
+     "en": "I had this weird dream."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv046g",
+   "letter": "G",
+   "title": "the Tom Hanks: тот самый",
+   "level": "B2",
+   "form": "the + имя (с ударением, /ðiː/) · the + имя + уточнение",
+   "rule": "Имя обычно без артикля. the — если «тот самый, знаменитый» или «не тот, а другой».",
+   "examples": [
+    {
+     "en": "I met Tom Hanks. — The Tom Hanks?",
+     "ru": "Я встретил Тома Хэнкса. — Того самого?"
+    },
+    {
+     "en": "That's not the Anna I know.",
+     "ru": "Это не та Анна, которую я знаю."
+    },
+    {
+     "en": "He's not the man I married.",
+     "ru": "Он уже не тот, за кого я выходила."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я встретил Тома Хэнкса. — Того самого?",
+     "en": "I met Tom Hanks. — The Tom Hanks?"
+    },
+    {
+     "ru": "Это не та Анна, которую я знаю.",
+     "en": "That's not the Anna I know."
+    },
+    {
+     "ru": "Он уже не тот, за кого я выходила.",
+     "en": "He's not the man I married."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

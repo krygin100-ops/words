@@ -53,7 +53,8 @@
      "en": "It's cold, isn't it?",
      "ru": "Холодно, правда?"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu052b",
@@ -101,7 +102,8 @@
      "en": "You don't smoke, do you?",
      "ru": "Ты ведь не куришь?"
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu052c",
@@ -140,7 +142,8 @@
      "en": "You've met Tom, haven't you? ↗"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu052d",
@@ -179,7 +182,8 @@
      "en": "Nobody called, did they?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu052e",
@@ -218,7 +222,8 @@
      "en": "You don't know where she is, do you?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu052f",
@@ -257,7 +262,8 @@
      "en": "There won't be a problem, will there?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

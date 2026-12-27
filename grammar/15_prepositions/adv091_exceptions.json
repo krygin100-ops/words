@@ -44,7 +44,8 @@
      "en": "There's nothing to do except wait."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv091b",
@@ -83,7 +84,8 @@
      "en": "Besides English, he speaks Spanish."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv091c",
@@ -98,7 +100,7 @@
      "ru": "Если бы не твоя помощь, мы бы провалились."
     },
     {
-     "en": "But for the rain, the day was perfect.",
+     "en": "But for the rain, the day would have been perfect.",
      "ru": "Если бы не дождь, день был бы идеальным."
     },
     {
@@ -115,14 +117,51 @@
     },
     {
      "ru": "Если бы не дождь, день был бы идеальным.",
-     "en": "But for the rain, the day was perfect."
+     "en": "But for the rain, the day would have been perfect."
     },
     {
      "ru": "Если не считать одной ошибки, тест хороший.",
      "en": "Except for one mistake, the test was good."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv091d",
+   "letter": "D",
+   "title": "nothing but, anything but, except that",
+   "level": "B2",
+   "form": "nothing but (только, сплошные) · anything but (вовсе не) · except (that) + предложение",
+   "rule": "nothing but = only, anything but = совсем не.",
+   "examples": [
+    {
+     "en": "He's nothing but trouble.",
+     "ru": "От него одни неприятности."
+    },
+    {
+     "en": "It was anything but easy.",
+     "ru": "Это было вовсе не легко."
+    },
+    {
+     "en": "It's the same, except that it's cheaper.",
+     "ru": "То же самое, только дешевле."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "От него одни неприятности.",
+     "en": "He's nothing but trouble."
+    },
+    {
+     "ru": "Это было вовсе не легко.",
+     "en": "It was anything but easy."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -44,7 +44,8 @@
      "en": "You've never seen snow?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv026b",
@@ -83,7 +84,8 @@
      "en": "How come you're so late?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv026c",
@@ -122,7 +124,8 @@
      "en": "Which of these is yours?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv026d",
@@ -161,7 +164,8 @@
      "en": "How long does it take?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv026e",
@@ -200,7 +204,8 @@
      "en": "Which of you wants to go first?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv026f",
@@ -239,7 +244,96 @@
      "en": "Who's coming tonight?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv026g",
+   "letter": "G",
+   "title": "What's it like? и How is it?",
+   "level": "A2",
+   "form": "What's … like? (какой он) · How is…? (как дела, как самочувствие) · What does … look like? (как выглядит)",
+   "rule": "«Какой он?» — всегда с like. How is he? спросит о здоровье, а не о характере.",
+   "examples": [
+    {
+     "en": "What's your new boss like?",
+     "ru": "Какой у тебя новый начальник?"
+    },
+    {
+     "en": "How's your mum?",
+     "ru": "Как твоя мама?"
+    },
+    {
+     "en": "What does he look like?",
+     "ru": "Как он выглядит?"
+    },
+    {
+     "en": "What was the weather like?",
+     "ru": "Какая была погода?"
+    }
+   ],
+   "note": "Нельзя: How is he like?",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какой у тебя новый начальник?",
+     "en": "What's your new boss like?"
+    },
+    {
+     "ru": "Как твоя мама?",
+     "en": "How's your mum?"
+    },
+    {
+     "ru": "Как он выглядит?",
+     "en": "What does he look like?"
+    },
+    {
+     "ru": "Какая была погода?",
+     "en": "What was the weather like?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv026h",
+   "letter": "H",
+   "title": "Whose is this?: чьё",
+   "level": "A2",
+   "form": "Whose + сущ. + is…? · Whose is / are…?",
+   "rule": "whose стоит перед вещью или само по себе. Who's — это who is.",
+   "examples": [
+    {
+     "en": "Whose phone is this?",
+     "ru": "Чей это телефон?"
+    },
+    {
+     "en": "Whose is this?",
+     "ru": "Это чьё?"
+    },
+    {
+     "en": "Whose turn is it?",
+     "ru": "Чья очередь?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чей это телефон?",
+     "en": "Whose phone is this?"
+    },
+    {
+     "ru": "Это чьё?",
+     "en": "Whose is this?"
+    },
+    {
+     "ru": "Чья очередь?",
+     "en": "Whose turn is it?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

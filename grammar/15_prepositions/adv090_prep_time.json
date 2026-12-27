@@ -44,7 +44,8 @@
      "en": "It happened during the night."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv090b",
@@ -83,7 +84,8 @@
      "en": "We worked from morning till night."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv090c",
@@ -122,7 +124,8 @@
      "en": "Please arrive prior to 9 a.m."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu060b"
   },
   {
    "id": "adv090d",
@@ -161,7 +164,88 @@
      "en": "The shop is open throughout the year."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv090e",
+   "letter": "E",
+   "title": "so far, up to now, until now",
+   "level": "B1",
+   "form": "so far / up to now (до сих пор, и дальше может быть так же) · until now (до сих пор, но теперь иначе)",
+   "rule": "so far оставляет дверь открытой, until now её закрывает.",
+   "examples": [
+    {
+     "en": "So far, so good.",
+     "ru": "Пока всё хорошо."
+    },
+    {
+     "en": "I've read fifty pages so far.",
+     "ru": "Пока что я прочитал пятьдесят страниц."
+    },
+    {
+     "en": "I'd never tried it until now.",
+     "ru": "До сегодняшнего дня я этого не пробовал."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пока всё хорошо.",
+     "en": "So far, so good."
+    },
+    {
+     "ru": "Пока что я прочитал пятьдесят страниц.",
+     "en": "I've read fifty pages so far."
+    },
+    {
+     "ru": "До сегодняшнего дня я этого не пробовал.",
+     "en": "I'd never tried it until now."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv090f",
+   "letter": "F",
+   "title": "over the weekend, over the last few days",
+   "level": "B1",
+   "form": "over + период (= в течение)",
+   "rule": "«За выходные, за последние дни, в течение лета».",
+   "examples": [
+    {
+     "en": "What did you do over the weekend?",
+     "ru": "Что ты делал в выходные?"
+    },
+    {
+     "en": "It's got colder over the last few days.",
+     "ru": "За последние несколько дней похолодало."
+    },
+    {
+     "en": "I'll think about it over the summer.",
+     "ru": "Я подумаю об этом за лето."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что ты делал в выходные?",
+     "en": "What did you do over the weekend?"
+    },
+    {
+     "ru": "За последние несколько дней похолодало.",
+     "en": "It's got colder over the last few days."
+    },
+    {
+     "ru": "Я подумаю об этом за лето.",
+     "en": "I'll think about it over the summer."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

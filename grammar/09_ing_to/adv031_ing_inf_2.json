@@ -44,7 +44,8 @@
      "en": "We'd better go."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031b",
@@ -83,7 +84,8 @@
      "en": "To boldly go where no one has gone before."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031c",
@@ -122,7 +124,8 @@
      "en": "I didn't mean to."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031d",
@@ -161,7 +164,8 @@
      "en": "It takes time to learn a language."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031e",
@@ -200,7 +204,8 @@
      "en": "She was angry about me forgetting."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031f",
@@ -239,7 +244,8 @@
      "en": "I saw a car parked outside."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv031g",
@@ -278,7 +284,48 @@
      "en": "She seems to have been crying."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv031h",
+   "letter": "H",
+   "title": "wait for him to call: чтобы кто-то сделал",
+   "level": "B1",
+   "form": "wait for / arrange for + кто + to V · count on + кто + to V",
+   "rule": "По-русски «жду, когда он позвонит», по-английски — for him to call, без when.",
+   "examples": [
+    {
+     "en": "I'm waiting for him to call.",
+     "ru": "Я жду, когда он позвонит."
+    },
+    {
+     "en": "I've arranged for someone to pick you up.",
+     "ru": "Я договорился, чтобы тебя встретили."
+    },
+    {
+     "en": "I'm counting on you to help me.",
+     "ru": "Я рассчитываю, что ты мне поможешь."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я жду, когда он позвонит.",
+     "en": "I'm waiting for him to call."
+    },
+    {
+     "ru": "Я договорился, чтобы тебя встретили.",
+     "en": "I've arranged for someone to pick you up."
+    },
+    {
+     "ru": "Я рассчитываю, что ты мне поможешь.",
+     "en": "I'm counting on you to help me."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

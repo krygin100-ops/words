@@ -44,7 +44,8 @@
      "en": "In walked Tom."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "adv076b"
   },
   {
    "id": "adv099b",
@@ -83,7 +84,8 @@
      "en": "There goes my bus!"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv099c",
@@ -122,7 +124,52 @@
      "en": "Prices rose, as did salaries."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv099d",
+   "letter": "D",
+   "title": "Here you are, There you go, Off we go",
+   "level": "A2",
+   "form": "Here + местоимение + V · There you go · Here we go · Off we go",
+   "rule": "С местоимением глагол не выпрыгивает вперёд: Here comes Tom, но Here he comes.",
+   "examples": [
+    {
+     "en": "Here you are.",
+     "ru": "Вот, держи."
+    },
+    {
+     "en": "Here he comes!",
+     "ru": "А вот и он!"
+    },
+    {
+     "en": "There you go!",
+     "ru": "Ну вот, видишь! / Держи!"
+    },
+    {
+     "en": "Here we go again.",
+     "ru": "Ну вот, опять началось."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вот, держи.",
+     "en": "Here you are."
+    },
+    {
+     "ru": "А вот и он!",
+     "en": "Here he comes!"
+    },
+    {
+     "ru": "Ну вот, опять началось.",
+     "en": "Here we go again."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

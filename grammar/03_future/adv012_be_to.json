@@ -44,7 +44,8 @@
      "en": "The bridge is to be closed for repairs."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv012b",
@@ -83,7 +84,8 @@
      "en": "You're not to tell anyone."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv012c",
@@ -122,7 +124,8 @@
      "en": "They didn't know they were to meet again."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv012d",
@@ -161,7 +164,8 @@
      "en": "The plane is about to land."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv012e",
@@ -200,7 +204,8 @@
      "en": "I was on the verge of tears."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv012f",
@@ -239,7 +244,48 @@
      "en": "If you're to pass, start studying now."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv012g",
+   "letter": "G",
+   "title": "I'm not about to…: и не подумаю",
+   "level": "B2",
+   "form": "be not about to + V (= не собираюсь, ни за что)",
+   "rule": "С отрицанием about to — уже не «вот-вот», а твёрдый отказ.",
+   "examples": [
+    {
+     "en": "I'm not about to apologise.",
+     "ru": "Извиняться я не собираюсь."
+    },
+    {
+     "en": "She's not about to give up now.",
+     "ru": "Сейчас она точно не сдастся."
+    },
+    {
+     "en": "I'm not about to pay for that.",
+     "ru": "Я за это платить не стану."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Извиняться я не собираюсь.",
+     "en": "I'm not about to apologise."
+    },
+    {
+     "ru": "Сейчас она точно не сдастся.",
+     "en": "She's not about to give up now."
+    },
+    {
+     "ru": "Я за это платить не стану.",
+     "en": "I'm not about to pay for that."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

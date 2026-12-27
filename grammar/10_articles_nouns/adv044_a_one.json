@@ -44,7 +44,8 @@
      "en": "Just one coffee, please."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv044b",
@@ -83,7 +84,8 @@
      "en": "Let's meet one of these days."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv044c",
@@ -122,7 +124,88 @@
      "en": "The speed limit is 65 miles an hour."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu072e"
+  },
+  {
+   "id": "adv044d",
+   "letter": "D",
+   "title": "an MBA, a one-way ticket: слушаем звук",
+   "level": "B1",
+   "form": "an + звук гласный: an MP3, an hour, an X-ray · a + звук согласный: a one-way ticket, a European, a UFO",
+   "rule": "Сокращения читаем по буквам: M = «эм», F = «эф», поэтому an. А one и U звучат с согласной.",
+   "examples": [
+    {
+     "en": "I need an X-ray.",
+     "ru": "Мне нужен рентген."
+    },
+    {
+     "en": "I'd like a one-way ticket.",
+     "ru": "Мне билет в один конец."
+    },
+    {
+     "en": "She's got an MBA.",
+     "ru": "У неё диплом MBA."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужен рентген.",
+     "en": "I need an X-ray."
+    },
+    {
+     "ru": "Мне билет в один конец.",
+     "en": "I'd like a one-way ticket."
+    },
+    {
+     "ru": "У неё диплом MBA.",
+     "en": "She's got an MBA."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv044e",
+   "letter": "E",
+   "title": "an hour or so, a week or two",
+   "level": "B1",
+   "form": "a + время + or so · a day or two · a couple of + мн. ч.",
+   "rule": "Примерный срок в речи.",
+   "examples": [
+    {
+     "en": "It takes an hour or so.",
+     "ru": "Это занимает час или около того."
+    },
+    {
+     "en": "I'll be back in a day or two.",
+     "ru": "Вернусь через день-другой."
+    },
+    {
+     "en": "Give me a couple of minutes.",
+     "ru": "Дай мне пару минут."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это занимает час или около того.",
+     "en": "It takes an hour or so."
+    },
+    {
+     "ru": "Вернусь через день-другой.",
+     "en": "I'll be back in a day or two."
+    },
+    {
+     "ru": "Дай мне пару минут.",
+     "en": "Give me a couple of minutes."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

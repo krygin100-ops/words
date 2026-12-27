@@ -44,7 +44,8 @@
      "en": "She loves it when we visit."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv097b",
@@ -83,7 +84,8 @@
      "en": "We'll leave it to you to decide."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv097c",
@@ -122,7 +124,48 @@
      "en": "There's no point in calling now."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu063a"
+  },
+  {
+   "id": "adv097d",
+   "letter": "D",
+   "title": "I take it you're coming: я так понимаю",
+   "level": "B2",
+   "form": "I take it (that) + предложение · take it as + сущ. · can't stand it when",
+   "rule": "take it — «делаю вывод» или «воспринимаю как».",
+   "examples": [
+    {
+     "en": "I take it you're not coming.",
+     "ru": "Я так понимаю, ты не придёшь."
+    },
+    {
+     "en": "I'll take it as a yes.",
+     "ru": "Буду считать, что это «да»."
+    },
+    {
+     "en": "I can't stand it when people shout.",
+     "ru": "Терпеть не могу, когда люди кричат."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я так понимаю, ты не придёшь.",
+     "en": "I take it you're not coming."
+    },
+    {
+     "ru": "Буду считать, что это «да».",
+     "en": "I'll take it as a yes."
+    },
+    {
+     "ru": "Терпеть не могу, когда люди кричат.",
+     "en": "I can't stand it when people shout."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

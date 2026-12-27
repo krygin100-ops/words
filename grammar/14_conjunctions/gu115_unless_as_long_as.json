@@ -61,7 +61,8 @@
      "en": "Don't call unless it's urgent.",
      "ru": "Не звони, если не срочно."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu115b",
@@ -109,7 +110,8 @@
      "en": "As long as you're happy.",
      "ru": "Лишь бы ты был счастлив."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu115c",
@@ -148,7 +150,8 @@
      "en": "You can go, provided you're back by ten."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu115d",
@@ -187,7 +190,8 @@
      "en": "You'll pass provided you study."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

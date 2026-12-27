@@ -44,7 +44,8 @@
      "en": "She's far more experienced."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072b",
@@ -83,7 +84,8 @@
      "en": "There are fewer cars on Sunday."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072c",
@@ -122,7 +124,8 @@
      "en": "Can you come earlier?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072d",
@@ -161,7 +164,8 @@
      "en": "That's much the best option."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072e",
@@ -200,7 +204,8 @@
      "en": "It's the second most popular app."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072f",
@@ -239,7 +244,8 @@
      "en": "That's most kind of you."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072g",
@@ -278,7 +284,8 @@
      "en": "Can you be more quiet?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv072h",
@@ -317,7 +324,48 @@
      "en": "She's not so much shy as quiet."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv072i",
+   "letter": "I",
+   "title": "more fun, more tired: не всё короткое берёт -er",
+   "level": "B2",
+   "form": "more + fun · tired · bored · worried · right · real",
+   "rule": "fun и причастия вроде tired и bored короткие, но сравниваются через more.",
+   "examples": [
+    {
+     "en": "This is more fun.",
+     "ru": "Так веселее."
+    },
+    {
+     "en": "I'm more tired than yesterday.",
+     "ru": "Я устал сильнее, чем вчера."
+    },
+    {
+     "en": "You couldn't be more wrong.",
+     "ru": "Ты глубоко ошибаешься."
+    }
+   ],
+   "note": "Нельзя: funner, tireder.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Так веселее.",
+     "en": "This is more fun."
+    },
+    {
+     "ru": "Я устал сильнее, чем вчера.",
+     "en": "I'm more tired than yesterday."
+    },
+    {
+     "ru": "Ты глубоко ошибаешься.",
+     "en": "You couldn't be more wrong."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

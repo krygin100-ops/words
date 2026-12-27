@@ -44,7 +44,8 @@
      "en": "There's lots of people here."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv095b",
@@ -83,7 +84,8 @@
      "en": "There's bound to be traffic."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu084e"
   },
   {
    "id": "adv095c",
@@ -122,7 +124,48 @@
      "en": "There's no stopping her now."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv095d",
+   "letter": "D",
+   "title": "There's no reason why, There's a chance that",
+   "level": "B2",
+   "form": "There's a chance (that) · no reason why · no way (that) · something + to V / V-ing",
+   "rule": "Начало фразы, после которого идёт целое предложение.",
+   "examples": [
+    {
+     "en": "There's a chance it'll rain.",
+     "ru": "Есть вероятность, что пойдёт дождь."
+    },
+    {
+     "en": "There's no reason why you can't come.",
+     "ru": "Нет причин, почему ты не можешь прийти."
+    },
+    {
+     "en": "There's no way I'm doing that.",
+     "ru": "Я ни за что этого не сделаю."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Есть вероятность, что пойдёт дождь.",
+     "en": "There's a chance it'll rain."
+    },
+    {
+     "ru": "Нет причин, почему ты не можешь прийти.",
+     "en": "There's no reason why you can't come."
+    },
+    {
+     "ru": "Я ни за что этого не сделаю.",
+     "en": "There's no way I'm doing that."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

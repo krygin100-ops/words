@@ -44,7 +44,8 @@
      "en": "The meeting has been put off till Friday."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv023b",
@@ -83,7 +84,8 @@
      "en": "I was sent a link."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv023c",
@@ -118,7 +120,48 @@
      "en": "This form needs to be signed."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu057b"
+  },
+  {
+   "id": "adv023d",
+   "letter": "D",
+   "title": "He was caught stealing",
+   "level": "B2",
+   "form": "be caught / seen / found / left + V-ing",
+   "rule": "see somebody doing в пассиве: -ing остаётся на месте.",
+   "examples": [
+    {
+     "en": "He was caught stealing.",
+     "ru": "Его поймали на воровстве."
+    },
+    {
+     "en": "She was last seen leaving the hotel.",
+     "ru": "В последний раз её видели, когда она выходила из отеля."
+    },
+    {
+     "en": "I was left standing in the rain.",
+     "ru": "Меня оставили стоять под дождём."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Его поймали на воровстве.",
+     "en": "He was caught stealing."
+    },
+    {
+     "ru": "В последний раз её видели, когда она выходила из отеля.",
+     "en": "She was last seen leaving the hotel."
+    },
+    {
+     "ru": "Меня оставили стоять под дождём.",
+     "en": "I was left standing in the rain."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

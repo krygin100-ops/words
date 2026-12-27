@@ -53,7 +53,8 @@
      "en": "It's cheaper than I thought.",
      "ru": "Это дешевле, чем я думал."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu105b",
@@ -92,7 +93,8 @@
      "en": "It's hotter today."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu105c",
@@ -131,7 +133,8 @@
      "en": "How much further is it?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu105d",
@@ -170,7 +173,8 @@
      "en": "It's cheaper than it looks."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu105e",
@@ -209,7 +213,8 @@
      "en": "Fewer people came this year."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

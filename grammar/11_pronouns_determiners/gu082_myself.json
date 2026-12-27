@@ -53,7 +53,8 @@
      "en": "I cut myself.",
      "ru": "Я порезался."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu082b",
@@ -92,7 +93,8 @@
      "en": "I feel great."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu082c",
@@ -140,7 +142,8 @@
      "en": "We love each other.",
      "ru": "Мы любим друг друга."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu082d",
@@ -179,7 +182,8 @@
      "en": "Did you make this yourself?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu082e",
@@ -218,7 +222,8 @@
      "en": "Don't walk home by yourself."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   }
  ]
 }

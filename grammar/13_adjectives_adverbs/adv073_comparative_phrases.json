@@ -44,7 +44,8 @@
      "en": "Keep it as short as possible."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv073b",
@@ -83,7 +84,8 @@
      "en": "The sequel isn't nearly as funny."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv073c",
@@ -122,7 +124,8 @@
      "en": "The new one is just as expensive."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv073d",
@@ -161,7 +164,8 @@
      "en": "It's good enough."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu103a"
   },
   {
    "id": "adv073e",
@@ -200,7 +204,8 @@
      "en": "We've seen enough of this place."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv073f",
@@ -239,7 +244,8 @@
      "en": "The music is much too loud."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv073g",
@@ -278,7 +284,48 @@
      "en": "She's as good a cook as her mother."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv073h",
+   "letter": "H",
+   "title": "too good a chance, How big a problem…?",
+   "level": "C1",
+   "form": "too / so / how + adj + a / an + сущ.",
+   "rule": "После too, so, how артикль прыгает за прилагательное.",
+   "examples": [
+    {
+     "en": "It's too good a chance to miss.",
+     "ru": "Это слишком хорошая возможность, чтобы её упустить."
+    },
+    {
+     "en": "How big a problem is it?",
+     "ru": "Насколько это большая проблема?"
+    },
+    {
+     "en": "It's not that big a deal.",
+     "ru": "Это не такое уж большое дело."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это слишком хорошая возможность, чтобы её упустить.",
+     "en": "It's too good a chance to miss."
+    },
+    {
+     "ru": "Насколько это большая проблема?",
+     "en": "How big a problem is it?"
+    },
+    {
+     "ru": "Это не такое уж большое дело.",
+     "en": "It's not that big a deal."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

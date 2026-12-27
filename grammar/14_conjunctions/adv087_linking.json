@@ -44,7 +44,8 @@
      "en": "What's more, it's free."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv087b",
@@ -83,7 +84,8 @@
      "en": "Finally, the bus came."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv087c",
@@ -122,7 +124,8 @@
      "en": "In short, it was a disaster."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv087d",
@@ -153,7 +156,208 @@
      "en": "It rained. However, we went out."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv087e",
+   "letter": "E",
+   "title": "otherwise: иначе",
+   "level": "B1",
+   "form": "otherwise (= а то, иначе; в остальном)",
+   "rule": "Два смысла: «а не то…» и «в остальном».",
+   "examples": [
+    {
+     "en": "Hurry up, otherwise we'll be late.",
+     "ru": "Поторопись, иначе мы опоздаем."
+    },
+    {
+     "en": "The room was small, but otherwise it was fine.",
+     "ru": "Комната маленькая, но в остальном всё отлично."
+    },
+    {
+     "en": "Unless you hear otherwise, it's at six.",
+     "ru": "Если не скажут другого, встреча в шесть."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поторопись, иначе мы опоздаем.",
+     "en": "Hurry up, otherwise we'll be late."
+    },
+    {
+     "ru": "Комната маленькая, но в остальном всё отлично.",
+     "en": "The room was small, but otherwise it was fine."
+    },
+    {
+     "ru": "Если не скажут другого, встреча в шесть.",
+     "en": "Unless you hear otherwise, it's at six."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv087f",
+   "letter": "F",
+   "title": "after all: ведь, всё-таки",
+   "level": "B2",
+   "form": "after all (в начале: ведь) · (в конце: в итоге всё-таки)",
+   "rule": "В начале фразы — напоминание о причине, в конце — вышло не так, как ждали.",
+   "examples": [
+    {
+     "en": "Let him try. After all, he's only a kid.",
+     "ru": "Пусть попробует. Он ведь всего лишь ребёнок."
+    },
+    {
+     "en": "We didn't go after all.",
+     "ru": "Мы в итоге так и не поехали."
+    },
+    {
+     "en": "So you came after all!",
+     "ru": "Так ты всё-таки пришёл!"
+    }
+   ],
+   "note": "after all — не «после всего» и не «наконец». «Наконец» — finally.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пусть попробует. Он ведь всего лишь ребёнок.",
+     "en": "Let him try. After all, he's only a kid."
+    },
+    {
+     "ru": "Мы в итоге так и не поехали.",
+     "en": "We didn't go after all."
+    },
+    {
+     "ru": "Так ты всё-таки пришёл!",
+     "en": "So you came after all!"
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv087g",
+   "letter": "G",
+   "title": "anyway, in any case: всё равно",
+   "level": "B1",
+   "form": "anyway (всё равно; ну да ладно) · in any case · either way",
+   "rule": "anyway ещё и возвращает разговор к теме или закругляет его.",
+   "examples": [
+    {
+     "en": "I don't like it, but I'll do it anyway.",
+     "ru": "Мне это не нравится, но я всё равно сделаю."
+    },
+    {
+     "en": "Anyway, I have to go.",
+     "ru": "Ну ладно, мне пора."
+    },
+    {
+     "en": "Anyway, as I was saying…",
+     "ru": "Так вот, о чём это я…"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне это не нравится, но я всё равно сделаю.",
+     "en": "I don't like it, but I'll do it anyway."
+    },
+    {
+     "ru": "Ну ладно, мне пора.",
+     "en": "Anyway, I have to go."
+    },
+    {
+     "ru": "Так вот, о чём это я…",
+     "en": "Anyway, as I was saying…"
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv087h",
+   "letter": "H",
+   "title": "instead, meanwhile: вместо этого, тем временем",
+   "level": "B1",
+   "form": "instead (в начале / в конце) · meanwhile · in the meantime",
+   "rule": "instead без of стоит само по себе: «вместо этого».",
+   "examples": [
+    {
+     "en": "I didn't call. I sent a text instead.",
+     "ru": "Я не позвонил. Вместо этого написал сообщение."
+    },
+    {
+     "en": "Don't argue. Listen instead.",
+     "ru": "Не спорь. Лучше послушай."
+    },
+    {
+     "en": "Wait here. In the meantime, I'll get some coffee.",
+     "ru": "Подожди тут. А я пока схожу за кофе."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не позвонил. Вместо этого написал сообщение.",
+     "en": "I didn't call. I sent a text instead."
+    },
+    {
+     "ru": "Не спорь. Лучше послушай.",
+     "en": "Don't argue. Listen instead."
+    },
+    {
+     "ru": "Подожди тут. А я пока схожу за кофе.",
+     "en": "Wait here. In the meantime, I'll get some coffee."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv087i",
+   "letter": "I",
+   "title": "however hard I try: как бы ни",
+   "level": "B2",
+   "form": "however + adj / adv + subject + V = no matter how + adj / adv",
+   "rule": "Здесь however — не «однако», а «как бы сильно ни».",
+   "examples": [
+    {
+     "en": "However hard I try, it doesn't work.",
+     "ru": "Как бы я ни старался, не получается."
+    },
+    {
+     "en": "However much it costs, I want it.",
+     "ru": "Сколько бы это ни стоило, я это хочу."
+    },
+    {
+     "en": "No matter how tired I am, I go running.",
+     "ru": "Как бы я ни устал, я иду бегать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как бы я ни старался, не получается.",
+     "en": "However hard I try, it doesn't work."
+    },
+    {
+     "ru": "Сколько бы это ни стоило, я это хочу.",
+     "en": "However much it costs, I want it."
+    },
+    {
+     "ru": "Как бы я ни устал, я иду бегать.",
+     "en": "No matter how tired I am, I go running."
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }

@@ -53,7 +53,8 @@
      "en": "My bike was stolen.",
      "ru": "У меня украли велосипед."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu042b",
@@ -101,7 +102,8 @@
      "en": "It was written by a teenager.",
      "ru": "Это написал подросток."
     }
-   }
+   },
+   "repeats": null
   },
   {
    "id": "gu042c",
@@ -140,7 +142,8 @@
      "en": "How is this word pronounced?"
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu042d",
@@ -179,7 +182,8 @@
      "en": "The meeting was cancelled."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "gu042e",
@@ -219,7 +223,8 @@
      "en": "These phones are made in China.",
      "ru": "Эти телефоны делают в Китае."
     }
-   }
+   },
+   "repeats": null
   }
  ]
 }

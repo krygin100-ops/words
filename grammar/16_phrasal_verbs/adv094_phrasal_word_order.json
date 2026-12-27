@@ -36,7 +36,8 @@
      "en": "We put off the meeting."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv094b",
@@ -75,7 +76,8 @@
      "en": "I'll pick you up at the airport."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv094c",
@@ -114,7 +116,8 @@
      "en": "The checkout is over there."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv094d",
@@ -153,7 +156,8 @@
      "en": "It's a run-down old hotel."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
   },
   {
    "id": "adv094e",
@@ -184,7 +188,8 @@
      "en": "We're looking forward to it."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": "gu137d"
   },
   {
    "id": "adv094f",
@@ -223,7 +228,136 @@
      "en": "He put off the meeting with the new client."
     }
    ],
-   "memory": null
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv094g",
+   "letter": "G",
+   "title": "look up to, look down on, live up to",
+   "level": "B2",
+   "form": "look up to (восхищаться) · look down on (смотреть свысока) · live up to (оправдать ожидания) · cut back on (сократить)",
+   "rule": "Трёхчастные глаголы: дополнение всегда в самом конце.",
+   "examples": [
+    {
+     "en": "I've always looked up to my brother.",
+     "ru": "Я всегда равнялся на брата."
+    },
+    {
+     "en": "Don't look down on people.",
+     "ru": "Не смотри на людей свысока."
+    },
+    {
+     "en": "It didn't live up to my expectations.",
+     "ru": "Это не оправдало моих ожиданий."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я всегда равнялся на брата.",
+     "en": "I've always looked up to my brother."
+    },
+    {
+     "ru": "Не смотри на людей свысока.",
+     "en": "Don't look down on people."
+    },
+    {
+     "ru": "Это не оправдало моих ожиданий.",
+     "en": "It didn't live up to my expectations."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv094h",
+   "letter": "H",
+   "title": "talk me out of it, let me in on it",
+   "level": "B2",
+   "form": "talk … into / out of (уговорить / отговорить) · let … in on (посвятить) · help … on / off with (помочь надеть / снять)",
+   "rule": "Редкая схема: человек сразу после глагола, вещь — в конце.",
+   "examples": [
+    {
+     "en": "She talked me out of it.",
+     "ru": "Она меня отговорила."
+    },
+    {
+     "en": "He talked me into buying it.",
+     "ru": "Он уговорил меня это купить."
+    },
+    {
+     "en": "Let me in on the secret.",
+     "ru": "Посвяти меня в секрет."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она меня отговорила.",
+     "en": "She talked me out of it."
+    },
+    {
+     "ru": "Он уговорил меня это купить.",
+     "en": "He talked me into buying it."
+    },
+    {
+     "ru": "Посвяти меня в секрет.",
+     "en": "Let me in on the secret."
+    }
+   ],
+   "memory": null,
+   "repeats": null
+  },
+  {
+   "id": "adv094i",
+   "letter": "I",
+   "title": "run into, take after, fall through, take over",
+   "level": "B2",
+   "form": "run into (случайно встретить) · take after (пойти в) · fall through (сорваться) · take over (принять дела)",
+   "rule": "Ещё четыре частых глагола. У run into и take after дополнение только после предлога.",
+   "examples": [
+    {
+     "en": "I ran into Anna yesterday.",
+     "ru": "Я вчера случайно встретил Анну."
+    },
+    {
+     "en": "She takes after her dad.",
+     "ru": "Она пошла в отца."
+    },
+    {
+     "en": "Our plans fell through.",
+     "ru": "Наши планы сорвались."
+    },
+    {
+     "en": "Can you take over for a minute?",
+     "ru": "Можешь подменить меня на минутку?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я вчера случайно встретил Анну.",
+     "en": "I ran into Anna yesterday."
+    },
+    {
+     "ru": "Она пошла в отца.",
+     "en": "She takes after her dad."
+    },
+    {
+     "ru": "Наши планы сорвались.",
+     "en": "Our plans fell through."
+    },
+    {
+     "ru": "Можешь подменить меня на минутку?",
+     "en": "Can you take over for a minute?"
+    }
+   ],
+   "memory": null,
+   "repeats": null
   }
  ]
 }
