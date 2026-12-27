@@ -137,7 +137,7 @@
    "examples": [
     {
      "en": "She's by far the best player.",
-     "ru": "Она безусловно лучшая игрок."
+     "ru": "Она, безусловно, лучший игрок."
     },
     {
      "en": "It's easily the biggest mall in the city.",
@@ -145,14 +145,14 @@
     },
     {
      "en": "That's much the best option.",
-     "ru": "Это гораздо лучший вариант."
+     "ru": "Это однозначно лучший вариант."
     }
    ],
    "note": null,
    "image": null,
    "prompts": [
     {
-     "ru": "Она безусловно лучшая игрок.",
+     "ru": "Она, безусловно, лучший игрок.",
      "en": "She's by far the best player."
     },
     {
@@ -160,7 +160,7 @@
      "en": "It's easily the biggest mall in the city."
     },
     {
-     "ru": "Это гораздо лучший вариант.",
+     "ru": "Это однозначно лучший вариант.",
      "en": "That's much the best option."
     }
    ],
