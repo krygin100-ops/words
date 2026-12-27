@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это машина моей сестры.",
+     "en": "This is my sister's car."
+    },
+    {
+     "ru": "Детская наверху.",
+     "en": "The kids' room is upstairs."
+    },
+    {
+     "ru": "Где миска собаки?",
+     "en": "Where's the dog's bowl?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu081b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Ошибка: the film's end — возможно, но the end of the film естественнее.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "конец фильма",
+     "en": "the end of the film"
+    },
+    {
+     "ru": "название улицы",
+     "en": "the name of the street"
+    },
+    {
+     "ru": "верх страницы",
+     "en": "the top of the page"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu081c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты читал сегодняшнюю газету?",
+     "en": "Did you read today's paper?"
+    },
+    {
+     "ru": "Экономика страны растёт.",
+     "en": "The country's economy is growing."
+    },
+    {
+     "ru": "Возьму недельный отпуск.",
+     "en": "I'll take a week's holiday."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu081d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я остановился у тёти.",
+     "en": "I stayed at my aunt's."
+    },
+    {
+     "ru": "Она в парикмахерской.",
+     "en": "She's at the hairdresser's."
+    },
+    {
+     "ru": "Встретимся у Джека.",
+     "en": "Let's meet at Jack's."
+    }
+   ],
+   "memory": null
   }
  ]
 }

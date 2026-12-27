@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня так жарко.",
+     "en": "It's so hot today."
+    },
+    {
+     "ru": "Она так быстро говорит.",
+     "en": "She speaks so fast."
+    },
+    {
+     "ru": "Я так устал.",
+     "en": "I'm so tired."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu102b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Ошибка: so beautiful day / such beautiful day.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Такой прекрасный день.",
+     "en": "It's such a beautiful day."
+    },
+    {
+     "ru": "Они такие милые люди.",
+     "en": "They're such nice people."
+    },
+    {
+     "ru": "Нам было так весело.",
+     "en": "We had such fun."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu102c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Было так холодно, что мы остались дома.",
+     "en": "It was so cold that we stayed in."
+    },
+    {
+     "ru": "Фильм был таким хорошим, что я посмотрел его дважды.",
+     "en": "It was such a good film that I watched it twice."
+    },
+    {
+     "ru": "Она так устала, что уснула.",
+     "en": "She was so tired she fell asleep."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu102d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Там было так много людей.",
+     "en": "There were so many people."
+    },
+    {
+     "ru": "У меня столько работы.",
+     "en": "I have so much work."
+    },
+    {
+     "ru": "Мы потратили кучу денег.",
+     "en": "We spent such a lot of money."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu102e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не знал, что это такой старый дом.",
+     "en": "I didn't know it was such an old house."
+    },
+    {
+     "ru": "Я так давно её не видел.",
+     "en": "I haven't seen her for so long."
+    },
+    {
+     "ru": "Это было так давно.",
+     "en": "It was such a long time ago."
+    }
+   ],
+   "memory": null
   }
  ]
 }

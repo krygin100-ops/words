@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мои родители оба учителя.",
+     "en": "Both my parents are teachers."
+    },
+    {
+     "ru": "Мы оба опоздали.",
+     "en": "Both of us were late."
+    },
+    {
+     "ru": "Она говорит и по-английски, и по-французски.",
+     "en": "She speaks both English and French."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu089b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ни один из двух ответов не верен.",
+     "en": "Neither answer is correct."
+    },
+    {
+     "ru": "Ни один из них не пришёл.",
+     "en": "Neither of them came."
+    },
+    {
+     "ru": "Это ни дёшево, ни хорошо.",
+     "en": "It's neither cheap nor good."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu089c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь сесть на любой из двух автобусов.",
+     "en": "You can take either bus."
+    },
+    {
+     "ru": "Мне не нравится ни один из них.",
+     "en": "I don't like either of them."
+    },
+    {
+     "ru": "Можно заплатить или картой, или наличными.",
+     "en": "You can pay either by card or in cash."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu089d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они оба врачи.",
+     "en": "They're both doctors."
+    },
+    {
+     "ru": "Мы оба там были.",
+     "en": "We've both been there."
+    },
+    {
+     "ru": "Мои братья оба живут в Техасе.",
+     "en": "My brothers both live in Texas."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu089e",
@@ -125,7 +185,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тут два отеля. Можешь остановиться в любом из двух.",
+     "en": "There are two hotels. You can stay at either of them."
+    },
+    {
+     "ru": "Тут много отелей. Можешь остановиться в любом.",
+     "en": "There are many hotels. You can stay at any of them."
+    }
+   ],
+   "memory": null
   }
  ]
 }

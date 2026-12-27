@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня холодно, да?",
+     "en": "It's cold today, isn't it?"
+    },
+    {
+     "ru": "Ты ведь здесь живёшь?",
+     "en": "You live here, don't you?"
+    },
+    {
+     "ru": "Она закончила, да?",
+     "en": "She's finished, hasn't she?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/swing.png",
+    "name": "Качели",
+    "idea": "плюс ↔ минус",
+    "text": "Слева плюс — справа минус.",
+    "anchor": {
+     "en": "It's cold, isn't it?",
+     "ru": "Холодно, правда?"
+    }
+   }
   },
   {
    "id": "gu052b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты ведь не куришь?",
+     "en": "You don't smoke, do you?"
+    },
+    {
+     "ru": "Это недалеко, да?",
+     "en": "It isn't far, is it?"
+    },
+    {
+     "ru": "Они ещё не приехали, да?",
+     "en": "They haven't arrived, have they?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/swing.png",
+    "name": "Качели",
+    "idea": "плюс ↔ минус",
+    "text": "Слева минус — справа плюс.",
+    "anchor": {
+     "en": "You don't smoke, do you?",
+     "ru": "Ты ведь не куришь?"
+    }
+   }
   },
   {
    "id": "gu052c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хороший денёк, правда?",
+     "en": "Nice day, isn't it? ↘"
+    },
+    {
+     "ru": "Ты же не уходишь?",
+     "en": "You're not leaving, are you? ↗"
+    },
+    {
+     "ru": "Ты ведь знаком с Томом?",
+     "en": "You've met Tom, haven't you? ↗"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu052d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я опоздал, да?",
+     "en": "I'm late, aren't I?"
+    },
+    {
+     "ru": "Пойдём, а?",
+     "en": "Let's go, shall we?"
+    },
+    {
+     "ru": "Никто не звонил?",
+     "en": "Nobody called, did they?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu052e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты не одолжишь мне 10 долларов?",
+     "en": "You couldn't lend me $10, could you?"
+    },
+    {
+     "ru": "Ты не видел мои ключи?",
+     "en": "You haven't seen my keys, have you?"
+    },
+    {
+     "ru": "Ты не знаешь, где она?",
+     "en": "You don't know where she is, do you?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

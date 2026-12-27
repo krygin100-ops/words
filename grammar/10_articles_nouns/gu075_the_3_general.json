@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я люблю музыку.",
+     "en": "I love music."
+    },
+    {
+     "ru": "Детям нужен сон.",
+     "en": "Children need sleep."
+    },
+    {
+     "ru": "Жизнь коротка.",
+     "en": "Life is short."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/crowd.png",
+    "name": "Один из многих",
+    "idea": "какой-то, неважно какой",
+    "text": "Вся толпа сразу, без метки: люди вообще.",
+    "anchor": {
+     "en": "People are strange.",
+     "ru": "Люди странные."
+    }
+   }
   },
   {
    "id": "gu075b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дети играют на улице (наши).",
+     "en": "The children are playing outside."
+    },
+    {
+     "ru": "Музыка была слишком громкой (на той вечеринке).",
+     "en": "The music was too loud."
+    },
+    {
+     "ru": "Мне понравились люди, с которыми я там познакомился.",
+     "en": "I liked the people I met there."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/pin.png",
+    "name": "Тот самый",
+    "idea": "мы оба знаем какой",
+    "text": "Метка на карте: не дети вообще, а наши.",
+    "anchor": {
+     "en": "The children are asleep.",
+     "ru": "Дети спят."
+    }
+   }
   },
   {
    "id": "gu075c",
@@ -77,7 +125,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Люди странные.",
+     "en": "People are strange."
+    },
+    {
+     "ru": "Соседи шумные.",
+     "en": "The people next door are noisy."
+    }
+   ],
+   "memory": null
   }
  ]
 }

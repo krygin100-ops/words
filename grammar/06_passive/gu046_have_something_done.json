@@ -29,7 +29,31 @@
     }
    ],
    "note": "I cut my hair — сам. I had my hair cut — в парикмахерской.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вчера я подстригся (в парикмахерской).",
+     "en": "I had my hair cut yesterday."
+    },
+    {
+     "ru": "Нам красят кухню.",
+     "en": "We're having the kitchen painted."
+    },
+    {
+     "ru": "Тебе стоит проверить зрение.",
+     "en": "You should have your eyes tested."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/wrench.png",
+    "name": "Мастер",
+    "idea": "делает кто-то другой",
+    "text": "Стриг мастер, а не я.",
+    "anchor": {
+     "en": "I had my hair cut.",
+     "ru": "Я подстригся."
+    }
+   }
   },
   {
    "id": "gu046b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужно починить машину.",
+     "en": "I need to get my car fixed."
+    },
+    {
+     "ru": "Где ты делала ногти?",
+     "en": "Where did you get your nails done?"
+    },
+    {
+     "ru": "Перед вечеринкой мы заказали уборку дома.",
+     "en": "We got the house cleaned before the party."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/wrench.png",
+    "name": "Мастер",
+    "idea": "делает кто-то другой",
+    "text": "Нашёл мастера, и он всё сделал.",
+    "anchor": {
+     "en": "I need to get my car fixed.",
+     "ru": "Мне надо починить машину."
+    }
+   }
   },
   {
    "id": "gu046c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У него украли телефон.",
+     "en": "He had his phone stolen."
+    },
+    {
+     "ru": "У неё на вокзале утащили сумку.",
+     "en": "She had her bag taken at the station."
+    },
+    {
+     "ru": "Нам отменили рейс.",
+     "en": "We had our flight cancelled."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu046d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Завтра у меня чистка зубов.",
+     "en": "I'm having my teeth cleaned tomorrow."
+    },
+    {
+     "ru": "Ты проверил машину?",
+     "en": "Have you had the car checked?"
+    },
+    {
+     "ru": "Я закажу доставку.",
+     "en": "I'll get it delivered."
+    }
+   ],
+   "memory": null
   }
  ]
 }

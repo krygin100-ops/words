@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Этот дом построили в 1920 году.",
+     "en": "This house was built in 1920."
+    },
+    {
+     "ru": "На английском говорят по всему миру.",
+     "en": "English is spoken all over the world."
+    },
+    {
+     "ru": "У меня украли велосипед.",
+     "en": "My bike was stolen."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "Свет на велосипеде. Вор — в темноте.",
+    "anchor": {
+     "en": "My bike was stolen.",
+     "ru": "У меня украли велосипед."
+    }
+   }
   },
   {
    "id": "gu042b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Эту книгу написал подросток.",
+     "en": "The book was written by a teenager."
+    },
+    {
+     "ru": "Окно разбили соседские дети.",
+     "en": "The window was broken by the kids next door."
+    },
+    {
+     "ru": "Нас пригласил мэр.",
+     "en": "We were invited by the mayor."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "by выводит исполнителя из темноты.",
+    "anchor": {
+     "en": "It was written by a teenager.",
+     "ru": "Это написал подросток."
+    }
+   }
   },
   {
    "id": "gu042c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Номера убирают каждый день.",
+     "en": "The rooms are cleaned every day."
+    },
+    {
+     "ru": "Завтрак включён?",
+     "en": "Is breakfast included?"
+    },
+    {
+     "ru": "Как произносится это слово?",
+     "en": "How is this word pronounced?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu042d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": "be born — всегда пассив: I was born in 1995 (не I born).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Письмо отправили вчера.",
+     "en": "The letter was sent yesterday."
+    },
+    {
+     "ru": "Где ты родился?",
+     "en": "Where were you born?"
+    },
+    {
+     "ru": "Встречу отменили.",
+     "en": "The meeting was cancelled."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu042e",
@@ -125,7 +203,23 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мою машину угнали.",
+     "en": "My car was stolen."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "О ком речь, на того и направь свет.",
+    "anchor": {
+     "en": "These phones are made in China.",
+     "ru": "Эти телефоны делают в Китае."
+    }
+   }
   }
  ]
 }

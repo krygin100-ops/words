@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038a.png",
+   "prompts": [
+    {
+     "ru": "Если нагреть лёд, он тает.",
+     "en": "If you heat ice, it melts."
+    },
+    {
+     "ru": "Если я пью кофе поздно, то не могу уснуть.",
+     "en": "If I drink coffee late, I can't sleep."
+    },
+    {
+     "ru": "Растения погибают без воды.",
+     "en": "Plants die if they don't get water."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/switch.png",
+    "name": "Выключатель",
+    "idea": "нажал — сработало",
+    "text": "Щёлкнул — всегда одно и то же.",
+    "anchor": {
+     "en": "If you heat ice, it melts.",
+     "ru": "Нагреешь лёд — растает."
+    }
+   }
   },
   {
    "id": "gu038b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "Ошибка: If it will rain… Правильно: If it rains…",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038b.png",
+   "prompts": [
+    {
+     "ru": "Если пойдёт дождь, мы останемся дома.",
+     "en": "If it rains, we'll stay at home."
+    },
+    {
+     "ru": "Если поторопишься, успеешь на автобус.",
+     "en": "If you hurry, you'll catch the bus."
+    },
+    {
+     "ru": "Я позвоню, если будет время.",
+     "en": "I'll call you if I have time."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/switch.png",
+    "name": "Выключатель",
+    "idea": "нажал — сработало",
+    "text": "Выключатель настоящий: нажмёшь — сработает.",
+    "anchor": {
+     "en": "If it rains, we'll stay home.",
+     "ru": "Пойдёт дождь — останемся дома."
+    }
+   }
   },
   {
    "id": "gu038c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu038c.png",
+   "prompts": [
+    {
+     "ru": "Если бы у меня было больше денег, я бы путешествовал.",
+     "en": "If I had more money, I would travel."
+    },
+    {
+     "ru": "Если бы я знал её номер, я бы позвонил.",
+     "en": "If I knew her number, I'd call her."
+    },
+    {
+     "ru": "Что бы ты сделал, если бы выиграл в лотерею?",
+     "en": "What would you do if you won the lottery?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Выключатель за стеклом: не дотянуться.",
+    "anchor": {
+     "en": "If I had money, I'd travel.",
+     "ru": "Были бы деньги — я бы путешествовал."
+    }
+   }
   },
   {
    "id": "gu038d",
@@ -101,7 +173,27 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если получу эту работу, перееду в Бостон (шанс есть).",
+     "en": "If I get the job, I'll move to Boston."
+    },
+    {
+     "ru": "Если бы я получил эту работу, переехал бы в Бостон (вряд ли).",
+     "en": "If I got the job, I'd move to Boston."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Можно достать — I find. За стеклом — I found.",
+    "anchor": {
+     "en": "If I won the lottery…",
+     "ru": "Если бы я выиграл в лотерею…"
+    }
+   }
   },
   {
    "id": "gu038e",
@@ -125,7 +217,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если устал, ложись спать.",
+     "en": "If you're tired, go to bed."
+    },
+    {
+     "ru": "Ложись спать, если устал.",
+     "en": "Go to bed if you're tired."
+    },
+    {
+     "ru": "Мы бы вышли, если бы не было так холодно.",
+     "en": "We'd go out if it weren't so cold."
+    }
+   ],
+   "memory": null
   }
  ]
 }

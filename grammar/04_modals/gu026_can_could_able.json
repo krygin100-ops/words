@@ -29,7 +29,31 @@
     }
    ],
    "note": "Ошибка: He cans / I can to swim. Правильно: He can / I can swim.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она говорит на трёх языках.",
+     "en": "She can speak three languages."
+    },
+    {
+     "ru": "Я не умею плавать.",
+     "en": "I can't swim."
+    },
+    {
+     "ru": "Ты видишь табличку?",
+     "en": "Can you see the sign?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/door.png",
+    "name": "Открытая дверь",
+    "idea": "можно, но не обязательно",
+    "text": "Дверь открыта: умею, могу войти.",
+    "anchor": {
+     "en": "I can swim.",
+     "ru": "Я умею плавать."
+    }
+   }
   },
   {
    "id": "gu026b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Завтра я смогу тебе помочь.",
+     "en": "I'll be able to help you tomorrow."
+    },
+    {
+     "ru": "Последнее время я не могу уснуть.",
+     "en": "I haven't been able to sleep lately."
+    },
+    {
+     "ru": "Я бы очень хотел уметь играть на пианино.",
+     "en": "I'd love to be able to play the piano."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu026c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Моя бабушка прекрасно танцевала.",
+     "en": "My grandma could dance really well."
+    },
+    {
+     "ru": "Я умел читать в четыре года.",
+     "en": "I could read when I was four."
+    },
+    {
+     "ru": "Из окна нам было видно море.",
+     "en": "We could see the sea from our window."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu026d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": "В отрицании couldn't подходит всегда: I couldn't find it.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пожар распространился быстро, но всем удалось спастись.",
+     "en": "The fire spread fast, but everyone was able to escape."
+    },
+    {
+     "ru": "Мне удалось найти место для парковки.",
+     "en": "I managed to find a parking space."
+    },
+    {
+     "ru": "После нескольких часов попыток мы смогли это починить.",
+     "en": "After hours of trying, we were able to fix it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu026e",
@@ -125,7 +194,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я слышал голоса за стеной.",
+     "en": "I could hear voices next door."
+    },
+    {
+     "ru": "Она почувствовала запах дыма.",
+     "en": "She could smell smoke."
+    },
+    {
+     "ru": "Я не понял ни слова.",
+     "en": "I couldn't understand a word."
+    }
+   ],
+   "memory": null
   }
  ]
 }

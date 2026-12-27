@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У нас было обсуждение плана.",
+     "en": "We had a discussion about the plan."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv093b",
@@ -53,7 +60,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это шанс начать сначала.",
+     "en": "It's a chance to start again."
+    },
+    {
+     "ru": "Он даже не попытался помочь.",
+     "en": "He made no attempt to help."
+    },
+    {
+     "ru": "Не нужно волноваться.",
+     "en": "There's no need to worry."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv093c",
@@ -77,7 +99,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нравится идея путешествовать.",
+     "en": "I like the idea of travelling."
+    },
+    {
+     "ru": "У него привычка перебивать.",
+     "en": "He has a habit of interrupting."
+    },
+    {
+     "ru": "Есть ли возможность это изменить?",
+     "en": "Is there any possibility of changing it?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

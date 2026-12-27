@@ -29,7 +29,23 @@
     }
    ],
    "note": "В русском время не меняем, в английском меняем.",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu047a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu047a.png",
+   "prompts": [
+    {
+     "ru": "«Я устала». Перескажи: она сказала, что…",
+     "en": "She said she was tired."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "Пересказываешь — отмотай время на шаг.",
+    "anchor": {
+     "en": "She said she was tired.",
+     "ru": "Она сказала, что устала."
+    }
+   }
   },
   {
    "id": "gu047b",
@@ -53,7 +69,23 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Я тебе помогу». Перескажи: он сказал, что…",
+     "en": "He said he would help me."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "will → would, can → could: каждое на шаг назад.",
+    "anchor": {
+     "en": "He said he would help.",
+     "ru": "Он сказал, что поможет."
+    }
+   }
   },
   {
    "id": "gu047c",
@@ -77,7 +109,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она сказала, что опоздает.",
+     "en": "She said she'd be late."
+    },
+    {
+     "ru": "Я сказал ему, что занят.",
+     "en": "I told him I was busy."
+    },
+    {
+     "ru": "Я думал, ты знаешь.",
+     "en": "I thought you knew."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu047d",
@@ -101,7 +148,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Мне нравится твоё платье». Перескажи: она сказала, что…",
+     "en": "She said she loved my dress."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu047e",
@@ -125,7 +179,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Сделаю завтра». Перескажи через месяц: он сказал, что…",
+     "en": "He said he'd do it the next day."
+    }
+   ],
+   "memory": null
   }
  ]
 }

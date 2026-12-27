@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Становится всё холоднее.",
+     "en": "It's getting colder and colder."
+    },
+    {
+     "ru": "Фильм становился всё скучнее.",
+     "en": "The film became more and more boring."
+    },
+    {
+     "ru": "Цены всё растут.",
+     "en": "Prices are getting higher and higher."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv068b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Не very unique; можно almost / absolutely: almost impossible.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "План невыполним.",
+     "en": "The plan is impossible."
+    },
+    {
+     "ru": "Эта картина уникальна.",
+     "en": "This painting is unique."
+    },
+    {
+     "ru": "Всё было идеально.",
+     "en": "Everything was perfect."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv068c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это почти невозможно.",
+     "en": "It's almost impossible."
+    },
+    {
+     "ru": "Она совершенно вымотана.",
+     "en": "She's totally exhausted."
+    },
+    {
+     "ru": "Идея совершенно нелепая.",
+     "en": "The idea is completely ridiculous."
+    }
+   ],
+   "memory": null
   }
  ]
 }

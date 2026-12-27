@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дверь открылась (сама).",
+     "en": "The door opened."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv028b",
@@ -53,7 +60,22 @@
     }
    ],
    "note": "Ошибка: Did you enjoy? I like.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе понравилась вечеринка?",
+     "en": "Did you enjoy the party?"
+    },
+    {
+     "ru": "Я отлично провёл время.",
+     "en": "I really enjoyed myself."
+    },
+    {
+     "ru": "Ей здесь нравится.",
+     "en": "She likes it here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv028c",
@@ -77,7 +99,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Новость её обрадовала.",
+     "en": "The news made her happy."
+    },
+    {
+     "ru": "Его избрали президентом.",
+     "en": "They elected him president."
+    },
+    {
+     "ru": "Держите дверь закрытой.",
+     "en": "Keep the door closed."
+    }
+   ],
+   "memory": null
   }
  ]
 }

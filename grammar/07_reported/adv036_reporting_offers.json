@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он пообещал позвонить.",
+     "en": "He promised to call."
+    },
+    {
+     "ru": "Она отказалась отвечать.",
+     "en": "She refused to answer."
+    },
+    {
+     "ru": "Они предложили подвезти нас домой.",
+     "en": "They offered to drive us home."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv036b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она напомнила мне купить молоко.",
+     "en": "She reminded me to buy milk."
+    },
+    {
+     "ru": "Он предупредил нас не ходить туда.",
+     "en": "He warned us not to go there."
+    },
+    {
+     "ru": "Они уговорили меня остаться.",
+     "en": "They persuaded me to stay."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv036c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он признался, что взял деньги.",
+     "en": "He admitted taking the money."
+    },
+    {
+     "ru": "Она отрицала, что разбила вазу.",
+     "en": "She denied breaking the vase."
+    },
+    {
+     "ru": "Они посоветовали бронировать заранее.",
+     "en": "They recommended booking early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv036d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он извинился за опоздание.",
+     "en": "He apologised for being late."
+    },
+    {
+     "ru": "Она обвинила меня во лжи.",
+     "en": "She accused me of lying."
+    },
+    {
+     "ru": "Они настояли на том, чтобы заплатить.",
+     "en": "They insisted on paying."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv036e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она попросила разрешения уйти пораньше.",
+     "en": "She asked to leave early."
+    },
+    {
+     "ru": "Она попросила меня уйти.",
+     "en": "She asked me to leave."
+    },
+    {
+     "ru": "Он попросил позвать менеджера.",
+     "en": "He asked to see the manager."
+    }
+   ],
+   "memory": null
   }
  ]
 }

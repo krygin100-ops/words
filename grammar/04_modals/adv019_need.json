@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вам нужно расписаться здесь.",
+     "en": "You need to sign here."
+    },
+    {
+     "ru": "Нам нужно брать с собой еду?",
+     "en": "Do we need to bring food?"
+    },
+    {
+     "ru": "Ему не нужно было ничего говорить.",
+     "en": "He didn't need to say anything."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv019b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь меня не ждать.",
+     "en": "You needn't wait for me."
+    },
+    {
+     "ru": "Нужно ли говорить больше?",
+     "en": "Need I say more?"
+    },
+    {
+     "ru": "Нам не обязательно решать сейчас.",
+     "en": "We needn't decide now."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv019c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машину нужно помыть.",
+     "en": "The car needs washing."
+    },
+    {
+     "ru": "Тебе пора подстричься.",
+     "en": "Your hair needs cutting."
+    },
+    {
+     "ru": "Окна надо помыть.",
+     "en": "The windows need cleaning."
+    }
+   ],
+   "memory": null
   }
  ]
 }

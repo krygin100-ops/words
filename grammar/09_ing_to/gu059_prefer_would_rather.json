@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я предпочитаю чай кофе.",
+     "en": "I prefer tea to coffee."
+    },
+    {
+     "ru": "Я предпочитаю ходить пешком, а не ездить.",
+     "en": "I prefer walking to driving."
+    },
+    {
+     "ru": "Ей лето нравится больше зимы.",
+     "en": "She prefers summer to winter."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu059b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я предпочитаю остаться дома, чем куда-то идти.",
+     "en": "I prefer to stay home rather than go out."
+    },
+    {
+     "ru": "Она предпочитает читать, а не смотреть телевизор.",
+     "en": "She prefers to read rather than watch TV."
+    },
+    {
+     "ru": "Мы предпочитаем ходить пешком, а не ездить на автобусе.",
+     "en": "We prefer to walk rather than take the bus."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu059c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: I'd rather to stay.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня я бы лучше остался дома.",
+     "en": "I'd rather stay home tonight."
+    },
+    {
+     "ru": "Я бы лучше прошёлся, чем брать такси.",
+     "en": "I'd rather walk than take a taxi."
+    },
+    {
+     "ru": "Ты бы предпочёл чай или кофе?",
+     "en": "Would you rather have tea or coffee?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu059d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бы предпочёл об этом не говорить.",
+     "en": "I'd rather not talk about it."
+    },
+    {
+     "ru": "Придёшь? — Лучше не надо.",
+     "en": "Can you come? — I'd rather not."
+    },
+    {
+     "ru": "Ей лучше не ездить ночью.",
+     "en": "She'd rather not drive at night."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu059e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бы предпочёл, чтобы ты здесь не курил.",
+     "en": "I'd rather you didn't smoke here."
+    },
+    {
+     "ru": "Лучше бы ты пришёл завтра.",
+     "en": "I'd rather you came tomorrow."
+    },
+    {
+     "ru": "Она бы предпочла, чтобы мы никому не говорили.",
+     "en": "She'd rather we didn't tell anyone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu059f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты бы предпочёл чай или кофе?",
+     "en": "Would you prefer tea or coffee?"
+    },
+    {
+     "ru": "Сегодня я бы предпочёл остаться дома.",
+     "en": "I'd prefer to stay home tonight."
+    },
+    {
+     "ru": "Я бы предпочёл об этом не говорить.",
+     "en": "I'd prefer not to talk about it."
+    }
+   ],
+   "memory": null
   }
  ]
 }

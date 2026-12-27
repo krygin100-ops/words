@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне надо похудеть (я так решил).",
+     "en": "I must lose some weight."
+    },
+    {
+     "ru": "Мне надо похудеть — велел врач.",
+     "en": "I have to lose weight — doctor's orders."
+    },
+    {
+     "ru": "Надо не забыть ему позвонить.",
+     "en": "I must remember to call him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv018b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Посетители должны зарегистрироваться на ресепшене.",
+     "en": "Visitors must sign in at reception."
+    },
+    {
+     "ru": "Собак нужно держать на поводке.",
+     "en": "Dogs must be kept on a lead."
+    },
+    {
+     "ru": "Объём жидкостей не должен превышать 100 мл.",
+     "en": "Liquids must not exceed 100 ml."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv018c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Обязательно попробуй здесь блины.",
+     "en": "You must try the pancakes here."
+    },
+    {
+     "ru": "Надо бы скоро встретиться.",
+     "en": "We must get together soon."
+    },
+    {
+     "ru": "Обязательно приезжай к нам в гости.",
+     "en": "You must come and visit us."
+    }
+   ],
+   "memory": null
   }
  ]
 }

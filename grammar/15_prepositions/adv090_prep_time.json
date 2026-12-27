@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ответьте в течение 24 часов.",
+     "en": "Reply within 24 hours."
+    },
+    {
+     "ru": "Я закончил за два часа.",
+     "en": "I finished in two hours."
+    },
+    {
+     "ru": "Это случилось ночью.",
+     "en": "It happened during the night."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv090b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Магазин работает с 9 до 5.",
+     "en": "The shop is open from 9 to 5."
+    },
+    {
+     "ru": "Я здесь с понедельника.",
+     "en": "I've been here since Monday."
+    },
+    {
+     "ru": "Мы работали с утра до ночи.",
+     "en": "We worked from morning till night."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv090c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мойте руки перед едой.",
+     "en": "Wash your hands before eating."
+    },
+    {
+     "ru": "Встретимся после работы.",
+     "en": "Let's meet after work."
+    },
+    {
+     "ru": "Пожалуйста, прибудьте до 9 утра.",
+     "en": "Please arrive prior to 9 a.m."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv090d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дождь шёл всю ночь напролёт.",
+     "en": "It rained throughout the night."
+    },
+    {
+     "ru": "Она была спокойна на протяжении всего собеседования.",
+     "en": "She was calm throughout the interview."
+    },
+    {
+     "ru": "Магазин работает круглый год.",
+     "en": "The shop is open throughout the year."
+    }
+   ],
+   "memory": null
   }
  ]
 }

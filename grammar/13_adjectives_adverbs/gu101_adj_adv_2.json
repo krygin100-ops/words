@@ -29,7 +29,22 @@
     }
    ],
    "note": "well о здоровье — прилагательное: I'm well.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она хорошая певица. Она хорошо поёт.",
+     "en": "She's a good singer. She sings well."
+    },
+    {
+     "ru": "Ты хорошо справился.",
+     "en": "You did well."
+    },
+    {
+     "ru": "Я плохо себя чувствую.",
+     "en": "I don't feel well."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu101b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он быстро ездит.",
+     "en": "He drives fast."
+    },
+    {
+     "ru": "Она много работает.",
+     "en": "She works hard."
+    },
+    {
+     "ru": "Я поздно встал.",
+     "en": "I got up late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu101c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я тебя почти не слышу.",
+     "en": "I can hardly hear you."
+    },
+    {
+     "ru": "Она почти никогда не звонит.",
+     "en": "She hardly ever calls."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu101d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Последнее время я занят.",
+     "en": "I've been busy lately."
+    },
+    {
+     "ru": "Ты видел его в последнее время?",
+     "en": "Have you seen him lately?"
+    },
+    {
+     "ru": "Он пришёл домой поздно.",
+     "en": "He came home late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu101e",
@@ -125,7 +181,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Молока почти не осталось.",
+     "en": "There's hardly any milk left."
+    },
+    {
+     "ru": "Почти никто не пришёл.",
+     "en": "Hardly anyone came."
+    },
+    {
+     "ru": "Я почти никуда не хожу.",
+     "en": "I hardly ever go out."
+    }
+   ],
+   "memory": null
   }
  ]
 }

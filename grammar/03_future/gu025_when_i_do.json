@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: when I will get home. Правильно: when I get home.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я позвоню, когда приду домой.",
+     "en": "I'll call you when I get home."
+    },
+    {
+     "ru": "Жди здесь, пока я не вернусь.",
+     "en": "Wait here until I come back."
+    },
+    {
+     "ru": "Как только кончится дождь, выйдем.",
+     "en": "As soon as it stops raining, we'll go out."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu025b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дам тебе книгу, когда дочитаю.",
+     "en": "I'll lend you the book when I've read it."
+    },
+    {
+     "ru": "Пойдёшь, когда сделаешь уроки.",
+     "en": "You can go after you've finished your homework."
+    },
+    {
+     "ru": "Ничего не говори, пока я с ним не поговорю.",
+     "en": "Don't say anything until I've spoken to him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu025c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда увижу Тома, скажу ему. (точно увижу)",
+     "en": "When I see Tom, I'll tell him."
+    },
+    {
+     "ru": "Если увижу Тома, скажу ему. (может, увижу)",
+     "en": "If I see Tom, I'll tell him."
+    },
+    {
+     "ru": "Если завтра будет солнечно, поедем на пляж.",
+     "en": "If it's sunny tomorrow, we'll go to the beach."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu025d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не знаю, когда она вернётся.",
+     "en": "I don't know when she'll be back."
+    },
+    {
+     "ru": "Интересно, пойдёт ли дождь.",
+     "en": "I wonder if it'll rain."
+    },
+    {
+     "ru": "Ты не знаешь, когда будут результаты?",
+     "en": "Do you know when the results will come out?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

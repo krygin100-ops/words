@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты придёшь вечером?",
+     "en": "You're coming tonight?"
+    },
+    {
+     "ru": "Она так сказала?",
+     "en": "She said that?"
+    },
+    {
+     "ru": "Ты никогда не видел снег?",
+     "en": "You've never seen snow?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv026b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня куча дел. — Например?",
+     "en": "I've got lots to do. — Like what?"
+    },
+    {
+     "ru": "Она теперь вегетарианка. — С каких пор?",
+     "en": "She's a vegetarian now. — Since when?"
+    },
+    {
+     "ru": "Как так вышло, что ты так поздно?",
+     "en": "How come you're so late?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv026c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какой цвет хочешь, красный или синий?",
+     "en": "Which color do you want, red or blue?"
+    },
+    {
+     "ru": "Какой твой любимый цвет?",
+     "en": "What's your favourite color?"
+    },
+    {
+     "ru": "Какой из них твой?",
+     "en": "Which of these is yours?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv026d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Далеко до аэропорта?",
+     "en": "How far is the airport?"
+    },
+    {
+     "ru": "Как часто ты занимаешься спортом?",
+     "en": "How often do you exercise?"
+    },
+    {
+     "ru": "Сколько это займёт времени?",
+     "en": "How long does it take?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv026e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С кем ты встретился?",
+     "en": "Who did you meet?"
+    },
+    {
+     "ru": "Кому мне это отправить?",
+     "en": "To whom should I send this?"
+    },
+    {
+     "ru": "Кто из вас хочет первым?",
+     "en": "Which of you wants to go first?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv026f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто хочет кофе?",
+     "en": "Who wants coffee?"
+    },
+    {
+     "ru": "Чем тут можно заняться?",
+     "en": "What's there to do here?"
+    },
+    {
+     "ru": "Кто придёт вечером?",
+     "en": "Who's coming tonight?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

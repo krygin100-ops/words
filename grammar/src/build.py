@@ -13,6 +13,7 @@ import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from structure import SECTIONS, GU, ADV
 import timeline
+import icons
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 BASE = 'https://krygin100-ops.github.io/words/grammar/'
@@ -61,8 +62,54 @@ def parse(path):
     return units
 
 
+def load_images(path):
+    """images.txt -> {card id: memory image}. One icon stands for one idea and is shared by many cards."""
+    out = {}
+    for n, line in enumerate(open(path, encoding='utf-8'), 1):
+        line = line.strip()
+        if not line or line.startswith('//'):
+            continue
+        cid, icon, text, anchor = [x.strip() for x in line.split(' | ')]
+        en, ru = [x.strip() for x in anchor.split(' ~ ')]
+        assert cid not in out and icon in icons.ICONS, f'images.txt:{n}'
+        out[cid] = dict(icon=BASE + f'icons/{icon}.png', name=icons.ICONS[icon][0], idea=icons.ICONS[icon][1],
+                        text=text, anchor=dict(en=en, ru=ru))
+    return out
+
+
+def prompts(examples):
+    """Front of the card: say the Russian phrase in English. Skips examples that compare forms or show errors."""
+    out = []
+    for e in examples:
+        if re.search(r'[✗/=→]', e['en'] + e['ru']) or e['ru'].startswith('То же'):
+            continue
+        hints = re.findall(r'\(([^()]*[а-яё][^()]*)\)', e['en'], re.I)
+        en = re.sub(r'\s*\([^()]*[а-яё][^()]*\)', '', e['en'], flags=re.I).strip()
+        hints = [h for h in hints if not re.search(r'[a-z]', h, re.I) and h.lower() not in e['ru'].lower()]
+        ru = re.sub(r'\s*\([^()]*[a-z][^()]*\)', '', e['ru'], flags=re.I)  # no answers on the front
+        out.append(dict(ru=ru + (f' ({"; ".join(hints)})' if hints else ''), en=en))
+    return out
+
+
+def load_prompts(path):
+    out = {}
+    for line in open(path, encoding='utf-8'):
+        line = line.strip()
+        if line and not line.startswith('//'):
+            cid, rest = line.split(' | ')
+            ru, en = rest.split(' ~ ')
+            out[cid] = [dict(ru=ru.strip(), en=en.strip())]
+    return out
+
+
 def main():
     units = {}
+    manual = load_prompts(os.path.join(ROOT, 'src', 'prompts.txt'))
+    images = load_images(os.path.join(ROOT, 'src', 'images.txt'))
+    used = set()
+    os.makedirs(os.path.join(ROOT, 'icons'), exist_ok=True)
+    for key in icons.ICONS:
+        icons.render(key, os.path.join(ROOT, 'icons', key + '.png'))
     srcdir = os.path.join(ROOT, 'src', 'cards')
     for fn in sorted(os.listdir(srcdir)):
         if fn.endswith('.txt'):
@@ -91,12 +138,18 @@ def main():
                         img = BASE + 'img/' + cid + '.png'
                     card = dict(id=cid, letter=c['n'], title=c['title'], level=c['level'],
                                 form=' · '.join(c['form']) or None, rule=' '.join(c['rule']),
-                                examples=c['examples'], note=' '.join(c['note']) or None, image=img)
+                                examples=c['examples'], note=' '.join(c['note']) or None, image=img,
+                                prompts=manual.get(cid) or prompts(c['examples']), memory=images.get(cid))
+                    assert card['prompts'], cid
+                    used.add(cid)
                     cards.append(card)
                     e = c['examples'] + [dict(en='', ru='')] * 4
                     rows.append([cid, sid, tid, title, c['n'], card['title'], card['level'], card['form'] or '',
                                  card['rule']] + [v for x in e[:4] for v in (x['en'], x['ru'])] +
-                                [card['note'] or '', img or ''])
+                                [card['note'] or '', img or ''] +
+                                [card['prompts'][0][k] if card['prompts'] else '' for k in ('ru', 'en')] +
+                                ([m['icon'], m['name'], m['text'], m['anchor']['en'], m['anchor']['ru']]
+                                 if (m := card['memory']) else [''] * 5))
                 total += len(cards)
                 topic = dict(id=tid, book=book, unit=u, title=title, en=label, section=sid,
                              file=rel, cards=cards)
@@ -108,7 +161,8 @@ def main():
     with open(os.path.join(ROOT, 'cards.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh)
         w.writerow(['id', 'section', 'topic', 'topic_title', 'letter', 'title', 'level', 'form', 'rule'] +
-                   [f'ex{i}_{l}' for i in range(1, 5) for l in ('en', 'ru')] + ['note', 'image'])
+                   [f'ex{i}_{l}' for i in range(1, 5) for l in ('en', 'ru')] + ['note', 'image', 'prompt_ru', 'prompt_en', 'icon', 'memory_name', 'memory_text',
+                                                                       'anchor_en', 'anchor_ru'])
         w.writerows(rows)
     written = {t['file'] for sec in index for t in sec['topics']}
     for sid, folder, *_ in SECTIONS:
@@ -116,7 +170,8 @@ def main():
             if f'{folder}/{fn}' not in written:
                 os.remove(os.path.join(ROOT, folder, fn))
                 print('removed', folder, fn)
-    imgs = {r[-1].rsplit('/', 1)[-1] for r in rows if r[-1]}
+    assert set(images) <= used, set(images) - used
+    imgs = {fn for fn in (r[18].rsplit('/', 1)[-1] for r in rows) if fn}
     for fn in os.listdir(os.path.join(ROOT, 'img')):
         if fn not in imgs:
             os.remove(os.path.join(ROOT, 'img', fn))

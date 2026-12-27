@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu018a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu018a.png",
+   "prompts": [
+    {
+     "ru": "Раньше я каждые выходные играл в футбол.",
+     "en": "I used to play football every weekend."
+    },
+    {
+     "ru": "Раньше она курила, но бросила.",
+     "en": "She used to smoke, but she quit."
+    },
+    {
+     "ru": "Раньше мы каждое лето ездили на море.",
+     "en": "We used to go to the sea every summer."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/photo.png",
+    "name": "Старое фото",
+    "idea": "так было раньше, теперь нет",
+    "text": "На старом фото так было. Сейчас — нет.",
+    "anchor": {
+     "en": "I used to smoke.",
+     "ru": "Раньше я курил."
+    }
+   }
   },
   {
    "id": "gu018b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раньше у меня были длинные волосы.",
+     "en": "I used to have long hair."
+    },
+    {
+     "ru": "Раньше здесь был кинотеатр.",
+     "en": "There used to be a cinema here."
+    },
+    {
+     "ru": "Раньше он был застенчивым.",
+     "en": "He used to be shy."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/photo.png",
+    "name": "Старое фото",
+    "idea": "так было раньше, теперь нет",
+    "text": "На фото длинные волосы, в зеркале уже нет.",
+    "anchor": {
+     "en": "I used to have long hair.",
+     "ru": "У меня были длинные волосы."
+    }
+   }
   },
   {
    "id": "gu018c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": "Ошибка: Did you used to…? Правильно: Did you use to…?",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты раньше жил здесь?",
+     "en": "Did you use to live here?"
+    },
+    {
+     "ru": "Раньше я не любил кофе.",
+     "en": "I didn't use to like coffee."
+    },
+    {
+     "ru": "Где ты раньше работал?",
+     "en": "Where did you use to work?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu018d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": "Ошибка: I use to get up at seven.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я обычно встаю в семь.",
+     "en": "I usually get up at seven."
+    },
+    {
+     "ru": "Раньше я вставал в шесть.",
+     "en": "I used to get up at six."
+    },
+    {
+     "ru": "Сейчас она обычно ходит на работу пешком.",
+     "en": "She usually walks to work now."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu018e",
@@ -125,7 +203,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раньше я жил один.",
+     "en": "I used to live alone."
+    },
+    {
+     "ru": "Я привык жить один.",
+     "en": "I'm used to living alone."
+    },
+    {
+     "ru": "Я не привык вставать так рано.",
+     "en": "I'm not used to getting up so early."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/photo.png",
+    "name": "Старое фото",
+    "idea": "так было раньше, теперь нет",
+    "text": "used to do — старое фото. be used to doing — привык сейчас.",
+    "anchor": {
+     "en": "I'm used to it.",
+     "ru": "Я к этому привык."
+    }
+   }
   },
   {
    "id": "gu018f",
@@ -149,7 +251,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В 2019 году я съездил в Рим.",
+     "en": "I went to Rome in 2019."
+    },
+    {
+     "ru": "Раньше я ездил в Рим каждый год.",
+     "en": "I used to go to Rome every year."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu018g",
@@ -173,7 +286,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раньше я много смотрел телевизор.",
+     "en": "I used to watch a lot of TV."
+    },
+    {
+     "ru": "Я смотрел телевизор, когда ты позвонил.",
+     "en": "I was watching TV when you called."
+    }
+   ],
+   "memory": null
   }
  ]
 }

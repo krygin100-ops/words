@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне скучно.",
+     "en": "I'm bored."
+    },
+    {
+     "ru": "Она была удивлена новостью.",
+     "en": "She was surprised by the news."
+    },
+    {
+     "ru": "Тебе интересно искусство?",
+     "en": "Are you interested in art?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu098b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Фильм был скучным.",
+     "en": "The film was boring."
+    },
+    {
+     "ru": "Это очень захватывающая игра.",
+     "en": "It's a really exciting game."
+    },
+    {
+     "ru": "Эти инструкции запутанные.",
+     "en": "These instructions are confusing."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu098c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне так скучно на работе.",
+     "en": "I'm so bored at work."
+    },
+    {
+     "ru": "Он зануда — говорит только о машинах.",
+     "en": "He's boring — he only talks about cars."
+    }
+   ],
+   "memory": null
   }
  ]
 }

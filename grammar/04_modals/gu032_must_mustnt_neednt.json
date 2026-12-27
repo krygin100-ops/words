@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Здесь нельзя курить.",
+     "en": "You mustn't smoke here."
+    },
+    {
+     "ru": "Никому нельзя говорить.",
+     "en": "You mustn't tell anyone."
+    },
+    {
+     "ru": "Нам нельзя опаздывать.",
+     "en": "We mustn't be late."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lock.png",
+    "name": "Замок",
+    "idea": "нельзя",
+    "text": "Замок: нельзя.",
+    "anchor": {
+     "en": "You mustn't tell anyone.",
+     "ru": "Никому нельзя говорить."
+    }
+   }
   },
   {
    "id": "gu032b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "mustn't = нельзя, don't have to = не обязательно.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь не приходить, если занят.",
+     "en": "You don't have to come if you're busy."
+    },
+    {
+     "ru": "По пятницам ей можно не работать.",
+     "en": "She doesn't have to work on Fridays."
+    },
+    {
+     "ru": "Нам не пришлось долго ждать.",
+     "en": "We didn't have to wait long."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/door.png",
+    "name": "Открытая дверь",
+    "idea": "можно, но не обязательно",
+    "text": "Дверь открыта, но входить никто не заставляет.",
+    "anchor": {
+     "en": "You don't have to come.",
+     "ru": "Можешь не приходить."
+    }
+   }
   },
   {
    "id": "gu032c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не нужно волноваться.",
+     "en": "You needn't worry."
+    },
+    {
+     "ru": "Ничего приносить не надо.",
+     "en": "You don't need to bring anything."
+    },
+    {
+     "ru": "Мне нужно бронировать заранее?",
+     "en": "Do I need to book in advance?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu032d",
@@ -101,7 +164,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu032d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu032d.png",
+   "prompts": [
+    {
+     "ru": "Зря я столько наготовил — никто не был голоден.",
+     "en": "I needn't have cooked so much — nobody was hungry."
+    },
+    {
+     "ru": "Не стоило покупать мне подарок.",
+     "en": "You needn't have bought me a present."
+    },
+    {
+     "ru": "Мы зря торопились.",
+     "en": "We needn't have hurried."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Наготовил зря, продукты уже не вернуть.",
+    "anchor": {
+     "en": "I needn't have cooked.",
+     "ru": "Зря я готовил."
+    }
+   }
   },
   {
    "id": "gu032e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне не надо было вставать рано, так что я выспался.",
+     "en": "I didn't need to wake up early, so I slept in."
+    },
+    {
+     "ru": "Такси не понадобилось — было близко.",
+     "en": "We didn't need to take a taxi — it was close."
+    },
+    {
+     "ru": "Ей не нужно было спрашивать.",
+     "en": "She didn't need to ask."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu012a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu012a.png",
+   "prompts": [
+    {
+     "ru": "Я живу здесь десять лет.",
+     "en": "I've lived here for ten years."
+    },
+    {
+     "ru": "Я живу здесь с 2015 года.",
+     "en": "I've lived here since 2015."
+    },
+    {
+     "ru": "Она болеет с прошлой недели.",
+     "en": "She's been ill since last week."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "for — сколько натикало. since — когда нажали «старт».",
+    "anchor": {
+     "en": "For ten years. Since 2015.",
+     "ru": "Десять лет. С 2015 года."
+    }
+   }
   },
   {
    "id": "gu012b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я знаю его с детства.",
+     "en": "I've known him since we were kids."
+    },
+    {
+     "ru": "Она сильно изменилась после переезда в Лондон.",
+     "en": "She's changed a lot since she moved to London."
+    },
+    {
+     "ru": "Чем ты занимался с нашей последней встречи?",
+     "en": "What have you been doing since I last saw you?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu012c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда ты начал здесь работать?",
+     "en": "When did you start working here?"
+    },
+    {
+     "ru": "Сколько ты здесь работаешь?",
+     "en": "How long have you worked here?"
+    },
+    {
+     "ru": "Когда они поженились? — Десять лет назад.",
+     "en": "When did they get married? — Ten years ago."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu012d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Прошло два года с тех пор, как я видел её в последний раз.",
+     "en": "It's two years since I last saw her."
+    },
+    {
+     "ru": "Мы сто лет никуда не выбирались.",
+     "en": "It's been ages since we went out."
+    },
+    {
+     "ru": "Сколько прошло с тех пор, как ты бросил?",
+     "en": "How long has it been since you quit?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu012e",
@@ -125,7 +194,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я работаю весь день.",
+     "en": "I've been working all day."
+    },
+    {
+     "ru": "Она живёт здесь всю жизнь.",
+     "en": "She's lived here all her life."
+    },
+    {
+     "ru": "Мы здесь уже час.",
+     "en": "We've been here (for) an hour."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Том, мой сосед, починил мне машину.",
+     "en": "Tom, my neighbour, fixed my car."
+    },
+    {
+     "ru": "Париж, столица Франции, прекрасен.",
+     "en": "Paris, the capital of France, is beautiful."
+    },
+    {
+     "ru": "Мой начальник, очень добрый человек, дал мне выходной.",
+     "en": "My boss, a very kind man, gave me a day off."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv056b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы встретили актёра Тома Хэнкса.",
+     "en": "We met the actor Tom Hanks."
+    },
+    {
+     "ru": "Писатель Стивен Кинг живёт в Мэне.",
+     "en": "The writer Stephen King lives in Maine."
+    },
+    {
+     "ru": "Мой друг Джейк — пилот.",
+     "en": "My friend Jake is a pilot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv056c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Помочь может только один человек, а именно ты.",
+     "en": "Only one person can help, namely you."
+    },
+    {
+     "ru": "Пользуйтесь боковой дверью, то есть той, что у парковки.",
+     "en": "Use the side door, that is, the one by the car park."
+    },
+    {
+     "ru": "Возьмите удостоверение, то есть паспорт или права.",
+     "en": "Bring ID, i.e. a passport or driving licence."
+    }
+   ],
+   "memory": null
   }
  ]
 }

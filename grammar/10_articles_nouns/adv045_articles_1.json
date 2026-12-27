@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она получила хорошее образование.",
+     "en": "She had a good education."
+    },
+    {
+     "ru": "У него глубокие знания истории.",
+     "en": "He has a deep knowledge of history."
+    },
+    {
+     "ru": "Нам нужно лучше понять проблему.",
+     "en": "We need a better understanding of the problem."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv045b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я простудился.",
+     "en": "I've got a cold."
+    },
+    {
+     "ru": "У меня болит голова.",
+     "en": "I have a headache."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv045c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хочешь курицы?",
+     "en": "Would you like some chicken?"
+    },
+    {
+     "ru": "Мы купили целую курицу.",
+     "en": "We bought a whole chicken."
+    },
+    {
+     "ru": "Она испекла торт. Возьми кусочек!",
+     "en": "She baked a cake. Have some cake!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

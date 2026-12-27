@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она идёт?",
+     "en": "Is she coming?"
+    },
+    {
+     "ru": "Ты закончил?",
+     "en": "Have you finished?"
+    },
+    {
+     "ru": "Где я могу припарковаться?",
+     "en": "Where can I park?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu049b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты любишь джаз?",
+     "en": "Do you like jazz?"
+    },
+    {
+     "ru": "Где она работает?",
+     "en": "Where does she work?"
+    },
+    {
+     "ru": "Что ты сказал?",
+     "en": "What did you say?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu049c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Who did you call? — «Кому ты звонил?» (вопрос к дополнению, с did).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто тебе звонил?",
+     "en": "Who called you?"
+    },
+    {
+     "ru": "Что случилось?",
+     "en": "What happened?"
+    },
+    {
+     "ru": "Кто здесь живёт?",
+     "en": "Who lives here?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu049d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С кем ты разговариваешь?",
+     "en": "Who are you talking to?"
+    },
+    {
+     "ru": "На что ты смотришь?",
+     "en": "What are you looking at?"
+    },
+    {
+     "ru": "Ты откуда?",
+     "en": "Where are you from?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu049e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты что, меня не помнишь?",
+     "en": "Don't you remember me?"
+    },
+    {
+     "ru": "Разве это не красиво?",
+     "en": "Isn't it beautiful?"
+    },
+    {
+     "ru": "Ты ещё не ел?",
+     "en": "Haven't you eaten yet?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

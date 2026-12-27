@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты должен это попробовать.",
+     "en": "You must try it."
+    },
+    {
+     "ru": "Не смеши меня.",
+     "en": "Don't make me laugh."
+    },
+    {
+     "ru": "Нам лучше идти.",
+     "en": "We'd better go."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хочу по-настоящему это понять.",
+     "en": "I want to really understand it."
+    },
+    {
+     "ru": "Постарайся быстро закончить.",
+     "en": "Try to quickly finish."
+    },
+    {
+     "ru": "Смело идти туда, где никто не бывал.",
+     "en": "To boldly go where no one has gone before."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хочешь пойти? — С удовольствием.",
+     "en": "Do you want to come? — I'd love to."
+    },
+    {
+     "ru": "Можешь остаться, если хочешь.",
+     "en": "You can stay if you want to."
+    },
+    {
+     "ru": "Я не нарочно.",
+     "en": "I didn't mean to."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Курение вредно.",
+     "en": "Smoking is bad for you."
+    },
+    {
+     "ru": "Изучение языка требует времени.",
+     "en": "Learning a language takes time."
+    },
+    {
+     "ru": "Чтобы выучить язык, нужно время.",
+     "en": "It takes time to learn a language."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вы не против, если я открою окно?",
+     "en": "Do you mind my opening the window?"
+    },
+    {
+     "ru": "Мне не нравится, что он звонит так поздно.",
+     "en": "I don't like him calling so late."
+    },
+    {
+     "ru": "Она злилась, что я забыл.",
+     "en": "She was angry about me forgetting."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина, сидевший рядом со мной, храпел.",
+     "en": "The man sitting next to me was snoring."
+    },
+    {
+     "ru": "Все, кому нужны билеты, звоните сейчас.",
+     "en": "Anyone wanting tickets should call now."
+    },
+    {
+     "ru": "Я видел машину, припаркованную у дома.",
+     "en": "I saw a car parked outside."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv031g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Похоже, он забыл.",
+     "en": "He seems to have forgotten."
+    },
+    {
+     "ru": "По-видимому, они ушли рано.",
+     "en": "They appear to have left early."
+    },
+    {
+     "ru": "Похоже, она плакала.",
+     "en": "She seems to have been crying."
+    }
+   ],
+   "memory": null
   }
  ]
 }

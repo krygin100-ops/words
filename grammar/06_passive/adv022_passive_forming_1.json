@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: The accident was happened.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Авария случилась ночью.",
+     "en": "The accident happened at night."
+    },
+    {
+     "ru": "Она приехала поздно.",
+     "en": "She arrived late."
+    },
+    {
+     "ru": "Эта машина принадлежит отцу.",
+     "en": "This car belongs to my dad."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv022b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пассажиров просят оставаться на местах.",
+     "en": "Passengers are asked to remain seated."
+    },
+    {
+     "ru": "Нам посоветовали бронировать заранее.",
+     "en": "We were advised to book early."
+    },
+    {
+     "ru": "Ожидается, что цены вырастут.",
+     "en": "Prices are expected to rise."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv022c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Видели, как она вышла из здания.",
+     "en": "She was seen to leave the building."
+    },
+    {
+     "ru": "Нас заставили подписать документы.",
+     "en": "We were made to sign the papers."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv022d",
@@ -101,7 +142,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Детям нельзя входить.",
+     "en": "Kids aren't allowed to go in."
+    },
+    {
+     "ru": "Тебе разрешили фотографировать?",
+     "en": "Were you allowed to take photos?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv022e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": "Ошибка: I am suited by this colour.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это платье мне не по размеру.",
+     "en": "This dress doesn't fit me."
+    },
+    {
+     "ru": "Тебе идёт этот цвет.",
+     "en": "That colour suits you."
+    },
+    {
+     "ru": "Она похожа на мать.",
+     "en": "She resembles her mother."
+    }
+   ],
+   "memory": null
   }
  ]
 }

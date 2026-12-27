@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Ты устал?» Перескажи: она спросила…",
+     "en": "She asked if I was tired."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv034b",
@@ -53,7 +60,14 @@
     }
    ],
    "note": "Ошибка: He asked where did I live.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Где ты живёшь?» Перескажи: он спросил…",
+     "en": "He asked where I lived."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv034c",
@@ -77,7 +91,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могу решить, идти ли.",
+     "en": "I can't decide whether to go."
+    },
+    {
+     "ru": "Это зависит от того, согласятся ли они.",
+     "en": "It depends on whether they agree."
+    },
+    {
+     "ru": "Придёт он или нет — неважно.",
+     "en": "Whether he comes or not doesn't matter."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv034d",
@@ -101,7 +130,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Интересно, дома ли она.",
+     "en": "I wonder if she's home."
+    },
+    {
+     "ru": "Хотелось бы знать, почему так дорого.",
+     "en": "I'd like to know why it's so expensive."
+    },
+    {
+     "ru": "Не уверен, что он имел в виду.",
+     "en": "I'm not sure what he meant."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv034e",
@@ -125,7 +169,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Покажешь, как это делается?",
+     "en": "Can you show me how to do it?"
+    },
+    {
+     "ru": "Не знаю, что сказать.",
+     "en": "I don't know what to say."
+    },
+    {
+     "ru": "Мне нравится, как ты готовишь.",
+     "en": "I like the way you cook."
+    }
+   ],
+   "memory": null
   }
  ]
 }

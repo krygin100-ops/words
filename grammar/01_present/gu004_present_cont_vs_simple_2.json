@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: I'm knowing / I'm wanting. Правильно: I know / I want.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не понимаю это слово.",
+     "en": "I don't understand this word."
+    },
+    {
+     "ru": "Ты знаешь, где она?",
+     "en": "Do you know where she is?"
+    },
+    {
+     "ru": "Эта сумка принадлежит мне.",
+     "en": "This bag belongs to me."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я думаю, ты прав.",
+     "en": "I think you're right."
+    },
+    {
+     "ru": "О чём ты думаешь?",
+     "en": "What are you thinking about?"
+    },
+    {
+     "ru": "Подумываю сменить работу.",
+     "en": "I'm thinking of changing jobs."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я слышу музыку наверху.",
+     "en": "I can hear music upstairs."
+    },
+    {
+     "ru": "Этот суп очень вкусный.",
+     "en": "This soup tastes great."
+    },
+    {
+     "ru": "Завтра я иду к врачу.",
+     "en": "I'm seeing the doctor tomorrow."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": "Ошибка: I'm having a car. Правильно: I have a car.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У неё два брата.",
+     "en": "She has two brothers."
+    },
+    {
+     "ru": "Мы ужинаем — я перезвоню?",
+     "en": "We're having dinner — can I call you back?"
+    },
+    {
+     "ru": "Хорошо проводишь время?",
+     "en": "Are you having a good time?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": "Так говорят только о поведении. Нельзя: She's being tired.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты сегодня какой-то тихий.",
+     "en": "You're being very quiet today."
+    },
+    {
+     "ru": "Он дурачится — не обращай внимания.",
+     "en": "He's being silly — ignore him."
+    },
+    {
+     "ru": "Она очень добрая.",
+     "en": "She's very kind."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004f",
@@ -149,7 +224,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как спина? Получше?",
+     "en": "How's your back? Is it feeling better?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu004g",
@@ -173,7 +255,22 @@
     }
    ],
    "note": "В письменной и нейтральной речи безопаснее Simple: I love this weather.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Обожаю эту погоду!",
+     "en": "I'm loving this weather!"
+    },
+    {
+     "ru": "Она нравится мне всё больше.",
+     "en": "I'm liking her more and more."
+    },
+    {
+     "ru": "Как тебе новая работа?",
+     "en": "How are you liking your new job?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

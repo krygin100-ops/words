@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Входите, пожалуйста.",
+     "en": "Come in, please."
+    },
+    {
+     "ru": "Она съехала в прошлом месяце.",
+     "en": "She moved out last month."
+    },
+    {
+     "ru": "Давай поужинаем в ресторане.",
+     "en": "Let's eat out tonight."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu138b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Заходи в любое время.",
+     "en": "Drop in any time."
+    },
+    {
+     "ru": "Загляну после работы.",
+     "en": "I'll stop by after work."
+    },
+    {
+     "ru": "Она заглянула поздороваться.",
+     "en": "She dropped by to say hi."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu138c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пожалуйста, заполните эту форму.",
+     "en": "Please fill out this form."
+    },
+    {
+     "ru": "Впишите сюда своё имя.",
+     "en": "Fill in your name here."
+    },
+    {
+     "ru": "Я заполнил заявку.",
+     "en": "I filled out the application."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu138d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы заселились в 15:00.",
+     "en": "We checked in at 3 p.m."
+    },
+    {
+     "ru": "Выезд в 11.",
+     "en": "Checkout is at 11."
+    },
+    {
+     "ru": "Зацени это видео!",
+     "en": "Check out this video!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu138e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она наконец уступила и согласилась.",
+     "en": "She finally gave in and said yes."
+    },
+    {
+     "ru": "Сдайте домашку в понедельник.",
+     "en": "Hand in your homework on Monday."
+    },
+    {
+     "ru": "Не поддавайся давлению.",
+     "en": "Don't give in to pressure."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu138f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно с вами?",
+     "en": "Can I join in?"
+    },
+    {
+     "ru": "Он бросил колледж.",
+     "en": "He dropped out of college."
+    },
+    {
+     "ru": "Два участника сошли с дистанции.",
+     "en": "Two players dropped out of the race."
+    }
+   ],
+   "memory": null
   }
  ]
 }

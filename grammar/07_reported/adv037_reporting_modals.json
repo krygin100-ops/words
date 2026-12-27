@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Я не смогу прийти». Перескажи: он сказал, что…",
+     "en": "He said he couldn't come."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv037b",
@@ -53,7 +60,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Тебе стоит отдохнуть». Перескажи: она сказала, что…",
+     "en": "She said I should rest."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv037c",
@@ -77,7 +91,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Помочь?» Перескажи: он спросил…",
+     "en": "He asked if he should help."
+    }
+   ],
+   "memory": null
   }
  ]
 }

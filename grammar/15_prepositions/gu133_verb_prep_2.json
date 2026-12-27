@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "О чём ты думаешь?",
+     "en": "What are you thinking about?"
+    },
+    {
+     "ru": "Не беспокойся об этом.",
+     "en": "Don't worry about it."
+    },
+    {
+     "ru": "Ты слышал про Тома?",
+     "en": "Did you hear about Tom?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu133b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я жду автобус.",
+     "en": "I'm waiting for the bus."
+    },
+    {
+     "ru": "Я ищу ключи.",
+     "en": "I'm looking for my keys."
+    },
+    {
+     "ru": "Можно попросить счёт?",
+     "en": "Can I ask for the bill?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu133c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она попросила стакан воды.",
+     "en": "She asked for a glass of water."
+    },
+    {
+     "ru": "Спроси учителя.",
+     "en": "Ask your teacher."
+    },
+    {
+     "ru": "Он попросил у меня помощи.",
+     "en": "He asked me for help."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu133d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Присмотришь за моей кошкой?",
+     "en": "Can you look after my cat?"
+    },
+    {
+     "ru": "Я ищу работу.",
+     "en": "I'm looking for a job."
+    },
+    {
+     "ru": "Посмотри на небо!",
+     "en": "Look at the sky!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu133e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ему ни до кого нет дела.",
+     "en": "He doesn't care about anyone."
+    },
+    {
+     "ru": "Она ухаживает за больной мамой.",
+     "en": "She cares for her sick mother."
+    },
+    {
+     "ru": "Кто присматривает за собакой?",
+     "en": "Who's taking care of the dog?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

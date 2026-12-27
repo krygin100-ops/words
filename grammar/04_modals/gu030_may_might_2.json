@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Автобуса нет. Можно и пешком пойти.",
+     "en": "The bus isn't coming. We might as well walk."
+    },
+    {
+     "ru": "Делать нечего — можно и домой пойти.",
+     "en": "We've got nothing to do — we may as well go home."
+    },
+    {
+     "ru": "Ты уж лучше скажи мне правду.",
+     "en": "You might as well tell me the truth."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu030b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возьми зонт — может пойти дождь.",
+     "en": "Take an umbrella — it might rain."
+    },
+    {
+     "ru": "Запишу, а то вдруг забуду.",
+     "en": "I'll write it down, I might forget."
+    },
+    {
+     "ru": "Сначала позвони, они могут быть закрыты.",
+     "en": "Call first, they might be closed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu030c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вам, возможно, стоит проверить это ещё раз.",
+     "en": "You might want to check that again."
+    },
+    {
+     "ru": "Позвольте задать вопрос?",
+     "en": "Might I ask a question?"
+    },
+    {
+     "ru": "Можешь попробовать позвонить в офис.",
+     "en": "You might try calling the office."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu030d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На твоём месте я бы, может, попробовал ещё раз.",
+     "en": "If I were you, I might try again."
+    },
+    {
+     "ru": "Если бы она знала, она могла бы разозлиться.",
+     "en": "If she knew, she might be angry."
+    },
+    {
+     "ru": "Если бы ты попросил, он, может, и помог бы.",
+     "en": "If you'd asked, he might have helped."
+    }
+   ],
+   "memory": null
   }
  ]
 }

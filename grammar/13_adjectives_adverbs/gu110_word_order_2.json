@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я всегда пью чай по утрам.",
+     "en": "I always drink tea in the morning."
+    },
+    {
+     "ru": "Она часто опаздывает.",
+     "en": "She's often late."
+    },
+    {
+     "ru": "Я никогда там не был.",
+     "en": "I've never been there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu110b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне всегда было интересно искусство.",
+     "en": "I've always been interested in art."
+    },
+    {
+     "ru": "Она, наверное, опоздает.",
+     "en": "She will probably be late."
+    },
+    {
+     "ru": "Они, должно быть, уже ушли.",
+     "en": "They must have already left."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu110c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он точно придёт.",
+     "en": "He'll definitely come."
+    },
+    {
+     "ru": "Она, наверное, не знает.",
+     "en": "She probably doesn't know."
+    },
+    {
+     "ru": "Я точно не забуду.",
+     "en": "I certainly won't forget."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu110d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я также говорю по-французски.",
+     "en": "I also speak French."
+    },
+    {
+     "ru": "Мы все согласились.",
+     "en": "We all agreed."
+    },
+    {
+     "ru": "Они оба врачи.",
+     "en": "They're both doctors."
+    }
+   ],
+   "memory": null
   }
  ]
 }

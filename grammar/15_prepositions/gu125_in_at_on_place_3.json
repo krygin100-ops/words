@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы приехали на моей машине.",
+     "en": "We came in my car."
+    },
+    {
+     "ru": "Я читаю в поезде.",
+     "en": "I read on the train."
+    },
+    {
+     "ru": "Она в автобусе.",
+     "en": "She's on the bus."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/box.png",
+    "name": "Коробка",
+    "idea": "внутри",
+    "text": "В машине сидишь, как в коробке. По автобусу ходишь, как по полу.",
+    "anchor": {
+     "en": "In a car, on a bus.",
+     "ru": "В машине, в автобусе."
+    }
+   }
   },
   {
    "id": "gu125b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Телевизор в углу.",
+     "en": "The TV is in the corner."
+    },
+    {
+     "ru": "На углу есть кафе.",
+     "en": "There's a café on the corner."
+    },
+    {
+     "ru": "Встретимся на углу 5-й и Мейн.",
+     "en": "Meet me at the corner of 5th and Main."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu125c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сядь впереди в классе.",
+     "en": "Sit at the front of the class."
+    },
+    {
+     "ru": "Дети на заднем сиденье.",
+     "en": "The kids are in the back of the car."
+    },
+    {
+     "ru": "Напиши своё имя вверху.",
+     "en": "Write your name at the top."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu125d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Банк справа.",
+     "en": "The bank is on the right."
+    },
+    {
+     "ru": "Встань посередине.",
+     "en": "Stand in the middle."
+    },
+    {
+     "ru": "Мы живём на третьем этаже.",
+     "en": "We live on the third floor."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu125e",
@@ -125,7 +194,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она живёт в Париже.",
+     "en": "She lives in Paris."
+    },
+    {
+     "ru": "Этот поезд останавливается в Бостоне?",
+     "en": "Does this train stop at Boston?"
+    },
+    {
+     "ru": "Мы сделали пересадку в Далласе.",
+     "en": "We changed planes at Dallas."
+    }
+   ],
+   "memory": null
   }
  ]
 }

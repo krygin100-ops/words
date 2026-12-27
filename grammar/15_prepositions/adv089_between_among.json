@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кафе между банком и почтой.",
+     "en": "The café is between the bank and the post office."
+    },
+    {
+     "ru": "Она была среди друзей.",
+     "en": "She was among friends."
+    },
+    {
+     "ru": "Поделите на двоих.",
+     "en": "Share it between the two of you."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv089b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сядь рядом со мной.",
+     "en": "Sit beside me."
+    },
+    {
+     "ru": "Помимо английского она говорит по-французски.",
+     "en": "Besides English, she speaks French."
+    },
+    {
+     "ru": "К тому же уже слишком поздно.",
+     "en": "Besides, it's too late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv089c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пришли все, кроме Тома.",
+     "en": "Everyone came except Tom."
+    },
+    {
+     "ru": "Если не считать дождя, всё было идеально.",
+     "en": "Apart from the rain, it was perfect."
+    },
+    {
+     "ru": "Мне нечего надеть, кроме этого.",
+     "en": "I have nothing to wear other than this."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv089d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сделку подписали три компании.",
+     "en": "The deal was signed between three companies."
+    },
+    {
+     "ru": "Между членами команды большое доверие.",
+     "en": "There's a lot of trust between team members."
+    },
+    {
+     "ru": "Мы разделили торт между детьми.",
+     "en": "We shared the cake among the kids."
+    }
+   ],
+   "memory": null
   }
  ]
 }

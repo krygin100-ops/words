@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она кажется счастливой.",
+     "en": "She seems happy."
+    },
+    {
+     "ru": "Он выглядел спокойным.",
+     "en": "He appeared calm."
+    },
+    {
+     "ru": "Похоже, проблема в аккумуляторе.",
+     "en": "The problem seems to be the battery."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv021b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Темнеет.",
+     "en": "It's getting dark."
+    },
+    {
+     "ru": "Молоко прокисло.",
+     "en": "The milk has gone sour."
+    },
+    {
+     "ru": "Она покраснела.",
+     "en": "Her face turned red."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv021c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: You look greatly. That sounds a good idea (в США нужно like).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты отлично выглядишь.",
+     "en": "You look great."
+    },
+    {
+     "ru": "Звучит как хорошая идея.",
+     "en": "That sounds like a good idea."
+    },
+    {
+     "ru": "У этого супа странный вкус.",
+     "en": "This soup tastes strange."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv021d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Похоже, никто не знает.",
+     "en": "It seems that nobody knows."
+    },
+    {
+     "ru": "По-видимому, произошла ошибка.",
+     "en": "It appears that there was a mistake."
+    },
+    {
+     "ru": "Кажется, будет дождь.",
+     "en": "It seems as if it's going to rain."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv021e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она кажется уставшей.",
+     "en": "She seems (to be) tired."
+    },
+    {
+     "ru": "Похоже, он спит.",
+     "en": "He seems to be asleep."
+    },
+    {
+     "ru": "Похоже, это правильный ответ.",
+     "en": "It seems to be the right answer."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv021f",
@@ -149,7 +224,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Становится поздно.",
+     "en": "It's getting late."
+    },
+    {
+     "ru": "Она стала врачом.",
+     "en": "She became a doctor."
+    }
+   ],
+   "memory": null
   }
  ]
 }

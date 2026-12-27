@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: I like very much coffee. She speaks well English.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я очень люблю кофе.",
+     "en": "I like coffee very much."
+    },
+    {
+     "ru": "Она хорошо говорит по-английски.",
+     "en": "She speaks English well."
+    },
+    {
+     "ru": "Он читает новости каждое утро.",
+     "en": "He reads the news every morning."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu109b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На следующей неделе я еду в Париж.",
+     "en": "I'm going to Paris next week."
+    },
+    {
+     "ru": "Она весь день была дома.",
+     "en": "She was at home all day."
+    },
+    {
+     "ru": "Мы приехали в отель в полночь.",
+     "en": "We arrived at the hotel at midnight."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu109c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вчера я видел Анну.",
+     "en": "Yesterday I saw Anna."
+    },
+    {
+     "ru": "В следующем году мы переезжаем.",
+     "en": "Next year we're moving."
+    },
+    {
+     "ru": "По утрам она бегает.",
+     "en": "In the morning she runs."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дети едят бесплатно.",
+     "en": "Kids eat free."
+    },
+    {
+     "ru": "Можешь говорить свободно.",
+     "en": "You can speak freely."
+    },
+    {
+     "ru": "Очень рекомендую.",
+     "en": "I highly recommend it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv071b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Подойди ближе.",
+     "en": "Come close."
+    },
+    {
+     "ru": "Смотри внимательно.",
+     "en": "Watch closely."
+    },
+    {
+     "ru": "На английском говорят повсеместно.",
+     "en": "English is widely spoken."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv071c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это было очень хорошо.",
+     "en": "That was real good."
+    },
+    {
+     "ru": "Езжай медленно, тут дети.",
+     "en": "Drive slow, there are kids."
+    },
+    {
+     "ru": "У меня всё хорошо, спасибо.",
+     "en": "I'm doing good, thanks."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv071d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она испуганно посмотрела на меня.",
+     "en": "She looked at me in a frightened way."
+    },
+    {
+     "ru": "Он говорил встревоженным голосом.",
+     "en": "He spoke in a worried voice."
+    },
+    {
+     "ru": "Они ответили со скучающим видом.",
+     "en": "They answered in a bored way."
+    }
+   ],
+   "memory": null
   }
  ]
 }

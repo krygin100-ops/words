@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На твоём месте я бы с ней поговорил.",
+     "en": "If I were you, I'd talk to her."
+    },
+    {
+     "ru": "Я бы на твоём месте не переживал.",
+     "en": "I wouldn't worry if I were you."
+    },
+    {
+     "ru": "На твоём месте я бы поехал поездом.",
+     "en": "If I were you, I'd take the train."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv085b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "А если бы ты вдруг выиграл, что бы сделал?",
+     "en": "If you were to win, what would you do?"
+    },
+    {
+     "ru": "Если бы он вдруг ушёл, у нас были бы проблемы.",
+     "en": "If he were to leave, we'd be in trouble."
+    },
+    {
+     "ru": "Если пойдёт дождь, мероприятие отменят.",
+     "en": "Were it to rain, the event would be cancelled."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv085c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Представь, что ты живёшь на необитаемом острове.",
+     "en": "Imagine you lived on a desert island."
+    },
+    {
+     "ru": "Допустим, ты потерял работу — что будешь делать?",
+     "en": "Suppose you lost your job — what would you do?"
+    },
+    {
+     "ru": "А что, если бы мы остались?",
+     "en": "What if we had stayed?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv085d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он говорит так, будто всё знает.",
+     "en": "He talks as if he knew everything."
+    },
+    {
+     "ru": "Она выглядела так, будто увидела привидение.",
+     "en": "She looked as if she had seen a ghost."
+    },
+    {
+     "ru": "Не обращайся со мной как с ребёнком.",
+     "en": "Don't treat me as if I were a child."
+    }
+   ],
+   "memory": null
   }
  ]
 }

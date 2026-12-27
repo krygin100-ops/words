@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У нас кончился кофе.",
+     "en": "We've run out of coffee."
+    },
+    {
+     "ru": "Погас свет.",
+     "en": "The lights went out."
+    },
+    {
+     "ru": "Мои туфли износились.",
+     "en": "My shoes have worn out."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu139b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Зачитай ответы вслух.",
+     "en": "Read the answers out."
+    },
+    {
+     "ru": "Он выкрикнул моё имя.",
+     "en": "He called out my name."
+    },
+    {
+     "ru": "Она открыто выступила против плана.",
+     "en": "She spoke out against the plan."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu139c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я узнал правду.",
+     "en": "I found out the truth."
+    },
+    {
+     "ru": "Разберёмся.",
+     "en": "We'll figure it out."
+    },
+    {
+     "ru": "Можешь разобраться с этим бардаком?",
+     "en": "Can you sort out this mess?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu139d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Её красное платье выделялось.",
+     "en": "Her red dress stood out."
+    },
+    {
+     "ru": "Никого не пропусти.",
+     "en": "Don't leave anyone out."
+    },
+    {
+     "ru": "Он указал на мою ошибку.",
+     "en": "He pointed out my mistake."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu139e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я тренируюсь каждое утро.",
+     "en": "I work out every morning."
+    },
+    {
+     "ru": "Надеюсь, всё сложится.",
+     "en": "I hope everything works out."
+    },
+    {
+     "ru": "У них не сложилось.",
+     "en": "It didn't work out between them."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu139f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Полиция провела обыск.",
+     "en": "The police carried out a search."
+    },
+    {
+     "ru": "Мы выполнили план.",
+     "en": "We carried out the plan."
+    },
+    {
+     "ru": "Учёные проводят испытания.",
+     "en": "Scientists are carrying out tests."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Мону Лизу» написал Леонардо.",
+     "en": "The Mona Lisa was painted by Leonardo."
+    },
+    {
+     "ru": "Это приложение создали два студента.",
+     "en": "This app was created by two students."
+    },
+    {
+     "ru": "Песню записали в 1975 году.",
+     "en": "The song was recorded in 1975."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv024b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Образцы проверили в лаборатории.",
+     "en": "The samples were tested in a lab."
+    },
+    {
+     "ru": "Кандидаты должны прислать резюме.",
+     "en": "Applicants are required to send a CV."
+    },
+    {
+     "ru": "Были допущены ошибки.",
+     "en": "Mistakes were made."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv024c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Строят новый торговый центр.",
+     "en": "They're building a new mall."
+    },
+    {
+     "ru": "Здесь нельзя курить.",
+     "en": "You can't smoke here."
+    },
+    {
+     "ru": "Кто-то взял мой зонт.",
+     "en": "Someone took my umbrella."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv024d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Договорились встретиться снова.",
+     "en": "It was agreed that we would meet again."
+    },
+    {
+     "ru": "Решено закрыть магазин.",
+     "en": "It has been decided that the shop will close."
+    },
+    {
+     "ru": "Ожидается рост цен.",
+     "en": "It is expected that prices will rise."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он пасует Силве, Силва бьёт — гол!",
+     "en": "He passes to Silva, Silva shoots — and scores!"
+    },
+    {
+     "ru": "Сначала режешь лук, потом жаришь две минуты.",
+     "en": "First you cut the onion, then you fry it for two minutes."
+    },
+    {
+     "ru": "Идёшь прямо и поворачиваешь на второй налево.",
+     "en": "You go straight on and take the second left."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv002b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Короче, захожу я в бар, а этот парень смотрит на меня и говорит…",
+     "en": "So I walk into the bar and this guy looks at me and says…"
+    },
+    {
+     "ru": "Она открывает коробку, а там ничего!",
+     "en": "She opens the box and there's nothing inside!"
+    },
+    {
+     "ru": "Приходит мужик к врачу и говорит…",
+     "en": "A man goes to the doctor and says…"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv002c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Шторм обрушился на побережье, тысячи остались без света.",
+     "en": "Storm hits coast, thousands lose power."
+    },
+    {
+     "ru": "Президент посетил зону наводнения.",
+     "en": "President visits flood zone."
+    },
+    {
+     "ru": "Местная девочка выиграла национальную премию.",
+     "en": "Local girl wins national prize."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv002d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv002d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv002d.png",
+   "prompts": [
+    {
+     "ru": "Всё больше людей работают из дома.",
+     "en": "More and more people are working from home."
+    },
+    {
+     "ru": "Молодёжь читает меньше.",
+     "en": "Young people are reading less."
+    },
+    {
+     "ru": "Города становятся дороже.",
+     "en": "Cities are becoming more expensive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv002e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В восемь я обычно еду на работу.",
+     "en": "At eight I'm usually driving to work."
+    },
+    {
+     "ru": "Не звони в полдень — я в это время всегда обедаю.",
+     "en": "Don't call at noon — I'm always having lunch then."
+    },
+    {
+     "ru": "По воскресеньям мы обычно спим до десяти.",
+     "en": "On Sundays we're usually sleeping till ten."
+    }
+   ],
+   "memory": null
   }
  ]
 }

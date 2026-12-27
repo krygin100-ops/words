@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: I have car. Нельзя ед. ч. исчисляемого без a / the / my…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня есть машина.",
+     "en": "I have a car."
+    },
+    {
+     "ru": "Она купила три яблока.",
+     "en": "She bought three apples."
+    },
+    {
+     "ru": "Здесь есть поблизости банк?",
+     "en": "Is there a bank near here?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu069b",
@@ -53,7 +68,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужно немного воды.",
+     "en": "I need some water."
+    },
+    {
+     "ru": "Деньги — не главное.",
+     "en": "Money isn't everything."
+    },
+    {
+     "ru": "Можешь дать мне совет?",
+     "en": "Can you give me some advice?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/drop.png",
+    "name": "Капля",
+    "idea": "не посчитать поштучно",
+    "text": "Воду не посчитать: «одна вода» не бывает.",
+    "anchor": {
+     "en": "I need some water.",
+     "ru": "Мне нужна вода."
+    }
+   }
   },
   {
    "id": "gu069c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно стакан воды?",
+     "en": "Can I have a glass of water?"
+    },
+    {
+     "ru": "Она дала мне один совет.",
+     "en": "She gave me a piece of advice."
+    },
+    {
+     "ru": "Я купил две буханки хлеба.",
+     "en": "I bought two loaves of bread."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/drop.png",
+    "name": "Капля",
+    "idea": "не посчитать поштучно",
+    "text": "Каплю налили в стакан — теперь можно считать.",
+    "anchor": {
+     "en": "A glass of water, please.",
+     "ru": "Стакан воды, пожалуйста."
+    }
+   }
   },
   {
    "id": "gu069d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": "news, hair, money — ед. ч., хотя в русском «деньги», «волосы» — мн.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Информация неверна.",
+     "en": "The information is wrong."
+    },
+    {
+     "ru": "Твои волосы отлично выглядят.",
+     "en": "Your hair looks great."
+    },
+    {
+     "ru": "Новость была шокирующей.",
+     "en": "The news was shocking."
+    }
+   ],
+   "memory": null
   }
  ]
 }

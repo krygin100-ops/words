@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я иду в зал.",
+     "en": "I'm going to the gym."
+    },
+    {
+     "ru": "Мы полетели в Майами.",
+     "en": "We flew to Miami."
+    },
+    {
+     "ru": "Когда ты переехал в Техас?",
+     "en": "When did you move to Texas?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu126b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я иду домой.",
+     "en": "I'm going home."
+    },
+    {
+     "ru": "Во сколько ты пришёл домой?",
+     "en": "What time did you get home?"
+    },
+    {
+     "ru": "Приходи домой пораньше.",
+     "en": "Come home early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu126c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: arrive to London.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы прибыли в Лондон ночью.",
+     "en": "We arrived in London at night."
+    },
+    {
+     "ru": "Она приехала в отель поздно.",
+     "en": "She arrived at the hotel late."
+    },
+    {
+     "ru": "Во сколько ты пришёл на работу?",
+     "en": "What time did you arrive at work?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu126d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она зашла в магазин.",
+     "en": "She went into the shop."
+    },
+    {
+     "ru": "Садись в машину.",
+     "en": "Get into the car."
+    },
+    {
+     "ru": "Он выпрыгнул из окна.",
+     "en": "He jumped out of the window."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu126e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Выходи из автобуса на следующей остановке.",
+     "en": "Get off the bus at the next stop."
+    },
+    {
+     "ru": "Она вышла из такси.",
+     "en": "She got out of the taxi."
+    },
+    {
+     "ru": "Мы сели в самолёт.",
+     "en": "We got on the plane."
+    }
+   ],
+   "memory": null
   }
  ]
 }

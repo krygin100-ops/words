@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: unless you don't come.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не пойду, если ты не пойдёшь со мной.",
+     "en": "I won't go unless you come with me."
+    },
+    {
+     "ru": "Если не будет дождя, сыграем.",
+     "en": "Unless it rains, we'll play."
+    },
+    {
+     "ru": "Не звони, если только не срочно.",
+     "en": "Don't call me unless it's urgent."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv086b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь взять, если вернёшь.",
+     "en": "You can borrow it as long as you return it."
+    },
+    {
+     "ru": "Дам денег при условии, что вернёшь.",
+     "en": "I'll lend you the money provided you pay it back."
+    },
+    {
+     "ru": "Они согласились при условии оплаты наличными.",
+     "en": "They agreed on condition that we paid in cash."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv086c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я пойду, даже если будет дождь.",
+     "en": "I'll go even if it rains."
+    },
+    {
+     "ru": "Даже если бы у меня были деньги, я бы не купил.",
+     "en": "Even if I had the money, I wouldn't buy it."
+    },
+    {
+     "ru": "Она не простит его, даже если он извинится.",
+     "en": "She won't forgive him even if he apologises."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv086d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нравится тебе или нет, мы идём.",
+     "en": "Whether you like it or not, we're going."
+    },
+    {
+     "ru": "Я позвоню, найду я это или нет.",
+     "en": "I'll call you whether I find it or not."
+    },
+    {
+     "ru": "Будет дождь или нет, игра состоится.",
+     "en": "Whether it rains or not, the game will go on."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv086e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возьми зонт на случай дождя.",
+     "en": "Take an umbrella in case it rains."
+    },
+    {
+     "ru": "Возьми зонт, если пойдёт дождь.",
+     "en": "Take an umbrella if it rains."
+    },
+    {
+     "ru": "Запишу адрес на случай, если забуду.",
+     "en": "I'll write down the address in case I forget."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv086f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы ты не позвонил, я бы пропустил.",
+     "en": "If you hadn't called, I'd have missed it."
+    },
+    {
+     "ru": "Если бы она не работала так много, была бы счастливее.",
+     "en": "If she didn't work so hard, she'd be happier."
+    },
+    {
+     "ru": "Я бы не пошёл, если бы не было нужно.",
+     "en": "I wouldn't go unless I had to."
+    }
+   ],
+   "memory": null
   }
  ]
 }

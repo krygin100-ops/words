@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Каждый ребёнок получил подарок.",
+     "en": "Each child got a gift."
+    },
+    {
+     "ru": "Все дети любят подарки.",
+     "en": "Every child loves presents."
+    },
+    {
+     "ru": "Она поцеловала каждого.",
+     "en": "She kissed each of them."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu091b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У каждого из нас есть ключ.",
+     "en": "Each of us has a key."
+    },
+    {
+     "ru": "Все до одного ошибались.",
+     "en": "Every one of them was wrong."
+    },
+    {
+     "ru": "Я прочитал каждую из этих книг.",
+     "en": "I've read each of these books."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu091c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Билеты по 10 долларов.",
+     "en": "The tickets are $10 each."
+    },
+    {
+     "ru": "Каждый из нас заплатил по 20 долларов.",
+     "en": "We each paid $20."
+    },
+    {
+     "ru": "У каждого своя комната.",
+     "en": "They each have their own room."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu091d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Принимайте по таблетке каждые шесть часов.",
+     "en": "Take one pill every six hours."
+    },
+    {
+     "ru": "Мы встречаемся раз в две недели.",
+     "en": "We meet every other week."
+    },
+    {
+     "ru": "Автобус ходит каждые десять минут.",
+     "en": "The bus comes every ten minutes."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu091e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всем понравилась вечеринка.",
+     "en": "Everyone enjoyed the party."
+    },
+    {
+     "ru": "Она прочитала все до одной его книги.",
+     "en": "She's read every one of his books."
+    },
+    {
+     "ru": "Все ответы до единого были неверны.",
+     "en": "Every one of the answers was wrong."
+    }
+   ],
+   "memory": null
   }
  ]
 }

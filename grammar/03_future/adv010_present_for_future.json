@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В понедельник я выхожу на новую работу.",
+     "en": "I start my new job on Monday."
+    },
+    {
+     "ru": "Мы улетаем 15-го.",
+     "en": "We fly out on the 15th."
+    },
+    {
+     "ru": "Мои экзамены заканчиваются на следующей неделе.",
+     "en": "My exams finish next week."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv010b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вечером я встречаюсь с Максом. (договорились)",
+     "en": "I'm seeing Max tonight."
+    },
+    {
+     "ru": "Вечером я увижусь с Максом. (собираюсь)",
+     "en": "I'm going to see Max tonight."
+    },
+    {
+     "ru": "Я буду убирать квартиру.",
+     "en": "I'm going to clean the flat."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv010c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надеюсь, тебе скоро станет лучше.",
+     "en": "I hope you feel better soon."
+    },
+    {
+     "ru": "А что, если они не придут?",
+     "en": "What if they don't come?"
+    },
+    {
+     "ru": "Допустим, ты потеряешь работу — что будешь делать?",
+     "en": "Suppose you lose your job — what will you do?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv010d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поезд должен прибыть в 6:40.",
+     "en": "The train is due to arrive at 6:40."
+    },
+    {
+     "ru": "Ребёнок должен родиться в марте.",
+     "en": "The baby is due in March."
+    },
+    {
+     "ru": "Отчёт нужно сдать в пятницу.",
+     "en": "The report is due on Friday."
+    }
+   ],
+   "memory": null
   }
  ]
 }

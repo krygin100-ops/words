@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поезд пришёл по расписанию.",
+     "en": "The train arrived on time."
+    },
+    {
+     "ru": "Пожалуйста, не опаздывайте.",
+     "en": "Please be on time."
+    },
+    {
+     "ru": "Она никогда не приходит вовремя.",
+     "en": "She's never on time."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/board.png",
+    "name": "Табло",
+    "idea": "расписание, от нас не зависит",
+    "text": "По табло, минута в минуту.",
+    "anchor": {
+     "en": "Be on time.",
+     "ru": "Приходи вовремя."
+    }
+   }
   },
   {
    "id": "gu122b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы успели к ужину.",
+     "en": "We got there in time for dinner."
+    },
+    {
+     "ru": "Успеешь закончить?",
+     "en": "Will you finish in time?"
+    },
+    {
+     "ru": "Я пришёл как раз вовремя.",
+     "en": "I arrived just in time."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/flag.png",
+    "name": "Финиш",
+    "idea": "к этому сроку",
+    "text": "Успел до финиша, с запасом.",
+    "anchor": {
+     "en": "Just in time!",
+     "ru": "Как раз вовремя!"
+    }
+   }
   },
   {
    "id": "gu122c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В конце фильма все плакали.",
+     "en": "At the end of the film, everyone cried."
+    },
+    {
+     "ru": "В итоге мы остались дома.",
+     "en": "In the end, we stayed home."
+    },
+    {
+     "ru": "Заплати в конце месяца.",
+     "en": "Pay at the end of the month."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu122d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В начале года я начал бегать.",
+     "en": "At the beginning of the year, I started running."
+    },
+    {
+     "ru": "Поначалу было трудно.",
+     "en": "In the beginning, it was hard."
+    },
+    {
+     "ru": "Подпишитесь в начале формы.",
+     "en": "Sign at the beginning of the form."
+    }
+   ],
+   "memory": null
   }
  ]
 }

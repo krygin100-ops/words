@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024a.png",
+   "prompts": [
+    {
+     "ru": "Завтра в это время я буду лежать на пляже.",
+     "en": "This time tomorrow I'll be lying on the beach."
+    },
+    {
+     "ru": "Не звони в восемь — мы будем ужинать.",
+     "en": "Don't call at eight — we'll be having dinner."
+    },
+    {
+     "ru": "В 10 утра я буду лететь над Атлантикой.",
+     "en": "At 10 a.m. I'll be flying over the Atlantic."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Завтра в это время камера застанет меня на пляже.",
+    "anchor": {
+     "en": "I'll be lying on the beach.",
+     "ru": "Я буду лежать на пляже."
+    }
+   }
   },
   {
    "id": "gu024b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты будешь сегодня пользоваться машиной?",
+     "en": "Will you be using the car tonight?"
+    },
+    {
+     "ru": "Я буду проходить мимо почты — могу отправить.",
+     "en": "I'll be passing the post office — I can post it."
+    },
+    {
+     "ru": "Ты останешься на ужин?",
+     "en": "Will you be staying for dinner?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu024c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024c.png",
+   "prompts": [
+    {
+     "ru": "К шести я уже закончу отчёт.",
+     "en": "I'll have finished the report by six."
+    },
+    {
+     "ru": "К следующему году мост уже построят.",
+     "en": "By next year they'll have built the bridge."
+    },
+    {
+     "ru": "Позвони в девять — дети уже лягут.",
+     "en": "Call me at 9 — the kids will have gone to bed."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/flag.png",
+    "name": "Финиш",
+    "idea": "к этому сроку",
+    "text": "Финиш в шесть: к нему всё уже готово.",
+    "anchor": {
+     "en": "I'll have finished by six.",
+     "ru": "К шести я закончу."
+    }
+   }
   },
   {
    "id": "gu024d",
@@ -101,7 +164,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu024d.png",
+   "prompts": [
+    {
+     "ru": "В июне будет десять лет, как я здесь работаю.",
+     "en": "In June I'll have been working here for ten years."
+    },
+    {
+     "ru": "Когда он приедет, я буду ждать уже два часа.",
+     "en": "By the time he arrives, I'll have been waiting for two hours."
+    },
+    {
+     "ru": "В следующем месяце будет год, как мы здесь живём.",
+     "en": "Next month we'll have been living here for a year."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/flag.png",
+    "name": "Финиш",
+    "idea": "к этому сроку",
+    "text": "У финиша смотрим на секундомер: сколько натикало.",
+    "anchor": {
+     "en": "In June I'll have been working here for ten years.",
+     "ru": "В июне будет десять лет, как я здесь работаю."
+    }
+   }
   },
   {
    "id": "gu024e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Президент выступит в 9 вечера.",
+     "en": "The president will be speaking at 9 p.m."
+    },
+    {
+     "ru": "Мы приземлимся примерно через 20 минут.",
+     "en": "We'll be landing in about 20 minutes."
+    },
+    {
+     "ru": "Завтра я увижусь с Кейт.",
+     "en": "I'll be seeing Kate tomorrow."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это компания, чья продукция продаётся по всему миру.",
+     "en": "It's a company whose products are sold worldwide."
+    },
+    {
+     "ru": "Дом с повреждённой крышей продаётся.",
+     "en": "The house whose roof was damaged is for sale."
+    },
+    {
+     "ru": "Дерево, листья которого краснеют.",
+     "en": "A tree whose leaves turn red."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv054b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дом, крыша которого повреждена, продаётся.",
+     "en": "The house, the roof of which was damaged, is for sale."
+    },
+    {
+     "ru": "Книга, название которой я забыл…",
+     "en": "A book, the title of which I forget, …"
+    },
+    {
+     "ru": "Проект, цель которого ясна…",
+     "en": "The project, the aim of which is clear, …"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv054c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это то место, где мы познакомились.",
+     "en": "That's the place (that) we met."
+    },
+    {
+     "ru": "День, когда я уехал, был холодным.",
+     "en": "The day (that) I left was cold."
+    },
+    {
+     "ru": "Я звоню вот почему…",
+     "en": "The reason (that) I called is…"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv054d",
@@ -101,7 +146,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это дом, где я вырос.",
+     "en": "This is the house where I grew up."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv054e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Система, при которой работники делят прибыль.",
+     "en": "A system whereby workers share profits."
+    },
+    {
+     "ru": "То, как он говорил, было грубо.",
+     "en": "The way in which he spoke was rude."
+    },
+    {
+     "ru": "Ситуация, в которой никто не выигрывает.",
+     "en": "A situation in which nobody wins."
+    }
+   ],
+   "memory": null
   }
  ]
 }

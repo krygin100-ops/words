@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Достаточно тепло?",
+     "en": "Is it warm enough?"
+    },
+    {
+     "ru": "У нас недостаточно времени.",
+     "en": "We don't have enough time."
+    },
+    {
+     "ru": "Она бежала недостаточно быстро.",
+     "en": "She didn't run fast enough."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu103b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "too ≠ very: It's very hot — очень; It's too hot — слишком (нельзя пить).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Этот кофе слишком горячий.",
+     "en": "This coffee is too hot."
+    },
+    {
+     "ru": "Ты слишком быстро ездишь.",
+     "en": "You drive too fast."
+    },
+    {
+     "ru": "Слишком много машин.",
+     "en": "There are too many cars."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu103c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он слишком молод, чтобы водить.",
+     "en": "He's too young to drive."
+    },
+    {
+     "ru": "Она достаточно взрослая, чтобы голосовать.",
+     "en": "She's old enough to vote."
+    },
+    {
+     "ru": "Слишком холодно, чтобы купаться.",
+     "en": "It's too cold to swim."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu103d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Эта коробка слишком тяжёлая для меня.",
+     "en": "This box is too heavy for me."
+    },
+    {
+     "ru": "Текст достаточно лёгкий, чтобы его прочитали дети.",
+     "en": "The text is easy enough for kids to read."
+    },
+    {
+     "ru": "Для этого уже слишком поздно.",
+     "en": "It's too late for that."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu103e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": "Ошибка: too hot to eat it.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Суп был слишком горячий, чтобы его есть.",
+     "en": "The soup was too hot to eat."
+    },
+    {
+     "ru": "Эта коробка слишком тяжёлая, чтобы её нести.",
+     "en": "This box is too heavy to carry."
+    },
+    {
+     "ru": "Вопрос был достаточно лёгким, чтобы на него ответить.",
+     "en": "The question was easy enough to answer."
+    }
+   ],
+   "memory": null
   }
  ]
 }

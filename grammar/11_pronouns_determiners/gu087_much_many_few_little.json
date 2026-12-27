@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сколько людей пришло?",
+     "en": "How many people came?"
+    },
+    {
+     "ru": "У меня мало времени.",
+     "en": "I don't have much time."
+    },
+    {
+     "ru": "Здесь немного магазинов.",
+     "en": "There aren't many shops here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu087b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У неё много друзей.",
+     "en": "She has a lot of friends."
+    },
+    {
+     "ru": "У нас куча времени.",
+     "en": "We have lots of time."
+    },
+    {
+     "ru": "Я много ем.",
+     "en": "I eat a lot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu087c",
@@ -77,7 +107,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня здесь есть несколько друзей.",
+     "en": "I have a few friends here."
+    },
+    {
+     "ru": "Мало кто об этом знает.",
+     "en": "Few people know about it."
+    },
+    {
+     "ru": "Сдали совсем немногие.",
+     "en": "Very few students passed."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/glass.png",
+    "name": "Стакан",
+    "idea": "полупустой или полуполный",
+    "text": "a few — полуполный: есть! few — полупустой: мало.",
+    "anchor": {
+     "en": "I have a few friends here.",
+     "ru": "У меня тут есть друзья."
+    }
+   }
   },
   {
    "id": "gu087d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня осталось немного денег.",
+     "en": "I have a little money left."
+    },
+    {
+     "ru": "Надежды мало.",
+     "en": "There's little hope."
+    },
+    {
+     "ru": "Можете говорить чуть помедленнее?",
+     "en": "Can you speak a little slower?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/glass.png",
+    "name": "Стакан",
+    "idea": "полупустой или полуполный",
+    "text": "a little — ещё есть. little — почти пусто.",
+    "anchor": {
+     "en": "There's little hope.",
+     "ru": "Надежды мало."
+    }
+   }
   },
   {
    "id": "gu087e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не торопись, у нас полно времени.",
+     "en": "Don't hurry, we have plenty of time."
+    },
+    {
+     "ru": "Еды предостаточно.",
+     "en": "There's plenty of food."
+    },
+    {
+     "ru": "У неё масса идей.",
+     "en": "She has plenty of ideas."
+    }
+   ],
+   "memory": null
   }
  ]
 }

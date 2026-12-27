@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009a.png",
+   "prompts": [
+    {
+     "ru": "Ты запыхался. Бегал?",
+     "en": "You're out of breath. Have you been running?"
+    },
+    {
+     "ru": "У неё красные глаза — она плакала.",
+     "en": "Her eyes are red — she's been crying."
+    },
+    {
+     "ru": "Шёл дождь. Улицы мокрые.",
+     "en": "It's been raining. The streets are wet."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "Секундомер только остановили, ты ещё не отдышался.",
+    "anchor": {
+     "en": "Have you been running?",
+     "ru": "Ты что, бегал?"
+    }
+   }
   },
   {
    "id": "gu009b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "По-русски «жду уже час» — настоящее время, по-английски только I've been waiting.",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009b.png",
+   "prompts": [
+    {
+     "ru": "Я жду уже час.",
+     "en": "I've been waiting for an hour."
+    },
+    {
+     "ru": "Сколько ты уже учишь английский?",
+     "en": "How long have you been learning English?"
+    },
+    {
+     "ru": "Она работает здесь с 2019 года.",
+     "en": "She's been working here since 2019."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "Секундомер тикает и сейчас.",
+    "anchor": {
+     "en": "I've been waiting for an hour!",
+     "ru": "Я жду уже час!"
+    }
+   }
   },
   {
    "id": "gu009c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu009c.png",
+   "prompts": [
+    {
+     "ru": "Она звонит мне всю неделю.",
+     "en": "She's been calling me all week."
+    },
+    {
+     "ru": "Последнее время я часто хожу в зал.",
+     "en": "I've been going to the gym a lot recently."
+    },
+    {
+     "ru": "Последнее время они часто ссорятся.",
+     "en": "They've been arguing a lot lately."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "Секундомер идёт, а звонки всё повторяются.",
+    "anchor": {
+     "en": "She's been calling all day.",
+     "ru": "Она звонит весь день."
+    }
+   }
   },
   {
    "id": "gu009d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я неважно себя чувствую.",
+     "en": "I haven't been feeling well."
+    },
+    {
+     "ru": "Чем ты занимался?",
+     "en": "What have you been doing?"
+    },
+    {
+     "ru": "Снег шёл всю ночь?",
+     "en": "Has it been snowing all night?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu009e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я знаю её десять лет.",
+     "en": "I've known her for ten years."
+    },
+    {
+     "ru": "У нас эта машина с 2015 года.",
+     "en": "We've had this car since 2015."
+    },
+    {
+     "ru": "Мне всегда хотелось съездить в Исландию.",
+     "en": "I've always wanted to go to Iceland."
+    }
+   ],
+   "memory": null
   }
  ]
 }

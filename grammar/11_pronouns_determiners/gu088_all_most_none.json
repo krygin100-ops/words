@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Все дети любят игры.",
+     "en": "All children love games."
+    },
+    {
+     "ru": "Большинство людей согласны.",
+     "en": "Most people agree."
+    },
+    {
+     "ru": "Некоторые машины очень дорогие.",
+     "en": "Some cars are very expensive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu088b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Ошибка: most of people. Правильно: most people / most of the people.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Большинство моих друзей живут рядом.",
+     "en": "Most of my friends live nearby."
+    },
+    {
+     "ru": "Некоторые фотографии размытые.",
+     "en": "Some of the photos are blurry."
+    },
+    {
+     "ru": "Ни один из магазинов не работал.",
+     "en": "None of the shops were open."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu088c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы все устали.",
+     "en": "All of us were tired."
+    },
+    {
+     "ru": "Некоторые из них здесь.",
+     "en": "Some of them are here."
+    },
+    {
+     "ru": "Ничего из этого не было правдой.",
+     "en": "None of it was true."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu088d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Все гости пришли.",
+     "en": "All (of) the guests have arrived."
+    },
+    {
+     "ru": "Я потратил все деньги.",
+     "en": "I spent all (of) my money."
+    },
+    {
+     "ru": "Половины класса не было.",
+     "en": "Half (of) the class was absent."
+    }
+   ],
+   "memory": null
   }
  ]
 }

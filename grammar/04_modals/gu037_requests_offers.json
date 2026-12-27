@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могли бы вы открыть окно?",
+     "en": "Could you open the window, please?"
+    },
+    {
+     "ru": "Передай мне соль.",
+     "en": "Can you pass me the salt?"
+    },
+    {
+     "ru": "Не могли бы вы подождать минутку?",
+     "en": "Would you mind waiting a minute?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu037b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно счёт, пожалуйста?",
+     "en": "Can I have the bill, please?"
+    },
+    {
+     "ru": "Можно мне стакан воды?",
+     "en": "Could I have a glass of water?"
+    },
+    {
+     "ru": "Позвольте узнать ваше имя.",
+     "en": "May I have your name?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu037c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ответ на Do you mind…? «Да, можно» — No, not at all / Go ahead (буквально «нет, не против»).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно воспользоваться твоим телефоном?",
+     "en": "Can I use your phone?"
+    },
+    {
+     "ru": "Можно войти?",
+     "en": "May I come in?"
+    },
+    {
+     "ru": "Вы не против, если я открою окно?",
+     "en": "Do you mind if I open the window?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu037d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": "Не Do you like some tea? — это «любишь ли ты чай».",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вам помочь?",
+     "en": "Can I help you?"
+    },
+    {
+     "ru": "Хотите чаю?",
+     "en": "Would you like some tea?"
+    },
+    {
+     "ru": "Хотите присоединиться к нам?",
+     "en": "Would you like to join us?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu037e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хотите поужинать с нами?",
+     "en": "Would you like to have dinner with us?"
+    },
+    {
+     "ru": "Хочешь сходить в кино?",
+     "en": "Do you want to see a movie?"
+    },
+    {
+     "ru": "Как насчёт прогулки?",
+     "en": "How about going for a walk?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

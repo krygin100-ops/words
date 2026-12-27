@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Молока не осталось.",
+     "en": "There's no milk left."
+    },
+    {
+     "ru": "Без проблем!",
+     "en": "No problem!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu086b",
@@ -53,7 +64,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сколько билетов осталось? — Ни одного.",
+     "en": "How many tickets are left? — None."
+    },
+    {
+     "ru": "Никто из моих друзей не пришёл.",
+     "en": "None of my friends came."
+    },
+    {
+     "ru": "Я хотел торта, но его не осталось.",
+     "en": "I wanted some cake, but there was none left."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu086c",
@@ -77,7 +103,18 @@
     }
    ],
    "note": "Ошибка: I didn't say nothing. Nobody doesn't know.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Никто не знает.",
+     "en": "Nobody knows."
+    },
+    {
+     "ru": "Сесть негде.",
+     "en": "There's nowhere to sit."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu086d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я больше не могу ждать.",
+     "en": "I can't wait any longer."
+    },
+    {
+     "ru": "Ей сегодня хоть немного лучше?",
+     "en": "Is she any better today?"
+    },
+    {
+     "ru": "В интернете ничуть не дешевле.",
+     "en": "It's not any cheaper online."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu086e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто звонил? — Никто.",
+     "en": "Who called? — Nobody."
+    },
+    {
+     "ru": "Что случилось? — Ничего.",
+     "en": "What's wrong? — Nothing."
+    },
+    {
+     "ru": "Никто не идеален, правда?",
+     "en": "Nobody is perfect, are they?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

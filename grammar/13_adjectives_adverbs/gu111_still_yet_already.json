@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всё ещё идёт дождь.",
+     "en": "It's still raining."
+    },
+    {
+     "ru": "Она всё ещё живёт с родителями.",
+     "en": "She still lives with her parents."
+    },
+    {
+     "ru": "Ты всё ещё здесь?",
+     "en": "Are you still here?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu111b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я до сих пор не понимаю.",
+     "en": "I still don't understand."
+    },
+    {
+     "ru": "Он до сих пор не позвонил.",
+     "en": "He still hasn't called."
+    },
+    {
+     "ru": "Она всё ещё не умеет водить.",
+     "en": "She still can't drive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu111c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Фильм уже начался?",
+     "en": "Has the film started yet?"
+    },
+    {
+     "ru": "Он уже начался.",
+     "en": "It's already started."
+    },
+    {
+     "ru": "Он ещё не начался.",
+     "en": "It hasn't started yet."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu111d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я там больше не живу.",
+     "en": "I don't live there any more."
+    },
+    {
+     "ru": "Она здесь больше не работает.",
+     "en": "She no longer works here."
+    },
+    {
+     "ru": "Мы больше не можем ждать.",
+     "en": "We can't wait any longer."
+    }
+   ],
+   "memory": null
   }
  ]
 }

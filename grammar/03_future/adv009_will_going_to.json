@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В понедельник музей будет закрыт.",
+     "en": "The museum will be closed on Monday."
+    },
+    {
+     "ru": "Рейс 207 отправится от выхода 12.",
+     "en": "Flight 207 will depart from gate 12."
+    },
+    {
+     "ru": "Новый закон вступит в силу в мае.",
+     "en": "The new law will come into force in May."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv009b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если уронишь, разобьётся.",
+     "en": "If you drop it, it'll break."
+    },
+    {
+     "ru": "Если выйдем сейчас, успеем на поезд.",
+     "en": "If we leave now, we'll catch the train."
+    },
+    {
+     "ru": "Если собираешься садиться за руль, не пей.",
+     "en": "If you're going to drive, you shouldn't drink."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv009c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я начну бегать.",
+     "en": "I'm going to start running."
+    },
+    {
+     "ru": "Компания откроет три новых магазина.",
+     "en": "The company will open three new stores."
+    },
+    {
+     "ru": "Нам понадобится больше стульев.",
+     "en": "We're going to need more chairs."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv009d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто-то пришёл. — Это, наверное, Том.",
+     "en": "There's someone at the door. — That'll be Tom."
+    },
+    {
+     "ru": "Не звони сейчас, она наверняка спит.",
+     "en": "Don't call now, she'll be asleep."
+    },
+    {
+     "ru": "Ты, должно быть, устал после поездки.",
+     "en": "You'll be tired after the trip."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv009e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Спорим, он забудет.",
+     "en": "I bet he'll forget."
+    },
+    {
+     "ru": "По-моему, позже будет дождь.",
+     "en": "I reckon it'll rain later."
+    },
+    {
+     "ru": "Думаю, они опоздают.",
+     "en": "I expect they'll be late."
+    }
+   ],
+   "memory": null
   }
  ]
 }

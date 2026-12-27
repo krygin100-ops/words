@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как только закончишь, можешь идти.",
+     "en": "Once you've finished, you can go."
+    },
+    {
+     "ru": "Позвони, как только приземлишься.",
+     "en": "Call me as soon as you land."
+    },
+    {
+     "ru": "Перед уходом выключи свет.",
+     "en": "Before you leave, turn off the lights."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv079b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда прозвенел будильник, я встал.",
+     "en": "When the alarm went off, I got up."
+    },
+    {
+     "ru": "Пока я готовил, дети играли.",
+     "en": "While I was cooking, the kids played."
+    },
+    {
+     "ru": "Когда я был молод, я жил в Огайо.",
+     "en": "When I was young, I lived in Ohio."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv079c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Едва я сел, как зазвонил телефон.",
+     "en": "Hardly had I sat down when the phone rang."
+    },
+    {
+     "ru": "Не успели мы выйти, как пошёл дождь.",
+     "en": "No sooner had we left than it started raining."
+    },
+    {
+     "ru": "Я только закрыл глаза, как он позвонил.",
+     "en": "I had hardly closed my eyes when he called."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv079d",
@@ -101,7 +146,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Каждый раз, когда ем сыр, болит голова.",
+     "en": "When I eat cheese, I get a headache."
+    },
+    {
+     "ru": "Когда я был ребёнком, я жил в Огайо.",
+     "en": "When I was a kid, I lived in Ohio."
+    }
+   ],
+   "memory": null
   }
  ]
 }

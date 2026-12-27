@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она поёт как ангел.",
+     "en": "She sings like an angel."
+    },
+    {
+     "ru": "Он похож на отца.",
+     "en": "He looks like his dad."
+    },
+    {
+     "ru": "Не разговаривай со мной так.",
+     "en": "Don't talk to me like that."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu117b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "like a teacher — похоже на учителя, но не учитель.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она работает медсестрой.",
+     "en": "She works as a nurse."
+    },
+    {
+     "ru": "Я использовал коробку как стол.",
+     "en": "I used the box as a table."
+    },
+    {
+     "ru": "Как учитель я вижу это каждый день.",
+     "en": "As a teacher, I see this every day."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu117c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Делай, как я говорю.",
+     "en": "Do as I say."
+    },
+    {
+     "ru": "Как я и говорил, это не проблема.",
+     "en": "As I said, it's not a problem."
+    },
+    {
+     "ru": "Оставь всё как есть.",
+     "en": "Leave everything as it is."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu117d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как я уже говорил, я занят.",
+     "en": "Like I said, I'm busy."
+    },
+    {
+     "ru": "Никто не любит тебя так, как я.",
+     "en": "Nobody loves you like I do."
+    },
+    {
+     "ru": "Это уже не то, что раньше.",
+     "en": "It's not like it used to be."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu117e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он опоздал, как обычно.",
+     "en": "He was late, as usual."
+    },
+    {
+     "ru": "Как вы знаете, мы переезжаем.",
+     "en": "As you know, we're moving."
+    },
+    {
+     "ru": "Я люблю такие виды спорта, как теннис.",
+     "en": "I like sports such as tennis."
+    }
+   ],
+   "memory": null
   }
  ]
 }

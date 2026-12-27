@@ -29,7 +29,31 @@
     }
    ],
    "note": "Ошибка: I went for buy milk.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я пошёл в магазин купить молоко.",
+     "en": "I went to the shop to buy milk."
+    },
+    {
+     "ru": "Она копит деньги на машину.",
+     "en": "She's saving money to buy a car."
+    },
+    {
+     "ru": "Я позвонил извиниться.",
+     "en": "I called to say sorry."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/target.png",
+    "name": "Мишень",
+    "idea": "ради чего",
+    "text": "to — стрела, летящая в цель.",
+    "anchor": {
+     "en": "I went out to buy milk.",
+     "ru": "Я вышел купить молока."
+    }
+   }
   },
   {
    "id": "gu064b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я вышел прогуляться.",
+     "en": "I went out for a walk."
+    },
+    {
+     "ru": "Мы остановились пообедать.",
+     "en": "We stopped for lunch."
+    },
+    {
+     "ru": "Этот нож для хлеба.",
+     "en": "This knife is for cutting bread."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu064c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Запишу, чтобы не забыть.",
+     "en": "I'll write it down so that I don't forget."
+    },
+    {
+     "ru": "Говори громче, чтобы все слышали.",
+     "en": "Speak louder so that everyone can hear."
+    },
+    {
+     "ru": "Она вышла рано, чтобы не опоздать на автобус.",
+     "en": "She left early so she wouldn't miss the bus."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/target.png",
+    "name": "Мишень",
+    "idea": "ради чего",
+    "text": "Цель есть, но попасть в неё должен кто-то другой.",
+    "anchor": {
+     "en": "Speak up so that everyone can hear.",
+     "ru": "Говори громче, чтобы все слышали."
+    }
+   }
   },
   {
    "id": "gu064d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы выехали рано, чтобы избежать пробок.",
+     "en": "We left early in order to avoid traffic."
+    },
+    {
+     "ru": "Она шептала, чтобы не разбудить ребёнка.",
+     "en": "She whispered so as not to wake the baby."
+    },
+    {
+     "ru": "Чтобы подать заявку, заполните эту форму.",
+     "en": "In order to apply, fill in this form."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu064e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужно что-нибудь поесть.",
+     "en": "I need something to eat."
+    },
+    {
+     "ru": "Дай мне ручку, чтобы писать.",
+     "en": "Give me a pen to write with."
+    },
+    {
+     "ru": "Здесь нечем заняться.",
+     "en": "There's nothing to do here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu064f",
@@ -149,7 +242,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я оставил дверь открытой, чтобы кошка могла войти.",
+     "en": "I left the door open for the cat to come in."
+    },
+    {
+     "ru": "Вот деньги, купи себе обед.",
+     "en": "Here's some money for you to buy lunch."
+    },
+    {
+     "ru": "Нам пора уходить.",
+     "en": "It's time for us to leave."
+    }
+   ],
+   "memory": null
   }
  ]
 }

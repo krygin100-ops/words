@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ну послушай же ты меня.",
+     "en": "I wish you would listen to me."
+    },
+    {
+     "ru": "Хоть бы дождь кончился.",
+     "en": "I wish it would stop raining."
+    },
+    {
+     "ru": "Хотелось бы, чтобы он не гонял так.",
+     "en": "I wish he wouldn't drive so fast."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Стучу в окно соседу: ну перестань же!",
+    "anchor": {
+     "en": "I wish it would stop raining.",
+     "ru": "Хоть бы дождь кончился."
+    }
+   }
   },
   {
    "id": "gu041b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Жаль, что я не умею плавать.",
+     "en": "I wish I could swim."
+    },
+    {
+     "ru": "Жаль, что у меня мало свободного времени.",
+     "en": "I wish I had more free time."
+    },
+    {
+     "ru": "Хватит уже жаловаться.",
+     "en": "I wish you would stop complaining."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu041c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Жаль, что я живу не ближе.",
+     "en": "I wish I lived closer."
+    },
+    {
+     "ru": "Жаль, что я не пошёл на вечеринку.",
+     "en": "I wish I had gone to the party."
+    },
+    {
+     "ru": "Хоть бы соседи вели себя тише.",
+     "en": "I wish my neighbours would be quiet."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu041d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы только у меня было больше времени!",
+     "en": "If only I had more time!"
+    },
+    {
+     "ru": "Если бы я только не потерял билет.",
+     "en": "If only I hadn't lost the ticket."
+    },
+    {
+     "ru": "Хоть бы она позвонила.",
+     "en": "If only she would call."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu041e",
@@ -125,7 +194,31 @@
     }
    ],
    "note": "wish + to V = хотеть (формально): I wish to speak to the manager.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надеюсь, у тебя будет отличная поездка.",
+     "en": "I hope you have a great trip."
+    },
+    {
+     "ru": "Жаль, что я не еду с тобой.",
+     "en": "I wish I were going with you."
+    },
+    {
+     "ru": "Надеюсь, завтра не будет дождя.",
+     "en": "I hope it doesn't rain tomorrow."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "hope — дверь ещё открыта. wish — только окно.",
+    "anchor": {
+     "en": "I hope you win!",
+     "ru": "Надеюсь, ты выиграешь!"
+    }
+   }
   },
   {
    "id": "gu041f",
@@ -149,7 +242,22 @@
     }
    ],
    "note": "Не I wish you have a good time → I hope you have a good time.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Желаю тебе удачи.",
+     "en": "I wish you good luck."
+    },
+    {
+     "ru": "Они поздравили меня с днём рождения.",
+     "en": "They wished me a happy birthday."
+    },
+    {
+     "ru": "Желаем вам всего наилучшего.",
+     "en": "We wish you all the best."
+    }
+   ],
+   "memory": null
   }
  ]
 }

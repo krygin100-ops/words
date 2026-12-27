@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня есть брат.",
+     "en": "I have a brother."
+    },
+    {
+     "ru": "У меня один брат и две сестры.",
+     "en": "I have one brother and two sisters."
+    },
+    {
+     "ru": "Только один кофе, пожалуйста.",
+     "en": "Just one coffee, please."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv044b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Однажды я разбогатею.",
+     "en": "One day I'll be rich."
+    },
+    {
+     "ru": "Однажды ночью мы услышали шум.",
+     "en": "One night we heard a noise."
+    },
+    {
+     "ru": "Давай как-нибудь встретимся.",
+     "en": "Let's meet one of these days."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv044c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хожу в зал два раза в неделю.",
+     "en": "I go to the gym twice a week."
+    },
+    {
+     "ru": "Она зарабатывает 30 долларов в час.",
+     "en": "She earns $30 an hour."
+    },
+    {
+     "ru": "Ограничение скорости — 65 миль в час.",
+     "en": "The speed limit is 65 miles an hour."
+    }
+   ],
+   "memory": null
   }
  ]
 }

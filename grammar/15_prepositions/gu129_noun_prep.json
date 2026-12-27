@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В чём причина задержки?",
+     "en": "What's the reason for the delay?"
+    },
+    {
+     "ru": "В этом нет необходимости.",
+     "en": "There's no need for that."
+    },
+    {
+     "ru": "Спрос на электромобили растёт.",
+     "en": "Demand for electric cars is growing."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu129b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что стало причиной пожара?",
+     "en": "What was the cause of the fire?"
+    },
+    {
+     "ru": "Вот фото моей собаки.",
+     "en": "Here's a photo of my dog."
+    },
+    {
+     "ru": "Одно из преимуществ жизни здесь — погода.",
+     "en": "One advantage of living here is the weather."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu129c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Цены выросли.",
+     "en": "There's been a rise in prices."
+    },
+    {
+     "ru": "У этого есть решение?",
+     "en": "Is there a solution to this?"
+    },
+    {
+     "ru": "У меня проблема с телефоном.",
+     "en": "I have a problem with my phone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu129d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какая между ними разница?",
+     "en": "What's the difference between them?"
+    },
+    {
+     "ru": "У него отличное отношение к работе.",
+     "en": "His attitude towards work is great."
+    },
+    {
+     "ru": "Между ними нет связи.",
+     "en": "There's no connection between the two."
+    }
+   ],
+   "memory": null
   }
  ]
 }

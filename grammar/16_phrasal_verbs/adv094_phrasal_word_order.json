@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы отложили встречу (разговорно).",
+     "en": "We put off the meeting."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv094b",
@@ -53,7 +60,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Подними ту коробку.",
+     "en": "Pick up that box."
+    },
+    {
+     "ru": "Я нахватался испанского в Мексике.",
+     "en": "I picked up some Spanish in Mexico."
+    },
+    {
+     "ru": "Встречу тебя в аэропорту.",
+     "en": "I'll pick you up at the airport."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv094c",
@@ -77,7 +99,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поломка стоила нам дня.",
+     "en": "The breakdown cost us a day."
+    },
+    {
+     "ru": "Отличная была тренировка.",
+     "en": "That was a great workout."
+    },
+    {
+     "ru": "Касса вон там.",
+     "en": "The checkout is over there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv094d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я совершенно вымотан.",
+     "en": "I'm totally worn out."
+    },
+    {
+     "ru": "Он очень спокойный.",
+     "en": "He's very laid-back."
+    },
+    {
+     "ru": "Это обшарпанная старая гостиница.",
+     "en": "It's a run-down old hotel."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv094e",
@@ -125,7 +177,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы ждём этого с нетерпением.",
+     "en": "We're looking forward to it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv094f",
@@ -149,7 +208,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она вернула все книги, которые брала.",
+     "en": "She gave back all the books she had borrowed."
+    },
+    {
+     "ru": "Пожалуйста, заполните форму на обороте страницы.",
+     "en": "Please fill out the form on the back of the page."
+    },
+    {
+     "ru": "Он перенёс встречу с новым клиентом.",
+     "en": "He put off the meeting with the new client."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кофе нет.",
+     "en": "There isn't any coffee."
+    },
+    {
+     "ru": "Кофе нет совсем!",
+     "en": "There's no coffee!"
+    },
+    {
+     "ru": "Кофе? Его нет.",
+     "en": "Coffee? There's none."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv049b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ничего из работы не было сделано.",
+     "en": "None of the work was done."
+    },
+    {
+     "ru": "Никто из нас не знает.",
+     "en": "None of us knows."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv049c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ей сегодня не лучше.",
+     "en": "She's no better today."
+    },
+    {
+     "ru": "Он здесь больше не работает.",
+     "en": "He no longer works here."
+    },
+    {
+     "ru": "Он не больше монеты.",
+     "en": "It's no bigger than a coin."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv049d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Никто не звонил.",
+     "en": "No one called."
+    },
+    {
+     "ru": "Ничего не было сказано.",
+     "en": "Nothing was said."
+    },
+    {
+     "ru": "Ни один студент не сдал тест.",
+     "en": "No student passed the test."
+    }
+   ],
+   "memory": null
   }
  ]
 }

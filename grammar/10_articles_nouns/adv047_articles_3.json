@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это лучшая пицца в городе.",
+     "en": "It's the best pizza in town."
+    },
+    {
+     "ru": "Она живёт на третьем этаже.",
+     "en": "She lives on the third floor."
+    },
+    {
+     "ru": "Этот самый дорогой.",
+     "en": "This is the most expensive one."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чем раньше, тем лучше.",
+     "en": "The sooner, the better."
+    },
+    {
+     "ru": "Чем больше практикуешься, тем лучше получается.",
+     "en": "The more you practise, the better you get."
+    },
+    {
+     "ru": "Чем старше я становлюсь, тем меньше сплю.",
+     "en": "The older I get, the less I sleep."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он ударил меня по руке.",
+     "en": "He hit me on the arm."
+    },
+    {
+     "ru": "Она взяла его за руку.",
+     "en": "She took him by the hand."
+    },
+    {
+     "ru": "Меня ужалили в ногу.",
+     "en": "I got stung on the leg."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Извини, я тороплюсь.",
+     "en": "Sorry, I'm in a hurry."
+    },
+    {
+     "ru": "Как правило, я не пью кофе.",
+     "en": "As a rule, I don't drink coffee."
+    },
+    {
+     "ru": "Хорошо повеселиться!",
+     "en": "Have a good time!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвоню утром.",
+     "en": "I'll call you in the morning."
+    },
+    {
+     "ru": "Я сейчас занят.",
+     "en": "I'm busy at the moment."
+    },
+    {
+     "ru": "Я видел его на днях.",
+     "en": "I saw him the other day."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не могу спать по ночам.",
+     "en": "I can't sleep at night."
+    },
+    {
+     "ru": "Я взял это по ошибке.",
+     "en": "I took it by mistake."
+    },
+    {
+     "ru": "Это была любовь с первого взгляда.",
+     "en": "It was love at first sight."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv047g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы познакомились в июле.",
+     "en": "We met in July."
+    },
+    {
+     "ru": "Это случилось в какую-то субботу.",
+     "en": "It happened on a Saturday."
+    },
+    {
+     "ru": "Никогда не забуду лето 2015-го.",
+     "en": "I'll never forget the summer of 2015."
+    }
+   ],
+   "memory": null
   }
  ]
 }

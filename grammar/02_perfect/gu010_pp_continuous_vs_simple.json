@@ -29,7 +29,27 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я красил кухню. (руки в краске)",
+     "en": "I've been painting the kitchen."
+    },
+    {
+     "ru": "Я покрасил кухню. (кухня готова)",
+     "en": "I've painted the kitchen."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "Процесс — секундомер. Результат — мост.",
+    "anchor": {
+     "en": "I've been painting. I've painted it!",
+     "ru": "Я красил. Я покрасил!"
+    }
+   }
   },
   {
    "id": "gu010b",
@@ -53,7 +73,31 @@
     }
    ],
    "note": "Нельзя: I've been writing ten emails.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я всё утро пишу письма.",
+     "en": "I've been writing emails all morning."
+    },
+    {
+     "ru": "Сегодня утром я написал десять писем.",
+     "en": "I've written ten emails this morning."
+    },
+    {
+     "ru": "Сколько страниц ты прочитал?",
+     "en": "How many pages have you read?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "«Сколько длится» — секундомер, «сколько штук» — нет.",
+    "anchor": {
+     "en": "I've written ten emails.",
+     "ru": "Я написал десять писем."
+    }
+   }
   },
   {
    "id": "gu010c",
@@ -77,7 +121,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С марта я живу у друга.",
+     "en": "I've been living with a friend since March."
+    },
+    {
+     "ru": "Родители всю жизнь живут в этом доме.",
+     "en": "My parents have lived in this house all their lives."
+    },
+    {
+     "ru": "Он пару месяцев работает в продажах.",
+     "en": "He's been working in sales for a few months."
+    }
+   ],
+   "memory": null
   }
  ]
 }

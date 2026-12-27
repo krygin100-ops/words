@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне не нравится эта рубашка. Покажите синюю.",
+     "en": "I don't like this shirt. Show me the blue one."
+    },
+    {
+     "ru": "Эти туфли старые. Мне нужны новые.",
+     "en": "These shoes are old. I need new ones."
+    },
+    {
+     "ru": "Какой ты хочешь?",
+     "en": "Which one do you want?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv061b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужно молоко. У тебя есть?",
+     "en": "I need some milk. Do you have any?"
+    },
+    {
+     "ru": "Красное вино или белое? — Белое.",
+     "en": "Red wine or white? — White, please."
+    },
+    {
+     "ru": "Эта музыка мне нравится больше той.",
+     "en": "I like this music more than that."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv061c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всегда следует быть вежливым.",
+     "en": "One should always be polite."
+    },
+    {
+     "ru": "Никогда не знаешь.",
+     "en": "You never know."
+    },
+    {
+     "ru": "Лишняя осторожность не помешает.",
+     "en": "One can't be too careful."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv061d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это твоя сумка? — Нет, моя чёрная.",
+     "en": "Is this your bag? — No, mine is black."
+    },
+    {
+     "ru": "Ваша машина быстрее нашей.",
+     "en": "Your car is faster than ours."
+    },
+    {
+     "ru": "Я забыл ручку. Можно твою?",
+     "en": "I forgot my pen. Can I use yours?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

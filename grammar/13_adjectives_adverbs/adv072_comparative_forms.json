@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Этот в разы лучше.",
+     "en": "This one is way better."
+    },
+    {
+     "ru": "Это намного дешевле.",
+     "en": "It's a lot cheaper."
+    },
+    {
+     "ru": "У неё гораздо больше опыта.",
+     "en": "She's far more experienced."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня больше времени, чем у тебя.",
+     "en": "I have more time than you."
+    },
+    {
+     "ru": "Сейчас мы тратим меньше воды.",
+     "en": "We use less water now."
+    },
+    {
+     "ru": "В воскресенье машин меньше.",
+     "en": "There are fewer cars on Sunday."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Езжай осторожнее.",
+     "en": "Drive more carefully."
+    },
+    {
+     "ru": "Она работает усерднее всех.",
+     "en": "She works harder than anyone."
+    },
+    {
+     "ru": "Можешь прийти пораньше?",
+     "en": "Can you come earlier?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она безусловно лучшая игрок.",
+     "en": "She's by far the best player."
+    },
+    {
+     "ru": "Это без сомнения самый большой торговый центр в городе.",
+     "en": "It's easily the biggest mall in the city."
+    },
+    {
+     "ru": "Это гораздо лучший вариант.",
+     "en": "That's much the best option."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это второй по величине город США.",
+     "en": "It's the second largest city in the US."
+    },
+    {
+     "ru": "Он третий по богатству человек в мире.",
+     "en": "He's the third richest man in the world."
+    },
+    {
+     "ru": "Это второе по популярности приложение.",
+     "en": "It's the second most popular app."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это был чрезвычайно интересный доклад.",
+     "en": "It was a most interesting talk."
+    },
+    {
+     "ru": "Вы очень помогли.",
+     "en": "You've been most helpful."
+    },
+    {
+     "ru": "Это очень любезно с вашей стороны.",
+     "en": "That's most kind of you."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дорога стала уже.",
+     "en": "The road got narrower."
+    },
+    {
+     "ru": "Она умнее, чем кажется.",
+     "en": "She's cleverer than she looks."
+    },
+    {
+     "ru": "Можешь вести себя потише?",
+     "en": "Can you be more quiet?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv072h",
@@ -197,7 +302,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он был не столько зол, сколько разочарован.",
+     "en": "He wasn't so much angry as disappointed."
+    },
+    {
+     "ru": "Это скорее хобби, чем работа.",
+     "en": "It's not so much a job as a hobby."
+    },
+    {
+     "ru": "Она не столько застенчивая, сколько тихая.",
+     "en": "She's not so much shy as quiet."
+    }
+   ],
+   "memory": null
   }
  ]
 }

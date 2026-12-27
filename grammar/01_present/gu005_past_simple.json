@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005a.png",
+   "prompts": [
+    {
+     "ru": "Я познакомился с ней в 2018 году.",
+     "en": "I met her in 2018."
+    },
+    {
+     "ru": "Вчера вечером мы смотрели фильм.",
+     "en": "We watched a film last night."
+    },
+    {
+     "ru": "Он ушёл час назад.",
+     "en": "He left an hour ago."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы остановились выпить кофе.",
+     "en": "We stopped for coffee."
+    },
+    {
+     "ru": "Она училась на юриста.",
+     "en": "She studied law."
+    },
+    {
+     "ru": "Они всё спланировали.",
+     "en": "They planned everything."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005c",
@@ -77,7 +107,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы всё ждали и ждали.",
+     "en": "We waited and waited."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы поехали на пляж.",
+     "en": "We went to the beach."
+    },
+    {
+     "ru": "Я купил новый телефон.",
+     "en": "I bought a new phone."
+    },
+    {
+     "ru": "Она взяла такси.",
+     "en": "She took a taxi."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": "Ошибка: Did you saw…? / I didn't went. Правильно: Did you see…? I didn't go.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не видел его вчера.",
+     "en": "I didn't see him yesterday."
+    },
+    {
+     "ru": "Ты позвонил маме?",
+     "en": "Did you call your mum?"
+    },
+    {
+     "ru": "Куда они пошли?",
+     "en": "Where did they go?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005f",
@@ -149,7 +216,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "После работы я был уставшим.",
+     "en": "I was tired after work."
+    },
+    {
+     "ru": "Ты был дома вчера вечером?",
+     "en": "Were you at home last night?"
+    },
+    {
+     "ru": "Магазин был закрыт.",
+     "en": "The shop wasn't open."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005g",
@@ -173,7 +255,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005g.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005g.png",
+   "prompts": [
+    {
+     "ru": "Я встал, принял душ и ушёл.",
+     "en": "I got up, had a shower and left."
+    },
+    {
+     "ru": "Он открыл дверь, огляделся и улыбнулся.",
+     "en": "He opened the door, looked around and smiled."
+    },
+    {
+     "ru": "Мы приземлились, взяли такси и поехали сразу в отель.",
+     "en": "We landed, took a taxi and went straight to the hotel."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu005h",
@@ -197,7 +294,22 @@
     }
    ],
    "note": "ago ставится после срока: three weeks ago (не ago three weeks).",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005h.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu005h.png",
+   "prompts": [
+    {
+     "ru": "Я видел его два дня назад.",
+     "en": "I saw him two days ago."
+    },
+    {
+     "ru": "Они переехали сюда десять лет назад.",
+     "en": "They moved here ten years ago."
+    },
+    {
+     "ru": "Как давно это случилось?",
+     "en": "How long ago did it happen?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

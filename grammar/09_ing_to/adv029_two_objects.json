@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Скинешь мне ссылку?",
+     "en": "Can you send me the link?"
+    },
+    {
+     "ru": "Он показал фото всем.",
+     "en": "He showed the photos to everyone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv029b",
@@ -53,7 +64,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она приготовила для нас ужин.",
+     "en": "She made dinner for us."
+    },
+    {
+     "ru": "Купишь мне молока?",
+     "en": "Can you get some milk for me?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv029c",
@@ -77,7 +99,22 @@
     }
    ],
    "note": "Ошибка: Explain me the rules.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь объяснить мне правила?",
+     "en": "Can you explain the rules to me?"
+    },
+    {
+     "ru": "Опиши этого человека полиции.",
+     "en": "Describe the man to the police."
+    },
+    {
+     "ru": "Она предложила нам план.",
+     "en": "She suggested a plan to us."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv029d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": "Ошибка: Give me it. (в британском разговоре бывает, но лучше Give it to me)",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я купил это сестре.",
+     "en": "I bought it for my sister."
+    },
+    {
+     "ru": "Дай это мне.",
+     "en": "Give it to me."
+    },
+    {
+     "ru": "Она отправила их родителям.",
+     "en": "She sent them to her parents."
+    }
+   ],
+   "memory": null
   }
  ]
 }

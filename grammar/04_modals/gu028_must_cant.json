@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028a.png",
+   "prompts": [
+    {
+     "ru": "Ты весь день в пути. Ты, должно быть, устал.",
+     "en": "You've been travelling all day. You must be tired."
+    },
+    {
+     "ru": "Она, должно быть, дома — её машина у дома.",
+     "en": "She must be at home — her car is outside."
+    },
+    {
+     "ru": "Наверное, это здесь.",
+     "en": "This must be the place."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Улики за: наверняка так и есть.",
+    "anchor": {
+     "en": "You must be tired.",
+     "ru": "Ты, наверное, устал."
+    }
+   }
   },
   {
    "id": "gu028b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "Ошибка: That mustn't be true. mustn't — это запрет, а не вывод.",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028b.png",
+   "prompts": [
+    {
+     "ru": "Этого не может быть.",
+     "en": "That can't be true."
+    },
+    {
+     "ru": "Она не может быть голодна — только что поела.",
+     "en": "She can't be hungry — she's just eaten."
+    },
+    {
+     "ru": "Ты шутишь!",
+     "en": "You can't be serious!"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Улики против: быть такого не может.",
+    "anchor": {
+     "en": "That can't be true!",
+     "ru": "Не может быть!"
+    }
+   }
   },
   {
    "id": "gu028c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не отвечает. Наверное, за рулём.",
+     "en": "He's not answering. He must be driving."
+    },
+    {
+     "ru": "Свет выключен. Не может быть, что они работают.",
+     "en": "The lights are off. They can't be working."
+    },
+    {
+     "ru": "Ты, должно быть, шутишь!",
+     "en": "You must be joking!"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Не вижу, но по уликам он сейчас в дороге.",
+    "anchor": {
+     "en": "He must be driving.",
+     "ru": "Он, наверное, за рулём."
+    }
+   }
   },
   {
    "id": "gu028d",
@@ -101,7 +173,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu028d.png",
+   "prompts": [
+    {
+     "ru": "Земля мокрая. Наверное, был дождь.",
+     "en": "The ground is wet. It must have rained."
+    },
+    {
+     "ru": "Не могу найти ключи. Видимо, обронил.",
+     "en": "I can't find my keys. I must have dropped them."
+    },
+    {
+     "ru": "Она, должно быть, очень устала.",
+     "en": "She must have been very tired."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Земля мокрая — значит, был дождь.",
+    "anchor": {
+     "en": "It must have rained.",
+     "ru": "Наверное, был дождь."
+    }
+   }
   },
   {
    "id": "gu028e",
@@ -125,7 +221,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он не мог уйти — его пальто здесь.",
+     "en": "He can't have left — his coat is still here."
+    },
+    {
+     "ru": "Она не могла нас видеть.",
+     "en": "She couldn't have seen us."
+    },
+    {
+     "ru": "Не может быть, что ты уже закончил!",
+     "en": "You can't have finished already!"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Пальто на месте — значит, не ушёл.",
+    "anchor": {
+     "en": "He can't have left.",
+     "ru": "Он не мог уйти."
+    }
+   }
   }
  ]
 }

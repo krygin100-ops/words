@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Женщина, которая разговаривает с Томом, — его сестра.",
+     "en": "The woman talking to Tom is his sister."
+    },
+    {
+     "ru": "Все, кто хочет билеты, поторопитесь.",
+     "en": "Anyone wanting tickets should hurry."
+    },
+    {
+     "ru": "Я видел мальчика, плакавшего на улице.",
+     "en": "I saw a boy crying in the street."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu097b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машину, угнанную вчера ночью, нашли.",
+     "en": "The car stolen last night was found."
+    },
+    {
+     "ru": "Большинство приглашённых не пришли.",
+     "en": "Most of the people invited didn't come."
+    },
+    {
+     "ru": "Книги, написанные им, популярны.",
+     "en": "The books written by him are popular."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu097c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебя ждёт какой-то мужчина.",
+     "en": "There's a man waiting for you."
+    },
+    {
+     "ru": "Пострадали два человека.",
+     "en": "There were two people injured."
+    },
+    {
+     "ru": "У дома стоит машина.",
+     "en": "There's a car parked outside."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu097d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кофе остался?",
+     "en": "Is there any coffee left?"
+    },
+    {
+     "ru": "У нас осталось пять минут.",
+     "en": "We have five minutes left."
+    },
+    {
+     "ru": "Денег не осталось.",
+     "en": "There's no money left."
+    }
+   ],
+   "memory": null
   }
  ]
 }

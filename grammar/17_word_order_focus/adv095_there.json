@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Есть две проблемы.",
+     "en": "There are two problems."
+    },
+    {
+     "ru": "Там ручка и два карандаша.",
+     "en": "There's a pen and two pencils."
+    },
+    {
+     "ru": "Тут куча народу. (разговорно)",
+     "en": "There's lots of people here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv095b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тут, должно быть, ошибка.",
+     "en": "There must be a mistake."
+    },
+    {
+     "ru": "Похоже, есть проблема.",
+     "en": "There seems to be a problem."
+    },
+    {
+     "ru": "Пробки будут наверняка.",
+     "en": "There's bound to be traffic."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv095c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Невозможно предсказать, что он сделает.",
+     "en": "There's no telling what he'll do."
+    },
+    {
+     "ru": "Этого нельзя отрицать.",
+     "en": "There's no denying it."
+    },
+    {
+     "ru": "Её теперь не остановить.",
+     "en": "There's no stopping her now."
+    }
+   ],
+   "memory": null
   }
  ]
 }

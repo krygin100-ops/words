@@ -29,7 +29,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У нас проблема.",
+     "en": "We've got a problem."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu017b",
@@ -53,7 +60,22 @@
     }
    ],
    "note": "Не смешиваем: Do you have got…? — ошибка.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У тебя есть ручка?",
+     "en": "Do you have a pen?"
+    },
+    {
+     "ru": "У меня нет времени.",
+     "en": "I don't have time."
+    },
+    {
+     "ru": "У неё есть машина? — Нет.",
+     "en": "Has she got a car? — No, she hasn't."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu017c",
@@ -77,7 +99,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В детстве у меня была собака.",
+     "en": "I had a dog when I was a kid."
+    },
+    {
+     "ru": "Хорошо провёл время?",
+     "en": "Did you have a good time?"
+    },
+    {
+     "ru": "Нам не хватало денег.",
+     "en": "We didn't have enough money."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu017d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": "Нельзя: I've got breakfast at eight.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я завтракаю в восемь.",
+     "en": "I have breakfast at eight."
+    },
+    {
+     "ru": "У нас в субботу вечеринка.",
+     "en": "We're having a party on Saturday."
+    },
+    {
+     "ru": "Хорошо провёл выходные?",
+     "en": "Did you have a nice weekend?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu017e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне пора идти.",
+     "en": "I've got to go now."
+    },
+    {
+     "ru": "Ты обязан попробовать этот торт!",
+     "en": "You've got to try this cake!"
+    },
+    {
+     "ru": "Нам надо спешить.",
+     "en": "We gotta hurry."
+    }
+   ],
+   "memory": null
   }
  ]
 }

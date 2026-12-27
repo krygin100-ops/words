@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она ненавидит рано вставать.",
+     "en": "She hates getting up early."
+    },
+    {
+     "ru": "Я обожаю путешествовать.",
+     "en": "I love to travel."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu058b",
@@ -53,7 +64,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я предпочитаю оплачивать счета вовремя.",
+     "en": "I like to pay my bills on time."
+    },
+    {
+     "ru": "Она любит всё перепроверять.",
+     "en": "She likes to check everything twice."
+    },
+    {
+     "ru": "Я предпочитаю приходить заранее.",
+     "en": "I like to be early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu058c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": "Ошибка: I'd like going. Правильно: I'd like to go.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хотел бы сделать заказ.",
+     "en": "I'd like to order, please."
+    },
+    {
+     "ru": "Хочешь пойти с нами?",
+     "en": "Would you like to come with us?"
+    },
+    {
+     "ru": "Я был бы рад увидеть тебя снова.",
+     "en": "I'd love to see you again."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu058d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бы хотел посмотреть то шоу (но не получилось).",
+     "en": "I'd like to have seen the show."
+    },
+    {
+     "ru": "Она очень хотела бы с ним познакомиться.",
+     "en": "She'd love to have met him."
+    },
+    {
+     "ru": "Мы бы хотели остаться подольше.",
+     "en": "We would have liked to stay longer."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu058e",
@@ -125,7 +181,18 @@
     }
    ],
    "note": "После начинающегося -ing лучше to: It's starting to rain (не starting raining).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она заплакала.",
+     "en": "She began to cry."
+    },
+    {
+     "ru": "Цены продолжают расти.",
+     "en": "Prices continue to rise."
+    }
+   ],
+   "memory": null
   }
  ]
 }

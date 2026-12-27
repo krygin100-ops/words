@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тогда я жил у тёти.",
+     "en": "At that time I was living with my aunt."
+    },
+    {
+     "ru": "В тот год он работал по ночам.",
+     "en": "He was working nights that year."
+    },
+    {
+     "ru": "Тогда мы копили на дом.",
+     "en": "We were saving for a house back then."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv004b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Становилось темнее.",
+     "en": "It was getting darker."
+    },
+    {
+     "ru": "Шум становился всё громче.",
+     "en": "The noise was getting louder and louder."
+    },
+    {
+     "ru": "Цены росли каждый месяц.",
+     "en": "Prices were rising every month."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv004c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда я уже выходил, зазвонил телефон.",
+     "en": "As I was leaving, the phone rang."
+    },
+    {
+     "ru": "Пока она говорила, я проверил почту.",
+     "en": "While she was talking, I checked my email."
+    },
+    {
+     "ru": "Я был в душе, когда погас свет.",
+     "en": "I was having a shower when the lights went out."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv004d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она навещала бабушку каждое воскресенье.",
+     "en": "She visited her grandma every Sunday."
+    },
+    {
+     "ru": "Каждое утро мы ходили купаться.",
+     "en": "We went swimming every morning."
+    },
+    {
+     "ru": "Он писал ей каждую неделю.",
+     "en": "He wrote to her every week."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv004e",
@@ -125,7 +185,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пока она работала, я смотрел телевизор.",
+     "en": "While she worked, I watched TV."
+    },
+    {
+     "ru": "Я встал, оделся и ушёл.",
+     "en": "I got up, got dressed and left."
+    }
+   ],
+   "memory": null
   }
  ]
 }

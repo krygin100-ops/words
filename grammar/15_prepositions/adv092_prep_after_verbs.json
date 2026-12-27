@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я с тобой согласен.",
+     "en": "I agree with you."
+    },
+    {
+     "ru": "Мы договорились о цене.",
+     "en": "We agreed on a price."
+    },
+    {
+     "ru": "Он согласился на план.",
+     "en": "He agreed to the plan."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv092b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она хорошо рисует.",
+     "en": "She's good at drawing."
+    },
+    {
+     "ru": "Спорт полезен.",
+     "en": "Exercise is good for you."
+    },
+    {
+     "ru": "Он всегда был ко мне добр.",
+     "en": "He's always been good to me."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv092c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: discuss about, marry with, enter into the room.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы обсудили план.",
+     "en": "We discussed the plan."
+    },
+    {
+     "ru": "Она вышла замуж за врача.",
+     "en": "She married a doctor."
+    },
+    {
+     "ru": "Пожалуйста, ответьте на вопрос.",
+     "en": "Please answer the question."
+    }
+   ],
+   "memory": null
   }
  ]
 }

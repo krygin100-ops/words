@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023a.png",
+   "prompts": [
+    {
+     "ru": "Молоко кончилось. — А, я куплю.",
+     "en": "We're out of milk. — Oh, I'll buy some."
+    },
+    {
+     "ru": "Уже поздно. Возьму такси.",
+     "en": "It's late. I'll take a taxi."
+    },
+    {
+     "ru": "Позвоню ему прямо сейчас.",
+     "en": "I'll call him right now."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bolt.png",
+    "name": "Молния",
+    "idea": "решение вспыхнуло сейчас",
+    "text": "Секунду назад этого решения не было.",
+    "anchor": {
+     "en": "OK, I'll buy some.",
+     "ru": "Ладно, я куплю."
+    }
+   }
   },
   {
    "id": "gu023b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu023b.png",
+   "prompts": [
+    {
+     "ru": "По дороге домой я куплю молоко (уже решил).",
+     "en": "I'm going to buy milk on the way home."
+    },
+    {
+     "ru": "Я поеду на такси — уже заказал.",
+     "en": "I'm going to take a taxi — I've booked it."
+    },
+    {
+     "ru": "Сегодня вечером я ему позвоню (так и задумал).",
+     "en": "I'm going to call him tonight."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/calendar.png",
+    "name": "Календарь",
+    "idea": "решено или назначено заранее",
+    "text": "Решение уже записано, ты просто о нём сообщаешь.",
+    "anchor": {
+     "en": "I'm going to buy a car.",
+     "ru": "Я собираюсь купить машину."
+    }
+   }
   },
   {
    "id": "gu023c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машина грязная. — Я помою.",
+     "en": "The car's dirty. — I'll wash it."
+    },
+    {
+     "ru": "(позже) Куда ты? — Пойду помою машину.",
+     "en": "Where are you going? — I'm going to wash the car."
+    },
+    {
+     "ru": "Напишу ей. … Я напишу ей после ужина. (через час)",
+     "en": "I'll text her. … I'm going to text her after dinner."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bolt.png",
+    "name": "Молния",
+    "idea": "решение вспыхнуло сейчас",
+    "text": "Сначала молния, потом запись в календаре.",
+    "anchor": {
+     "en": "I'll wash it. — I'm going to wash it.",
+     "ru": "Я помою. — Я собираюсь помыть."
+    }
+   }
   },
   {
    "id": "gu023d",
@@ -101,7 +173,27 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Посмотри на небо — сейчас пойдёт снег.",
+     "en": "Look at the sky — it's going to snow."
+    },
+    {
+     "ru": "Думаю, завтра будет снег.",
+     "en": "I think it'll snow tomorrow."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/storm.png",
+    "name": "Туча",
+    "idea": "признаки уже видны",
+    "text": "Вижу тучу — going to. Просто думаю — will.",
+    "anchor": {
+     "en": "I think it'll snow.",
+     "ru": "Думаю, будет снег."
+    }
+   }
   }
  ]
 }

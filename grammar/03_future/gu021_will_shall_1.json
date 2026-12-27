@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu021a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu021a.png",
+   "prompts": [
+    {
+     "ru": "Телефон звонит. — Я отвечу.",
+     "en": "The phone's ringing. — I'll get it."
+    },
+    {
+     "ru": "Мне холодно. — Я закрою окно.",
+     "en": "I'm cold. — I'll close the window."
+    },
+    {
+     "ru": "Пожалуй, я возьму курицу.",
+     "en": "I think I'll have the chicken."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bolt.png",
+    "name": "Молния",
+    "idea": "решение вспыхнуло сейчас",
+    "text": "Телефон звонит — и решение вспыхнуло.",
+    "anchor": {
+     "en": "I'll get it!",
+     "ru": "Я возьму трубку!"
+    }
+   }
   },
   {
    "id": "gu021b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сумка, похоже, тяжёлая. Давай я понесу.",
+     "en": "That bag looks heavy. I'll carry it."
+    },
+    {
+     "ru": "Я верну тебе завтра, обещаю.",
+     "en": "I'll pay you back tomorrow, I promise."
+    },
+    {
+     "ru": "Поможешь? — Конечно, сделаю.",
+     "en": "Can you help me? — Sure, I'll do it."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bolt.png",
+    "name": "Молния",
+    "idea": "решение вспыхнуло сейчас",
+    "text": "Увидел тяжёлую сумку и сразу предложил.",
+    "anchor": {
+     "en": "I'll help you.",
+     "ru": "Я помогу."
+    }
+   }
   },
   {
    "id": "gu021c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он не хочет меня слушать.",
+     "en": "He won't listen to me."
+    },
+    {
+     "ru": "Дверь никак не открывается.",
+     "en": "The door won't open."
+    },
+    {
+     "ru": "Мой сын отказывается есть овощи.",
+     "en": "My son won't eat vegetables."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu021d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Открыть окно?",
+     "en": "Shall I open the window?"
+    },
+    {
+     "ru": "Пойдём?",
+     "en": "Shall we go?"
+    },
+    {
+     "ru": "Что будем делать вечером?",
+     "en": "What shall we do tonight?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu021e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вечером я иду в кино. У меня билеты.",
+     "en": "I'm going to see a film tonight. I've got tickets."
+    },
+    {
+     "ru": "О, вышел новый фильм. Схожу посмотрю.",
+     "en": "Oh, there's a new film on. I'll go and see it."
+    },
+    {
+     "ru": "В следующем году мы поженимся.",
+     "en": "We're going to get married next year."
+    }
+   ],
+   "memory": null
   }
  ]
 }

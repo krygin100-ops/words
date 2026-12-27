@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мало кто знает ответ.",
+     "en": "Few people know the answer."
+    },
+    {
+     "ru": "Времени почти не осталось.",
+     "en": "There's little time left."
+    },
+    {
+     "ru": "У неё здесь мало друзей.",
+     "en": "She has few friends here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv052b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нам нужно использовать то малое время, что у нас есть.",
+     "en": "We should use the little time we have."
+    },
+    {
+     "ru": "Те немногие гости, что к нам заходят, всегда желанны.",
+     "en": "What few visitors we get are always welcome."
+    },
+    {
+     "ru": "Она отдала те немногие деньги, что у неё были.",
+     "en": "She gave away what little money she had."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv052c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В воскресенье машин меньше.",
+     "en": "There are fewer cars on Sundays."
+    },
+    {
+     "ru": "Сейчас я трачу меньше денег.",
+     "en": "I spend less money now."
+    },
+    {
+     "ru": "Пришло не меньше 50 человек.",
+     "en": "No fewer than 50 people came."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Известно, что он человек сложный.",
+     "en": "He is known to be difficult."
+    },
+    {
+     "ru": "Её считают лучшей в своей области.",
+     "en": "She is considered the best in her field."
+    },
+    {
+     "ru": "Предполагается, что этот человек украл деньги.",
+     "en": "The man is alleged to have stolen the money."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv025b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Говорят, он пишет новую книгу.",
+     "en": "He is said to be writing a new book."
+    },
+    {
+     "ru": "Считается, что компания планирует сокращения.",
+     "en": "The company is thought to be planning cuts."
+    },
+    {
+     "ru": "Предполагается, что они скрываются в горах.",
+     "en": "They are believed to be hiding in the hills."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv025c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Говорят, в лесу водятся волки.",
+     "en": "There are said to be wolves in the forest."
+    },
+    {
+     "ru": "Считается, что под морем есть нефть.",
+     "en": "There is thought to be oil under the sea."
+    },
+    {
+     "ru": "Считалось, что там есть тайная комната.",
+     "en": "There was believed to be a secret room."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv025d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нам сообщили, что рейс задерживается.",
+     "en": "We have been informed that the flight is delayed."
+    },
+    {
+     "ru": "Меня заверили, что это безопасно.",
+     "en": "I was assured that it was safe."
+    },
+    {
+     "ru": "Пассажирам напоминают, что курить нельзя.",
+     "en": "Passengers are reminded that smoking is not allowed."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не приду, если ты меня не пригласишь.",
+     "en": "I won't come unless you invite me."
+    },
+    {
+     "ru": "Если не поторопишься, опоздаешь.",
+     "en": "Unless you hurry, you'll be late."
+    },
+    {
+     "ru": "Не звони, если не важно.",
+     "en": "Don't call unless it's important."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/switch.png",
+    "name": "Выключатель",
+    "idea": "нажал — сработало",
+    "text": "Сработает всегда, кроме одного случая.",
+    "anchor": {
+     "en": "Don't call unless it's urgent.",
+     "ru": "Не звони, если не срочно."
+    }
+   }
   },
   {
    "id": "gu115b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь взять машину, если будешь осторожен.",
+     "en": "You can borrow my car as long as you're careful."
+    },
+    {
+     "ru": "Я не против, лишь бы ты был счастлив.",
+     "en": "I don't mind as long as you're happy."
+    },
+    {
+     "ru": "Мы пойдём, если не будет дождя.",
+     "en": "We'll go as long as it doesn't rain."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/switch.png",
+    "name": "Выключатель",
+    "idea": "нажал — сработало",
+    "text": "Свет горит, пока держишь кнопку.",
+    "anchor": {
+     "en": "As long as you're happy.",
+     "ru": "Лишь бы ты был счастлив."
+    }
+   }
   },
   {
    "id": "gu115c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если вы заплатите вовремя, комиссии нет.",
+     "en": "Provided that you pay on time, there's no fee."
+    },
+    {
+     "ru": "Я сделаю, если ты мне поможешь.",
+     "en": "I'll do it, providing you help me."
+    },
+    {
+     "ru": "Можешь идти, при условии что вернёшься к десяти.",
+     "en": "You can go, provided you're back by ten."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu115d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Помогу, если попросишь вежливо.",
+     "en": "I'll help as long as you ask nicely."
+    },
+    {
+     "ru": "Опоздаем, если не выйдем сейчас.",
+     "en": "We'll be late unless we leave now."
+    },
+    {
+     "ru": "Сдашь, если будешь заниматься.",
+     "en": "You'll pass provided you study."
+    }
+   ],
+   "memory": null
   }
  ]
 }

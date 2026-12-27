@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003a.png",
+   "prompts": [
+    {
+     "ru": "Чайник кипит — давай пить чай.",
+     "en": "The kettle is boiling — let's have tea."
+    },
+    {
+     "ru": "Вода кипит при 100 градусах.",
+     "en": "Water boils at 100 degrees."
+    },
+    {
+     "ru": "Она говорит по телефону по-испански. Она говорит на четырёх языках.",
+     "en": "She's speaking Spanish on the phone. She speaks four languages."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Чайник в кадре кипит сейчас. Закон физики камерой не снимешь.",
+    "anchor": {
+     "en": "The water is boiling!",
+     "ru": "Вода кипит!"
+    }
+   }
   },
   {
    "id": "gu003b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003b.png",
+   "prompts": [
+    {
+     "ru": "Пока не найду квартиру, живу у родителей.",
+     "en": "I'm living with my parents until I find a flat."
+    },
+    {
+     "ru": "Мои родители живут в Самаре.",
+     "en": "My parents live in Samara."
+    },
+    {
+     "ru": "В этом месяце он работает по ночам. Обычно днём.",
+     "en": "He's working nights this month. He usually works days."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Временно: съёмки скоро закончатся.",
+    "anchor": {
+     "en": "I'm staying with friends.",
+     "ru": "Я пока живу у друзей."
+    }
+   }
   },
   {
    "id": "gu003c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu003c.png",
+   "prompts": [
+    {
+     "ru": "Он вечно теряет ключи!",
+     "en": "He's always losing his keys!"
+    },
+    {
+     "ru": "Ты вечно жалуешься.",
+     "en": "You're always complaining."
+    },
+    {
+     "ru": "Она постоянно дарит мне подарки.",
+     "en": "She's always buying me presents."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/loop.png",
+    "name": "Круг",
+    "idea": "повторяется снова и снова",
+    "text": "Круг раздражает: опять, опять, опять!",
+    "anchor": {
+     "en": "You're always losing your keys!",
+     "ru": "Ты вечно теряешь ключи!"
+    }
+   }
   },
   {
    "id": "gu003d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": "What do you do? — вопрос о профессии, а не о том, чем занят сейчас.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Опять идёт дождь.",
+     "en": "It's raining again."
+    },
+    {
+     "ru": "Осенью здесь часто идут дожди.",
+     "en": "It rains a lot in autumn here."
+    },
+    {
+     "ru": "Кем работаешь? — Учитель. Что делаешь? — Проверяю контрольные.",
+     "en": "What do you do? — I'm a teacher. What are you doing? — Checking tests."
+    }
+   ],
+   "memory": null
   }
  ]
 }

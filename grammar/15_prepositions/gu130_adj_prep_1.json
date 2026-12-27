@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она всегда со мной мила.",
+     "en": "She's always nice to me."
+    },
+    {
+     "ru": "Не груби матери.",
+     "en": "Don't be rude to your mother."
+    },
+    {
+     "ru": "Они были к нам очень добры.",
+     "en": "They were very kind to us."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu130b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как мило с твоей стороны помочь.",
+     "en": "It's kind of you to help."
+    },
+    {
+     "ru": "Это было глупо с моей стороны.",
+     "en": "That was stupid of me."
+    },
+    {
+     "ru": "Как мило с твоей стороны!",
+     "en": "How nice of you!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu130c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я переживаю из-за экзамена.",
+     "en": "I'm worried about the exam."
+    },
+    {
+     "ru": "Она на меня злится.",
+     "en": "She's angry with me."
+    },
+    {
+     "ru": "Мы в восторге от предстоящей поездки.",
+     "en": "We're excited about the trip."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu130d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она хороша в математике.",
+     "en": "She's good at maths."
+    },
+    {
+     "ru": "Я ужасно готовлю.",
+     "en": "I'm terrible at cooking."
+    },
+    {
+     "ru": "Нас удивила новость.",
+     "en": "We were surprised by the news."
+    }
+   ],
+   "memory": null
   }
  ]
 }

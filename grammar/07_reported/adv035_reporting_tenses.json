@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тогда он сказал, что счастлив.",
+     "en": "At the time, he said he was happy."
+    },
+    {
+     "ru": "Она говорила, что работает над романом.",
+     "en": "She said she was working on a novel."
+    },
+    {
+     "ru": "Мне сказали, что магазин закрыт.",
+     "en": "They told me the shop was closed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv035b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она сказала, что выросла в Огайо.",
+     "en": "She said she grew up in Ohio."
+    },
+    {
+     "ru": "Он сказал, что уже поел.",
+     "en": "He said he had already eaten."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv035c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он сказал, что ему нужно больше времени.",
+     "en": "What he said was that he needed more time."
+    },
+    {
+     "ru": "По словам Анны, вечеринка отменяется.",
+     "en": "According to Anna, the party's off."
+    },
+    {
+     "ru": "Говорят, они разводятся.",
+     "en": "Apparently, they're getting divorced."
+    }
+   ],
+   "memory": null
   }
  ]
 }

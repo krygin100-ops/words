@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тигр под угрозой исчезновения.",
+     "en": "The tiger is in danger."
+    },
+    {
+     "ru": "Кто изобрёл телефон?",
+     "en": "Who invented the telephone?"
+    },
+    {
+     "ru": "Она играет на пианино.",
+     "en": "She plays the piano."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu076b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Богатые становятся богаче.",
+     "en": "The rich are getting richer."
+    },
+    {
+     "ru": "Мы должны помогать бездомным.",
+     "en": "We must help the homeless."
+    },
+    {
+     "ru": "Молодёжь не смотрит телевизор.",
+     "en": "The young don't watch TV."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu076c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Французы любят хорошую еду.",
+     "en": "The French love good food."
+    },
+    {
+     "ru": "Японцы очень вежливые.",
+     "en": "The Japanese are very polite."
+    },
+    {
+     "ru": "Американцы любят большие машины.",
+     "en": "Americans like big cars."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": "С местоимением порядок прямой: Here it comes. There she is.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вот и автобус.",
+     "en": "Here comes the bus."
+    },
+    {
+     "ru": "На холме стоял старый замок.",
+     "en": "On the hill stood an old castle."
+    },
+    {
+     "ru": "И тут вошёл Том.",
+     "en": "In walked Tom."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv099b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вот твой кофе.",
+     "en": "Here's your coffee."
+    },
+    {
+     "ru": "Вот ключи.",
+     "en": "Here are the keys."
+    },
+    {
+     "ru": "Вот и уехал мой автобус!",
+     "en": "There goes my bus!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv099c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она нервничала, как и все.",
+     "en": "She was nervous, as was everyone else."
+    },
+    {
+     "ru": "Он работает усерднее брата.",
+     "en": "He works harder than does his brother."
+    },
+    {
+     "ru": "Цены выросли, как и зарплаты.",
+     "en": "Prices rose, as did salaries."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я купил яиц.",
+     "en": "I bought some eggs."
+    },
+    {
+     "ru": "В холодильнике есть молоко.",
+     "en": "There's some milk in the fridge."
+    },
+    {
+     "ru": "Некоторые люди очень грубые.",
+     "en": "Some people are very rude."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У вас есть вопросы?",
+     "en": "Do you have any questions?"
+    },
+    {
+     "ru": "У меня совсем нет денег.",
+     "en": "I don't have any money."
+    },
+    {
+     "ru": "Есть поблизости магазины?",
+     "en": "Are there any shops nearby?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хотите чаю?",
+     "en": "Would you like some tea?"
+    },
+    {
+     "ru": "Можно воды?",
+     "en": "Can I have some water?"
+    },
+    {
+     "ru": "Можешь одолжить мне денег?",
+     "en": "Could you lend me some money?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Звони в любое время.",
+     "en": "Call me any time."
+    },
+    {
+     "ru": "Садитесь куда угодно.",
+     "en": "Take any seat."
+    },
+    {
+     "ru": "Туда идёт любой автобус.",
+     "en": "Any bus will take you there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе кто-то звонил.",
+     "en": "Someone called you."
+    },
+    {
+     "ru": "Кто-нибудь видел?",
+     "en": "Did anyone see it?"
+    },
+    {
+     "ru": "Я ничего не хочу.",
+     "en": "I don't want anything."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дай знать, если что-то понадобится.",
+     "en": "Let me know if you need anything."
+    },
+    {
+     "ru": "Если кто-нибудь позвонит, запиши, что передать.",
+     "en": "If anyone calls, take a message."
+    },
+    {
+     "ru": "Извините за беспокойство.",
+     "en": "I'm sorry for any trouble."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu085g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто-то оставил здесь телефон.",
+     "en": "Someone left their phone here."
+    },
+    {
+     "ru": "Если кто-то хочет прийти — пожалуйста.",
+     "en": "If anyone wants to come, they can."
+    },
+    {
+     "ru": "Кто-то звонил, но не представился.",
+     "en": "Somebody called, but they didn't leave a name."
+    }
+   ],
+   "memory": null
   }
  ]
 }

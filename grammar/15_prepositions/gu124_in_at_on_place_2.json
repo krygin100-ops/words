@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я познакомился с ней на вечеринке.",
+     "en": "I met her at a party."
+    },
+    {
+     "ru": "Она на работе.",
+     "en": "She's at work."
+    },
+    {
+     "ru": "Мы провели в аэропорту несколько часов.",
+     "en": "We were at the airport for hours."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu124b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вчера вечером мы были в кино.",
+     "en": "We were at the cinema last night."
+    },
+    {
+     "ru": "В кинотеатре было холодно.",
+     "en": "It was cold in the cinema."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu124c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Оставайся дома.",
+     "en": "Stay at home."
+    },
+    {
+     "ru": "Он ещё в постели.",
+     "en": "He's still in bed."
+    },
+    {
+     "ru": "Они месяц были в море.",
+     "en": "They were at sea for a month."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu124d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она живёт на Мейн-стрит.",
+     "en": "She lives on Main Street."
+    },
+    {
+     "ru": "Мы живём на Оук-роуд, 25.",
+     "en": "We live at 25 Oak Road."
+    },
+    {
+     "ru": "Магазин на Пятой авеню.",
+     "en": "The shop is on Fifth Avenue."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu124e",
@@ -125,7 +181,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы час стояли в очереди.",
+     "en": "We waited in line for an hour."
+    },
+    {
+     "ru": "На небе не было ни облачка.",
+     "en": "There wasn't a cloud in the sky."
+    },
+    {
+     "ru": "Они живут за городом.",
+     "en": "They live in the country."
+    }
+   ],
+   "memory": null
   }
  ]
 }

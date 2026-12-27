@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: Do you know where is the station?",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вы не знаете, где вокзал?",
+     "en": "Do you know where the station is?"
+    },
+    {
+     "ru": "Не подскажете, во сколько открывается?",
+     "en": "Can you tell me what time it opens?"
+    },
+    {
+     "ru": "Вы не знаете, сколько это стоит?",
+     "en": "Do you know how much it costs?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu050b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не подскажете, где туалет?",
+     "en": "Could you tell me where the toilets are?"
+    },
+    {
+     "ru": "Не могли бы вы мне помочь?",
+     "en": "I was wondering if you could help me."
+    },
+    {
+     "ru": "Вы случайно не знаете его номер?",
+     "en": "Do you happen to know his number?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu050c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вы не знаете, открыт ли магазин?",
+     "en": "Do you know if the shop is open?"
+    },
+    {
+     "ru": "Не уверен, придёт ли он.",
+     "en": "I'm not sure whether he's coming."
+    },
+    {
+     "ru": "Можешь проверить, есть ли молоко?",
+     "en": "Can you check if there's any milk?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu050d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не знаю, что сказать.",
+     "en": "I don't know what to say."
+    },
+    {
+     "ru": "Покажешь, как это делается?",
+     "en": "Can you show me how to do it?"
+    },
+    {
+     "ru": "Не можем решить, куда поехать.",
+     "en": "We can't decide where to go."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019a.png",
+   "prompts": [
+    {
+     "ru": "Завтра я обедаю с Анной.",
+     "en": "I'm meeting Anna for lunch tomorrow."
+    },
+    {
+     "ru": "В пятницу мы летим в Рим.",
+     "en": "We're flying to Rome on Friday."
+    },
+    {
+     "ru": "Что ты делаешь на выходных?",
+     "en": "What are you doing this weekend?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/calendar.png",
+    "name": "Календарь",
+    "idea": "решено или назначено заранее",
+    "text": "В календаре стоит встреча, второй человек тоже знает.",
+    "anchor": {
+     "en": "I'm meeting Anna tomorrow.",
+     "ru": "Завтра встречаюсь с Анной."
+    }
+   }
   },
   {
    "id": "gu019b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu019b.png",
+   "prompts": [
+    {
+     "ru": "Поезд отправляется в 7:15.",
+     "en": "The train leaves at 7:15."
+    },
+    {
+     "ru": "Фильм начинается в восемь.",
+     "en": "The film starts at eight."
+    },
+    {
+     "ru": "Во сколько завтра открывается магазин?",
+     "en": "What time does the shop open tomorrow?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/board.png",
+    "name": "Табло",
+    "idea": "расписание, от нас не зависит",
+    "text": "Табло на вокзале: поезд твоих планов не спрашивает.",
+    "anchor": {
+     "en": "The train leaves at seven.",
+     "ru": "Поезд уходит в семь."
+    }
+   }
   },
   {
    "id": "gu019c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я уезжаю завтра. Мой рейс в 6 утра.",
+     "en": "I'm leaving tomorrow. My flight leaves at 6 a.m."
+    },
+    {
+     "ru": "Во сколько ты с ними встречаешься?",
+     "en": "What time are you meeting them?"
+    },
+    {
+     "ru": "Концерт начинается в девять.",
+     "en": "The concert begins at nine."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/board.png",
+    "name": "Табло",
+    "idea": "расписание, от нас не зависит",
+    "text": "Люди — в календаре, поезда — на табло.",
+    "anchor": {
+     "en": "I'm leaving. My flight leaves at six.",
+     "ru": "Я уезжаю. Рейс в шесть."
+    }
+   }
   },
   {
    "id": "gu019d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня вечером я ужинаю с родителями.",
+     "en": "I'm having dinner with my parents tonight."
+    },
+    {
+     "ru": "В понедельник она выходит на новую работу.",
+     "en": "She's starting her new job on Monday."
+    },
+    {
+     "ru": "Ты придёшь на вечеринку?",
+     "en": "Are you coming to the party?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

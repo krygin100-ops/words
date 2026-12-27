@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это Том разбил окно.",
+     "en": "It was Tom who broke the window."
+    },
+    {
+     "ru": "Меня беспокоит именно цена.",
+     "en": "It's the price that worries me."
+    },
+    {
+     "ru": "Мы познакомились именно в Париже.",
+     "en": "It was in Paris that we met."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "Луч выхватил одного из всех.",
+    "anchor": {
+     "en": "It was Tom who did it.",
+     "ru": "Это сделал Том."
+    }
+   }
   },
   {
    "id": "adv098b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что мне нужно — так это отпуск.",
+     "en": "What I need is a holiday."
+    },
+    {
+     "ru": "То, что она сказала, — правда.",
+     "en": "What she said was true."
+    },
+    {
+     "ru": "Больше всего мне в нём нравится вид.",
+     "en": "What I love about it is the view."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "Сначала темнота, потом луч на главном.",
+    "anchor": {
+     "en": "What I need is sleep.",
+     "ru": "Что мне нужно, так это сон."
+    }
+   }
   },
   {
    "id": "adv098c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всё, чего я хочу, — поспать.",
+     "en": "All I want is some sleep."
+    },
+    {
+     "ru": "Проблема в том, что у нас нет денег.",
+     "en": "The problem is, we have no money."
+    },
+    {
+     "ru": "Я позвонил, чтобы извиниться.",
+     "en": "The reason I called is to say sorry."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv098d",
@@ -101,7 +164,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это не я взял твою машину. (это был кто-то другой)",
+     "en": "I didn't take your car."
+    },
+    {
+     "ru": "Я взял не твою машину. (взял чужую)",
+     "en": "I didn't take your car."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv098e",
@@ -125,7 +199,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я правда тебя люблю.",
+     "en": "I do love you."
+    },
+    {
+     "ru": "Он действительно это сказал!",
+     "en": "He did say that!"
+    },
+    {
+     "ru": "Проходите, пожалуйста.",
+     "en": "Do come in."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv098f",
@@ -149,7 +238,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я купил машину. Машина была дешёвой.",
+     "en": "I bought a car. The car was cheap."
+    },
+    {
+     "ru": "Мы жили в отеле. Его держала одна семья.",
+     "en": "We stayed at a hotel. It was run by a family."
+    },
+    {
+     "ru": "Нашим гидом была Анна. Она родилась в Риме.",
+     "en": "Our guide was Anna. She was born in Rome."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv098g",
@@ -173,7 +277,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это та самая книга, которую я искал!",
+     "en": "That's the very book I was looking for!"
+    },
+    {
+     "ru": "Сам город маленький.",
+     "en": "The town itself is small."
+    },
+    {
+     "ru": "Она сделала это сама.",
+     "en": "She did it herself."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv017a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv017a.png",
+   "prompts": [
+    {
+     "ru": "Результаты, возможно, будут готовы в понедельник.",
+     "en": "The results may be ready on Monday."
+    },
+    {
+     "ru": "Может, это и неплохая мысль.",
+     "en": "It might be a good idea."
+    },
+    {
+     "ru": "Возможно, в этом причина.",
+     "en": "That could be the reason."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv017b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вполне возможно, она права.",
+     "en": "She may well be right."
+    },
+    {
+     "ru": "Днём вполне может пойти дождь.",
+     "en": "It could well rain this afternoon."
+    },
+    {
+     "ru": "Они вполне могут отказать.",
+     "en": "They might well say no."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv017c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Может, это ошибка?",
+     "en": "Could it be a mistake?"
+    },
+    {
+     "ru": "Думаешь, она, может, заболела?",
+     "en": "Do you think she might be ill?"
+    },
+    {
+     "ru": "Вероятен ли дождь?",
+     "en": "Is it likely to rain?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv017d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пусть он и богат, но не счастлив.",
+     "en": "He may be rich, but he's not happy."
+    },
+    {
+     "ru": "Может, это и дорого, но оно того стоит.",
+     "en": "It may be expensive, but it's worth it."
+    },
+    {
+     "ru": "Ты можешь не соглашаться, но я прав.",
+     "en": "You may not agree, but I'm right."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv017e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Разрешите войти?",
+     "en": "May I come in?"
+    },
+    {
+     "ru": "Можете идти.",
+     "en": "You may leave now."
+    },
+    {
+     "ru": "Чем могу помочь?",
+     "en": "May I help you?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv017f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возможно, он спал, когда ты звонил.",
+     "en": "He might have been sleeping when you called."
+    },
+    {
+     "ru": "Может, она шутила.",
+     "en": "She may have been joking."
+    },
+    {
+     "ru": "Возможно, они ждали несколько часов.",
+     "en": "They might have been waiting for hours."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе стоит сходить к врачу.",
+     "en": "You should see a doctor."
+    },
+    {
+     "ru": "Тебе не стоит есть столько сахара.",
+     "en": "You shouldn't eat so much sugar."
+    },
+    {
+     "ru": "Что мне надеть?",
+     "en": "What should I wear?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/compass.png",
+    "name": "Компас",
+    "idea": "куда правильно идти: совет",
+    "text": "Стрелка показывает, как лучше.",
+    "anchor": {
+     "en": "You should see a doctor.",
+     "ru": "Тебе стоит сходить к врачу."
+    }
+   }
   },
   {
    "id": "gu033b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Думаю, тебе стоит извиниться.",
+     "en": "I think you should apologise."
+    },
+    {
+     "ru": "Не думаю, что тебе стоит идти.",
+     "en": "I don't think you should go."
+    },
+    {
+     "ru": "Как думаешь, мне ей позвонить?",
+     "en": "Do you think I should call her?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu033c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033c.png",
+   "prompts": [
+    {
+     "ru": "Она вышла час назад, так что скоро должна быть здесь.",
+     "en": "She left an hour ago, so she should be here soon."
+    },
+    {
+     "ru": "Тест не должен быть слишком сложным.",
+     "en": "The test shouldn't be too hard."
+    },
+    {
+     "ru": "Игра обещает быть хорошей.",
+     "en": "It should be a good game."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu033d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu033d.png",
+   "prompts": [
+    {
+     "ru": "Надо было тебя послушать.",
+     "en": "I should have listened to you."
+    },
+    {
+     "ru": "Не надо было этого говорить.",
+     "en": "You shouldn't have said that."
+    },
+    {
+     "ru": "Надо было выйти раньше.",
+     "en": "We should have left earlier."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Стою на перроне: надо было выйти раньше.",
+    "anchor": {
+     "en": "I should have left earlier.",
+     "ru": "Надо было выйти раньше."
+    }
+   }
   },
   {
    "id": "gu033e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе следует ей сказать.",
+     "en": "You ought to tell her."
+    },
+    {
+     "ru": "Нам пора.",
+     "en": "We ought to be going."
+    },
+    {
+     "ru": "Ему следовало быть умнее.",
+     "en": "He ought to have known better."
+    }
+   ],
+   "memory": null
   }
  ]
 }

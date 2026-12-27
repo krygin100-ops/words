@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Отель был дешёвым. К тому же близко.",
+     "en": "The hotel was cheap. In addition, it was close."
+    },
+    {
+     "ru": "Мне не нравится. Кроме того, слишком дорого.",
+     "en": "I don't like it. Besides, it's too expensive."
+    },
+    {
+     "ru": "Более того, это бесплатно.",
+     "en": "What's more, it's free."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv087b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сначала смешай муку и яйца. Потом добавь молоко.",
+     "en": "First, mix the flour and eggs. Then add milk."
+    },
+    {
+     "ru": "После этого мы пошли домой.",
+     "en": "After that, we went home."
+    },
+    {
+     "ru": "Наконец пришёл автобус.",
+     "en": "Finally, the bus came."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv087c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он не придёт. Иначе говоря, мы сами по себе.",
+     "en": "He's not coming. In other words, we're on our own."
+    },
+    {
+     "ru": "Некоторые фрукты, например яблоки, хорошо хранятся.",
+     "en": "Some fruit, for example apples, keep well."
+    },
+    {
+     "ru": "Короче, это была катастрофа.",
+     "en": "In short, it was a disaster."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv087d",
@@ -101,7 +146,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Шёл дождь. Однако мы вышли.",
+     "en": "It rained. However, we went out."
+    }
+   ],
+   "memory": null
   }
  ]
 }

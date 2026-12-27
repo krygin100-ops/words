@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001a.png",
+   "prompts": [
+    {
+     "ru": "Тише, ребёнок спит.",
+     "en": "Be quiet, the baby is sleeping."
+    },
+    {
+     "ru": "Не могу сейчас говорить, я за рулём.",
+     "en": "I can't talk now — I'm driving."
+    },
+    {
+     "ru": "Смотри! Идёт снег.",
+     "en": "Look! It's snowing."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Включи камеру: что в кадре прямо сейчас, то и -ing.",
+    "anchor": {
+     "en": "Shh! The baby is sleeping.",
+     "ru": "Тсс! Малыш спит."
+    }
+   }
   },
   {
    "id": "gu001b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "Даже если сейчас ты не читаешь, а пьёшь чай, всё равно I'm reading a book.",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001b.png",
+   "prompts": [
+    {
+     "ru": "На этой неделе я читаю отличную книгу.",
+     "en": "I'm reading a great book this week."
+    },
+    {
+     "ru": "Сейчас она работает из дома.",
+     "en": "She's working from home these days."
+    },
+    {
+     "ru": "Мы ищем новую квартиру.",
+     "en": "We're looking for a new flat."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Съёмки идут весь месяц, даже если сейчас перерыв.",
+    "anchor": {
+     "en": "I'm reading a great book.",
+     "ru": "Читаю отличную книгу."
+    }
+   }
   },
   {
    "id": "gu001c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu001c.png",
+   "prompts": [
+    {
+     "ru": "Твой английский становится лучше.",
+     "en": "Your English is getting better."
+    },
+    {
+     "ru": "Цены снова растут.",
+     "en": "Prices are rising again."
+    },
+    {
+     "ru": "Дни становятся короче.",
+     "en": "The days are getting shorter."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Камера снимает, как картинка меняется на глазах.",
+    "anchor": {
+     "en": "It's getting dark.",
+     "ru": "Темнеет."
+    }
+   }
   },
   {
    "id": "gu001d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она меня не слушает.",
+     "en": "She isn't listening to me."
+    },
+    {
+     "ru": "Ты кого-то ждёшь?",
+     "en": "Are you waiting for someone?"
+    },
+    {
+     "ru": "Что ты делаешь?",
+     "en": "What are you doing?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu001e",
@@ -121,7 +208,18 @@
     }
    ],
    "note": "В утвердительном кратком ответе не сокращаем: Yes, I am (не Yes, I'm).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты идёшь? — Да.",
+     "en": "Are you coming? — Yes, I am."
+    },
+    {
+     "ru": "Дождь идёт? — Нет.",
+     "en": "Is it raining? — No, it isn't."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu001f",
@@ -145,7 +243,22 @@
     }
    ],
    "note": "Не удваиваем, если ударение не на последний слог: visit → visiting, open → opening. -ee остаётся: see → seeing.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она пишет письмо.",
+     "en": "She's writing an email."
+    },
+    {
+     "ru": "Почему ты бежишь?",
+     "en": "Why are you running?"
+    },
+    {
+     "ru": "Он нам врёт.",
+     "en": "He's lying to us."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я прочитал это в журнале.",
+     "en": "I read it in a magazine."
+    },
+    {
+     "ru": "Кто играет в фильме?",
+     "en": "Who's in the film?"
+    },
+    {
+     "ru": "В твоём письме ошибка.",
+     "en": "There's a mistake in your email."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu127b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел это по телевизору.",
+     "en": "I saw it on TV."
+    },
+    {
+     "ru": "Она разговаривает по телефону.",
+     "en": "She's on the phone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu127c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она вышла замуж в 25 лет.",
+     "en": "She got married at 25."
+    },
+    {
+     "ru": "Мы ехали со скоростью 70 миль в час.",
+     "en": "We were driving at 70 mph."
+    },
+    {
+     "ru": "Они продали это в убыток.",
+     "en": "They sold it at a loss."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu127d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина в синей куртке.",
+     "en": "The man in the blue jacket."
+    },
+    {
+     "ru": "Скажи по-английски.",
+     "en": "Say it in English."
+    },
+    {
+     "ru": "Можно заплатить наличными?",
+     "en": "Can I pay in cash?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu127e",
@@ -125,7 +181,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она в отпуске в Испании.",
+     "en": "She's on holiday in Spain."
+    },
+    {
+     "ru": "Он сделал это нарочно.",
+     "en": "He did it on purpose."
+    },
+    {
+     "ru": "Мы пришли пешком.",
+     "en": "We came on foot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu127f",
@@ -149,7 +220,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы шли домой под дождём.",
+     "en": "We walked home in the rain."
+    },
+    {
+     "ru": "Давай сядем в тени.",
+     "en": "Let's sit in the shade."
+    },
+    {
+     "ru": "Я не могу читать в темноте.",
+     "en": "I can't read in the dark."
+    }
+   ],
+   "memory": null
   }
  ]
 }

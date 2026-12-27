@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пришли все, даже Том.",
+     "en": "Everyone came, even Tom."
+    },
+    {
+     "ru": "Она даже не поздоровалась.",
+     "en": "She didn't even say hello."
+    },
+    {
+     "ru": "Даже у моей бабушки смартфон.",
+     "en": "Even my grandma has a smartphone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu112b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня ещё жарче.",
+     "en": "Today is even hotter."
+    },
+    {
+     "ru": "Это даже лучше, чем я ожидал.",
+     "en": "It's even better than I expected."
+    },
+    {
+     "ru": "Второй фильм был ещё хуже.",
+     "en": "The second film was even worse."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu112c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я пойду, даже если пойдёт дождь.",
+     "en": "I'll go even if it rains."
+    },
+    {
+     "ru": "Хотя я устал, я закончил.",
+     "en": "Even though I was tired, I finished."
+    },
+    {
+     "ru": "Было дорого. И всё же я купил.",
+     "en": "It was expensive. Even so, I bought it."
+    }
+   ],
+   "memory": null
   }
  ]
 }

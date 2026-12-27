@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не хотел тебя расстроить.",
+     "en": "I didn't mean to upset you."
+    },
+    {
+     "ru": "Согласиться на работу — значит переехать в Техас.",
+     "en": "Taking the job means moving to Texas."
+    },
+    {
+     "ru": "Я собирался позвонить, но забыл.",
+     "en": "I meant to call, but I forgot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv030b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Здесь положено разуваться.",
+     "en": "You're supposed to take your shoes off here."
+    },
+    {
+     "ru": "Это должно было быть сюрпризом.",
+     "en": "This was meant to be a surprise."
+    },
+    {
+     "ru": "Для чего эта кнопка?",
+     "en": "What's this button supposed to do?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv030c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я собираюсь выехать на рассвете.",
+     "en": "I propose to leave at dawn."
+    },
+    {
+     "ru": "Предлагаю выехать на рассвете.",
+     "en": "I propose leaving at dawn."
+    },
+    {
+     "ru": "Что вы собираетесь делать?",
+     "en": "What do you propose to do?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

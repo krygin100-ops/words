@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В субботу мне приходится работать.",
+     "en": "I have to work on Saturday."
+    },
+    {
+     "ru": "Тебе нужно носить форму?",
+     "en": "Do you have to wear a uniform?"
+    },
+    {
+     "ru": "Ей приходится вставать в пять.",
+     "en": "She has to get up at five."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/weight.png",
+    "name": "Гиря",
+    "idea": "давит: придётся сделать",
+    "text": "Гирю повесили снаружи: работа, закон, обстоятельства.",
+    "anchor": {
+     "en": "I have to work on Saturday.",
+     "ru": "Мне придётся работать в субботу."
+    }
+   }
   },
   {
    "id": "gu031b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надо позвонить маме — у неё день рождения.",
+     "en": "I must call my mum — it's her birthday."
+    },
+    {
+     "ru": "Ты обязан посмотреть этот фильм!",
+     "en": "You must see this film!"
+    },
+    {
+     "ru": "Пассажиры должны пристегнуться.",
+     "en": "Passengers must wear seat belts."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/weight.png",
+    "name": "Гиря",
+    "idea": "давит: придётся сделать",
+    "text": "Гирю повесил себе сам.",
+    "anchor": {
+     "en": "I must call my mum.",
+     "ru": "Надо позвонить маме."
+    }
+   }
   },
   {
    "id": "gu031c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": "Ошибка: I musted / I will must. Правильно: I had to / I will have to.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне пришлось ждать два часа.",
+     "en": "I had to wait two hours."
+    },
+    {
+     "ru": "Тебе придётся заплатить наличными.",
+     "en": "You'll have to pay in cash."
+    },
+    {
+     "ru": "Мне пришлось отменить поездку.",
+     "en": "I've had to cancel the trip."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu031d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне пора идти.",
+     "en": "I have to go now."
+    },
+    {
+     "ru": "Мне надо закончить это сегодня.",
+     "en": "I've got to finish this tonight."
+    },
+    {
+     "ru": "Ты должен это увидеть!",
+     "en": "You gotta see this!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

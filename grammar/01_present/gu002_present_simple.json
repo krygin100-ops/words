@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002a.png",
+   "prompts": [
+    {
+     "ru": "Вода кипит при 100 градусах.",
+     "en": "Water boils at 100 degrees."
+    },
+    {
+     "ru": "Кошки не любят воду.",
+     "en": "Cats don't like water."
+    },
+    {
+     "ru": "Солнце встаёт на востоке.",
+     "en": "The sun rises in the east."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/loop.png",
+    "name": "Круг",
+    "idea": "повторяется снова и снова",
+    "text": "Солнце ходит по кругу: так всегда.",
+    "anchor": {
+     "en": "The sun rises in the east.",
+     "ru": "Солнце встаёт на востоке."
+    }
+   }
   },
   {
    "id": "gu002b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu002b.png",
+   "prompts": [
+    {
+     "ru": "Я хожу в зал два раза в неделю.",
+     "en": "I go to the gym twice a week."
+    },
+    {
+     "ru": "Он обычно встаёт в семь.",
+     "en": "He usually gets up at seven."
+    },
+    {
+     "ru": "Мы часто ужинаем в кафе по пятницам.",
+     "en": "We often eat out on Fridays."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/loop.png",
+    "name": "Круг",
+    "idea": "повторяется снова и снова",
+    "text": "Одно и то же по кругу, каждый день.",
+    "anchor": {
+     "en": "I get up at seven.",
+     "ru": "Я встаю в семь."
+    }
+   }
   },
   {
    "id": "gu002c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": "Гласная + y — просто -s: play → plays, buy → buys.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она смотрит много фильмов.",
+     "en": "She watches a lot of films."
+    },
+    {
+     "ru": "Папа сам всё чинит.",
+     "en": "My dad fixes everything himself."
+    },
+    {
+     "ru": "Малыш плачет по ночам.",
+     "en": "The baby cries at night."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu002d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": "Ошибка: Does he likes…? / He doesn't likes… Правильно: Does he like…? He doesn't like…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он не ест мясо.",
+     "en": "He doesn't eat meat."
+    },
+    {
+     "ru": "Она говорит по-французски?",
+     "en": "Does she speak French?"
+    },
+    {
+     "ru": "Где ты живёшь?",
+     "en": "Where do you live?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu002e",
@@ -121,7 +199,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты любишь кофе? — Да.",
+     "en": "Do you like coffee? — Yes, I do."
+    },
+    {
+     "ru": "Это работает? — Нет.",
+     "en": "Does it work? — No, it doesn't."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu002f",
@@ -145,7 +234,22 @@
     }
    ],
    "note": "never уже отрицание: I never drink coffee (не I don't never…).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я всегда забываю его имя.",
+     "en": "I always forget his name."
+    },
+    {
+     "ru": "Она никогда не опаздывает.",
+     "en": "She's never late."
+    },
+    {
+     "ru": "Иногда мы ходим на работу пешком.",
+     "en": "Sometimes we walk to work."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu002g",
@@ -169,7 +273,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как часто ты видишься с родителями?",
+     "en": "How often do you see your parents?"
+    },
+    {
+     "ru": "Я звоню ей каждый вечер.",
+     "en": "I call her every evening."
+    },
+    {
+     "ru": "Мы ездим кататься на лыжах раз в год.",
+     "en": "We go skiing once a year."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu002h",
@@ -193,7 +312,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Обещаю, что позвоню тебе вечером.",
+     "en": "I promise I'll call you tonight."
+    },
+    {
+     "ru": "Предлагаю взять такси.",
+     "en": "I suggest we take a taxi."
+    },
+    {
+     "ru": "Прошу прощения за задержку.",
+     "en": "I apologise for the delay."
+    }
+   ],
+   "memory": null
   }
  ]
 }

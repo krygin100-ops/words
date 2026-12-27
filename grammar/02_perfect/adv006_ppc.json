@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вы опять дрались, да?",
+     "en": "You've been fighting again, haven't you?"
+    },
+    {
+     "ru": "Кто-то пользовался моим компьютером.",
+     "en": "Somebody's been using my computer."
+    },
+    {
+     "ru": "Ты ел мой шоколад?",
+     "en": "Have you been eating my chocolate?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv006b",
@@ -53,7 +68,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она преподаёт здесь с 2010 года.",
+     "en": "She's been teaching here since 2010."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv006c",
@@ -77,7 +99,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я весь день ей звоню.",
+     "en": "I've been calling her all day."
+    },
+    {
+     "ru": "Я позвонил ей пять раз.",
+     "en": "I've called her five times."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv006d",
@@ -101,7 +134,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv006d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv006d.png",
+   "prompts": [
+    {
+     "ru": "Кто-то пять минут стучит в дверь.",
+     "en": "Someone's been knocking at the door for five minutes."
+    },
+    {
+     "ru": "Он кашлял всю ночь.",
+     "en": "He's been coughing all night."
+    },
+    {
+     "ru": "Собака лает с утра.",
+     "en": "The dog's been barking since morning."
+    }
+   ],
+   "memory": null
   }
  ]
 }

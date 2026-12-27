@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я езжу на работу на автобусе.",
+     "en": "I go to work by bus."
+    },
+    {
+     "ru": "Пришли по электронной почте.",
+     "en": "Send it by email."
+    },
+    {
+     "ru": "Можно оплатить картой?",
+     "en": "Can I pay by card?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu128b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это песня Тейлор Свифт.",
+     "en": "It's a song by Taylor Swift."
+    },
+    {
+     "ru": "Картина Моне.",
+     "en": "A painting by Monet."
+    },
+    {
+     "ru": "Окно разбили мячом.",
+     "en": "The window was broken by a ball."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu128c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сядь рядом со мной.",
+     "en": "Come and sit by me."
+    },
+    {
+     "ru": "У нас дом у моря.",
+     "en": "We have a house by the sea."
+    },
+    {
+     "ru": "Она стояла у окна.",
+     "en": "She was standing by the window."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu128d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Цены выросли на 10%.",
+     "en": "Prices went up by 10%."
+    },
+    {
+     "ru": "Мы выиграли с разницей в два гола.",
+     "en": "We won by two goals."
+    },
+    {
+     "ru": "Я опоздал на автобус на минуту.",
+     "en": "I missed the bus by a minute."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu128e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я взял твою ручку по ошибке.",
+     "en": "I took your pen by mistake."
+    },
+    {
+     "ru": "Мы встретились случайно.",
+     "en": "We met by chance."
+    },
+    {
+     "ru": "Выучи наизусть.",
+     "en": "Learn it by heart."
+    }
+   ],
+   "memory": null
   }
  ]
 }

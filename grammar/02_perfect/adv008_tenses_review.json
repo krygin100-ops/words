@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv008a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv008a.png",
+   "prompts": [
+    {
+     "ru": "Шёл дождь. Я ждал автобус. Первый я пропустил.",
+     "en": "It was raining. I was waiting for the bus. I had missed the first one."
+    },
+    {
+     "ru": "Мы сидели в кафе, когда вошёл Марк. Он только что вернулся из Азии.",
+     "en": "We were sitting in the café when Mark walked in. He had just come back from Asia."
+    },
+    {
+     "ru": "Она улыбалась. Наконец-то она получила эту работу.",
+     "en": "She was smiling. She had finally got the job."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv008b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могли бы вы мне помочь?",
+     "en": "I was wondering if you could help me."
+    },
+    {
+     "ru": "Я надеялся, что мы сможем поговорить.",
+     "en": "I was hoping we could talk."
+    },
+    {
+     "ru": "Я тут подумал: может, закажем пиццу?",
+     "en": "I was thinking we could order pizza."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv008c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Брат вечно брал мои вещи.",
+     "en": "My brother was always taking my things."
+    },
+    {
+     "ru": "Она вечно на что-то жаловалась.",
+     "en": "She was always complaining about something."
+    },
+    {
+     "ru": "Соседи вечно ругались.",
+     "en": "The neighbours were always arguing."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv008d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я собирался уйти в пять, но начальник меня задержал.",
+     "en": "I was leaving at five, but my boss stopped me."
+    },
+    {
+     "ru": "У нас должна была быть вечеринка, но мы её отменили.",
+     "en": "We were having a party, but we cancelled it."
+    },
+    {
+     "ru": "Она должна была лететь в Рим, но рейс отменили.",
+     "en": "She was flying to Rome, but the flight was cancelled."
+    }
+   ],
+   "memory": null
   }
  ]
 }

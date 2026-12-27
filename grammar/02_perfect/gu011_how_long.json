@@ -29,7 +29,31 @@
     }
    ],
    "note": "Ошибка: I'm here for two hours / I know her for years.",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu011a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu011a.png",
+   "prompts": [
+    {
+     "ru": "Я здесь уже два часа.",
+     "en": "I've been here for two hours."
+    },
+    {
+     "ru": "Сколько вы уже женаты?",
+     "en": "How long have you been married?"
+    },
+    {
+     "ru": "Мы болтаем целую вечность.",
+     "en": "We've been talking for ages."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "«Уже два часа» = секундомер, а не настоящее время.",
+    "anchor": {
+     "en": "I've been here for two hours.",
+     "ru": "Я здесь уже два часа."
+    }
+   }
   },
   {
    "id": "gu011b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сколько вы уже знакомы?",
+     "en": "How long have you known each other?"
+    },
+    {
+     "ru": "Сколько у тебя этот кашель?",
+     "en": "How long have you had this cough?"
+    },
+    {
+     "ru": "Эта куртка у меня со школы.",
+     "en": "I've had this jacket since school."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "Знакомство тикает годами, но без -ing.",
+    "anchor": {
+     "en": "I've known her for years.",
+     "ru": "Я знаю её много лет."
+    }
+   }
   },
   {
    "id": "gu011c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сто лет его не видел.",
+     "en": "I haven't seen him for ages."
+    },
+    {
+     "ru": "Она не звонила с понедельника.",
+     "en": "She hasn't called since Monday."
+    },
+    {
+     "ru": "У нас два года не было отпуска.",
+     "en": "We haven't had a holiday for two years."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu011d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сколько ты живёшь в Москве?",
+     "en": "How long have you lived in Moscow?"
+    },
+    {
+     "ru": "Сколько ты прожил в Москве (раньше)?",
+     "en": "How long did you live in Moscow?"
+    },
+    {
+     "ru": "Я проработал там три года, потом ушёл.",
+     "en": "I worked there for three years, then left."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Магазин на Мейн-стрит.",
+     "en": "The shop is on Main Street."
+    },
+    {
+     "ru": "Встретимся в Центральном парке.",
+     "en": "Let's meet in Central Park."
+    },
+    {
+     "ru": "Мы приземлились в Хитроу.",
+     "en": "We landed at Heathrow."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu078b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы остановились в «Рице».",
+     "en": "We stayed at the Ritz."
+    },
+    {
+     "ru": "Ты был в Метрополитен-музее?",
+     "en": "Have you been to the Met?"
+    },
+    {
+     "ru": "Эйфелева башня огромная.",
+     "en": "The Eiffel Tower is huge."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu078c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она училась в Мичиганском университете.",
+     "en": "She studied at the University of Michigan."
+    },
+    {
+     "ru": "Лондонский Тауэр очень старый.",
+     "en": "The Tower of London is old."
+    },
+    {
+     "ru": "Мы посетили статую Свободы.",
+     "en": "We visited the Statue of Liberty."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu078d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она работает в Google.",
+     "en": "She works for Google."
+    },
+    {
+     "ru": "Пообедаем в «Макдоналдсе».",
+     "en": "Let's grab lunch at McDonald's."
+    },
+    {
+     "ru": "Я купил это в «Таргете».",
+     "en": "I bought it at Target."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu078e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я прочитал это в «Вашингтон пост».",
+     "en": "I read it in the Washington Post."
+    },
+    {
+     "ru": "Она работает в ООН.",
+     "en": "She works for the United Nations."
+    },
+    {
+     "ru": "Расследование ведёт ФБР.",
+     "en": "The FBI is investigating."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "К счастью, никто не пострадал.",
+     "en": "Luckily, nobody was hurt."
+    },
+    {
+     "ru": "Она часто работает допоздна.",
+     "en": "She often works late."
+    },
+    {
+     "ru": "Он сделал это аккуратно.",
+     "en": "He did it carefully."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv074b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она быстро вышла из комнаты.",
+     "en": "She quickly left the room."
+    },
+    {
+     "ru": "Он медленно открыл дверь.",
+     "en": "He slowly opened the door."
+    },
+    {
+     "ru": "Я совсем забыл.",
+     "en": "I completely forgot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv074c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вчера вечером на концерте она прекрасно пела.",
+     "en": "She sang beautifully at the concert last night."
+    },
+    {
+     "ru": "Мы весь день усердно работали в офисе.",
+     "en": "We worked hard in the office all day."
+    },
+    {
+     "ru": "Он терпеливо ждал снаружи целый час.",
+     "en": "He waited patiently outside for an hour."
+    }
+   ],
+   "memory": null
   }
  ]
 }

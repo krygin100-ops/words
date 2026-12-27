@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы пообедали в саду.",
+     "en": "We had lunch in the garden."
+    },
+    {
+     "ru": "Я оставил ключи наверху.",
+     "en": "I left my keys upstairs."
+    },
+    {
+     "ru": "Она работает за границей.",
+     "en": "She works abroad."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv076b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В углу стояло старое пианино.",
+     "en": "In the corner stood an old piano."
+    },
+    {
+     "ru": "На столе лежала записка.",
+     "en": "On the table was a note."
+    },
+    {
+     "ru": "Вот и автобус.",
+     "en": "Here comes the bus."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv076c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Увидимся завтра.",
+     "en": "I'll see you tomorrow."
+    },
+    {
+     "ru": "Завтра я лечу в Денвер.",
+     "en": "Tomorrow I'm flying to Denver."
+    },
+    {
+     "ru": "Мы переехали сюда в прошлом году.",
+     "en": "We moved here last year."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv076d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вчера она шла на вокзал под дождём.",
+     "en": "She walked to the station in the rain yesterday."
+    },
+    {
+     "ru": "После вечеринки мы поехали домой.",
+     "en": "We drove home after the party."
+    },
+    {
+     "ru": "Он взбежал по лестнице.",
+     "en": "He ran up the stairs."
+    }
+   ],
+   "memory": null
   }
  ]
 }

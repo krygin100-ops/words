@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015a.png",
+   "prompts": [
+    {
+     "ru": "Когда я пришёл на вокзал, поезд уже ушёл.",
+     "en": "When I got to the station, the train had left."
+    },
+    {
+     "ru": "Она сказала, что видела этот фильм.",
+     "en": "She told me she had seen the film."
+    },
+    {
+     "ru": "Я его не узнал — он сильно изменился.",
+     "en": "I didn't recognise him — he had changed a lot."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "Мы уже в прошлом и мотаем ещё назад.",
+    "anchor": {
+     "en": "The train had left.",
+     "ru": "Поезд уже ушёл."
+    }
+   }
   },
   {
    "id": "gu015b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они уже поели.",
+     "en": "They'd already eaten."
+    },
+    {
+     "ru": "Я раньше с ней не встречался.",
+     "en": "I hadn't met her before."
+    },
+    {
+     "ru": "Ты когда-нибудь видел что-то подобное?",
+     "en": "Had you ever seen anything like that?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu015c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu015c.png",
+   "prompts": [
+    {
+     "ru": "Когда я пришёл, началась вечеринка.",
+     "en": "When I arrived, the party started."
+    },
+    {
+     "ru": "Когда я пришёл, вечеринка уже началась.",
+     "en": "When I arrived, the party had started."
+    },
+    {
+     "ru": "Когда мы пришли домой, кто-то уже разбил окно.",
+     "en": "When we got home, someone had broken the window."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "had — вечеринка началась раньше моего прихода.",
+    "anchor": {
+     "en": "When I came, the party had started.",
+     "ru": "Когда я пришёл, вечеринка уже началась."
+    }
+   }
   },
   {
    "id": "gu015d",
@@ -101,7 +164,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я никогда раньше не летал. Нервничаю.",
+     "en": "I've never flown before. I'm nervous."
+    },
+    {
+     "ru": "Я никогда раньше не летал, поэтому нервничал.",
+     "en": "I'd never flown before, so I was nervous."
+    },
+    {
+     "ru": "Я впервые ехал ночью.",
+     "en": "It was the first time I'd driven at night."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "Тот же опыт, только перемотанный в прошлое.",
+    "anchor": {
+     "en": "I'd never flown before.",
+     "ru": "Я никогда раньше не летал."
+    }
+   }
   },
   {
    "id": "gu015e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Закончив работу, она пошла домой.",
+     "en": "After she finished work, she went home."
+    },
+    {
+     "ru": "Я позвонил ему перед уходом.",
+     "en": "I called him before I left."
+    },
+    {
+     "ru": "Он открыл письмо и прочитал его.",
+     "en": "He opened the letter and read it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu015f",
@@ -149,7 +251,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда мы приехали, магазин уже закрылся.",
+     "en": "By the time we arrived, the shop had closed."
+    },
+    {
+     "ru": "Пока я нашёл ключи, все уже ушли.",
+     "en": "By the time I found my keys, everyone had gone."
+    },
+    {
+     "ru": "К двадцати годам она пожила в пяти странах.",
+     "en": "By the time she was 20, she had lived in five countries."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "Пока я дошёл, всё уже случилось.",
+    "anchor": {
+     "en": "By the time I arrived, everyone had gone.",
+     "ru": "Когда я пришёл, все уже ушли."
+    }
+   }
   }
  ]
 }

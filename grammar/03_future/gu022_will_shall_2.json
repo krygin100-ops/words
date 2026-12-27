@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu022a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu022a.png",
+   "prompts": [
+    {
+     "ru": "Думаю, вечеринка будет классной.",
+     "en": "I think it'll be a great party."
+    },
+    {
+     "ru": "Тебе понравится это место.",
+     "en": "You'll love this place."
+    },
+    {
+     "ru": "Уверен, она сдаст экзамен.",
+     "en": "I'm sure she'll pass the exam."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu022b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не думаю, что он придёт.",
+     "en": "I don't think he'll come."
+    },
+    {
+     "ru": "Не думаю, что пойдёт дождь.",
+     "en": "I don't think it'll rain."
+    },
+    {
+     "ru": "Не думаю, что тебе понадобится пальто.",
+     "en": "I don't think you'll need a coat."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu022c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В следующем году мне будет тридцать.",
+     "en": "I'll be thirty next year."
+    },
+    {
+     "ru": "Солнце сядет в 8:40.",
+     "en": "The sun will set at 8:40."
+    },
+    {
+     "ru": "Скоро стемнеет.",
+     "en": "It'll be dark soon."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu022d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он, наверное, опоздает.",
+     "en": "He'll probably be late."
+    },
+    {
+     "ru": "Она, скорее всего, не позвонит.",
+     "en": "She probably won't call."
+    },
+    {
+     "ru": "В интернете, наверное, будет дешевле.",
+     "en": "It'll probably be cheaper online."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu022e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сегодня задержусь.",
+     "en": "I shall be late tonight."
+    },
+    {
+     "ru": "Посмотрим.",
+     "en": "We shall see."
+    },
+    {
+     "ru": "Позвоню тебе завтра. (обычно в США)",
+     "en": "I'll call you tomorrow."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu022f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не звони ей сейчас — она, наверное, на работе.",
+     "en": "Don't call her now — she'll be at work."
+    },
+    {
+     "ru": "Это, наверное, разносчик пиццы.",
+     "en": "That'll be the pizza guy."
+    },
+    {
+     "ru": "Ты, наверное, проголодался после поездки.",
+     "en": "You'll be hungry after the trip."
+    }
+   ],
+   "memory": null
   }
  ]
 }

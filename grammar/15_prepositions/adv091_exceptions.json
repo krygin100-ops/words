@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пришли все, кроме Тома.",
+     "en": "Everyone came except (for) Tom."
+    },
+    {
+     "ru": "Магазин работает каждый день, кроме воскресенья.",
+     "en": "The shop is open every day except on Sunday."
+    },
+    {
+     "ru": "Остаётся только ждать.",
+     "en": "There's nothing to do except wait."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv091b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кроме Тома, пришли все.",
+     "en": "Apart from Tom, everyone came."
+    },
+    {
+     "ru": "Помимо тенниса она играет в гольф.",
+     "en": "Apart from tennis, she plays golf."
+    },
+    {
+     "ru": "Кроме английского, он говорит по-испански.",
+     "en": "Besides English, he speaks Spanish."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv091c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы не твоя помощь, мы бы провалились.",
+     "en": "But for your help, we'd have failed."
+    },
+    {
+     "ru": "Если бы не дождь, день был бы идеальным.",
+     "en": "But for the rain, the day was perfect."
+    },
+    {
+     "ru": "Если не считать одной ошибки, тест хороший.",
+     "en": "Except for one mistake, the test was good."
+    }
+   ],
+   "memory": null
   }
  ]
 }

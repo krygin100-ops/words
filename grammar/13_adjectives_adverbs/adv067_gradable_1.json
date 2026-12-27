@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: very amazing, very exhausted.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Было очень хорошо.",
+     "en": "It was very good."
+    },
+    {
+     "ru": "Было потрясающе.",
+     "en": "It was absolutely amazing."
+    },
+    {
+     "ru": "Я совершенно вымотан.",
+     "en": "I'm absolutely exhausted."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv067b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На улице мороз!",
+     "en": "It's freezing outside!"
+    },
+    {
+     "ru": "Дом огромный.",
+     "en": "The house is huge."
+    },
+    {
+     "ru": "Еда была ужасной.",
+     "en": "The food was terrible."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv067c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это очень хорошо.",
+     "en": "It's really good."
+    },
+    {
+     "ru": "Это просто потрясающе.",
+     "en": "It's really amazing."
+    },
+    {
+     "ru": "Я очень устал.",
+     "en": "I'm really tired."
+    }
+   ],
+   "memory": null
   }
  ]
 }

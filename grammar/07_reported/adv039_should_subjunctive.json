@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Врач рекомендовал ей отдохнуть.",
+     "en": "The doctor recommended that she should rest."
+    },
+    {
+     "ru": "Предложили перенести встречу.",
+     "en": "They proposed that the meeting should be postponed."
+    },
+    {
+     "ru": "Он настоял, чтобы мы остались.",
+     "en": "He insisted that we should stay."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv039b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Правила требуют, чтобы каждый ученик носил форму.",
+     "en": "The rules require that every student wear a uniform."
+    },
+    {
+     "ru": "Она попросила, чтобы он присутствовал.",
+     "en": "She requested that he be present."
+    },
+    {
+     "ru": "Мы требуем, чтобы он извинился.",
+     "en": "We demand that he apologise."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv039c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нас попросили не курить.",
+     "en": "They asked that we not smoke."
+    },
+    {
+     "ru": "Важно, чтобы он не опоздал.",
+     "en": "It's important that he not be late."
+    },
+    {
+     "ru": "Предлагаю тебе ей не говорить.",
+     "en": "I suggest that you not tell her."
+    }
+   ],
+   "memory": null
   }
  ]
 }

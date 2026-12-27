@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008a.png",
+   "prompts": [
+    {
+     "ru": "Ты когда-нибудь был в Японии?",
+     "en": "Have you ever been to Japan?"
+    },
+    {
+     "ru": "Я пробовал суши, но мне не понравилось.",
+     "en": "I've tried sushi, but I didn't like it."
+    },
+    {
+     "ru": "Она встречала много знаменитостей.",
+     "en": "She's met a lot of famous people."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Мост длиной во всю жизнь: было ли такое хоть раз?",
+    "anchor": {
+     "en": "Have you ever been to Japan?",
+     "ru": "Ты когда-нибудь был в Японии?"
+    }
+   }
   },
   {
    "id": "gu008b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я никогда не видел снег.",
+     "en": "I've never seen snow."
+    },
+    {
+     "ru": "Она тебе когда-нибудь об этом рассказывала?",
+     "en": "Has she ever told you about it?"
+    },
+    {
+     "ru": "Мы никогда не были за границей.",
+     "en": "We've never been abroad."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Прошёл весь мост жизни и ни разу не встретил.",
+    "anchor": {
+     "en": "I've never seen snow.",
+     "ru": "Я никогда не видел снега."
+    }
+   }
   },
   {
    "id": "gu008c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu008c.png",
+   "prompts": [
+    {
+     "ru": "Сегодня я уже выпил три кофе.",
+     "en": "I've drunk three coffees today."
+    },
+    {
+     "ru": "На этой неделе дождь шёл каждый день.",
+     "en": "It's rained every day this week."
+    },
+    {
+     "ru": "Пока мы продали 200 билетов.",
+     "en": "We've sold 200 tickets so far."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "День не кончился, мост ещё не достроен.",
+    "anchor": {
+     "en": "I've had three coffees today.",
+     "ru": "Сегодня я выпил уже три кофе."
+    }
+   }
   },
   {
    "id": "gu008d",
@@ -101,7 +173,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это лучший фильм, который я когда-либо видел.",
+     "en": "It's the best film I've ever seen."
+    },
+    {
+     "ru": "Она самый добрый человек, которого я встречал.",
+     "en": "She's the kindest person I've ever met."
+    },
+    {
+     "ru": "Хуже кофе я не пил.",
+     "en": "That's the worst coffee I've ever had."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Оглядываюсь с моста на всю жизнь: лучше не было.",
+    "anchor": {
+     "en": "It's the best film I've ever seen.",
+     "ru": "Лучший фильм, что я видел."
+    }
+   }
   },
   {
    "id": "gu008e",
@@ -125,7 +221,31 @@
     }
    ],
    "note": "Ошибка: It's the first time I drive. Правильно: It's the first time I've driven.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я впервые веду машину.",
+     "en": "It's the first time I've driven a car."
+    },
+    {
+     "ru": "Ты опаздываешь уже второй раз за неделю.",
+     "en": "This is the second time you've been late this week."
+    },
+    {
+     "ru": "Ты здесь впервые?",
+     "en": "Is this the first time you've been here?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Первый шаг на мост.",
+    "anchor": {
+     "en": "It's the first time I've driven.",
+     "ru": "Я впервые за рулём."
+    }
+   }
   },
   {
    "id": "gu008f",
@@ -149,7 +269,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты видел Тома в последнее время?",
+     "en": "Have you seen Tom recently?"
+    },
+    {
+     "ru": "Последнее время я плохо сплю.",
+     "en": "I haven't been sleeping well lately."
+    },
+    {
+     "ru": "За последние несколько месяцев цены выросли.",
+     "en": "Prices have gone up in the last few months."
+    }
+   ],
+   "memory": null
   }
  ]
 }

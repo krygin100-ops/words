@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Продолжай, я слушаю.",
+     "en": "Go on, I'm listening."
+    },
+    {
+     "ru": "Продолжайте работать.",
+     "en": "Carry on working."
+    },
+    {
+     "ru": "Она всё говорила и говорила.",
+     "en": "She kept on talking."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu141b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что здесь происходит?",
+     "en": "What's going on here?"
+    },
+    {
+     "ru": "Происходит что-то странное.",
+     "en": "Something strange is going on."
+    },
+    {
+     "ru": "На работе много всего.",
+     "en": "There's a lot going on at work."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu141c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Игру отменили.",
+     "en": "The game was called off."
+    },
+    {
+     "ru": "Не откладывай на завтра.",
+     "en": "Don't put it off until tomorrow."
+    },
+    {
+     "ru": "Они перенесли свадьбу.",
+     "en": "They put off the wedding."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu141d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хватит выпендриваться!",
+     "en": "Stop showing off!"
+    },
+    {
+     "ru": "Мама меня отругала.",
+     "en": "My mom told me off."
+    },
+    {
+     "ru": "Мы выехали рано.",
+     "en": "We set off early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu141e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хорошо лажу с начальником.",
+     "en": "I get on well with my boss."
+    },
+    {
+     "ru": "Давайте продолжим совещание.",
+     "en": "Let's get on with the meeting."
+    },
+    {
+     "ru": "Как успехи?",
+     "en": "How are you getting on?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

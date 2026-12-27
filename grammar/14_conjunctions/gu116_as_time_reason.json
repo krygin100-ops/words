@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда я выходил, зазвонил телефон.",
+     "en": "As I was leaving, the phone rang."
+    },
+    {
+     "ru": "Открывая подарок, она улыбалась.",
+     "en": "She smiled as she opened the gift."
+    },
+    {
+     "ru": "Пока мы шли, мы разговаривали.",
+     "en": "As we walked, we talked."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu116b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С возрастом становишься мудрее.",
+     "en": "As you get older, you get wiser."
+    },
+    {
+     "ru": "Со временем она его забыла.",
+     "en": "As time went by, she forgot him."
+    },
+    {
+     "ru": "С каждым часом становилось жарче.",
+     "en": "As the day went on, it got hotter."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu116c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Так как я был голоден, я сделал бутерброд.",
+     "en": "As I was hungry, I made a sandwich."
+    },
+    {
+     "ru": "Раз уже поздно, пойдём домой.",
+     "en": "As it's late, let's go home."
+    },
+    {
+     "ru": "Мы взяли такси, так как шёл дождь.",
+     "en": "We took a taxi, as it was raining."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu116d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раз уж ты здесь, поможешь?",
+     "en": "Since you're here, can you help me?"
+    },
+    {
+     "ru": "Раз бесплатно, почему бы не сходить?",
+     "en": "Since it's free, why not go?"
+    },
+    {
+     "ru": "Мы остались дома, так как было холодно.",
+     "en": "We stayed in since it was cold."
+    }
+   ],
+   "memory": null
   }
  ]
 }

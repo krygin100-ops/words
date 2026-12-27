@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040a.png",
+   "prompts": [
+    {
+     "ru": "Если бы я знал, я бы тебе сказал.",
+     "en": "If I had known, I would have told you."
+    },
+    {
+     "ru": "Если бы мы вышли раньше, не опоздали бы на поезд.",
+     "en": "If we had left earlier, we wouldn't have missed the train."
+    },
+    {
+     "ru": "Она бы сдала, если бы занималась.",
+     "en": "She would have passed if she had studied."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Поезд ушёл: знал бы — сказал бы.",
+    "anchor": {
+     "en": "If I'd known, I would have told you.",
+     "ru": "Знал бы — сказал бы."
+    }
+   }
   },
   {
    "id": "gu040b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": "В If I'd known первое 'd — had. Ошибка: If I would have known.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы я знал, я бы пришёл.",
+     "en": "If I'd known, I'd have come."
+    },
+    {
+     "ru": "Если бы ты попросил, я бы помог.",
+     "en": "If you'd asked, I would've helped."
+    },
+    {
+     "ru": "Я бы так не сделал, если бы подумал.",
+     "en": "I wouldn't have done it if I'd thought about it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu040c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы у меня были деньги, я мог бы это купить.",
+     "en": "If I'd had the money, I could have bought it."
+    },
+    {
+     "ru": "Если бы ты позвонил, мы, может, и подождали бы.",
+     "en": "If you'd called, we might have waited."
+    },
+    {
+     "ru": "Мы могли бы выиграть, если бы играли лучше.",
+     "en": "We could have won if we'd played better."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu040d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040d.png",
+   "prompts": [
+    {
+     "ru": "Жаль, что я плохо учился.",
+     "en": "I wish I had studied harder."
+    },
+    {
+     "ru": "Жаль, что я это сказал.",
+     "en": "I wish I hadn't said that."
+    },
+    {
+     "ru": "Жаль, что ты не сказал мне раньше.",
+     "en": "I wish you had told me earlier."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Смотрю вслед поезду и жалею.",
+    "anchor": {
+     "en": "I wish I hadn't said that.",
+     "ru": "Зря я это сказал."
+    }
+   }
   },
   {
    "id": "gu040e",
@@ -125,7 +203,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040e.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu040e.png",
+   "prompts": [
+    {
+     "ru": "Если бы я тогда согласился на ту работу, сейчас был бы богат.",
+     "en": "If I had taken that job, I would be rich now."
+    },
+    {
+     "ru": "Если бы она не опоздала на рейс, она была бы здесь.",
+     "en": "If she hadn't missed the flight, she'd be here."
+    },
+    {
+     "ru": "Если бы я больше спал, не был бы таким уставшим.",
+     "en": "If I'd slept more, I wouldn't be so tired."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Поезд ушёл тогда, а стою на перроне сейчас.",
+    "anchor": {
+     "en": "If I'd taken that job, I'd be rich now.",
+     "ru": "Взял бы ту работу — был бы сейчас богат."
+    }
+   }
   },
   {
    "id": "gu040f",
@@ -149,7 +251,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Будь я смелее, я бы что-нибудь сказал.",
+     "en": "If I were braver, I would have said something."
+    },
+    {
+     "ru": "Не будь он таким ленивым, давно бы закончил.",
+     "en": "If he weren't so lazy, he would have finished."
+    },
+    {
+     "ru": "Если бы я говорил по-французски, я бы понял.",
+     "en": "If I spoke French, I'd have understood."
+    }
+   ],
+   "memory": null
   }
  ]
 }

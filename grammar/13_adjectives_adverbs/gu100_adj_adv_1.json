@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она осторожный водитель. Она водит осторожно.",
+     "en": "She's a careful driver. She drives carefully."
+    },
+    {
+     "ru": "Он говорил тихо.",
+     "en": "He spoke quietly."
+    },
+    {
+     "ru": "Пожалуйста, слушайте внимательно.",
+     "en": "Please listen carefully."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu100b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они жили счастливо.",
+     "en": "They lived happily."
+    },
+    {
+     "ru": "Держи бережно.",
+     "en": "Hold it gently."
+    },
+    {
+     "ru": "По сути, это бесплатно.",
+     "en": "Basically, it's free."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu100c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня очень холодно.",
+     "en": "It's really cold today."
+    },
+    {
+     "ru": "Она невероятно талантлива.",
+     "en": "She's incredibly talented."
+    },
+    {
+     "ru": "Тест был на удивление лёгким.",
+     "en": "The test was surprisingly easy."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu100d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она очень дружелюбная.",
+     "en": "She's very friendly."
+    },
+    {
+     "ru": "Он дружелюбно улыбнулся.",
+     "en": "He smiled in a friendly way."
+    },
+    {
+     "ru": "Какой чудесный день!",
+     "en": "What a lovely day!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

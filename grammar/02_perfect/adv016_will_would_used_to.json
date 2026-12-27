@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv016a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv016a.png",
+   "prompts": [
+    {
+     "ru": "Каждое лето мы ездили на озеро.",
+     "en": "Every summer we would go to the lake."
+    },
+    {
+     "ru": "Дедушка каждый вечер рассказывал нам истории.",
+     "en": "Grandpa would tell us stories every night."
+    },
+    {
+     "ru": "Мы играли на улице до темноты.",
+     "en": "We would play outside until dark."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/photo.png",
+    "name": "Старое фото",
+    "idea": "так было раньше, теперь нет",
+    "text": "Листаешь альбом: каждое лето одно и то же.",
+    "anchor": {
+     "en": "Every summer we would go to the lake.",
+     "ru": "Каждое лето мы ездили на озеро."
+    }
+   }
   },
   {
    "id": "adv016b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "Ошибка: I would have a bike when I was a kid.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раньше у меня был велосипед.",
+     "en": "I used to have a bike."
+    },
+    {
+     "ru": "Раньше мы жили в маленьком городе.",
+     "en": "We used to live in a small town."
+    },
+    {
+     "ru": "Раньше она была очень застенчивой.",
+     "en": "She used to be very shy."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/photo.png",
+    "name": "Старое фото",
+    "idea": "так было раньше, теперь нет",
+    "text": "В альбоме есть и вещи, но о них — только used to.",
+    "anchor": {
+     "en": "I used to have a bike.",
+     "ru": "У меня был велосипед."
+    }
+   }
   },
   {
    "id": "adv016c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он может часами сидеть, не говоря ни слова.",
+     "en": "He'll sit there for hours without saying a word."
+    },
+    {
+     "ru": "Моя машина не заводится в холод.",
+     "en": "My car won't start when it's cold."
+    },
+    {
+     "ru": "Дети есть дети.",
+     "en": "Kids will be kids."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv016d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вечно она бросает туфли в коридоре!",
+     "en": "She will leave her shoes in the hall!"
+    },
+    {
+     "ru": "Ну конечно, он забыл мой день рождения.",
+     "en": "He would forget my birthday."
+    },
+    {
+     "ru": "Кто бы сомневался, что ты так скажешь.",
+     "en": "You would say that, wouldn't you?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

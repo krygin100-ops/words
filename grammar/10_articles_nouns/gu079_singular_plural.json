@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мои джинсы слишком тесные.",
+     "en": "My jeans are too tight."
+    },
+    {
+     "ru": "Мне нужны новые очки.",
+     "en": "I need a new pair of glasses."
+    },
+    {
+     "ru": "Где ножницы?",
+     "en": "Where are the scissors?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu079b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Новости хорошие.",
+     "en": "The news is good."
+    },
+    {
+     "ru": "Физика — мой любимый предмет.",
+     "en": "Physics is my favourite subject."
+    },
+    {
+     "ru": "Экономика — сложный предмет.",
+     "en": "Economics is hard."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu079c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Полиция его ищет.",
+     "en": "The police are looking for him."
+    },
+    {
+     "ru": "Люди здесь дружелюбные.",
+     "en": "People are friendly here."
+    },
+    {
+     "ru": "Пасётся скот.",
+     "en": "Cattle are grazing."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu079d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Двадцать долларов — это слишком.",
+     "en": "Twenty dollars is too much."
+    },
+    {
+     "ru": "Три часа — это долго.",
+     "en": "Three hours is a long time."
+    },
+    {
+     "ru": "Десять миль — далеко для пешей прогулки.",
+     "en": "Ten miles is a long way to walk."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu079e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Команда хорошо играет.",
+     "en": "The team is playing well."
+    },
+    {
+     "ru": "У меня огромная семья.",
+     "en": "My family is huge."
+    },
+    {
+     "ru": "Правительство решило…",
+     "en": "The government has decided…"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu079f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она приятный человек.",
+     "en": "She's a nice person."
+    },
+    {
+     "ru": "Они приятные люди.",
+     "en": "They're nice people."
+    },
+    {
+     "ru": "Сколько там было людей?",
+     "en": "How many people were there?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

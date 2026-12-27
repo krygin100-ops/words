@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Встретимся на автобусной остановке.",
+     "en": "Meet me at the bus stop."
+    },
+    {
+     "ru": "Мне нужна зарядка для телефона.",
+     "en": "I need a phone charger."
+    },
+    {
+     "ru": "Она учитель истории.",
+     "en": "She's a history teacher."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu080b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Ошибка: a five-minutes walk.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "зубная щётка, парковка, книжный магазин",
+     "en": "a toothbrush, a car park, a book store"
+    },
+    {
+     "ru": "пятиминутная прогулка",
+     "en": "a five-minute walk"
+    },
+    {
+     "ru": "двухчасовое совещание",
+     "en": "a two-hour meeting"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu080c",
@@ -77,7 +107,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чашка кофе. А теперь: кофейная чашка.",
+     "en": "A cup of coffee. A coffee cup."
+    }
+   ],
+   "memory": null
   }
  ]
 }

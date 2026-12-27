@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Знай я заранее, я бы пришёл.",
+     "en": "Had I known, I would have come."
+    },
+    {
+     "ru": "Будь я на вашем месте, я бы ушёл в отставку.",
+     "en": "Were I in your position, I'd resign."
+    },
+    {
+     "ru": "Если понадобится помощь, звоните.",
+     "en": "Should you need help, call us."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Поезд ушёл вместе с if.",
+    "anchor": {
+     "en": "Had I known…",
+     "ru": "Знай я заранее…"
+    }
+   }
   },
   {
    "id": "adv084b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы не ты, я бы пропал.",
+     "en": "If it weren't for you, I'd be lost."
+    },
+    {
+     "ru": "Если бы не дождь, мы бы выиграли.",
+     "en": "If it hadn't been for the rain, we'd have won."
+    },
+    {
+     "ru": "Если бы не его помощь, мы бы провалились.",
+     "en": "But for his help, we would have failed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv084c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если вдруг увидишь мои ключи, скажи.",
+     "en": "If you happen to see my keys, let me know."
+    },
+    {
+     "ru": "Если вдруг окажешься в городе, звони.",
+     "en": "If you happen to be in town, call me."
+    },
+    {
+     "ru": "Если кто спросит, я на обеде.",
+     "en": "If anyone should ask, I'm at lunch."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv084d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты свободен вечером? Если да, давай встретимся.",
+     "en": "Are you free tonight? If so, let's meet."
+    },
+    {
+     "ru": "Проверь цену. Если не слишком высокая, покупай.",
+     "en": "Check the price. If not too high, buy it."
+    },
+    {
+     "ru": "Готово? Если нет, я подожду.",
+     "en": "Is it ready? If not, I'll wait."
+    }
+   ],
+   "memory": null
   }
  ]
 }

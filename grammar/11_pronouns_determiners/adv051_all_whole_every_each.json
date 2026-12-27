@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы все согласились.",
+     "en": "We all agreed."
+    },
+    {
+     "ru": "Они все здесь.",
+     "en": "They're all here."
+    },
+    {
+     "ru": "Мы все через это проходили.",
+     "en": "We've all been there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Все были счастливы.",
+     "en": "Everyone was happy."
+    },
+    {
+     "ru": "Всё пошло не так.",
+     "en": "Everything went wrong."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я весь день провёл дома.",
+     "en": "I spent the whole day at home."
+    },
+    {
+     "ru": "Пострадал весь Техас.",
+     "en": "The whole of Texas was affected."
+    },
+    {
+     "ru": "Я съел всю пиццу.",
+     "en": "I ate the whole pizza."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У неё в каждой руке было по сумке.",
+     "en": "She had a bag in each hand."
+    },
+    {
+     "ru": "Магазины по обе стороны улицы.",
+     "en": "There are shops on each side of the street."
+    },
+    {
+     "ru": "У каждого из близнецов своя комната.",
+     "en": "Each twin has their own room."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051e",
@@ -125,7 +181,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Почти у каждого дома есть сад.",
+     "en": "Almost every house has a garden."
+    },
+    {
+     "ru": "Я вижу его почти каждый день.",
+     "en": "I see him nearly every day."
+    },
+    {
+     "ru": "Практически все студенты сдали.",
+     "en": "Practically every student passed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051f",
@@ -149,7 +220,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я прочитал каждую страницу до единой.",
+     "en": "I read every single page."
+    },
+    {
+     "ru": "Он звонит каждый божий день.",
+     "en": "He calls every single day."
+    },
+    {
+     "ru": "Пришли все до одного.",
+     "en": "Every single person was there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv051g",
@@ -173,7 +259,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сдали не все студенты.",
+     "en": "Not all students passed."
+    },
+    {
+     "ru": "Никто из студентов не сдал.",
+     "en": "None of the students passed."
+    },
+    {
+     "ru": "Не все любят джаз.",
+     "en": "Not everyone likes jazz."
+    }
+   ],
+   "memory": null
   }
  ]
 }

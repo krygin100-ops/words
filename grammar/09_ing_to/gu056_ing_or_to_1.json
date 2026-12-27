@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056a.png",
+   "prompts": [
+    {
+     "ru": "Не забудь запереть дверь.",
+     "en": "Remember to lock the door."
+    },
+    {
+     "ru": "Я забыл ей позвонить.",
+     "en": "I forgot to call her."
+    },
+    {
+     "ru": "Ты не забыл купить молоко?",
+     "en": "Did you remember to buy milk?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu056b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu056b.png",
+   "prompts": [
+    {
+     "ru": "Помню, как познакомился с ней на вечеринке.",
+     "en": "I remember meeting her at a party."
+    },
+    {
+     "ru": "Никогда не забуду, как впервые увидел океан.",
+     "en": "I'll never forget seeing the ocean for the first time."
+    },
+    {
+     "ru": "Ты помнишь, как запирал дверь?",
+     "en": "Do you remember locking the door?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu056c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С сожалением сообщаю, что рейс отменён.",
+     "en": "I regret to tell you that the flight is cancelled."
+    },
+    {
+     "ru": "Жалею, что ушёл с работы.",
+     "en": "I regret leaving my job."
+    },
+    {
+     "ru": "Она жалеет, что плохо училась.",
+     "en": "She regrets not studying harder."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu056d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она продолжала говорить ещё час.",
+     "en": "She went on talking for an hour."
+    },
+    {
+     "ru": "После школы он пошёл учиться на юриста.",
+     "en": "After school, he went on to study law."
+    },
+    {
+     "ru": "Читай дальше.",
+     "en": "Go on reading."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu056e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бросил курить.",
+     "en": "I stopped smoking."
+    },
+    {
+     "ru": "Мы остановились купить кофе.",
+     "en": "We stopped to buy coffee."
+    },
+    {
+     "ru": "Хватит болтать!",
+     "en": "Stop talking!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

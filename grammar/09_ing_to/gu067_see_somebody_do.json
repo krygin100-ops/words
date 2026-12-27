@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел, как он ушёл.",
+     "en": "I saw him leave."
+    },
+    {
+     "ru": "Я слышал, как она закрыла дверь.",
+     "en": "I heard her close the door."
+    },
+    {
+     "ru": "Мы смотрели, как они играют (всю игру).",
+     "en": "We watched them play."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu067b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел, как он переходил улицу.",
+     "en": "I saw him crossing the street."
+    },
+    {
+     "ru": "Я слышал, как кто-то пел.",
+     "en": "I heard someone singing."
+    },
+    {
+     "ru": "Я почувствовал, как что-то ползёт по руке.",
+     "en": "I felt something crawling on my arm."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu067c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Видели, как он ушёл в десять.",
+     "en": "He was seen to leave at 10."
+    },
+    {
+     "ru": "Слышали, как она кричала.",
+     "en": "She was heard shouting."
+    },
+    {
+     "ru": "Видели, как они заходили в банк.",
+     "en": "They were seen entering the bank."
+    }
+   ],
+   "memory": null
   }
  ]
 }

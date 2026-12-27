@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она известная актриса.",
+     "en": "She's a well-known actress."
+    },
+    {
+     "ru": "Он очень симпатичный.",
+     "en": "He's very good-looking."
+    },
+    {
+     "ru": "Это так старомодно.",
+     "en": "That's so old-fashioned."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv069b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы сделали десятиминутный перерыв.",
+     "en": "We took a ten-minute break."
+    },
+    {
+     "ru": "У них трёхлетний сын.",
+     "en": "They have a three-year-old son."
+    },
+    {
+     "ru": "Это два часа езды.",
+     "en": "It's a two-hour drive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv069c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она очень трудолюбивая.",
+     "en": "She's very hard-working."
+    },
+    {
+     "ru": "Это трудоёмкая задача.",
+     "en": "It's a time-consuming task."
+    },
+    {
+     "ru": "Он хорошо оплачиваемый юрист.",
+     "en": "He's a well-paid lawyer."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Команда состоит из пяти человек.",
+     "en": "The team consists of five people."
+    },
+    {
+     "ru": "Его обвинили во лжи.",
+     "en": "They accused him of lying."
+    },
+    {
+     "ru": "Родители не одобряют моего парня.",
+     "en": "My parents don't approve of my boyfriend."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu135b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Спасибо за всё.",
+     "en": "Thanks for everything."
+    },
+    {
+     "ru": "Не вини меня в этом.",
+     "en": "Don't blame me for this."
+    },
+    {
+     "ru": "Прости за опоздание.",
+     "en": "Forgive me for being late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu135c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она страдает головными болями.",
+     "en": "She suffers from headaches."
+    },
+    {
+     "ru": "Солнцезащитный крем защищает от солнца.",
+     "en": "Sunscreen protects you from the sun."
+    },
+    {
+     "ru": "Можно у тебя занять денег?",
+     "en": "Can I borrow some money from you?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu135d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это зависит от погоды.",
+     "en": "It depends on the weather."
+    },
+    {
+     "ru": "Можешь на меня рассчитывать.",
+     "en": "You can count on me."
+    },
+    {
+     "ru": "Я трачу слишком много на одежду.",
+     "en": "I spend too much on clothes."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu135e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я заплатил за билеты.",
+     "en": "I paid for the tickets."
+    },
+    {
+     "ru": "Ты оплатил счёт?",
+     "en": "Did you pay the bill?"
+    },
+    {
+     "ru": "Мы платим аренду каждый месяц.",
+     "en": "We pay rent every month."
+    }
+   ],
+   "memory": null
   }
  ]
 }

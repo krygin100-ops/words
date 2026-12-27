@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "При хорошем уходе растение проживёт годы.",
+     "en": "Looked after well, the plant will live for years."
+    },
+    {
+     "ru": "Зная его, он опоздает.",
+     "en": "Knowing him, he'll be late."
+    },
+    {
+     "ru": "Сверху город выглядит крошечным.",
+     "en": "Seen from above, the city looks tiny."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv058b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Опоздав, мы пропустили начало.",
+     "en": "Arriving late, we missed the start."
+    },
+    {
+     "ru": "Едучи на работу, я услышал новость.",
+     "en": "Driving to work, I heard the news."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv058c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чувствуя себя плохо, она осталась дома.",
+     "en": "Feeling ill, she stayed home."
+    },
+    {
+     "ru": "Закончив отчёт, она пошла домой.",
+     "en": "Having finished the report, she went home."
+    },
+    {
+     "ru": "Посмотрев фильм, я не захотел читать книгу.",
+     "en": "Having seen the film, I didn't want to read the book."
+    }
+   ],
+   "memory": null
   }
  ]
 }

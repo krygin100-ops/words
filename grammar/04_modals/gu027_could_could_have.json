@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно сходить вечером в кино.",
+     "en": "We could go to the cinema tonight."
+    },
+    {
+     "ru": "Позже может пойти дождь.",
+     "en": "It could rain later."
+    },
+    {
+     "ru": "Можешь спросить Тома — может, он знает.",
+     "en": "You could ask Tom — he might know."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu027b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я так устал, что мог бы проспать неделю.",
+     "en": "I'm so tired I could sleep for a week."
+    },
+    {
+     "ru": "Я бы мог здесь жить — тут красиво.",
+     "en": "I could live here — it's beautiful."
+    },
+    {
+     "ru": "Ты бы мог быть моделью.",
+     "en": "You could be a model."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu027c",
@@ -77,7 +107,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu027c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu027c.png",
+   "prompts": [
+    {
+     "ru": "Мог бы и позвонить!",
+     "en": "You could have called me!"
+    },
+    {
+     "ru": "Мы могли взять такси, но пошли пешком.",
+     "en": "We could have taken a taxi, but we walked."
+    },
+    {
+     "ru": "Я мог выиграть, но ошибся.",
+     "en": "I could have won, but I made a mistake."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Мог сесть в поезд, но он уже ушёл.",
+    "anchor": {
+     "en": "You could have called me!",
+     "ru": "Мог бы и позвонить!"
+    }
+   }
   },
   {
    "id": "gu027d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Без тебя мы бы не справились.",
+     "en": "We couldn't have done it without you."
+    },
+    {
+     "ru": "Я не мог быть счастливее.",
+     "en": "I couldn't have been happier."
+    },
+    {
+     "ru": "Он не мог знать — ему никто не сказал.",
+     "en": "He couldn't have known — nobody told him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu027e",
@@ -125,7 +194,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Где мой телефон? — Может, ты оставил его в машине.",
+     "en": "Where's my phone? — You could have left it in the car."
+    },
+    {
+     "ru": "Письмо могло потеряться.",
+     "en": "The letter could have got lost."
+    },
+    {
+     "ru": "Могло быть и хуже.",
+     "en": "It could have been worse."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Следов мало: может, и так было.",
+    "anchor": {
+     "en": "You could have left it in the car.",
+     "ru": "Может, ты оставил его в машине."
+    }
+   }
   }
  ]
 }

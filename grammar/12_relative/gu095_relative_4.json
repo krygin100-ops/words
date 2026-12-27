@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мой брат, который живёт в Огайо, медбрат.",
+     "en": "My brother, who lives in Ohio, is a nurse."
+    },
+    {
+     "ru": "Мы побывали в Бостоне — это замечательный город.",
+     "en": "We visited Boston, which is a great city."
+    },
+    {
+     "ru": "Мисс Ли, которая преподаёт математику, уходит на пенсию.",
+     "en": "Ms. Lee, who teaches maths, is retiring."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "Записка в запятых: сними — смысл останется.",
+    "anchor": {
+     "en": "My mum, who is 70, still works.",
+     "ru": "Моя мама — ей 70 — ещё работает."
+    }
+   }
   },
   {
    "id": "gu095b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": "Ошибка: My mom, that is 70, …",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Париж, столица Франции, прекрасен.",
+     "en": "Paris, which is the capital of France, is beautiful."
+    },
+    {
+     "ru": "Моя мама, которой 70, всё ещё работает.",
+     "en": "My mom, who is 70, still works."
+    },
+    {
+     "ru": "Том, с которым ты вчера познакомился, мой начальник.",
+     "en": "Tom, who you met yesterday, is my boss."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu095c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Эта машина, которую я купил в прошлом году, отличная.",
+     "en": "This car, which I bought last year, is great."
+    },
+    {
+     "ru": "Наш учитель, которого все любят, уходит.",
+     "en": "Our teacher, who everyone loves, is leaving."
+    },
+    {
+     "ru": "В Риме, куда мы ездили в мае, было жарко.",
+     "en": "Rome, which we visited in May, was hot."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu095d",
@@ -101,7 +155,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (у меня несколько сестёр).",
+     "en": "My sister who lives in LA is a doctor."
+    },
+    {
+     "ru": "Моя сестра, которая живёт в Лос-Анджелесе, — врач (сестра одна).",
+     "en": "My sister, who lives in LA, is a doctor."
+    }
+   ],
+   "memory": null
   }
  ]
 }

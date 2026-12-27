@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Важно пить воду.",
+     "en": "It's important to drink water."
+    },
+    {
+     "ru": "Жаль, что ты не можешь прийти.",
+     "en": "It's a shame that you can't come."
+    },
+    {
+     "ru": "Жаловаться бесполезно.",
+     "en": "It's no use complaining."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv096b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне трудно в это поверить.",
+     "en": "I find it hard to believe."
+    },
+    {
+     "ru": "Она дала понять, что злится.",
+     "en": "She made it clear that she was angry."
+    },
+    {
+     "ru": "Буду благодарен, если позвонишь.",
+     "en": "I'd appreciate it if you called."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv096c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Добираться туда час.",
+     "en": "It takes an hour to get there."
+    },
+    {
+     "ru": "Неважно.",
+     "en": "It doesn't matter."
+    },
+    {
+     "ru": "Решать тебе.",
+     "en": "It's up to you."
+    }
+   ],
+   "memory": null
   }
  ]
 }

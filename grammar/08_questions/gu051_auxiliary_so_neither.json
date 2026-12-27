@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Устал? — Да.",
+     "en": "Are you tired? — I am."
+    },
+    {
+     "ru": "Она не умеет плавать, а я умею.",
+     "en": "She can't swim, but I can."
+    },
+    {
+     "ru": "Мне не нравится, а ему нравится.",
+     "en": "I don't like it, but he does."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu051b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "В речи часто проще: Me too. / Me neither.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я голоден. — Я тоже.",
+     "en": "I'm hungry. — So am I."
+    },
+    {
+     "ru": "Я не люблю кофе. — Я тоже.",
+     "en": "I don't like coffee. — Neither do I."
+    },
+    {
+     "ru": "Она была в Перу. — Я тоже.",
+     "en": "She's been to Peru. — So have I."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu051c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пойдёт дождь? — Надеюсь, нет.",
+     "en": "Will it rain? — I hope not."
+    },
+    {
+     "ru": "Он придёт? — Думаю, да.",
+     "en": "Is he coming? — I think so."
+    },
+    {
+     "ru": "Она замужем? — Не думаю.",
+     "en": "Is she married? — I don't think so."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu051d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я живу на Аляске. — Да ты что?",
+     "en": "I live in Alaska. — Do you?"
+    },
+    {
+     "ru": "У меня день рождения. — Правда? С днём рождения!",
+     "en": "It's my birthday. — Is it? Happy birthday!"
+    },
+    {
+     "ru": "Я никогда не был за границей. — Правда?",
+     "en": "I've never been abroad. — Haven't you?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu051e",
@@ -125,7 +185,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне правда нравится твоя новая стрижка.",
+     "en": "I do like your new haircut."
+    },
+    {
+     "ru": "Она же звонила — тебя не было.",
+     "en": "She did call — you were out."
+    },
+    {
+     "ru": "Садитесь, пожалуйста.",
+     "en": "Do sit down."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "do — маленький прожектор: я правда!",
+    "anchor": {
+     "en": "I do like it!",
+     "ru": "Мне правда нравится!"
+    }
+   }
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Врач посоветовал мне отдохнуть.",
+     "en": "The doctor suggested that I should rest."
+    },
+    {
+     "ru": "Они настояли, чтобы мы остались.",
+     "en": "They insisted that we should stay."
+    },
+    {
+     "ru": "Рекомендую бронировать заранее.",
+     "en": "I recommend that you should book early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu034b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": "Не he sees / she leaves — именно начальная форма.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я предлагаю ему сходить к врачу.",
+     "en": "I suggest that he see a doctor."
+    },
+    {
+     "ru": "Они потребовали, чтобы она ушла.",
+     "en": "They demanded that she leave."
+    },
+    {
+     "ru": "Важно, чтобы все пришли вовремя.",
+     "en": "It's important that everyone be on time."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu034c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: She suggested me to go. Правильно: She suggested (that) I go.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Предлагаю поехать поездом.",
+     "en": "I suggest going by train."
+    },
+    {
+     "ru": "Она предложила встретиться позже.",
+     "en": "She suggested that we meet later."
+    },
+    {
+     "ru": "Что предлагаешь?",
+     "en": "What do you suggest?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu034d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Очень важно, чтобы ты пришёл вовремя.",
+     "en": "It's essential that you should arrive on time."
+    },
+    {
+     "ru": "Крайне важно, чтобы никто не узнал.",
+     "en": "It's vital that nobody find out."
+    },
+    {
+     "ru": "Странно, что она так сказала.",
+     "en": "It's strange that she should say that."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu034e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если вдруг увидишь Тома, пусть позвонит мне.",
+     "en": "If you should see Tom, tell him to call me."
+    },
+    {
+     "ru": "Если что-то случится, звони.",
+     "en": "If anything should happen, call me."
+    },
+    {
+     "ru": "Если вдруг пойдёт дождь, вечеринка будет в помещении.",
+     "en": "If it should rain, the party will be inside."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu034f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне уйти сейчас? — Я бы подождал немного.",
+     "en": "Shall I leave now? — I should wait a bit."
+    },
+    {
+     "ru": "Я бы не переживал.",
+     "en": "I shouldn't worry about it."
+    },
+    {
+     "ru": "Я бы взял зонт.",
+     "en": "I should take an umbrella."
+    }
+   ],
+   "memory": null
   }
  ]
 }

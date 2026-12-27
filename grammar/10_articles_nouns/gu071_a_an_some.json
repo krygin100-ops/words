@@ -29,7 +29,27 @@
     }
    ],
    "note": "an hour (h не читается), a university (звук «ю»).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел собаку.",
+     "en": "I saw a dog."
+    },
+    {
+     "ru": "Она инженер.",
+     "en": "She's an engineer."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/crowd.png",
+    "name": "Один из многих",
+    "idea": "какой-то, неважно какой",
+    "text": "Одна собака из всех собак на свете.",
+    "anchor": {
+     "en": "I saw a dog.",
+     "ru": "Я видел собаку."
+    }
+   }
   },
   {
    "id": "gu071b",
@@ -53,7 +73,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мой папа врач.",
+     "en": "My dad is a doctor."
+    },
+    {
+     "ru": "Я хочу быть актёром.",
+     "en": "I want to be an actor."
+    },
+    {
+     "ru": "Она работает учителем.",
+     "en": "She works as a teacher."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/crowd.png",
+    "name": "Один из многих",
+    "idea": "какой-то, неважно какой",
+    "text": "Один из многих врачей.",
+    "anchor": {
+     "en": "I'm a doctor.",
+     "ru": "Я врач."
+    }
+   }
   },
   {
    "id": "gu071c",
@@ -77,7 +121,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что это? — Холодильник.",
+     "en": "What's that? — It's a fridge."
+    },
+    {
+     "ru": "Дельфин — млекопитающее.",
+     "en": "A dolphin is a mammal."
+    },
+    {
+     "ru": "Отличная идея.",
+     "en": "That's a great idea."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu071d",
@@ -101,7 +160,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я купил яблок.",
+     "en": "I bought some apples."
+    },
+    {
+     "ru": "Нам нужен хлеб.",
+     "en": "We need some bread."
+    },
+    {
+     "ru": "На улице какие-то люди.",
+     "en": "There are some people outside."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu071e",
@@ -125,7 +199,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я люблю яблоки.",
+     "en": "I like apples."
+    },
+    {
+     "ru": "Хлеб здесь дешёвый.",
+     "en": "Bread is cheap here."
+    },
+    {
+     "ru": "Собаки преданные.",
+     "en": "Dogs are loyal."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu071f",
@@ -149,7 +238,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это красивый стол. Это красивые стулья.",
+     "en": "That's a nice table. Those are nice chairs."
+    },
+    {
+     "ru": "Они врачи.",
+     "en": "They're doctors."
+    },
+    {
+     "ru": "Что это? — Старые монеты.",
+     "en": "What are those? — They're old coins."
+    }
+   ],
+   "memory": null
   }
  ]
 }

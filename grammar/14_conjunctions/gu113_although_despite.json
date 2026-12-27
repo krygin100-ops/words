@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хотя шёл дождь, мы вышли.",
+     "en": "Although it was raining, we went out."
+    },
+    {
+     "ru": "Мне понравилось, хотя было долго.",
+     "en": "I enjoyed it, though it was long."
+    },
+    {
+     "ru": "Хотя она устала, она продолжала работать.",
+     "en": "Even though she was tired, she kept working."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/barrier.png",
+    "name": "Преграда",
+    "idea": "мешало, но всё равно",
+    "text": "Преграда — целое предложение: although + кто + что делал.",
+    "anchor": {
+     "en": "Although it was raining, we went out.",
+     "ru": "Хотя шёл дождь, мы вышли."
+    }
+   }
   },
   {
    "id": "gu113b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "Ошибка: despite of. Despite it was raining.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Несмотря на дождь, мы вышли.",
+     "en": "In spite of the rain, we went out."
+    },
+    {
+     "ru": "Несмотря на усталость, она продолжала работать.",
+     "en": "Despite being tired, she kept working."
+    },
+    {
+     "ru": "Мы повеселились, несмотря на погоду.",
+     "en": "We had fun despite the weather."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/barrier.png",
+    "name": "Преграда",
+    "idea": "мешало, но всё равно",
+    "text": "Преграда — одно слово: despite + дождь.",
+    "anchor": {
+     "en": "We went out despite the rain.",
+     "ru": "Мы вышли, несмотря на дождь."
+    }
+   }
   },
   {
    "id": "gu113c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Несмотря на то что он богат, он несчастлив.",
+     "en": "Despite the fact that he's rich, he's unhappy."
+    },
+    {
+     "ru": "Несмотря на то что я опоздал, они подождали.",
+     "en": "In spite of the fact that I was late, they waited."
+    },
+    {
+     "ru": "Она пошла, несмотря на то что была больна.",
+     "en": "She went, despite the fact that she was ill."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu113d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Еда была отличной. Правда, дорогой.",
+     "en": "The food was great. It was expensive, though."
+    },
+    {
+     "ru": "Он мне нравится. Хотя немного странный.",
+     "en": "I like him. He's a bit strange, though."
+    },
+    {
+     "ru": "Классная машина. Правда, старая.",
+     "en": "Nice car. A bit old, though."
+    }
+   ],
+   "memory": null
   }
  ]
 }

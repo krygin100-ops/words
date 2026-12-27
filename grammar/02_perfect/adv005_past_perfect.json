@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я понял, что оставил телефон дома.",
+     "en": "I realised I had left my phone at home."
+    },
+    {
+     "ru": "Она узнала, что он солгал.",
+     "en": "She found out that he had lied."
+    },
+    {
+     "ru": "Я знал, что где-то его видел.",
+     "en": "I knew I'd seen him somewhere."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv005b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я надеялся закончить к пятнице (но не успел).",
+     "en": "I had hoped to finish by Friday."
+    },
+    {
+     "ru": "Мы собирались тебе позвонить.",
+     "en": "We had meant to call you."
+    },
+    {
+     "ru": "Она планировала остаться подольше.",
+     "en": "She had intended to stay longer."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv005c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он посмотрел на дом. Он вырос здесь. Здесь он был счастлив.",
+     "en": "He looked at the house. He had grown up there. He had been happy there."
+    },
+    {
+     "ru": "Она открыла письмо. Отец написал его много лет назад.",
+     "en": "She opened the letter. Her father had written it years ago."
+    },
+    {
+     "ru": "Я встретил Тома. Мы вместе учились в школе.",
+     "en": "I met Tom. We'd been at school together."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv005d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "После его ухода мне стало легче.",
+     "en": "After he (had) left, I felt better."
+    },
+    {
+     "ru": "Как только она заплатила, ушла.",
+     "en": "As soon as she (had) paid, she left."
+    },
+    {
+     "ru": "Не успел я закончить, как он перебил.",
+     "en": "Before I (had) finished, he interrupted."
+    }
+   ],
+   "memory": null
   }
  ]
 }

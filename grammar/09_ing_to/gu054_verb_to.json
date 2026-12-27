@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я решил остаться.",
+     "en": "I decided to stay."
+    },
+    {
+     "ru": "Она пообещала позвонить.",
+     "en": "She promised to call."
+    },
+    {
+     "ru": "Нам удалось поймать такси.",
+     "en": "We managed to find a taxi."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu054b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я решил не идти.",
+     "en": "I decided not to go."
+    },
+    {
+     "ru": "Постарайся не опаздывать.",
+     "en": "Try not to be late."
+    },
+    {
+     "ru": "Она пообещала никому не говорить.",
+     "en": "She promised not to tell anyone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu054c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он, кажется, занят.",
+     "en": "He seems to be busy."
+    },
+    {
+     "ru": "Она сделала вид, что меня не видит.",
+     "en": "She pretended not to see me."
+    },
+    {
+     "ru": "Я склонен переедать.",
+     "en": "I tend to eat too much."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu054d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Похоже, она много работает.",
+     "en": "She seems to be working hard."
+    },
+    {
+     "ru": "Он притворился спящим.",
+     "en": "He pretended to be sleeping."
+    },
+    {
+     "ru": "Похоже, они ушли.",
+     "en": "They seem to have left."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu054e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не знаю, что делать.",
+     "en": "I don't know what to do."
+    },
+    {
+     "ru": "Объяснишь, как этим пользоваться?",
+     "en": "Can you explain how to use it?"
+    },
+    {
+     "ru": "Мы обсуждали, куда поехать.",
+     "en": "We discussed where to go."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu054f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бы не осмелился ему сказать.",
+     "en": "I wouldn't dare (to) tell him."
+    },
+    {
+     "ru": "Она не смела взглянуть на меня.",
+     "en": "She didn't dare look at me."
+    },
+    {
+     "ru": "Да как ты смеешь!",
+     "en": "How dare you!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

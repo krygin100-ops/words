@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Зимы здесь бывают очень холодными.",
+     "en": "Winters here can be very cold."
+    },
+    {
+     "ru": "Иногда он бывает очень грубым.",
+     "en": "He can be really rude sometimes."
+    },
+    {
+     "ru": "Дети бывают жестокими.",
+     "en": "Children can be cruel."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv015b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Отец бывал очень строгим.",
+     "en": "My father could be very strict."
+    },
+    {
+     "ru": "Поездка порой занимала несколько дней.",
+     "en": "The trip could take days."
+    },
+    {
+     "ru": "Она бывала очень смешной, когда хотела.",
+     "en": "She could be very funny when she wanted."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv015c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В школе нам нельзя было пользоваться телефонами.",
+     "en": "We weren't allowed to use phones at school."
+    },
+    {
+     "ru": "Здесь можно парковаться?",
+     "en": "Are we allowed to park here?"
+    },
+    {
+     "ru": "После теста вам разрешат уйти.",
+     "en": "You'll be allowed to leave after the test."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv015d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В детстве по пятницам мне разрешали ложиться поздно.",
+     "en": "As a kid I could stay up late on Fridays."
+    },
+    {
+     "ru": "Вчера меня отпустили пораньше.",
+     "en": "Yesterday I was allowed to leave early."
+    },
+    {
+     "ru": "Нам нельзя было выходить после темноты.",
+     "en": "We couldn't go out after dark."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv015e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Содержать машину бывает дорого.",
+     "en": "Owning a car can be expensive."
+    },
+    {
+     "ru": "Может выйти дорого, если что-то сломается.",
+     "en": "It could be expensive if something goes wrong."
+    },
+    {
+     "ru": "Вряд ли найдутся люди, которые его не знают.",
+     "en": "There can't be many people who don't know him."
+    }
+   ],
+   "memory": null
   }
  ]
 }

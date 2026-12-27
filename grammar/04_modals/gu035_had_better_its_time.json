@@ -29,7 +29,31 @@
     }
    ],
    "note": "had better — о настоящем и будущем, несмотря на had. После него без to.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе лучше поторопиться, а то опоздаешь на автобус.",
+     "en": "You'd better hurry, or you'll miss the bus."
+    },
+    {
+     "ru": "Ей лучше не говорить.",
+     "en": "We'd better not tell her."
+    },
+    {
+     "ru": "Пожалуй, мне пора.",
+     "en": "I'd better go now."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/compass.png",
+    "name": "Компас",
+    "idea": "куда правильно идти: совет",
+    "text": "Стрелка дрожит: иди туда, иначе будет плохо.",
+    "anchor": {
+     "en": "You'd better hurry.",
+     "ru": "Поторопись, а то хуже будет."
+    }
+   }
   },
   {
    "id": "gu035b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Тебе стоит больше заниматься спортом.",
+     "en": "You should exercise more."
+    },
+    {
+     "ru": "Тебе лучше принять лекарство сейчас.",
+     "en": "You'd better take your medicine now."
+    },
+    {
+     "ru": "Холодно. Надень лучше пальто.",
+     "en": "It's cold. You'd better wear a coat."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu035c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нам пора домой.",
+     "en": "It's time we went home."
+    },
+    {
+     "ru": "Тебе давно пора найти работу.",
+     "en": "It's about time you got a job."
+    },
+    {
+     "ru": "Давно пора отремонтировать дорогу.",
+     "en": "It's high time they fixed the road."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu035d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пора идти.",
+     "en": "It's time to go."
+    },
+    {
+     "ru": "Пора спать.",
+     "en": "It's time for bed."
+    },
+    {
+     "ru": "Пора что-то менять.",
+     "en": "It's time for a change."
+    }
+   ],
+   "memory": null
   }
  ]
 }

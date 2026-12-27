@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она сидела у окна с книгой.",
+     "en": "She sat by the window, reading a book."
+    },
+    {
+     "ru": "Он вышел, смеясь.",
+     "en": "He walked out, laughing."
+    },
+    {
+     "ru": "Я провёл вечер за телевизором.",
+     "en": "I spent the evening watching TV."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu068b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Открыв дверь, она увидела незнакомца.",
+     "en": "Opening the door, she saw a stranger."
+    },
+    {
+     "ru": "Достав телефон, он позвонил в полицию.",
+     "en": "Taking out his phone, he called the police."
+    },
+    {
+     "ru": "Придя домой, я заварил чай.",
+     "en": "Arriving home, I made some tea."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu068c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Закончив работу, он пошёл домой.",
+     "en": "Having finished work, he went home."
+    },
+    {
+     "ru": "Пожив там, я хорошо знаю район.",
+     "en": "Having lived there, I know the area well."
+    },
+    {
+     "ru": "Потеряв карту, мы спросили дорогу.",
+     "en": "Having lost the map, we asked for directions."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu068d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чувствуя усталость, я лёг спать.",
+     "en": "Feeling tired, I went to bed."
+    },
+    {
+     "ru": "Не зная, что делать, она позвонила маме.",
+     "en": "Not knowing what to do, she called her mum."
+    },
+    {
+     "ru": "Будучи врачом, он знал, что делать.",
+     "en": "Being a doctor, he knew what to do."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu068e",
@@ -125,7 +185,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Идя домой, я увидел лису.",
+     "en": "Walking home, I saw a fox."
+    },
+    {
+     "ru": "Выглянув в окно, мы увидели море.",
+     "en": "Looking out of the window, we saw the sea."
+    }
+   ],
+   "memory": null
   }
  ]
 }

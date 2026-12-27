@@ -29,7 +29,22 @@
     }
    ],
    "note": "Нельзя an asleep baby → a sleeping baby. An alone woman → a woman on her own.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Малыш спит.",
+     "en": "The baby is asleep."
+    },
+    {
+     "ru": "Она была одна.",
+     "en": "She was alone."
+    },
+    {
+     "ru": "Мне страшно.",
+     "en": "I'm afraid."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv066b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Главная проблема — деньги.",
+     "en": "The main problem is money."
+    },
+    {
+     "ru": "Она моя старшая сестра.",
+     "en": "She's my elder sister."
+    },
+    {
+     "ru": "Он бывший учитель.",
+     "en": "He's a former teacher."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv066c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Присутствующие проголосовали.",
+     "en": "The people present voted."
+    },
+    {
+     "ru": "Нынешняя ситуация плохая.",
+     "en": "The present situation is bad."
+    },
+    {
+     "ru": "Поговори с ответственным человеком.",
+     "en": "Talk to the person responsible."
+    }
+   ],
+   "memory": null
   }
  ]
 }

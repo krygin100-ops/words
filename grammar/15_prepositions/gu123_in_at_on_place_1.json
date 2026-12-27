@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она на кухне.",
+     "en": "She's in the kitchen."
+    },
+    {
+     "ru": "Я живу в Денвере.",
+     "en": "I live in Denver."
+    },
+    {
+     "ru": "Ключи в сумке.",
+     "en": "The keys are in my bag."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/box.png",
+    "name": "Коробка",
+    "idea": "внутри",
+    "text": "Внутри коробки.",
+    "anchor": {
+     "en": "It's in my bag.",
+     "ru": "Это у меня в сумке."
+    }
+   }
   },
   {
    "id": "gu123b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я подожду на остановке.",
+     "en": "I'll wait at the bus stop."
+    },
+    {
+     "ru": "Кто-то у двери.",
+     "en": "Someone's at the door."
+    },
+    {
+     "ru": "Поверни налево на светофоре.",
+     "en": "Turn left at the lights."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/point.png",
+    "name": "Точка",
+    "idea": "точное место или время",
+    "text": "Точка на карте: тут и встретимся.",
+    "anchor": {
+     "en": "I'm at the bus stop.",
+     "ru": "Я на остановке."
+    }
+   }
   },
   {
    "id": "gu123c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Твой телефон на столе.",
+     "en": "Your phone is on the table."
+    },
+    {
+     "ru": "На стене картина.",
+     "en": "There's a picture on the wall."
+    },
+    {
+     "ru": "Не сиди на полу.",
+     "en": "Don't sit on the floor."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/table.png",
+    "name": "Стол",
+    "idea": "на поверхности",
+    "text": "Лежит на поверхности.",
+    "anchor": {
+     "en": "It's on the table.",
+     "ru": "Это на столе."
+    }
+   }
   },
   {
    "id": "gu123d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто это на фотографии?",
+     "en": "Who's that in the photo?"
+    },
+    {
+     "ru": "Это на 12-й странице.",
+     "en": "It's on page 12."
+    },
+    {
+     "ru": "Найди это на карте.",
+     "en": "Find it on the map."
+    }
+   ],
+   "memory": null
   }
  ]
 }

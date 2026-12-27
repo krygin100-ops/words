@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Немного холодно.",
+     "en": "It's a bit cold."
+    },
+    {
+     "ru": "Довольно холодно.",
+     "en": "It's pretty cold."
+    },
+    {
+     "ru": "Чрезвычайно холодно.",
+     "en": "It's extremely cold."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дороговато.",
+     "en": "It's a bit expensive."
+    },
+    {
+     "ru": "Я немного устал.",
+     "en": "I'm a little tired."
+    },
+    {
+     "ru": "Комната маловата.",
+     "en": "The room is a bit small."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можете говорить чуть медленнее?",
+     "en": "Can you speak a bit slower?"
+    },
+    {
+     "ru": "Мне немного лучше.",
+     "en": "I feel a little better."
+    },
+    {
+     "ru": "Здесь чуть дешевле.",
+     "en": "It's a bit cheaper here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я ем рыбу только по пятницам.",
+     "en": "I only eat fish on Fridays."
+    },
+    {
+     "ru": "Знает только Том.",
+     "en": "Only Tom knows."
+    },
+    {
+     "ru": "У неё было всего 5 долларов.",
+     "en": "She only had $5."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я только что пришёл домой.",
+     "en": "I just got home."
+    },
+    {
+     "ru": "Просто расслабься.",
+     "en": "Just relax."
+    },
+    {
+     "ru": "Это как раз то, что мне было нужно.",
+     "en": "It's just what I needed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": "В отрицании — either: I don't like it either.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я тоже люблю джаз.",
+     "en": "I also like jazz."
+    },
+    {
+     "ru": "Я тоже люблю джаз.",
+     "en": "I like jazz too."
+    },
+    {
+     "ru": "Она ещё и по-французски говорит.",
+     "en": "She speaks French as well."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv077g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я гораздо больше люблю чай.",
+     "en": "I much prefer tea."
+    },
+    {
+     "ru": "Мы очень ценим вашу помощь.",
+     "en": "We very much appreciate your help."
+    },
+    {
+     "ru": "Очень сомневаюсь.",
+     "en": "I very much doubt it."
+    }
+   ],
+   "memory": null
   }
  ]
 }

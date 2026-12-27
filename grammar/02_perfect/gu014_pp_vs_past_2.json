@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня утром я выпил два кофе. (сейчас 10 утра)",
+     "en": "I've had two coffees this morning."
+    },
+    {
+     "ru": "Утром я выпил два кофе. (сейчас вечер)",
+     "en": "I had two coffees this morning."
+    },
+    {
+     "ru": "Ты видел Кейт сегодня?",
+     "en": "Have you seen Kate today?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu014b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он 20 лет работает в банке.",
+     "en": "He's worked at the bank for 20 years."
+    },
+    {
+     "ru": "Он проработал в банке 20 лет до пенсии.",
+     "en": "He worked at the bank for 20 years before he retired."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu014c",
@@ -77,7 +103,14 @@
     }
    ],
    "note": "Это касается только just, already, yet. Опыт (ever / never) и «уже час» в США тоже Perfect.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты уже поел? (как скажет американец)",
+     "en": "Did you eat yet?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu014d",
@@ -101,7 +134,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда ты это купил?",
+     "en": "When did you buy it?"
+    },
+    {
+     "ru": "Когда она ушла?",
+     "en": "When did she leave?"
+    },
+    {
+     "ru": "Во сколько начался фильм?",
+     "en": "What time did the film start?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

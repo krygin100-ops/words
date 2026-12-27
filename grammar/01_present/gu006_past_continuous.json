@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006a.png",
+   "prompts": [
+    {
+     "ru": "Вчера в восемь вечера я ужинал.",
+     "en": "At 8 o'clock last night I was having dinner."
+    },
+    {
+     "ru": "Что ты делал в полночь?",
+     "en": "What were you doing at midnight?"
+    },
+    {
+     "ru": "В это время в прошлом году мы жили в Турции.",
+     "en": "This time last year we were living in Turkey."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Камера работала в тот момент прошлого.",
+    "anchor": {
+     "en": "At eight I was having dinner.",
+     "ru": "В восемь я ужинал."
+    }
+   }
   },
   {
    "id": "gu006b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006b.png",
+   "prompts": [
+    {
+     "ru": "Я готовил, когда зазвонил телефон.",
+     "en": "I was cooking when the phone rang."
+    },
+    {
+     "ru": "Она переходила дорогу, когда увидела его.",
+     "en": "She was crossing the road when she saw him."
+    },
+    {
+     "ru": "Пока мы гуляли, начался дождь.",
+     "en": "While we were walking, it started to rain."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Камера снимает, и вдруг в кадр врывается звонок.",
+    "anchor": {
+     "en": "I was cooking when the phone rang.",
+     "ru": "Я готовил, когда зазвонил телефон."
+    }
+   }
   },
   {
    "id": "gu006c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006c.png",
+   "prompts": [
+    {
+     "ru": "Пока я работал, дети играли на улице.",
+     "en": "While I was working, the kids were playing outside."
+    },
+    {
+     "ru": "Она читала, а он смотрел телевизор.",
+     "en": "She was reading and he was watching TV."
+    },
+    {
+     "ru": "Мы болтали, пока ждали.",
+     "en": "We were talking while we were waiting."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Две камеры снимают одновременно.",
+    "anchor": {
+     "en": "I was working while they were playing.",
+     "ru": "Я работал, пока они играли."
+    }
+   }
   },
   {
    "id": "gu006d",
@@ -101,7 +173,18 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu006d.png",
+   "prompts": [
+    {
+     "ru": "Когда она пришла, мы поужинали (после её прихода).",
+     "en": "When she arrived, we had dinner."
+    },
+    {
+     "ru": "Когда она пришла, мы ужинали (уже сидели за столом).",
+     "en": "When she arrived, we were having dinner."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu006e",
@@ -125,7 +208,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Светило солнце, пели птицы. Вдруг остановилась машина.",
+     "en": "The sun was shining and birds were singing. Suddenly, a car stopped."
+    },
+    {
+     "ru": "Люди танцевали. Потом музыка смолкла.",
+     "en": "People were dancing. Then the music stopped."
+    },
+    {
+     "ru": "Темнело, поэтому мы пошли домой.",
+     "en": "It was getting dark, so we went home."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/camera.png",
+    "name": "Камера",
+    "idea": "снимаем процесс, он ещё идёт",
+    "text": "Фон фильма: дождь, музыка, люди. Сюжет ещё не начался.",
+    "anchor": {
+     "en": "It was raining.",
+     "ru": "Шёл дождь."
+    }
+   }
   },
   {
    "id": "gu006f",
@@ -149,7 +256,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Извини, я не слушал.",
+     "en": "I wasn't listening, sorry."
+    },
+    {
+     "ru": "Ты спал, когда я звонил?",
+     "en": "Were you sleeping when I called?"
+    },
+    {
+     "ru": "Почему она плакала?",
+     "en": "Why was she crying?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu006g",
@@ -173,7 +295,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я знал ответ, но не сказал.",
+     "en": "I knew the answer, but I didn't say it."
+    },
+    {
+     "ru": "В тот момент мне хотелось уйти.",
+     "en": "At that moment I wanted to leave."
+    },
+    {
+     "ru": "Она казалась счастливой.",
+     "en": "She seemed happy."
+    }
+   ],
+   "memory": null
   }
  ]
 }

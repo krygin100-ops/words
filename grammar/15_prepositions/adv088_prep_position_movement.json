@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Температура выше нуля.",
+     "en": "The temperature is above zero."
+    },
+    {
+     "ru": "Наша квартира под их квартирой.",
+     "en": "Our flat is below theirs."
+    },
+    {
+     "ru": "Подпишитесь ниже.",
+     "en": "Sign your name below."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Над рекой мост.",
+     "en": "There's a bridge over the river."
+    },
+    {
+     "ru": "Кошка под кроватью.",
+     "en": "The cat is under the bed."
+    },
+    {
+     "ru": "Укрой его одеялом.",
+     "en": "Put a blanket over him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вам должно быть больше 18 лет.",
+     "en": "You must be over 18."
+    },
+    {
+     "ru": "Это стоит меньше 50 долларов.",
+     "en": "It costs under $50."
+    },
+    {
+     "ru": "Пришло более 100 человек.",
+     "en": "Over 100 people came."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы перешли улицу.",
+     "en": "We walked across the street."
+    },
+    {
+     "ru": "Поезд прошёл через туннель.",
+     "en": "The train went through a tunnel."
+    },
+    {
+     "ru": "Они шли вдоль пляжа.",
+     "en": "They walked along the beach."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы проехали мимо твоего дома.",
+     "en": "We drove past your house."
+    },
+    {
+     "ru": "Он перепрыгнул через забор.",
+     "en": "He jumped over the fence."
+    },
+    {
+     "ru": "Мы обошли озеро.",
+     "en": "We walked around the lake."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она побежала ко мне.",
+     "en": "She ran towards me."
+    },
+    {
+     "ru": "Поднимись по лестнице.",
+     "en": "Go up the stairs."
+    },
+    {
+     "ru": "Иди вниз по улице.",
+     "en": "Walk down the street."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Припаркуйся перед домом.",
+     "en": "Park in front of the house."
+    },
+    {
+     "ru": "Она села рядом со мной.",
+     "en": "She sat next to me."
+    },
+    {
+     "ru": "Я буду чай вместо кофе.",
+     "en": "I'll have tea instead of coffee."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088h",
@@ -197,7 +302,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чего ты ждёшь?",
+     "en": "What are you waiting for?"
+    },
+    {
+     "ru": "С кем ты ходил?",
+     "en": "Who did you go with?"
+    },
+    {
+     "ru": "Это та девушка, о которой я тебе рассказывал.",
+     "en": "That's the girl I told you about."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088i",
@@ -221,7 +341,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "О детях хорошо заботятся.",
+     "en": "The kids are well looked after."
+    },
+    {
+     "ru": "Мне нужно чем-нибудь писать.",
+     "en": "I need something to write with."
+    },
+    {
+     "ru": "Ей не с кем поговорить.",
+     "en": "She has nobody to talk to."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv088j",
@@ -245,7 +380,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы перелезли через стену.",
+     "en": "We climbed over the wall."
+    },
+    {
+     "ru": "Они прошли через поле.",
+     "en": "They walked across the field."
+    },
+    {
+     "ru": "Она объездила весь мир.",
+     "en": "She's travelled all over the world."
+    }
+   ],
+   "memory": null
   }
  ]
 }

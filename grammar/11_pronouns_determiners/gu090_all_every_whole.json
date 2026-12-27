@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я работал весь день.",
+     "en": "I worked all day."
+    },
+    {
+     "ru": "Все лампы горели.",
+     "en": "All the lights were on."
+    },
+    {
+     "ru": "Она съела весь торт.",
+     "en": "She ate all the cake."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu090b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В каждом номере есть балкон.",
+     "en": "Every room has a balcony."
+    },
+    {
+     "ru": "Я хожу туда каждую неделю.",
+     "en": "I go there every week."
+    },
+    {
+     "ru": "Каждый студент должен сдать тест.",
+     "en": "Every student must pass the test."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu090c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я прочитал всю книгу за день.",
+     "en": "I read the whole book in a day."
+    },
+    {
+     "ru": "Она прожила здесь всю жизнь.",
+     "en": "She spent her whole life here."
+    },
+    {
+     "ru": "Пришла вся семья.",
+     "en": "The whole family came."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu090d",
@@ -101,7 +146,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бегаю каждый день.",
+     "en": "I run every day."
+    },
+    {
+     "ru": "Я весь день провалялся в постели.",
+     "en": "I was in bed all day."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu090e",
@@ -125,7 +181,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всё, чего я хочу, — это спать.",
+     "en": "All I want is sleep."
+    },
+    {
+     "ru": "Всё в порядке.",
+     "en": "Everything is fine."
+    },
+    {
+     "ru": "Это всё, что я знаю.",
+     "en": "That's all I know."
+    }
+   ],
+   "memory": null
   }
  ]
 }

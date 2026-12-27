@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня есть друг, чей папа — пилот.",
+     "en": "I have a friend whose dad is a pilot."
+    },
+    {
+     "ru": "Женщина, у которой угнали машину, позвонила в полицию.",
+     "en": "The woman whose car was stolen called the police."
+    },
+    {
+     "ru": "Это парень, у которого жена певица.",
+     "en": "That's the guy whose wife is a singer."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "Записка о том, чьё это.",
+    "anchor": {
+     "en": "The woman whose car was stolen…",
+     "ru": "Женщина, у которой угнали машину…"
+    }
+   }
   },
   {
    "id": "gu094b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина, с которым я говорил, был вежлив.",
+     "en": "The man to whom I spoke was polite."
+    },
+    {
+     "ru": "Человек, с которым я говорил, был вежлив.",
+     "en": "The person (who) I spoke to was polite."
+    },
+    {
+     "ru": "Для предъявления по месту требования",
+     "en": "To whom it may concern"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu094c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это отель, в котором мы останавливались.",
+     "en": "This is the hotel where we stayed."
+    },
+    {
+     "ru": "Я знаю место, где можно поесть.",
+     "en": "I know a place where we can eat."
+    },
+    {
+     "ru": "Город, где я родился, маленький.",
+     "en": "The town where I was born is small."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu094d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я помню день, когда мы познакомились.",
+     "en": "I remember the day (when) we met."
+    },
+    {
+     "ru": "Вот почему я ушёл.",
+     "en": "That's the reason (why) I left."
+    },
+    {
+     "ru": "Лето — время, когда все путешествуют.",
+     "en": "Summer is the time (when) everyone travels."
+    }
+   ],
+   "memory": null
   }
  ]
 }

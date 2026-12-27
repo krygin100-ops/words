@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он обещал позвонить, но не сделал этого.",
+     "en": "He promised to call, but he didn't do so."
+    },
+    {
+     "ru": "Если хотите уйти, сделайте это тихо.",
+     "en": "If you want to leave, please do so quietly."
+    },
+    {
+     "ru": "Я попросил её сесть, и она села.",
+     "en": "I asked her to sit, and she did so."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv063b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сказал ему перестать, но он не стал.",
+     "en": "I told him to stop, but he wouldn't do it."
+    },
+    {
+     "ru": "Не делай этого!",
+     "en": "Don't do that!"
+    },
+    {
+     "ru": "Она уволилась, и я тоже.",
+     "en": "She quit, and I did the same."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv063c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Никогда не видел такого бардака.",
+     "en": "I've never seen such a mess."
+    },
+    {
+     "ru": "Такие люди редкость.",
+     "en": "Such people are rare."
+    },
+    {
+     "ru": "Я люблю фрукты, например яблоки и груши.",
+     "en": "I like fruit such as apples and pears."
+    }
+   ],
+   "memory": null
   }
  ]
 }

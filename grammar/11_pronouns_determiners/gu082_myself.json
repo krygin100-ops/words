@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я порезался.",
+     "en": "I cut myself."
+    },
+    {
+     "ru": "Угощайся!",
+     "en": "Help yourself!"
+    },
+    {
+     "ru": "Они хорошо провели время.",
+     "en": "They enjoyed themselves."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/mirror.png",
+    "name": "Зеркало",
+    "idea": "действие вернулось ко мне",
+    "text": "Порезал — и порезал себя.",
+    "anchor": {
+     "en": "I cut myself.",
+     "ru": "Я порезался."
+    }
+   }
   },
   {
    "id": "gu082b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я встал и оделся.",
+     "en": "I got up and got dressed."
+    },
+    {
+     "ru": "Постарайся расслабиться.",
+     "en": "Try to relax."
+    },
+    {
+     "ru": "Я чувствую себя отлично.",
+     "en": "I feel great."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu082c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": "themselves ≠ each other: They looked at themselves — каждый на себя.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они любят друг друга.",
+     "en": "They love each other."
+    },
+    {
+     "ru": "Мы плохо знаем друг друга.",
+     "en": "We don't know each other well."
+    },
+    {
+     "ru": "Они посмотрели друг на друга.",
+     "en": "They looked at each other."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/mirror.png",
+    "name": "Зеркало",
+    "idea": "действие вернулось ко мне",
+    "text": "Два человека смотрят друг на друга, зеркало не нужно.",
+    "anchor": {
+     "en": "We love each other.",
+     "ru": "Мы любим друг друга."
+    }
+   }
   },
   {
    "id": "gu082d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сам это починил.",
+     "en": "I fixed it myself."
+    },
+    {
+     "ru": "Сам менеджер извинился.",
+     "en": "The manager himself apologised."
+    },
+    {
+     "ru": "Ты сам это сделал?",
+     "en": "Did you make this yourself?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu082e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она живёт одна.",
+     "en": "She lives by herself."
+    },
+    {
+     "ru": "Я справлюсь сам.",
+     "en": "I can do it by myself."
+    },
+    {
+     "ru": "Не иди домой один.",
+     "en": "Don't walk home by yourself."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Предложение отклонили.",
+     "en": "The offer was turned down."
+    },
+    {
+     "ru": "Матч отменили.",
+     "en": "The match was called off."
+    },
+    {
+     "ru": "Совещание перенесли на пятницу.",
+     "en": "The meeting has been put off till Friday."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv023b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Приз вручили самому молодому игроку.",
+     "en": "The prize was given to the youngest player."
+    },
+    {
+     "ru": "Всем членам отправили письмо.",
+     "en": "A letter was sent to all members."
+    },
+    {
+     "ru": "Мне прислали ссылку.",
+     "en": "I was sent a link."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv023c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Траву пора подстричь.",
+     "en": "The grass needs cutting."
+    },
+    {
+     "ru": "Эту форму нужно подписать.",
+     "en": "This form needs to be signed."
+    }
+   ],
+   "memory": null
   }
  ]
 }

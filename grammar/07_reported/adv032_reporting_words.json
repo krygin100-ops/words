@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он велел мне сесть.",
+     "en": "He told me to sit down."
+    },
+    {
+     "ru": "Она попросила меня помочь.",
+     "en": "She asked me to help her."
+    },
+    {
+     "ru": "Они спросили, всё ли со мной в порядке.",
+     "en": "They asked me if I was OK."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она говорит, что ужин готов.",
+     "en": "She says dinner's ready."
+    },
+    {
+     "ru": "Он спрашивает, хочешь ли ты кофе.",
+     "en": "He's asking if you want coffee."
+    },
+    {
+     "ru": "Мама хочет знать, когда ты будешь дома.",
+     "en": "Mom wants to know when you'll be home."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "А я такой: «Да ладно!»",
+     "en": "And I was like, \"No way!\""
+    },
+    {
+     "ru": "А он: «Где мой телефон?»",
+     "en": "Then he goes, \"Where's my phone?\""
+    },
+    {
+     "ru": "А она: «Я не пойду».",
+     "en": "She was like, \"I'm not going.\""
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Согласно прогнозу, пойдёт снег.",
+     "en": "According to the forecast, it'll snow."
+    },
+    {
+     "ru": "Говорят, начальник уходит.",
+     "en": "Apparently, the boss is leaving."
+    },
+    {
+     "ru": "Я слышал, они расстались.",
+     "en": "I heard they broke up."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я думал, ты шутишь.",
+     "en": "I thought you were joking."
+    },
+    {
+     "ru": "Она надеялась, что он позвонит.",
+     "en": "She hoped he would call."
+    },
+    {
+     "ru": "Я думал, не ошибся ли я.",
+     "en": "I wondered if I'd made a mistake."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он придёт? — Он так сказал.",
+     "en": "Is he coming? — He said so."
+    },
+    {
+     "ru": "Кто тебе сказал? — Никто. Мне так кажется.",
+     "en": "Who told you? — Nobody. I just think so."
+    },
+    {
+     "ru": "Здесь можно парковаться? — Мне сказали, что нет.",
+     "en": "Can we park here? — I was told not."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Думаю, она не придёт.",
+     "en": "I don't think she's coming."
+    },
+    {
+     "ru": "Не думаю, что он знает.",
+     "en": "I don't believe he knows."
+    },
+    {
+     "ru": "Вряд ли пойдёт дождь.",
+     "en": "I don't expect it'll rain."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv032h",
@@ -197,7 +302,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Я думаю, — сказала она, — нам пора».",
+     "en": "\"I think,\" she said, \"we should go.\""
+    },
+    {
+     "ru": "«Входите», — сказал врач.",
+     "en": "\"Come in,\" said the doctor."
+    },
+    {
+     "ru": "«Правда?» — спросил он.",
+     "en": "\"Really?\" he asked."
+    }
+   ],
+   "memory": null
   }
  ]
 }

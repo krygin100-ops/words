@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На твоём месте я бы согласился на эту работу.",
+     "en": "If I were you, I'd take the job."
+    },
+    {
+     "ru": "Если бы она была здесь, она бы знала, что делать.",
+     "en": "If she were here, she'd know what to do."
+    },
+    {
+     "ru": "Если бы это не было так дорого, я бы купил.",
+     "en": "If it weren't so expensive, I'd buy it."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Смотрю на твоё место через стекло: я — не ты.",
+    "anchor": {
+     "en": "If I were you, I'd go.",
+     "ru": "На твоём месте я бы пошёл."
+    }
+   }
   },
   {
    "id": "gu039b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": "Ошибка: If I would have a car…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы у меня была машина, я бы ездил на работу на ней.",
+     "en": "If I had a car, I'd drive to work."
+    },
+    {
+     "ru": "Если бы он больше занимался, он бы сдал.",
+     "en": "If he studied more, he would pass."
+    },
+    {
+     "ru": "Я бы помог, если бы мог.",
+     "en": "I'd help you if I could."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu039c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если бы у меня было время, я мог бы тебе помочь.",
+     "en": "If I had time, I could help you."
+    },
+    {
+     "ru": "Если бы ты его попросил, он, может, и согласился бы.",
+     "en": "If you asked him, he might say yes."
+    },
+    {
+     "ru": "Мы могли бы выйти, если бы дождь прекратился.",
+     "en": "We could go out if it stopped raining."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu039d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": "После wish о настоящем — прошедшее время, хотя смысл «сейчас».",
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu039d.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu039d.png",
+   "prompts": [
+    {
+     "ru": "Жаль, что я не знаю ответа.",
+     "en": "I wish I knew the answer."
+    },
+    {
+     "ru": "Жаль, что у меня нет машины.",
+     "en": "I wish I had a car."
+    },
+    {
+     "ru": "Жаль, что так холодно.",
+     "en": "I wish it weren't so cold."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Ответ за стеклом, а у меня его нет.",
+    "anchor": {
+     "en": "I wish I knew.",
+     "ru": "Если бы я знал."
+    }
+   }
   },
   {
    "id": "gu039e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она могла бы найти работу получше, если бы говорила по-английски.",
+     "en": "She could get a better job if she spoke English."
+    },
+    {
+     "ru": "Если бы я умел водить, я бы купил машину.",
+     "en": "If I could drive, I'd buy a car."
+    },
+    {
+     "ru": "Мы могли бы выйти, если бы дождь прекратился.",
+     "en": "We could go out if it stopped raining."
+    }
+   ],
+   "memory": null
   }
  ]
 }

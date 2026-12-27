@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я помыл и вытер посуду.",
+     "en": "I've washed and dried the dishes."
+    },
+    {
+     "ru": "Она умеет петь, но не умеет танцевать.",
+     "en": "She can sing but can't dance."
+    },
+    {
+     "ru": "Мы выйдем или останемся дома.",
+     "en": "We'll go out or stay in."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv064b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не умею плавать, а сестра умеет.",
+     "en": "I can't swim, but my sister can."
+    },
+    {
+     "ru": "Ты закончил? — Да.",
+     "en": "Have you finished? — Yes, I have."
+    },
+    {
+     "ru": "Он сказал, что придёт, и пришёл.",
+     "en": "He said he'd come, and he did."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv064c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Есть ручка?",
+     "en": "Got a pen?"
+    },
+    {
+     "ru": "Звучит неплохо.",
+     "en": "Sounds good."
+    },
+    {
+     "ru": "Хочешь кофе?",
+     "en": "Want some coffee?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

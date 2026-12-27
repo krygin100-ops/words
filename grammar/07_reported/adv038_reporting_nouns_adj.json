@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Новость о том, что он ушёл в отставку, всех удивила.",
+     "en": "The news that he'd resigned surprised everyone."
+    },
+    {
+     "ru": "Мне нравится идея, что можно работать из дома.",
+     "en": "I like the idea that we could work from home."
+    },
+    {
+     "ru": "Ходит слух, что магазин закрывается.",
+     "en": "There's a rumour that the shop is closing."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv038b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Её решение уволиться нас потрясло.",
+     "en": "Her decision to quit shocked us."
+    },
+    {
+     "ru": "Он пообещал позвонить.",
+     "en": "He made a promise to call."
+    },
+    {
+     "ru": "Спасибо за предложение помочь.",
+     "en": "Thanks for the offer to help."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv038c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я понимаю, что уже поздно.",
+     "en": "I'm aware that it's late."
+    },
+    {
+     "ru": "Не уверен, придёт ли она.",
+     "en": "I'm not sure whether she'll come."
+    },
+    {
+     "ru": "Он сомневался, сработает ли это.",
+     "en": "He was doubtful whether it would work."
+    }
+   ],
+   "memory": null
   }
  ]
 }

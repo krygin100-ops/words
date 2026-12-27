@@ -29,7 +29,22 @@
     }
    ],
    "note": "По-русски «мне сказали», по-английски I was told (не It was told to me).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне подарили подарок.",
+     "en": "I was given a present."
+    },
+    {
+     "ru": "Ей предложили работу.",
+     "en": "She was offered a job."
+    },
+    {
+     "ru": "Нам сказали подождать.",
+     "en": "We were told to wait."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu044b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Его уволили на прошлой неделе.",
+     "en": "He got fired last week."
+    },
+    {
+     "ru": "Мне платят по пятницам.",
+     "en": "I get paid on Fridays."
+    },
+    {
+     "ru": "Кто-нибудь пострадал?",
+     "en": "Did anyone get hurt?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu044c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они поженились в мае.",
+     "en": "They got married in May."
+    },
+    {
+     "ru": "Одевайся, мы опаздываем!",
+     "en": "Get dressed, we're late!"
+    },
+    {
+     "ru": "Мы заблудились в старом городе.",
+     "en": "We got lost in the old town."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu044d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "За детьми присматривает бабушка.",
+     "en": "The kids are looked after by their grandma."
+    },
+    {
+     "ru": "Я не люблю, когда надо мной смеются.",
+     "en": "I don't like being laughed at."
+    },
+    {
+     "ru": "С этой проблемой нужно разобраться.",
+     "en": "This problem must be dealt with."
+    }
+   ],
+   "memory": null
   }
  ]
 }

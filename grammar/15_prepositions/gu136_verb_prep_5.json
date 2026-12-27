@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты веришь в привидения?",
+     "en": "Do you believe in ghosts?"
+    },
+    {
+     "ru": "Она специализируется на налоговом праве.",
+     "en": "She specialises in tax law."
+    },
+    {
+     "ru": "Он вложился в недвижимость.",
+     "en": "He invested in real estate."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu136b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машина врезалась в дерево.",
+     "en": "The car crashed into a tree."
+    },
+    {
+     "ru": "Я случайно встретил старого друга.",
+     "en": "I bumped into an old friend."
+    },
+    {
+     "ru": "Переведи это на английский.",
+     "en": "Translate this into English."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu136c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я с тобой согласен.",
+     "en": "I agree with you."
+    },
+    {
+     "ru": "Я с этим разберусь.",
+     "en": "I'll deal with it."
+    },
+    {
+     "ru": "Нас обеспечили едой.",
+     "en": "They provided us with food."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu136d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что с тобой случилось?",
+     "en": "What happened to you?"
+    },
+    {
+     "ru": "Эта сумка моя.",
+     "en": "This bag belongs to me."
+    },
+    {
+     "ru": "Как она отреагировала на новость?",
+     "en": "How did she react to the news?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

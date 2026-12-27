@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он был вымотан, потому что работал всю неделю.",
+     "en": "He was exhausted because he'd been working all week."
+    },
+    {
+     "ru": "Дети были грязные — играли в грязи.",
+     "en": "The kids were dirty — they'd been playing in the mud."
+    },
+    {
+     "ru": "Я был голоден. Я плохо питался.",
+     "en": "I was hungry. I hadn't been eating properly."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv007b",
@@ -53,7 +68,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я читал эту книгу. (не дочитал)",
+     "en": "I'd been reading the book."
+    },
+    {
+     "ru": "Я прочитал эту книгу, поэтому знал концовку.",
+     "en": "I'd read the book, so I knew the ending."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv007c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она весь день звонила ему, пока он не ответил.",
+     "en": "She'd been calling him all day before he answered."
+    },
+    {
+     "ru": "Они ругались неделями.",
+     "en": "They'd been arguing for weeks."
+    },
+    {
+     "ru": "Я ходил в то кафе годами.",
+     "en": "I'd been going to that café for years."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv007d",
@@ -101,7 +142,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он работал там с 2010 года (рассказ о прошлом).",
+     "en": "He'd been working there since 2010."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv007e",
@@ -125,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда я пришёл, она готовила.",
+     "en": "When I arrived, she was cooking."
+    },
+    {
+     "ru": "Когда я пришёл, она уже несколько часов готовила.",
+     "en": "When I arrived, she had been cooking for hours."
+    },
+    {
+     "ru": "Я читал, когда погас свет.",
+     "en": "I was reading when the lights went out."
+    }
+   ],
+   "memory": null
   }
  ]
 }

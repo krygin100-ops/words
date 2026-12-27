@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сдаваться.",
+     "en": "Give up."
+    },
+    {
+     "ru": "Осторожно!",
+     "en": "Look out!"
+    },
+    {
+     "ru": "Самолёт взлетел.",
+     "en": "The plane took off."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu137b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машина сломалась.",
+     "en": "The car broke down."
+    },
+    {
+     "ru": "Поторопись!",
+     "en": "Hurry up!"
+    },
+    {
+     "ru": "Во сколько ты встал?",
+     "en": "What time did you get up?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu137c",
@@ -77,7 +107,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Выключи свет.",
+     "en": "Turn off the light."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu137d",
@@ -101,7 +138,22 @@
     }
    ],
    "note": "Ошибка: Put on it. Turn off it.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надень это.",
+     "en": "Put it on."
+    },
+    {
+     "ru": "Выключи это.",
+     "en": "Turn it off."
+    },
+    {
+     "ru": "Заеду за тобой в шесть.",
+     "en": "I'll pick you up at six."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu137e",
@@ -125,7 +177,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я с нетерпением жду поездки.",
+     "en": "I'm looking forward to the trip."
+    },
+    {
+     "ru": "У нас кончилось молоко.",
+     "en": "We ran out of milk."
+    },
+    {
+     "ru": "Я не могу терпеть этот шум.",
+     "en": "I can't put up with this noise."
+    }
+   ],
+   "memory": null
   }
  ]
 }

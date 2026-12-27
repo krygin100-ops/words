@@ -29,7 +29,22 @@
     }
    ],
    "note": "Нельзя what: …, what was strange — ошибка.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она не позвонила, что было странно.",
+     "en": "She didn't call, which was strange."
+    },
+    {
+     "ru": "Он сдал тест, что всех удивило.",
+     "en": "He passed the test, which surprised everyone."
+    },
+    {
+     "ru": "Весь день шёл дождь, что испортило наши планы.",
+     "en": "It rained all day, which ruined our plans."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu096b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня десять двоюродных братьев, большинство живёт в Техасе.",
+     "en": "I have ten cousins, most of whom live in Texas."
+    },
+    {
+     "ru": "Она купила три платья, и ни одно не подошло.",
+     "en": "She bought three dresses, none of which fit."
+    },
+    {
+     "ru": "Мы познакомились с людьми, двое из них были из Перу.",
+     "en": "We met some people, two of whom were from Peru."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu096c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Отель, в котором мы останавливались, был превосходен.",
+     "en": "The hotel at which we stayed was excellent."
+    },
+    {
+     "ru": "Мужчина, с которым она работает, француз.",
+     "en": "The man with whom she works is French."
+    }
+   ],
+   "memory": null
   }
  ]
 }

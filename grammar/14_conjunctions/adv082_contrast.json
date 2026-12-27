@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это дёшево, но хорошо.",
+     "en": "It's cheap, but it's good."
+    },
+    {
+     "ru": "Это дёшево. Однако не очень хорошо.",
+     "en": "It's cheap. However, it's not very good."
+    },
+    {
+     "ru": "Я хотел пойти. Однако слишком устал.",
+     "en": "I wanted to go. However, I was too tired."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv082b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я люблю чай, а жена предпочитает кофе.",
+     "en": "I like tea, whereas my wife prefers coffee."
+    },
+    {
+     "ru": "Одни это обожают, другие ненавидят.",
+     "en": "While some people love it, others hate it."
+    },
+    {
+     "ru": "Он высокий, а брат низкий.",
+     "en": "He's tall, whereas his brother is short."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv082c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это дорого. Зато надолго.",
+     "en": "It's expensive. On the other hand, it lasts."
+    },
+    {
+     "ru": "Это было рискованно. Тем не менее мы это сделали.",
+     "en": "It was risky. Nevertheless, we did it."
+    },
+    {
+     "ru": "Он грубый. И всё же он мне нравится.",
+     "en": "He's rude. Still, I like him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv082d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хоть она и устала, но продолжала.",
+     "en": "Tired though she was, she kept going."
+    },
+    {
+     "ru": "Как ни странно, это правда.",
+     "en": "Strange though it seems, it's true."
+    },
+    {
+     "ru": "Хоть он и богат, но не счастлив.",
+     "en": "Rich though he is, he isn't happy."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv082e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хотя было поздно, мы остались.",
+     "en": "Even though it was late, we stayed."
+    },
+    {
+     "ru": "Даже если поторопишься, не успеешь.",
+     "en": "Even if you hurry, you'll miss it."
+    },
+    {
+     "ru": "Я пойду, хотя и не хочу.",
+     "en": "I'll go even though I don't want to."
+    }
+   ],
+   "memory": null
   }
  ]
 }

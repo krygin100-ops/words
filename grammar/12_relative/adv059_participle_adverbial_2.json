@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Придя домой, я сразу заварил чай.",
+     "en": "On arriving home, I made tea."
+    },
+    {
+     "ru": "После школы она путешествовала.",
+     "en": "After leaving school, she travelled."
+    },
+    {
+     "ru": "Прежде чем подписать, прочитайте договор.",
+     "en": "Before signing, read the contract."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv059b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно экономить, готовя дома.",
+     "en": "You can save money by cooking at home."
+    },
+    {
+     "ru": "Пытаясь помочь, он сделал только хуже.",
+     "en": "In trying to help, he made it worse."
+    },
+    {
+     "ru": "Она пришла в форму, бегая каждый день.",
+     "en": "She got fit by running every day."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv059c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поскольку Луиза живёт за границей, мы редко её видим.",
+     "en": "With Louise living abroad, we rarely see her."
+    },
+    {
+     "ru": "Раз цены растут, люди тратят меньше.",
+     "en": "With prices rising, people spend less."
+    },
+    {
+     "ru": "Из-за дождя и пробок мы опоздали.",
+     "en": "What with the rain and the traffic, we were late."
+    }
+   ],
+   "memory": null
   }
  ]
 }

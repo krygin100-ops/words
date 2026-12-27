@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Плакать бесполезно.",
+     "en": "It's no use crying."
+    },
+    {
+     "ru": "Говорить с ним бесполезно.",
+     "en": "It's no good talking to him."
+    },
+    {
+     "ru": "Ждать бесполезно — он не придёт.",
+     "en": "It's no use waiting — he won't come."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нет смысла спорить.",
+     "en": "There's no point in arguing."
+    },
+    {
+     "ru": "Сейчас звонить смысла нет.",
+     "en": "There's no point calling now."
+    },
+    {
+     "ru": "Какой смысл идти?",
+     "en": "What's the point of going?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Музей стоит посетить.",
+     "en": "The museum is worth visiting."
+    },
+    {
+     "ru": "Чинить не стоит.",
+     "en": "It's not worth fixing."
+    },
+    {
+     "ru": "Оно того стоило?",
+     "en": "Was it worth it?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня проблемы со сном.",
+     "en": "I have trouble sleeping."
+    },
+    {
+     "ru": "Ей было трудно найти работу.",
+     "en": "She had difficulty finding a job."
+    },
+    {
+     "ru": "Были проблемы, пока добирался?",
+     "en": "Did you have any problems getting here?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я весь день убирался.",
+     "en": "I spent the day cleaning."
+    },
+    {
+     "ru": "Не трать время на переживания.",
+     "en": "Don't waste time worrying."
+    },
+    {
+     "ru": "Он часами играет в игры.",
+     "en": "He spends hours playing games."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пойдём поплаваем.",
+     "en": "Let's go swimming."
+    },
+    {
+     "ru": "Вчера она ходила по магазинам.",
+     "en": "She went shopping yesterday."
+    },
+    {
+     "ru": "Каждую зиму мы ездим кататься на лыжах.",
+     "en": "We go skiing every winter."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu063g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я занят — готовлю ужин.",
+     "en": "I'm busy cooking dinner."
+    },
+    {
+     "ru": "Она была занята сборами.",
+     "en": "She was busy packing."
+    },
+    {
+     "ru": "Они заняты подготовкой к вечеринке.",
+     "en": "They're busy getting ready for the party."
+    }
+   ],
+   "memory": null
   }
  ]
 }

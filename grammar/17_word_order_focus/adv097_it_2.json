@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ненавижу, когда люди опаздывают.",
+     "en": "I hate it when people are late."
+    },
+    {
+     "ru": "Буду благодарен, если позвонишь.",
+     "en": "I'd appreciate it if you called."
+    },
+    {
+     "ru": "Она обожает, когда мы приезжаем.",
+     "en": "She loves it when we visit."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv097b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Предоставь это мне, я починю.",
+     "en": "Leave it to me to fix it."
+    },
+    {
+     "ru": "Ты обязан себе отдохнуть.",
+     "en": "You owe it to yourself to rest."
+    },
+    {
+     "ru": "Решать оставим тебе.",
+     "en": "We'll leave it to you to decide."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv097c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Спорить с ним бесполезно.",
+     "en": "It's no use arguing with him."
+    },
+    {
+     "ru": "Ждать бесполезно.",
+     "en": "It's no good waiting."
+    },
+    {
+     "ru": "Сейчас звонить бессмысленно.",
+     "en": "There's no point in calling now."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Никогда я не видел ничего подобного.",
+     "en": "Never have I seen anything like it."
+    },
+    {
+     "ru": "Редко бывает такая хорошая погода.",
+     "en": "Rarely do we get such good weather."
+    },
+    {
+     "ru": "Он не только солгал, но и украл.",
+     "en": "Not only did he lie, he also stole."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "Never выбежало на сцену первым, и порядок слов перевернулся.",
+    "anchor": {
+     "en": "Never have I seen such a mess.",
+     "ru": "Никогда не видел такого бардака."
+    }
+   }
   },
   {
    "id": "adv100b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Только тогда я понял.",
+     "en": "Only then did I understand."
+    },
+    {
+     "ru": "Лишь когда она ушла, я осознал.",
+     "en": "Only when she left did I realise."
+    },
+    {
+     "ru": "Только после совещания мы узнали правду.",
+     "en": "Only after the meeting did we learn the truth."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv100c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ни при каких обстоятельствах не открывайте это.",
+     "en": "Under no circumstances should you open it."
+    },
+    {
+     "ru": "Я никогда этого не говорил.",
+     "en": "At no time did I say that."
+    },
+    {
+     "ru": "Это никак не моя вина.",
+     "en": "In no way is this my fault."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv100d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она так устала, что уснула.",
+     "en": "So tired was she that she fell asleep."
+    },
+    {
+     "ru": "Он был так зол, что ушёл.",
+     "en": "Such was his anger that he left."
+    },
+    {
+     "ru": "Он бежал так быстро, что никто его не догнал.",
+     "en": "So fast did he run that nobody caught him."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Компания объявила о сокращении 500 рабочих мест. Новость пришла в понедельник.",
+     "en": "The company has announced 500 job cuts. The news came on Monday."
+    },
+    {
+     "ru": "Учёные открыли новую планету. Её нашли с помощью космического телескопа.",
+     "en": "Scientists have discovered a new planet. They found it using a space telescope."
+    },
+    {
+     "ru": "Пожар уничтожил гостиницу. Он начался на кухне.",
+     "en": "A fire has destroyed a hotel. It started in the kitchen."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv003b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я впервые на телевидении.",
+     "en": "It's the first time I've been on TV."
+    },
+    {
+     "ru": "Тогда я впервые оказался на телевидении.",
+     "en": "It was the first time I'd been on TV."
+    },
+    {
+     "ru": "Он уже третий раз за тот год терял телефон.",
+     "en": "It was the third time he'd lost his phone that year."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv003c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвоню, когда закончу.",
+     "en": "I'll call you when I've finished."
+    },
+    {
+     "ru": "Пойдёшь гулять, когда сделаешь уроки.",
+     "en": "You can go out after you've done your homework."
+    },
+    {
+     "ru": "Не уходи, пока не подпишешь документы.",
+     "en": "Don't leave until you've signed the papers."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv003d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Студия сняла более 50 фильмов.",
+     "en": "The studio has made over 50 films."
+    },
+    {
+     "ru": "Хичкок снял более 50 фильмов.",
+     "en": "Hitchcock made over 50 films."
+    },
+    {
+     "ru": "Она написала три романа. (и может написать ещё)",
+     "en": "She's written three novels."
+    }
+   ],
+   "memory": null
   }
  ]
 }

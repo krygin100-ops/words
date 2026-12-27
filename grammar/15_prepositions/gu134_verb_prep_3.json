@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты мне снился прошлой ночью.",
+     "en": "I dreamt about you last night."
+    },
+    {
+     "ru": "Она мечтает стать врачом.",
+     "en": "She dreams of becoming a doctor."
+    },
+    {
+     "ru": "Я всегда мечтал жить у моря.",
+     "en": "I've always dreamed of living by the sea."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu134b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты слышал про пожар?",
+     "en": "Did you hear about the fire?"
+    },
+    {
+     "ru": "Никогда не слышал об этой группе.",
+     "en": "I've never heard of that band."
+    },
+    {
+     "ru": "Есть новости от Анны?",
+     "en": "Have you heard from Anna?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu134c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я подумываю о переезде.",
+     "en": "I'm thinking about moving."
+    },
+    {
+     "ru": "Как тебе моё платье?",
+     "en": "What do you think of my dress?"
+    },
+    {
+     "ru": "Не могу вспомнить его имя.",
+     "en": "I can't think of his name."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu134d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты напоминаешь мне брата.",
+     "en": "You remind me of my brother."
+    },
+    {
+     "ru": "Напомни мне про совещание.",
+     "en": "Remind me about the meeting."
+    },
+    {
+     "ru": "Эта песня напоминает мне о лете.",
+     "en": "This song reminds me of summer."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu134e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы пожаловались менеджеру на шум.",
+     "en": "We complained to the manager about the noise."
+    },
+    {
+     "ru": "Он жаловался на головную боль.",
+     "en": "He complained of a headache."
+    },
+    {
+     "ru": "Нас предупредили не ходить туда.",
+     "en": "They warned us against going there."
+    }
+   ],
+   "memory": null
   }
  ]
 }

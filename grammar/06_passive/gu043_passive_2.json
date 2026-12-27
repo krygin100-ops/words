@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Работа будет закончена завтра.",
+     "en": "The work will be finished tomorrow."
+    },
+    {
+     "ru": "Это нельзя сделать за день.",
+     "en": "This can't be done in a day."
+    },
+    {
+     "ru": "Телефоны должны быть выключены.",
+     "en": "Phones must be switched off."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu043b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мою машину починили.",
+     "en": "My car has been repaired."
+    },
+    {
+     "ru": "Тебе сказали об изменениях?",
+     "en": "Have you been told about the changes?"
+    },
+    {
+     "ru": "Комнату убрали до нашего приезда.",
+     "en": "The room had been cleaned before we arrived."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu043c",
@@ -77,7 +107,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дорогу ремонтируют.",
+     "en": "The road is being repaired."
+    },
+    {
+     "ru": "Мне казалось, что за мной следят.",
+     "en": "I felt I was being watched."
+    },
+    {
+     "ru": "Ваш заказ готовят.",
+     "en": "Your order is being prepared."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/spot.png",
+    "name": "Прожектор",
+    "idea": "свет на главном",
+    "text": "Свет на дороге, а на ней ещё работают.",
+    "anchor": {
+     "en": "The road is being repaired.",
+     "ru": "Дорогу ремонтируют."
+    }
+   }
   },
   {
    "id": "gu043d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не люблю, когда мне указывают.",
+     "en": "I don't like being told what to do."
+    },
+    {
+     "ru": "Она хочет, чтобы её повысили.",
+     "en": "She wants to be promoted."
+    },
+    {
+     "ru": "Он терпеть не может, когда его перебивают.",
+     "en": "He hates being interrupted."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu043e",
@@ -125,7 +194,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда построили мост?",
+     "en": "When was the bridge built?"
+    },
+    {
+     "ru": "Вас обслуживают?",
+     "en": "Are you being served?"
+    },
+    {
+     "ru": "Кто это нарисовал?",
+     "en": "Who was this painted by?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu043f",
@@ -149,7 +233,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Комнату должны были убрать.",
+     "en": "The room should have been cleaned."
+    },
+    {
+     "ru": "Письмо, должно быть, отправили не по тому адресу.",
+     "en": "The letter must have been sent to the wrong address."
+    },
+    {
+     "ru": "Ему, возможно, сказали.",
+     "en": "He might have been told."
+    }
+   ],
+   "memory": null
   }
  ]
 }

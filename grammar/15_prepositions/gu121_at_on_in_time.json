@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Фильм начинается в 8 вечера.",
+     "en": "The film starts at 8 p.m."
+    },
+    {
+     "ru": "Увидимся в обед.",
+     "en": "I'll see you at lunchtime."
+    },
+    {
+     "ru": "Я не могу спать по ночам.",
+     "en": "I can't sleep at night."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/point.png",
+    "name": "Точка",
+    "idea": "точное место или время",
+    "text": "Точка на циферблате.",
+    "anchor": {
+     "en": "At eight o'clock.",
+     "ru": "В восемь часов."
+    }
+   }
   },
   {
    "id": "gu121b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвоню в понедельник.",
+     "en": "I'll call you on Monday."
+    },
+    {
+     "ru": "Она родилась 5 мая.",
+     "en": "She was born on May 5th."
+    },
+    {
+     "ru": "Что делаешь на выходных?",
+     "en": "What are you doing on the weekend?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/table.png",
+    "name": "Стол",
+    "idea": "на поверхности",
+    "text": "День — листок календаря, событие лежит на нём.",
+    "anchor": {
+     "en": "On Monday.",
+     "ru": "В понедельник."
+    }
+   }
   },
   {
    "id": "gu121c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы познакомились в 2015 году.",
+     "en": "We met in 2015."
+    },
+    {
+     "ru": "Зимой холодно.",
+     "en": "It's cold in winter."
+    },
+    {
+     "ru": "Я работаю по утрам.",
+     "en": "I work in the morning."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/box.png",
+    "name": "Коробка",
+    "idea": "внутри",
+    "text": "Месяц и год — большая коробка.",
+    "anchor": {
+     "en": "In July. In 2015.",
+     "ru": "В июле. В 2015 году."
+    }
+   }
   },
   {
    "id": "gu121d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": "Ошибка: on next Monday, in last year.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Увидимся на следующей неделе.",
+     "en": "I'll see you next week."
+    },
+    {
+     "ru": "Мы познакомились в прошлом году.",
+     "en": "We met last year."
+    },
+    {
+     "ru": "Я хожу туда каждую пятницу.",
+     "en": "I go there every Friday."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu121e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu121e.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu121e.png",
+   "prompts": [
+    {
+     "ru": "Буду готов через десять минут.",
+     "en": "I'll be ready in ten minutes."
+    },
+    {
+     "ru": "Поезд отправляется через час.",
+     "en": "The train leaves in an hour."
+    },
+    {
+     "ru": "Увидимся через неделю.",
+     "en": "See you in a week."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu121f",
@@ -149,7 +251,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвоню вечером.",
+     "en": "I'll call you in the evening."
+    },
+    {
+     "ru": "Позвоню в понедельник вечером.",
+     "en": "I'll call you on Monday evening."
+    },
+    {
+     "ru": "На Рождество мы навещаем родителей.",
+     "en": "We visit my parents at Christmas."
+    }
+   ],
+   "memory": null
   }
  ]
 }

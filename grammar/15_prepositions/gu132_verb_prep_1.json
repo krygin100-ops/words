@@ -29,7 +29,22 @@
     }
    ],
    "note": "Без to: phone / call / email / text somebody.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С кем ты говорил?",
+     "en": "Who were you talking to?"
+    },
+    {
+     "ru": "Послушай меня.",
+     "en": "Listen to me."
+    },
+    {
+     "ru": "Я извинился перед ней.",
+     "en": "I apologised to her."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu132b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Посмотри на это!",
+     "en": "Look at this!"
+    },
+    {
+     "ru": "Почему ты надо мной смеёшься?",
+     "en": "Why are you laughing at me?"
+    },
+    {
+     "ru": "Не кричи на детей.",
+     "en": "Don't shout at the kids."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu132c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она на меня наорала.",
+     "en": "She shouted at me."
+    },
+    {
+     "ru": "Я крикнул ему, чтобы остановился.",
+     "en": "I shouted to him to stop."
+    },
+    {
+     "ru": "Брось мне мяч!",
+     "en": "Throw the ball to me!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

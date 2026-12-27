@@ -29,7 +29,27 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu013a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu013a.png",
+   "prompts": [
+    {
+     "ru": "Я потерял кошелёк. (до сих пор нет)",
+     "en": "I've lost my wallet."
+    },
+    {
+     "ru": "На прошлой неделе я потерял кошелёк, но нашёл.",
+     "en": "I lost my wallet last week, but I found it."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Есть связь с «сейчас» — мост. Нет — просто прошлое.",
+    "anchor": {
+     "en": "I lost it, but I found it.",
+     "ru": "Я потерял, но нашёл."
+    }
+   }
   },
   {
    "id": "gu013b",
@@ -53,7 +73,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я повредил руку. — Как? — Упал с велосипеда.",
+     "en": "I've hurt my hand. — How did you do that? — I fell off my bike."
+    },
+    {
+     "ru": "Слышал? Анна родила. Девочка родилась в воскресенье.",
+     "en": "Have you heard? Anna's had a baby. She was born on Sunday."
+    },
+    {
+     "ru": "Полиция арестовала мужчину. Его поймали в аэропорту.",
+     "en": "The police have arrested a man. They caught him at the airport."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu013c",
@@ -77,7 +112,22 @@
     }
    ],
    "note": "Ошибка: I've seen him yesterday. When have you arrived?",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел его вчера.",
+     "en": "I saw him yesterday."
+    },
+    {
+     "ru": "Они поженились в 2012 году.",
+     "en": "They got married in 2012."
+    },
+    {
+     "ru": "Когда ты приехал?",
+     "en": "When did you arrive?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu013d",
@@ -101,7 +151,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Моцарт написал больше 600 произведений.",
+     "en": "Mozart wrote over 600 pieces."
+    },
+    {
+     "ru": "Моя бабушка была учительницей.",
+     "en": "My grandmother was a teacher."
+    }
+   ],
+   "memory": null
   }
  ]
 }

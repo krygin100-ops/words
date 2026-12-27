@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы ведь встречались в прошлом году?",
+     "en": "Didn't we meet last year?"
+    },
+    {
+     "ru": "Это ведь твой брат?",
+     "en": "Isn't that your brother?"
+    },
+    {
+     "ru": "Классная была вечеринка, да?",
+     "en": "Wasn't it a great party?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv027b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты не хочешь пойти? — Нет, не хочу.",
+     "en": "Don't you want to come? — No."
+    },
+    {
+     "ru": "Ты не хочешь пойти? — Хочу!",
+     "en": "Don't you want to come? — Yes, I do!"
+    },
+    {
+     "ru": "Ты не голоден? — Нет, всё хорошо.",
+     "en": "Aren't you hungry? — No, I'm fine."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv027c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я уволился. — Ты что сделал?",
+     "en": "I quit my job. — You did what?"
+    },
+    {
+     "ru": "Он переезжает на Аляску. — Куда-куда?",
+     "en": "He's moving to Alaska. — He's moving where?"
+    },
+    {
+     "ru": "Это стоит 500 долларов. — Сколько-сколько?",
+     "en": "It costs $500. — It costs how much?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv027d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кого волнует, что они думают?",
+     "en": "Who cares what they think?"
+    },
+    {
+     "ru": "Откуда мне знать?",
+     "en": "How should I know?"
+    },
+    {
+     "ru": "Какой смысл ждать?",
+     "en": "What's the point of waiting?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv027e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Почему бы нам не выйти вечером?",
+     "en": "Why don't we go out tonight?"
+    },
+    {
+     "ru": "Почему ты мне не сказал?",
+     "en": "Why didn't you tell me?"
+    },
+    {
+     "ru": "Почему бы тебе не спросить её?",
+     "en": "Why don't you ask her?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

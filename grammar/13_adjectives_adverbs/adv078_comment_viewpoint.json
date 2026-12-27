@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Честно, мне всё равно.",
+     "en": "Honestly, I don't care."
+    },
+    {
+     "ru": "Говорят, они расстались.",
+     "en": "Apparently, they broke up."
+    },
+    {
+     "ru": "Как ни странно, это сработало.",
+     "en": "Surprisingly, it worked."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv078b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Формально это не разрешено.",
+     "en": "Technically, it's not allowed."
+    },
+    {
+     "ru": "Лично я предпочитаю чай.",
+     "en": "Personally, I prefer tea."
+    },
+    {
+     "ru": "С финансовой точки зрения это катастрофа.",
+     "en": "Financially, it's a disaster."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv078c",
@@ -77,7 +107,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Честно говоря, она не знала.",
+     "en": "Honestly, she didn't know."
+    },
+    {
+     "ru": "Она ответила честно.",
+     "en": "She answered honestly."
+    }
+   ],
+   "memory": null
   }
  ]
 }

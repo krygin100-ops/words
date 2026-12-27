@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu029a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu029a.png",
+   "prompts": [
+    {
+     "ru": "Возможно, я сегодня задержусь.",
+     "en": "I might be late tonight."
+    },
+    {
+     "ru": "Завтра, может быть, пойдёт снег.",
+     "en": "It may snow tomorrow."
+    },
+    {
+     "ru": "Может, она знает ответ.",
+     "en": "She might know the answer."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Улик мало: может да, может нет.",
+    "anchor": {
+     "en": "I might be late.",
+     "ru": "Может, я опоздаю."
+    }
+   }
   },
   {
    "id": "gu029b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": "may not — «возможно, не», а не «нельзя». Нельзя — mustn't / can't.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он, может, и не придёт.",
+     "en": "He might not come."
+    },
+    {
+     "ru": "Тебе может не понравиться.",
+     "en": "You may not like it."
+    },
+    {
+     "ru": "Может, у меня не будет времени.",
+     "en": "I might not have time."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Может, и нет — но это не запрет.",
+    "anchor": {
+     "en": "He might not come.",
+     "ru": "Он, может, и не придёт."
+    }
+   }
   },
   {
    "id": "gu029c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не звони сейчас — она, может, спит.",
+     "en": "Don't call now — she might be sleeping."
+    },
+    {
+     "ru": "Возможно, завтра я буду задерживаться.",
+     "en": "I might be working late tomorrow."
+    },
+    {
+     "ru": "Они, возможно, нас ждут.",
+     "en": "They may be waiting for us."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Свет погашен: возможно, спит.",
+    "anchor": {
+     "en": "She might be sleeping.",
+     "ru": "Может, она спит."
+    }
+   }
   },
   {
    "id": "gu029d",
@@ -101,7 +173,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могу найти кошелёк. Может, оставил на работе.",
+     "en": "I can't find my wallet. I might have left it at work."
+    },
+    {
+     "ru": "Она, возможно, опоздала на автобус.",
+     "en": "She may have missed the bus."
+    },
+    {
+     "ru": "Может, они не слышали новость.",
+     "en": "They might not have heard the news."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/lens.png",
+    "name": "Детектив",
+    "idea": "не видел сам, делаю вывод",
+    "text": "Одна из версий о прошлом.",
+    "anchor": {
+     "en": "I might have left it at work.",
+     "ru": "Может, я оставил его на работе."
+    }
+   }
   },
   {
    "id": "gu029e",
@@ -125,7 +221,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ключи могут быть в машине.",
+     "en": "The keys could be in the car."
+    }
+   ],
+   "memory": null
   }
  ]
 }

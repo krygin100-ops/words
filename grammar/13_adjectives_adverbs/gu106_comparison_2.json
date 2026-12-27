@@ -29,7 +29,31 @@
     }
    ],
    "note": "Нельзя very: very cheaper — ошибка.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В интернете намного дешевле.",
+     "en": "It's much cheaper online."
+    },
+    {
+     "ru": "Она чуть старше меня.",
+     "en": "She's a bit older than me."
+    },
+    {
+     "ru": "Так гораздо лучше.",
+     "en": "This is far better."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/scales.png",
+    "name": "Весы",
+    "idea": "сравниваю",
+    "text": "Чаша падает резко — much, чуть-чуть — a bit.",
+    "anchor": {
+     "en": "It's much better!",
+     "ru": "Гораздо лучше!"
+    }
+   }
   },
   {
    "id": "gu106b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хоть сколько-нибудь лучше?",
+     "en": "Is it any better?"
+    },
+    {
+     "ru": "Ничуть не дешевле.",
+     "en": "It's no cheaper."
+    },
+    {
+     "ru": "Быстрее я идти не могу.",
+     "en": "I can't walk any faster."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu106c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Становится всё холоднее.",
+     "en": "It's getting colder and colder."
+    },
+    {
+     "ru": "Она становится всё увереннее.",
+     "en": "She's becoming more and more confident."
+    },
+    {
+     "ru": "Цены всё растут и растут.",
+     "en": "Prices keep going up and up."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu106d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чем раньше, тем лучше.",
+     "en": "The sooner, the better."
+    },
+    {
+     "ru": "Чем больше читаю, тем меньше понимаю.",
+     "en": "The more I read, the less I understand."
+    },
+    {
+     "ru": "Чем больше машина, тем она дороже.",
+     "en": "The bigger the car, the more it costs."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/scales.png",
+    "name": "Весы",
+    "idea": "сравниваю",
+    "text": "Одна чаша вниз — другая вверх.",
+    "anchor": {
+     "en": "The sooner, the better.",
+     "ru": "Чем раньше, тем лучше."
+    }
+   }
   },
   {
    "id": "gu106e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": "Нельзя: He's elder than me → He's older than me.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мой старший брат живёт в Огайо.",
+     "en": "My elder brother lives in Ohio."
+    },
+    {
+     "ru": "Она старшая из четырёх детей.",
+     "en": "She's the eldest of four kids."
+    },
+    {
+     "ru": "Это самое старое здание в городе.",
+     "en": "This is the oldest building in town."
+    }
+   ],
+   "memory": null
   }
  ]
 }

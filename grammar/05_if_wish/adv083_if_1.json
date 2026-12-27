@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если вы подождёте минутку, я позову менеджера.",
+     "en": "If you'll wait a moment, I'll get the manager."
+    },
+    {
+     "ru": "Если это тебя порадует, я сделаю.",
+     "en": "If it will make you happy, I'll do it."
+    },
+    {
+     "ru": "Я заплачу, если это поможет.",
+     "en": "I'll pay if it'll help."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv083b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Увидишь Анну — передай, чтобы позвонила.",
+     "en": "If you see Ann, tell her to call me."
+    },
+    {
+     "ru": "Поторопись, а то опоздаешь.",
+     "en": "Hurry up, or you'll be late."
+    },
+    {
+     "ru": "Трудись — и всё получится.",
+     "en": "Work hard and you'll succeed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv083c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если голоден, можешь взять мой бутерброд.",
+     "en": "If you're hungry, you can have my sandwich."
+    },
+    {
+     "ru": "Если плохо себя чувствуешь, иди домой.",
+     "en": "If you feel sick, you should go home."
+    },
+    {
+     "ru": "Если будет готово, может, уйдём пораньше.",
+     "en": "If it's ready, we might leave early."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv083d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раз ты такой умный, сделай сам!",
+     "en": "If you're so clever, you do it!"
+    },
+    {
+     "ru": "Раз ты знал, почему не сказал?",
+     "en": "If you knew, why didn't you tell me?"
+    },
+    {
+     "ru": "Раз ты так хочешь — пожалуйста.",
+     "en": "If that's what you want, fine."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv083e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Если собираешься за руль, не пей.",
+     "en": "If you're going to drive, don't drink."
+    },
+    {
+     "ru": "Если собираемся пригласить всех, понадобится больше стульев.",
+     "en": "We'll need more chairs if we're going to invite everyone."
+    },
+    {
+     "ru": "Если будет дождь, возьми пальто.",
+     "en": "If it's going to rain, take a coat."
+    }
+   ],
+   "memory": null
   }
  ]
 }

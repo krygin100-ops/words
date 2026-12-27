@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Качество фотографий плохое.",
+     "en": "The quality of the photos is poor."
+    },
+    {
+     "ru": "Вывесили список имён.",
+     "en": "A list of names was posted."
+    },
+    {
+     "ru": "Цена этих туфель безумная.",
+     "en": "The price of these shoes is crazy."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv040b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Все здесь.",
+     "en": "Everyone is here."
+    },
+    {
+     "ru": "Никто не знает ответа.",
+     "en": "Nobody knows the answer."
+    },
+    {
+     "ru": "У каждого из них есть ключ.",
+     "en": "Each of them has a key."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv040c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Кто-то забыл свой зонт.",
+     "en": "Someone left their umbrella."
+    },
+    {
+     "ru": "Если студент опаздывает, он должен объясниться.",
+     "en": "If a student is late, they must explain."
+    },
+    {
+     "ru": "Попроси всех взять с собой удостоверение.",
+     "en": "Ask everyone to bring their ID."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv040d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Команда выигрывает.",
+     "en": "The team is winning."
+    },
+    {
+     "ru": "Весь персонал очень дружелюбный. (брит.)",
+     "en": "The staff are all very friendly."
+    },
+    {
+     "ru": "Публика была в восторге.",
+     "en": "The audience was enthusiastic."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv040e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нам нужно больше времени.",
+     "en": "What we need is more time."
+    },
+    {
+     "ru": "Мне нужен отпуск.",
+     "en": "What I want is a holiday."
+    },
+    {
+     "ru": "Меня удивила цена.",
+     "en": "What surprised me was the price."
+    }
+   ],
+   "memory": null
   }
  ]
 }

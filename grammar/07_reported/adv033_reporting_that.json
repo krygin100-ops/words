@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она пожаловалась, что в номере холодно.",
+     "en": "She complained that the room was cold."
+    },
+    {
+     "ru": "Он объяснил, что поезд опоздал.",
+     "en": "He explained that the train was late."
+    },
+    {
+     "ru": "Я упомянул, что свободен.",
+     "en": "I mentioned that I was free."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv033b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она заверила меня, что всё в порядке.",
+     "en": "She assured me that everything was fine."
+    },
+    {
+     "ru": "Он напомнил нам, что магазин закрывается в шесть.",
+     "en": "He reminded us that the shop closes at six."
+    },
+    {
+     "ru": "Нам сообщили, что рейс задерживается.",
+     "en": "They informed us that the flight was delayed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv033c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: He explained me…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он объяснил мне, что это ошибка.",
+     "en": "He explained to me that it was a mistake."
+    },
+    {
+     "ru": "Она сказала нам, что уходит.",
+     "en": "She said to us that she was leaving."
+    },
+    {
+     "ru": "Я пожаловался менеджеру, что грязно.",
+     "en": "I complained to the manager that it was dirty."
+    }
+   ],
+   "memory": null
   }
  ]
 }

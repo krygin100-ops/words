@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020a.png",
+   "prompts": [
+    {
+     "ru": "Я собираюсь купить новый ноутбук.",
+     "en": "I'm going to buy a new laptop."
+    },
+    {
+     "ru": "На выходных мы будем красить спальню.",
+     "en": "We're going to paint the bedroom this weekend."
+    },
+    {
+     "ru": "Чем ты собираешься заниматься после колледжа?",
+     "en": "What are you going to do after college?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/calendar.png",
+    "name": "Календарь",
+    "idea": "решено или назначено заранее",
+    "text": "Ты уже решил, осталось сделать.",
+    "anchor": {
+     "en": "I'm going to quit.",
+     "ru": "Я собираюсь уволиться."
+    }
+   }
   },
   {
    "id": "gu020b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020b.png",
+   "prompts": [
+    {
+     "ru": "Посмотри на тучи. Сейчас пойдёт дождь.",
+     "en": "Look at those clouds. It's going to rain."
+    },
+    {
+     "ru": "Осторожно! Ты сейчас упадёшь!",
+     "en": "Watch out! You're going to fall!"
+    },
+    {
+     "ru": "В мае у неё будет ребёнок.",
+     "en": "She's going to have a baby in May."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/storm.png",
+    "name": "Туча",
+    "idea": "признаки уже видны",
+    "text": "Туча уже над головой: сейчас польёт.",
+    "anchor": {
+     "en": "Look! It's going to rain.",
+     "ru": "Смотри! Сейчас пойдёт дождь."
+    }
+   }
   },
   {
    "id": "gu020c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu020c.png",
+   "prompts": [
+    {
+     "ru": "Я собирался тебе позвонить, но забыл.",
+     "en": "I was going to call you, but I forgot."
+    },
+    {
+     "ru": "Мы хотели выйти, но начался дождь.",
+     "en": "We were going to go out, but it started raining."
+    },
+    {
+     "ru": "Она собиралась уволиться, но ей подняли зарплату.",
+     "en": "She was going to quit, but they gave her a raise."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/calendar.png",
+    "name": "Календарь",
+    "idea": "решено или назначено заранее",
+    "text": "Запись в календаре зачеркнули.",
+    "anchor": {
+     "en": "I was going to call you!",
+     "ru": "Я собирался тебе позвонить!"
+    }
+   }
   },
   {
    "id": "gu020d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": "gonna только перед глаголом: I'm going to the shop (не gonna the shop).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пойду возьму кофе.",
+     "en": "I'm gonna grab a coffee."
+    },
+    {
+     "ru": "Всё будет хорошо.",
+     "en": "It's gonna be fine."
+    },
+    {
+     "ru": "Что будешь делать?",
+     "en": "What are you gonna do?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu020e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Попозже я пойду в зал.",
+     "en": "I'm going to the gym later."
+    },
+    {
+     "ru": "Ты идёшь с нами?",
+     "en": "Are you coming with us?"
+    },
+    {
+     "ru": "В июле мы едем в Испанию.",
+     "en": "We're going to Spain in July."
+    }
+   ],
+   "memory": null
   }
  ]
 }

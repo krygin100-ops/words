@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она закрыла за собой дверь.",
+     "en": "She closed the door behind her."
+    },
+    {
+     "ru": "У меня нет с собой денег.",
+     "en": "I have no money on me."
+    },
+    {
+     "ru": "Он разговаривал сам с собой.",
+     "en": "He was talking to himself."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv060b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Позвольте представиться.",
+     "en": "Let me introduce myself."
+    },
+    {
+     "ru": "Веди себя прилично!",
+     "en": "Behave yourself!"
+    },
+    {
+     "ru": "Она ясно выразила мысль.",
+     "en": "She expressed herself clearly."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv060c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: Contact myself. Tom and myself went.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Свяжитесь со мной или с Анной.",
+     "en": "Please contact me or Anna."
+    },
+    {
+     "ru": "Мы с Томом ходили туда.",
+     "en": "Tom and I went there."
+    },
+    {
+     "ru": "Она пригласила меня с женой.",
+     "en": "She invited my wife and me."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv014a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv014a.png",
+   "prompts": [
+    {
+     "ru": "Она сказала, что позвонит.",
+     "en": "She said she would call."
+    },
+    {
+     "ru": "Я знал, что тебе понравится.",
+     "en": "I knew you would like it."
+    },
+    {
+     "ru": "Мы думали, что будет легко.",
+     "en": "We thought it would be easy."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv014b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я знал, что день будет долгим.",
+     "en": "I knew it was going to be a long day."
+    },
+    {
+     "ru": "Они собирались пожениться в июне.",
+     "en": "They were going to get married in June."
+    },
+    {
+     "ru": "Было похоже, что пойдёт дождь.",
+     "en": "It looked like it was going to rain."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv014c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я уже собирался уходить, когда зазвонил телефон.",
+     "en": "I was about to leave when the phone rang."
+    },
+    {
+     "ru": "Она хотела что-то сказать, но замолчала.",
+     "en": "She was about to say something, but stopped."
+    },
+    {
+     "ru": "Мы уже были готовы сдаться, когда нашли это.",
+     "en": "We were about to give up when we found it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv014d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она уезжала на следующее утро, поэтому легла рано.",
+     "en": "She was leaving the next morning, so she went to bed early."
+    },
+    {
+     "ru": "Я не смог прийти — в тот вечер я работал.",
+     "en": "I couldn't come — I was working that evening."
+    },
+    {
+     "ru": "Они договорились встретиться в шесть, но он опоздал.",
+     "en": "They were meeting at six, but he was late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv014e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поезд должен был прийти в шесть.",
+     "en": "The train was supposed to arrive at six."
+    },
+    {
+     "ru": "Я должен был ей позвонить, но забыл.",
+     "en": "I was supposed to call her, but I forgot."
+    },
+    {
+     "ru": "Это должно было быть сюрпризом.",
+     "en": "It was supposed to be a surprise."
+    }
+   ],
+   "memory": null
   }
  ]
 }

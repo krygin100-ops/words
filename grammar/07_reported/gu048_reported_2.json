@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она только что сказала, что уходит.",
+     "en": "She's just told me she's leaving."
+    },
+    {
+     "ru": "Том говорит, что опоздает.",
+     "en": "Tom says he'll be late."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu048b",
@@ -53,7 +64,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она сказала, что живёт в Бостоне. (живёт и сейчас)",
+     "en": "She said she lives in Boston."
+    },
+    {
+     "ru": "Он сказал, что у него двое детей.",
+     "en": "He told me he has two kids."
+    },
+    {
+     "ru": "Учитель сказал, что Земля вращается вокруг Солнца.",
+     "en": "The teacher said the Earth goes round the Sun."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu048c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты же сказал, что придёшь! Почему тебя нет?",
+     "en": "You said you were coming! Why aren't you here?"
+    },
+    {
+     "ru": "Она сказала, что не курит, а сама курит.",
+     "en": "She said she didn't smoke, but she does."
+    },
+    {
+     "ru": "Я думал, ты в Лондоне!",
+     "en": "I thought you were in London!"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu048d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": "Ошибка: She said me… / She told that…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она рассказала мне новость.",
+     "en": "She told me the news."
+    },
+    {
+     "ru": "Она сказала, что занята.",
+     "en": "She said she was busy."
+    },
+    {
+     "ru": "Что он тебе сказал?",
+     "en": "What did he say to you?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu048e",
@@ -125,7 +181,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "«Подожди, пожалуйста». Перескажи: она попросила…",
+     "en": "She asked me to wait."
+    }
+   ],
+   "memory": null
   }
  ]
 }

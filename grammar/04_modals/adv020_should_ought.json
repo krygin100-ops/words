@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сказать ему?",
+     "en": "Should we tell him?"
+    },
+    {
+     "ru": "Им не стоит там парковаться.",
+     "en": "They ought not to park there."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv020b",
@@ -53,7 +64,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Забавно, что ты об этом заговорил.",
+     "en": "It's funny that you should mention it."
+    },
+    {
+     "ru": "Странно, что он так опаздывает.",
+     "en": "It's strange that he should be so late."
+    },
+    {
+     "ru": "С чего бы ей врать?",
+     "en": "Why should she lie?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv020c",
@@ -77,7 +103,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они уже должны были приехать.",
+     "en": "They should have arrived by now."
+    },
+    {
+     "ru": "Посылка должна была прийти вчера.",
+     "en": "The parcel should have come yesterday."
+    },
+    {
+     "ru": "Уже шесть — магазин должен был закрыться.",
+     "en": "It's 6 — the shop should have closed."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv020d",
@@ -101,7 +142,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поторопись, а то опоздаешь.",
+     "en": "You'd better hurry or you'll miss it."
+    },
+    {
+     "ru": "Лучше его не будить.",
+     "en": "We'd better not wake him."
+    },
+    {
+     "ru": "Мне, пожалуй, пора.",
+     "en": "I'd better be going."
+    }
+   ],
+   "memory": null
   }
  ]
 }

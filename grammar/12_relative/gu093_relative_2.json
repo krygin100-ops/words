@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Фильм, который мы смотрели, был отличный.",
+     "en": "The film (that) we saw was great."
+    },
+    {
+     "ru": "Мужчина, с которым я познакомился, — юрист.",
+     "en": "The man (who) I met is a lawyer."
+    },
+    {
+     "ru": "Это книга, которую ты хотел?",
+     "en": "Is this the book (that) you wanted?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "После скрепки новое подлежащее — скрепку можно снять.",
+    "anchor": {
+     "en": "The film we saw was great.",
+     "ru": "Фильм, который мы смотрели, отличный."
+    }
+   }
   },
   {
    "id": "gu093b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина, который тебе звонил, здесь.",
+     "en": "The man who called you is here."
+    },
+    {
+     "ru": "Мне нужна машина, которая мало ест бензина.",
+     "en": "I need a car that doesn't use much gas."
+    },
+    {
+     "ru": "Женщина, которая мне помогла, была добра.",
+     "en": "The woman who helped me was kind."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "Скрепка сама держит глагол — снимать нельзя.",
+    "anchor": {
+     "en": "The man who helped me…",
+     "ru": "Мужчина, который мне помог…"
+    }
+   }
   },
   {
    "id": "gu093c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Девушка, с которой я разговаривал, — моя кузина.",
+     "en": "The girl (who) I was talking to is my cousin."
+    },
+    {
+     "ru": "Это дом, в котором я вырос.",
+     "en": "This is the house (that) I grew up in."
+    },
+    {
+     "ru": "Вакансию, на которую я подавал, закрыли.",
+     "en": "The job (that) I applied for is gone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu093d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всё, что она сказала, было ложью.",
+     "en": "Everything (that) she said was a lie."
+    },
+    {
+     "ru": "Это лучший фильм, который я когда-либо видел.",
+     "en": "It's the best film (that) I've ever seen."
+    },
+    {
+     "ru": "Всё, что мне нужно, — это отпуск.",
+     "en": "All (that) I need is a holiday."
+    }
+   ],
+   "memory": null
   }
  ]
 }

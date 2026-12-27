@@ -29,7 +29,27 @@
     }
    ],
    "note": "В США обычно in the hospital даже о пациенте.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мой сын ходит в школу (учится).",
+     "en": "My son goes to school."
+    },
+    {
+     "ru": "Я ходил в школу поговорить с учителем.",
+     "en": "I went to the school to see the teacher."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/pin.png",
+    "name": "Тот самый",
+    "idea": "мы оба знаем какой",
+    "text": "Без the — учиться. С the — вот это здание.",
+    "anchor": {
+     "en": "He's still at school.",
+     "ru": "Он ещё учится в школе."
+    }
+   }
   },
   {
    "id": "gu074b",
@@ -53,7 +73,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он в тюрьме.",
+     "en": "He's in prison."
+    },
+    {
+     "ru": "По воскресеньям они ходят в церковь.",
+     "en": "They go to church on Sundays."
+    },
+    {
+     "ru": "Она учится в колледже.",
+     "en": "She's at college."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu074c",
@@ -77,7 +112,22 @@
     }
    ],
    "note": "Ошибка: go to home.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я иду домой.",
+     "en": "I'm going home."
+    },
+    {
+     "ru": "Она на работе.",
+     "en": "She's at work."
+    },
+    {
+     "ru": "Пора спать.",
+     "en": "It's time for bed."
+    }
+   ],
+   "memory": null
   }
  ]
 }

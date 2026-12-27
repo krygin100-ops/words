@@ -29,7 +29,31 @@
     }
    ],
    "note": "После in case не ставим will: in case it rains.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возьми зонт на случай дождя.",
+     "en": "Take an umbrella in case it rains."
+    },
+    {
+     "ru": "Оставлю номер, вдруг понадоблюсь.",
+     "en": "I'll leave my number in case you need me."
+    },
+    {
+     "ru": "Запиши, а то забудешь.",
+     "en": "Write it down in case you forget."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/umbrella.png",
+    "name": "Зонт",
+    "idea": "готовлюсь заранее, на всякий случай",
+    "text": "Беру зонт сейчас, хотя дождя нет.",
+    "anchor": {
+     "en": "Take an umbrella in case it rains.",
+     "ru": "Возьми зонт на случай дождя."
+    }
+   }
   },
   {
    "id": "gu114b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Куплю еды, вдруг Том придёт (покупаю в любом случае).",
+     "en": "I'll buy food in case Tom comes."
+    },
+    {
+     "ru": "Куплю еды, если Том придёт (только тогда).",
+     "en": "I'll buy food if Tom comes."
+    },
+    {
+     "ru": "Возьми куртку на случай похолодания.",
+     "en": "Take a jacket in case it gets cold."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/umbrella.png",
+    "name": "Зонт",
+    "idea": "готовлюсь заранее, на всякий случай",
+    "text": "in case — взял заранее. if — только когда польёт.",
+    "anchor": {
+     "en": "Just in case.",
+     "ru": "На всякий случай."
+    }
+   }
   },
   {
    "id": "gu114c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я взял ключи на случай, если никого не будет дома.",
+     "en": "I took my keys in case nobody was home."
+    },
+    {
+     "ru": "Она взяла перекус на случай, если мы проголодаемся.",
+     "en": "She brought snacks in case we got hungry."
+    },
+    {
+     "ru": "Я позвонил на случай, если ты не слышал.",
+     "en": "I called in case you hadn't heard."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu114d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возьми наличных на всякий случай.",
+     "en": "Take some cash, just in case."
+    },
+    {
+     "ru": "В случае пожара пользуйтесь лестницей.",
+     "en": "In case of fire, use the stairs."
+    },
+    {
+     "ru": "В экстренной ситуации звоните 911.",
+     "en": "In case of emergency, call 911."
+    }
+   ],
+   "memory": null
   }
  ]
 }

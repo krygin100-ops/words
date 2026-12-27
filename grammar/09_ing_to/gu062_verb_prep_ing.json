@@ -29,7 +29,31 @@
     }
    ],
    "note": "look forward to + -ing: to — предлог.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Подумываю переехать.",
+     "en": "I'm thinking of moving."
+    },
+    {
+     "ru": "Она настояла на том, чтобы заплатить.",
+     "en": "She insisted on paying."
+    },
+    {
+     "ru": "Жду вашего ответа.",
+     "en": "I look forward to hearing from you."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/magnet.png",
+    "name": "Магнит",
+    "idea": "предлог притягивает -ing",
+    "text": "Глагол держится за предлог, предлог — за -ing.",
+    "anchor": {
+     "en": "I'm thinking of moving.",
+     "ru": "Подумываю переехать."
+    }
+   }
   },
   {
    "id": "gu062b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Его обвинили во лжи.",
+     "en": "They accused him of lying."
+    },
+    {
+     "ru": "Спасибо, что пришёл.",
+     "en": "Thanks for coming."
+    },
+    {
+     "ru": "Ничто не помешает мне пойти.",
+     "en": "Nothing will stop me from going."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu062c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Его обвинили в краже.",
+     "en": "He was accused of stealing."
+    },
+    {
+     "ru": "Нам помешали уйти.",
+     "en": "We were prevented from leaving."
+    },
+    {
+     "ru": "Её обвинили в том, что потеряла ключи.",
+     "en": "She was blamed for losing the keys."
+    }
+   ],
+   "memory": null
   }
  ]
 }

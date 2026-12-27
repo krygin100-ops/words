@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Город, в котором я вырос, маленький.",
+     "en": "The town in which I grew up is small."
+    },
+    {
+     "ru": "Женщина, с которой я говорил, помогла мне.",
+     "en": "The woman to whom I spoke was helpful."
+    },
+    {
+     "ru": "Это вопрос, по которому мы расходимся.",
+     "en": "This is the issue about which we disagree."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv055b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Город, где я вырос, маленький.",
+     "en": "The town I grew up in is small."
+    },
+    {
+     "ru": "Женщина, с которой я говорил, помогла мне.",
+     "en": "The woman I spoke to was helpful."
+    },
+    {
+     "ru": "Это вопрос, по которому мы расходимся.",
+     "en": "That's the issue we disagree about."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv055c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "мужчина, с которым она работает",
+     "en": "the man with whom she works"
+    },
+    {
+     "ru": "дом, в котором они живут",
+     "en": "the house in which they live"
+    },
+    {
+     "ru": "люди, которым я написал",
+     "en": "the people to whom I wrote"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv055d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У неё два сына, оба врачи.",
+     "en": "She has two sons, both of whom are doctors."
+    },
+    {
+     "ru": "Он написал десять книг, три из них экранизировали.",
+     "en": "He wrote ten books, three of which became films."
+    },
+    {
+     "ru": "Мы попробовали несколько, ни одна не сработала.",
+     "en": "We tried several, none of which worked."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Было бы здорово жить у моря.",
+     "en": "It would be nice to live by the sea."
+    },
+    {
+     "ru": "Я бы купил дом, но слишком дорого.",
+     "en": "I'd buy a house, but it's too expensive."
+    },
+    {
+     "ru": "Что бы ты без меня делал?",
+     "en": "What would you do without me?"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "За стеклом жизнь у моря. Я — по эту сторону.",
+    "anchor": {
+     "en": "It would be nice.",
+     "ru": "Было бы здорово."
+    }
+   }
   },
   {
    "id": "gu036b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu036b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu036b.png",
+   "prompts": [
+    {
+     "ru": "Я бы позвонил, но у меня не было твоего номера.",
+     "en": "I would have called, but I didn't have your number."
+    },
+    {
+     "ru": "Было бы весело.",
+     "en": "It would have been fun."
+    },
+    {
+     "ru": "Она бы всё равно не пришла.",
+     "en": "She wouldn't have come anyway."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/train.png",
+    "name": "Ушедший поезд",
+    "idea": "поздно, прошлое не изменить",
+    "text": "Другое прошлое, которого не случилось.",
+    "anchor": {
+     "en": "I would have called.",
+     "ru": "Я бы позвонил."
+    }
+   }
   },
   {
    "id": "gu036c",
@@ -77,7 +125,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне кофе, пожалуйста.",
+     "en": "I'd like a coffee, please."
+    },
+    {
+     "ru": "С удовольствием приду.",
+     "en": "I'd love to come."
+    },
+    {
+     "ru": "Сегодня я бы предпочёл остаться дома.",
+     "en": "I'd prefer to stay in tonight."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu036d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она не захотела говорить, как её зовут.",
+     "en": "She wouldn't tell me her name."
+    },
+    {
+     "ru": "Утром машина не заводилась.",
+     "en": "The car wouldn't start this morning."
+    },
+    {
+     "ru": "Он и слушать не хотел.",
+     "en": "He wouldn't listen."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu036e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он обещал, что поможет.",
+     "en": "He promised he would help."
+    },
+    {
+     "ru": "Я знал, что она согласится.",
+     "en": "I knew she would say yes."
+    },
+    {
+     "ru": "Сказали, что будет дождь.",
+     "en": "They said it would rain."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu036f",
@@ -149,7 +242,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я побуду ещё немного.",
+     "en": "I'll stay a bit longer."
+    },
+    {
+     "ru": "Я бы остался подольше, но мне пора.",
+     "en": "I'd stay longer, but I have to go."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu036g",
@@ -173,7 +277,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В детстве мы каждое воскресенье ходили на рыбалку.",
+     "en": "When we were kids, we would go fishing every Sunday."
+    },
+    {
+     "ru": "Папа читал мне по вечерам.",
+     "en": "My dad would read to me at night."
+    },
+    {
+     "ru": "Она всегда приносила нам конфеты.",
+     "en": "She would always bring us sweets."
+    }
+   ],
+   "memory": null
   }
  ]
 }

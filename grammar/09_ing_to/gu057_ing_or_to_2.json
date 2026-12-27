@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я пытался открыть окно, но его заело.",
+     "en": "I tried to open the window, but it was stuck."
+    },
+    {
+     "ru": "Если не спится, попробуй выпить тёплого молока.",
+     "en": "If you can't sleep, try drinking warm milk."
+    },
+    {
+     "ru": "Попробуй перезагрузить телефон.",
+     "en": "Try restarting your phone."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu057b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нужно позвонить маме.",
+     "en": "I need to call my mum."
+    },
+    {
+     "ru": "Машину нужно помыть.",
+     "en": "The car needs washing."
+    },
+    {
+     "ru": "Твои туфли надо почистить.",
+     "en": "Your shoes need cleaning."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu057c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могу не смеяться, когда вижу его.",
+     "en": "I can't help laughing when I see him."
+    },
+    {
+     "ru": "Она не смогла сдержать слёз.",
+     "en": "She couldn't help crying."
+    },
+    {
+     "ru": "Не могу отделаться от мысли, что мы ошиблись.",
+     "en": "I can't help thinking we made a mistake."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu057d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поможешь мне с переездом?",
+     "en": "Can you help me move?"
+    },
+    {
+     "ru": "Это помогает сохранять тепло.",
+     "en": "This helps keep you warm."
+    },
+    {
+     "ru": "Они помогли построить школу.",
+     "en": "They helped (to) build the school."
+    }
+   ],
+   "memory": null
   }
  ]
 }

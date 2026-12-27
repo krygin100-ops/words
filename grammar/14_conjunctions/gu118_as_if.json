@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты выглядишь так, будто не спал.",
+     "en": "You look as if you haven't slept."
+    },
+    {
+     "ru": "Похоже, они ругаются.",
+     "en": "It sounds as if they're arguing."
+    },
+    {
+     "ru": "Такое чувство, что я заболеваю.",
+     "en": "I feel as though I'm getting sick."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu118b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Похоже, будет дождь.",
+     "en": "It looks like it's going to rain."
+    },
+    {
+     "ru": "По голосу похоже, что ты простыл.",
+     "en": "You sound like you have a cold."
+    },
+    {
+     "ru": "Такое ощущение, что всем всё равно.",
+     "en": "It seems like nobody cares."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu118c",
@@ -77,7 +107,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он говорит так, будто он начальник.",
+     "en": "He talks as if he were the boss."
+    },
+    {
+     "ru": "Она вела себя так, будто ничего не случилось.",
+     "en": "She acted as if nothing had happened."
+    },
+    {
+     "ru": "Не обращайся со мной как с ребёнком.",
+     "en": "Don't treat me as if I were a child."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/window.png",
+    "name": "Окно",
+    "idea": "смотрю на то, чего нет",
+    "text": "Делает вид, но на самом деле не так.",
+    "anchor": {
+     "en": "He acts as if he were the boss.",
+     "ru": "Он ведёт себя, будто он начальник."
+    }
+   }
   },
   {
    "id": "gu118d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он думает, я соглашусь. Ещё чего!",
+     "en": "He thinks I'll say yes. As if!"
+    },
+    {
+     "ru": "Будто я бы такое сделал!",
+     "en": "As if I'd ever do that!"
+    },
+    {
+     "ru": "Я — ревную? Ага, сейчас!",
+     "en": "Me, jealous? As if!"
+    }
+   ],
+   "memory": null
   }
  ]
 }

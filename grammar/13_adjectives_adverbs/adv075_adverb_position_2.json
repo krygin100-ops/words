@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вдруг погас свет.",
+     "en": "Suddenly, the lights went out."
+    },
+    {
+     "ru": "Позже мы пошли гулять.",
+     "en": "Later, we went for a walk."
+    },
+    {
+     "ru": "К счастью, никто не пострадал.",
+     "en": "Fortunately, nobody was hurt."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv075b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Иногда мне просто хочется побыть одному.",
+     "en": "Sometimes I just want to be alone."
+    },
+    {
+     "ru": "Обычно она очень спокойная.",
+     "en": "Usually, she's very calm."
+    },
+    {
+     "ru": "Часто мы этого не осознаём.",
+     "en": "Often we don't realise it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv075c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как правило, я не ем после восьми.",
+     "en": "As a rule, I don't eat after eight."
+    },
+    {
+     "ru": "Мы встречаемся время от времени.",
+     "en": "We meet from time to time."
+    },
+    {
+     "ru": "Несколько раз он опаздывал.",
+     "en": "On several occasions he was late."
+    }
+   ],
+   "memory": null
   }
  ]
 }

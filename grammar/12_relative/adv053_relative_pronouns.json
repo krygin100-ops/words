@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машина, которую я хочу, слишком дорогая.",
+     "en": "The car that I want is too expensive."
+    },
+    {
+     "ru": "Моя машина, которой десять лет, всё ещё отлично ездит.",
+     "en": "My car, which is ten years old, still runs well."
+    },
+    {
+     "ru": "Это ключ от двери?",
+     "en": "Is this the key that opens the door?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это она звонила.",
+     "en": "She's the one who called."
+    },
+    {
+     "ru": "Он парень, который всех знает.",
+     "en": "He's a guy that knows everybody."
+    },
+    {
+     "ru": "Приходите все, кто хочет.",
+     "en": "Anyone who wants to come is welcome."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Те, кто опоздал, это пропустили.",
+     "en": "Those who arrived late missed it."
+    },
+    {
+     "ru": "Кто-нибудь может помочь?",
+     "en": "Is there anyone who can help?"
+    },
+    {
+     "ru": "Пусть ведёт тот, кто знает район.",
+     "en": "Someone who knows the area should drive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он опоздал, что меня разозлило.",
+     "en": "He was late, which annoyed me."
+    },
+    {
+     "ru": "Меня разозлило его отношение.",
+     "en": "What annoyed me was his attitude."
+    },
+    {
+     "ru": "Расскажи, что случилось.",
+     "en": "Tell me what happened."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Бери всё, что хочешь.",
+     "en": "Take whatever you want."
+    },
+    {
+     "ru": "Кто доберётся первым, тот и выиграл.",
+     "en": "Whoever gets there first wins."
+    },
+    {
+     "ru": "Садись куда хочешь.",
+     "en": "Sit wherever you like."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что бы ни случилось, звони.",
+     "en": "Whatever happens, call me."
+    },
+    {
+     "ru": "Что бы ты ни делал, не паникуй.",
+     "en": "No matter what you do, don't panic."
+    },
+    {
+     "ru": "Кто бы ни звонил, меня нет.",
+     "en": "Whoever calls, I'm not here."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина, который продал нам машину в прошлом году, переехал.",
+     "en": "The man who sold us the car last year has moved."
+    },
+    {
+     "ru": "Идея, которую она придумала на совещании, была блестящей.",
+     "en": "The idea that she came up with at the meeting was brilliant."
+    },
+    {
+     "ru": "Все, кто записался до пятницы, получают скидку.",
+     "en": "Everyone who signed up before Friday gets a discount."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv053h",
@@ -197,7 +302,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Книга, которую ты посоветовал и которую я прочитал, отличная.",
+     "en": "The book that I read that you recommended was great."
+    },
+    {
+     "ru": "Я прочитал книгу, которую ты посоветовал. Отличная.",
+     "en": "I read the book you recommended. It was great."
+    },
+    {
+     "ru": "Владелец веломагазина — мой дядя.",
+     "en": "The man who owns the shop that sells bikes is my uncle."
+    }
+   ],
+   "memory": null
   }
  ]
 }

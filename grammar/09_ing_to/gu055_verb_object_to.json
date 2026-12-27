@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: I want that you help me.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хочу, чтобы ты мне помог.",
+     "en": "I want you to help me."
+    },
+    {
+     "ru": "Она хочет, чтобы мы пришли пораньше.",
+     "en": "She'd like us to come early."
+    },
+    {
+     "ru": "Я не ожидал, что он выиграет.",
+     "en": "I didn't expect him to win."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu055b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она велела мне подождать.",
+     "en": "She told me to wait."
+    },
+    {
+     "ru": "Я посоветовал ему сходить к врачу.",
+     "en": "I advised him to see a doctor."
+    },
+    {
+     "ru": "Напомни мне купить хлеб.",
+     "en": "Remind me to buy bread."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu055c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": "Ошибка: She made me to clean. They let us to go.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мама заставила меня убрать комнату.",
+     "en": "My mom made me clean my room."
+    },
+    {
+     "ru": "Давай я помогу.",
+     "en": "Let me help you."
+    },
+    {
+     "ru": "Нас не пустили внутрь.",
+     "en": "They didn't let us go in."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu055d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Поможешь мне это донести?",
+     "en": "Can you help me carry this?"
+    },
+    {
+     "ru": "Она помогла мне найти работу.",
+     "en": "She helped me (to) find a job."
+    },
+    {
+     "ru": "Это поможет тебе расслабиться.",
+     "en": "This will help you relax."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu055e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Здесь не разрешают курить.",
+     "en": "They don't allow people to smoke here."
+    },
+    {
+     "ru": "Я уговорил его починить мне машину.",
+     "en": "I got him to fix my car."
+    },
+    {
+     "ru": "Её вынудили уйти в отставку.",
+     "en": "She was forced to resign."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu055f",
@@ -149,7 +224,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не советую идти одному.",
+     "en": "I wouldn't advise going alone."
+    },
+    {
+     "ru": "Не советую тебе идти одному.",
+     "en": "I wouldn't advise you to go alone."
+    }
+   ],
+   "memory": null
   }
  ]
 }

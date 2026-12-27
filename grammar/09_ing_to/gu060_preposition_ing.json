@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне интересно выучить испанский.",
+     "en": "I'm interested in learning Spanish."
+    },
+    {
+     "ru": "Спасибо, что помог.",
+     "en": "Thanks for helping me."
+    },
+    {
+     "ru": "Она ушла, не попрощавшись.",
+     "en": "She left without saying goodbye."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/magnet.png",
+    "name": "Магнит",
+    "idea": "предлог притягивает -ing",
+    "text": "in, of, for, without притягивают -ing.",
+    "anchor": {
+     "en": "Thanks for coming!",
+     "ru": "Спасибо, что пришёл!"
+    }
+   }
   },
   {
    "id": "gu060b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мой руки перед едой.",
+     "en": "Wash your hands before eating."
+    },
+    {
+     "ru": "Закончив работу, она пошла домой.",
+     "en": "After finishing work, she went home."
+    },
+    {
+     "ru": "Думай, прежде чем говорить.",
+     "en": "Think before speaking."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu060c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Улучшить можно, занимаясь каждый день.",
+     "en": "You can improve by practising every day."
+    },
+    {
+     "ru": "Она заплатила телефоном.",
+     "en": "She paid by using her phone."
+    },
+    {
+     "ru": "Он залез внутрь, разбив окно.",
+     "en": "He got in by breaking a window."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu060d",
@@ -101,7 +155,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он ушёл не заплатив.",
+     "en": "He left without paying."
+    },
+    {
+     "ru": "Она сделала это не думая.",
+     "en": "She did it without thinking."
+    },
+    {
+     "ru": "Не уходи, не сказав мне.",
+     "en": "Don't go without telling me."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/magnet.png",
+    "name": "Магнит",
+    "idea": "предлог притягивает -ing",
+    "text": "without тоже магнит.",
+    "anchor": {
+     "en": "He left without paying.",
+     "ru": "Он ушёл, не заплатив."
+    }
+   }
   },
   {
    "id": "gu060e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вместо того чтобы жаловаться, сделай что-нибудь.",
+     "en": "Instead of complaining, do something."
+    },
+    {
+     "ru": "Кроме плавания я ещё бегаю.",
+     "en": "Apart from swimming, I also run."
+    },
+    {
+     "ru": "Помимо преподавания она пишет книги.",
+     "en": "As well as teaching, she writes books."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu060f",
@@ -149,7 +242,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С нетерпением жду встречи.",
+     "en": "I'm looking forward to seeing you."
+    },
+    {
+     "ru": "Я против того, чтобы платить так много.",
+     "en": "I object to paying that much."
+    },
+    {
+     "ru": "Я не привык работать по выходным.",
+     "en": "I'm not used to working weekends."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/magnet.png",
+    "name": "Магнит",
+    "idea": "предлог притягивает -ing",
+    "text": "Этот to — предлог, поэтому тоже магнит.",
+    "anchor": {
+     "en": "I'm looking forward to seeing you.",
+     "ru": "Жду встречи."
+    }
+   }
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Теперь я лучше понимаю правила.",
+     "en": "I'm understanding the rules better now."
+    },
+    {
+     "ru": "Я начинаю понимать, как мне повезло.",
+     "en": "I'm realising how lucky I am."
+    },
+    {
+     "ru": "С каждым годом она всё больше похожа на мать.",
+     "en": "She's resembling her mother more every year."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надеюсь, вы сможете мне помочь.",
+     "en": "I'm hoping you can help me."
+    },
+    {
+     "ru": "Не найдётся ли у вас минутки?",
+     "en": "I'm wondering if you have a minute."
+    },
+    {
+     "ru": "Вам столик на двоих?",
+     "en": "Are you wanting a table for two?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Слышал, ты переезжаешь в Бостон.",
+     "en": "I hear you're moving to Boston."
+    },
+    {
+     "ru": "Смотрю, цена опять выросла.",
+     "en": "I see the price has gone up again."
+    },
+    {
+     "ru": "Насколько я понимаю, вы новый менеджер.",
+     "en": "I understand you're the new manager."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "На знаке написано «Парковка запрещена».",
+     "en": "The sign says \"No parking\"."
+    },
+    {
+     "ru": "В статье сказано, что цены упадут.",
+     "en": "The article says prices will fall."
+    },
+    {
+     "ru": "Мой врач говорит, что мне нужно больше спать.",
+     "en": "My doctor tells me I need more sleep."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/adv001e.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/adv001e.png",
+   "prompts": [
+    {
+     "ru": "На этой неделе я встаю в шесть.",
+     "en": "I'm getting up at six this week."
+    },
+    {
+     "ru": "Пока машина в ремонте, он ездит на автобусе.",
+     "en": "He's taking the bus while his car is in the shop."
+    },
+    {
+     "ru": "В этом месяце она навещает бабушку каждый день.",
+     "en": "She's visiting her grandma every day this month."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я подумываю о переезде за границу.",
+     "en": "I'm considering moving abroad."
+    },
+    {
+     "ru": "Я считаю его другом.",
+     "en": "I consider him a friend."
+    },
+    {
+     "ru": "Мы рассматриваем ваше предложение.",
+     "en": "We're considering your offer."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv001g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Должен признать, я был неправ.",
+     "en": "I must admit I was wrong."
+    },
+    {
+     "ru": "Я бы предложил немного подождать.",
+     "en": "I'd suggest waiting a bit."
+    },
+    {
+     "ru": "Должен сказать, это не очень.",
+     "en": "I have to say, it's not great."
+    }
+   ],
+   "memory": null
   }
  ]
 }

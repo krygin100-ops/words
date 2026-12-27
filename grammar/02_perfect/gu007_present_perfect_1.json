@@ -29,7 +29,27 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007a.png",
+   "prompts": [
+    {
+     "ru": "Она сломала ногу.",
+     "en": "She's broken her leg."
+    },
+    {
+     "ru": "Они купили новую машину.",
+     "en": "They've bought a new car."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Потерял тогда, а без ключей стою сейчас.",
+    "anchor": {
+     "en": "I've lost my keys!",
+     "ru": "Я потерял ключи!"
+    }
+   }
   },
   {
    "id": "gu007b",
@@ -53,7 +73,22 @@
     }
    ],
    "note": "he's может значить he is и he has: He's gone (has), He's going (is).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы закончили.",
+     "en": "We've finished."
+    },
+    {
+     "ru": "Он ещё не позвонил.",
+     "en": "He hasn't called yet."
+    },
+    {
+     "ru": "Ты не видел мой телефон?",
+     "en": "Have you seen my phone?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu007c",
@@ -77,7 +112,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007c.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu007c.png",
+   "prompts": [
+    {
+     "ru": "Я только что пообедал.",
+     "en": "I've just had lunch."
+    },
+    {
+     "ru": "Она только что ушла.",
+     "en": "She's just left."
+    },
+    {
+     "ru": "Фильм только что начался.",
+     "en": "The film has just started."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Мостик совсем короткий: только что.",
+    "anchor": {
+     "en": "I've just had lunch.",
+     "ru": "Я только что пообедал."
+    }
+   }
   },
   {
    "id": "gu007d",
@@ -101,7 +160,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я уже заплатил.",
+     "en": "I've already paid."
+    },
+    {
+     "ru": "Он что, уже ушёл?",
+     "en": "Has he already gone?"
+    },
+    {
+     "ru": "Мы это уже сделали!",
+     "en": "We've done it already!"
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Уже перешёл мост, хотя никто не ждал так рано.",
+    "anchor": {
+     "en": "I've already paid.",
+     "ru": "Я уже заплатил."
+    }
+   }
   },
   {
    "id": "gu007e",
@@ -125,7 +208,31 @@
     }
    ],
    "note": "В утвердительном предложении yet не ставим: I've already done it (не I've done it yet).",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я ещё не решил.",
+     "en": "I haven't decided yet."
+    },
+    {
+     "ru": "Ты уже закончил?",
+     "en": "Have you finished yet?"
+    },
+    {
+     "ru": "Результаты ещё не пришли.",
+     "en": "The results haven't come yet."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "Стою у моста и ещё не перешёл.",
+    "anchor": {
+     "en": "I haven't decided yet.",
+     "ru": "Я ещё не решил."
+    }
+   }
   },
   {
    "id": "gu007f",
@@ -149,7 +256,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Анна уехала в Париж. (она сейчас в Париже)",
+     "en": "Anna has gone to Paris."
+    },
+    {
+     "ru": "Анна дважды была в Париже. (была и вернулась)",
+     "en": "Anna has been to Paris twice."
+    },
+    {
+     "ru": "Где ты был? Я тебя искал.",
+     "en": "Where have you been? I was looking for you."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/bridge.png",
+    "name": "Мост",
+    "idea": "прошлое связано с «сейчас»",
+    "text": "gone — ушёл по мосту. been — сходил и вернулся.",
+    "anchor": {
+     "en": "Where have you been?",
+     "ru": "Где ты был?"
+    }
+   }
   }
  ]
 }

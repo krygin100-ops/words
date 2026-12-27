@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина, который живёт по соседству, — пилот.",
+     "en": "The man who lives next door is a pilot."
+    },
+    {
+     "ru": "У меня есть друг, который говорит по-китайски.",
+     "en": "I have a friend who speaks Chinese."
+    },
+    {
+     "ru": "Женщина, которая тебе звонила, оставила сообщение.",
+     "en": "The woman who called you left a message."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "Прикрепи к человеку записку: кто он.",
+    "anchor": {
+     "en": "The man who called me…",
+     "ru": "Человек, который мне звонил…"
+    }
+   }
   },
   {
    "id": "gu092b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Машина, которая меня сбила, была красной.",
+     "en": "The car which hit me was red."
+    },
+    {
+     "ru": "Я потерял сумку, которую ты мне подарил.",
+     "en": "I lost the bag which you gave me."
+    },
+    {
+     "ru": "Это книга, которая изменила мою жизнь.",
+     "en": "This is the book which changed my life."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu092c",
@@ -77,7 +116,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Люди, которые здесь работают, дружелюбные.",
+     "en": "The people that work here are friendly."
+    },
+    {
+     "ru": "Где деньги, которые лежали на столе?",
+     "en": "Where's the money that was on the table?"
+    },
+    {
+     "ru": "Это фильм, который все любят.",
+     "en": "It's a film that everyone loves."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/clip.png",
+    "name": "Скрепка",
+    "idea": "прикрепляю описание",
+    "text": "that — скрепка для всего: и людей, и вещей.",
+    "anchor": {
+     "en": "The bag that I lost…",
+     "ru": "Сумка, которую я потерял…"
+    }
+   }
   },
   {
    "id": "gu092d",
@@ -101,7 +164,22 @@
     }
    ],
    "note": "Ошибка: Everything what he said. Правильно: Everything (that) he said.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "То, что она сказала, было правдой.",
+     "en": "What she said was true."
+    },
+    {
+     "ru": "Не понимаю, что ты имеешь в виду.",
+     "en": "I don't understand what you mean."
+    },
+    {
+     "ru": "Это то, что ты хотел?",
+     "en": "Is this what you wanted?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu092e",
@@ -125,7 +203,22 @@
     }
    ],
    "note": "Ошибка: The girl who she sits… The phone that I bought it…",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Девочка, которая сидит рядом со мной, новенькая.",
+     "en": "The girl who sits next to me is new."
+    },
+    {
+     "ru": "Телефон, который я купил, сломался.",
+     "en": "The phone that I bought is broken."
+    },
+    {
+     "ru": "Я знаю парня, который может это починить.",
+     "en": "I know a guy who can fix it."
+    }
+   ],
+   "memory": null
   }
  ]
 }

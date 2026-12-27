@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Хочешь пойти? — С удовольствием.",
+     "en": "Do you want to come? — I'd love to."
+    },
+    {
+     "ru": "Я собирался позвонить, но забыл.",
+     "en": "I meant to call, but I forgot to."
+    },
+    {
+     "ru": "Не обязательно, если не хочешь.",
+     "en": "You don't have to if you don't want to."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv065b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Заходи, если хочешь.",
+     "en": "Come over if you like."
+    },
+    {
+     "ru": "Делай как хочешь.",
+     "en": "Do it however you want."
+    },
+    {
+     "ru": "Оставайся сколько угодно.",
+     "en": "Stay as long as you like."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv065c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты куришь? — Раньше курил.",
+     "en": "Do you smoke? — I used to."
+    },
+    {
+     "ru": "Я бы помог, но не могу.",
+     "en": "I'd help, but I'm not able to."
+    },
+    {
+     "ru": "Она хотела прийти, но ей не разрешили.",
+     "en": "She wanted to come, but she wasn't allowed to."
+    }
+   ],
+   "memory": null
   }
  ]
 }

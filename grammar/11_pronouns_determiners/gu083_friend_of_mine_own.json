@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Один мой друг живёт в Лос-Анджелесе.",
+     "en": "A friend of mine lives in LA."
+    },
+    {
+     "ru": "Он твой коллега?",
+     "en": "Is he a colleague of yours?"
+    },
+    {
+     "ru": "Это двоюродный брат Тома.",
+     "en": "That's a cousin of Tom's."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu083b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это твоя ручка? — Нет, её.",
+     "en": "Is this pen yours? — No, it's hers."
+    },
+    {
+     "ru": "Твоя машина новее моей.",
+     "en": "Your car is newer than mine."
+    },
+    {
+     "ru": "Выбор за тобой.",
+     "en": "The choice is yours."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu083c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я хочу свою комнату.",
+     "en": "I want my own room."
+    },
+    {
+     "ru": "У неё свой бизнес.",
+     "en": "She has her own business."
+    },
+    {
+     "ru": "Не лезь не в своё дело.",
+     "en": "Mind your own business."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu083d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я живу один.",
+     "en": "I live on my own."
+    },
+    {
+     "ru": "Он построил дом сам.",
+     "en": "He built the house on his own."
+    },
+    {
+     "ru": "Теперь ты сам по себе.",
+     "en": "You're on your own now."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu083e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он сам себя стрижёт.",
+     "en": "He cuts his own hair."
+    },
+    {
+     "ru": "Мы сами выращиваем овощи.",
+     "en": "We grow our own vegetables."
+    },
+    {
+     "ru": "Она шьёт себе одежду сама.",
+     "en": "She makes her own clothes."
+    }
+   ],
+   "memory": null
   }
  ]
 }

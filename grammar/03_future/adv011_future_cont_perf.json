@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я завтра и так увижу её на работе — скажу ей.",
+     "en": "I'll be seeing her at work tomorrow — I'll tell her."
+    },
+    {
+     "ru": "Мы будем проезжать мимо твоего дома.",
+     "en": "We'll be driving past your house."
+    },
+    {
+     "ru": "Всю неделю я буду задерживаться на работе.",
+     "en": "I'll be working late all week."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv011b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не звони — она наверняка укладывает детей.",
+     "en": "Don't call — she'll be putting the kids to bed."
+    },
+    {
+     "ru": "Они, наверное, как раз садятся.",
+     "en": "They'll be landing about now."
+    },
+    {
+     "ru": "Он наверняка смотрит матч.",
+     "en": "He'll be watching the game."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv011c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты, наверное, уже слышал, что Бен уходит.",
+     "en": "You'll have heard that Ben is leaving."
+    },
+    {
+     "ru": "Они уже, наверное, приехали.",
+     "en": "They'll have arrived by now."
+    },
+    {
+     "ru": "Она наверняка уже обо всём забыла.",
+     "en": "She'll have forgotten all about it."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv011d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты, наверное, давно ждёшь — прости!",
+     "en": "You'll have been waiting for ages — sorry!"
+    },
+    {
+     "ru": "Они, наверное, весь день в дороге.",
+     "en": "They'll have been travelling all day."
+    },
+    {
+     "ru": "Она, должно быть, месяцами над этим работала.",
+     "en": "She'll have been working on it for months."
+    }
+   ],
+   "memory": null
   }
  ]
 }

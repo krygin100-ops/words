@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Включи телевизор.",
+     "en": "Turn on the TV."
+    },
+    {
+     "ru": "Не забудь выключить свет.",
+     "en": "Don't forget to switch off the lights."
+    },
+    {
+     "ru": "Духовка включена?",
+     "en": "Is the oven on?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu140b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Надень куртку.",
+     "en": "Put on your jacket."
+    },
+    {
+     "ru": "Разуйтесь, пожалуйста.",
+     "en": "Take off your shoes, please."
+    },
+    {
+     "ru": "Она сняла очки.",
+     "en": "She took off her glasses."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu140c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Самолёт взлетел вовремя.",
+     "en": "The plane took off on time."
+    },
+    {
+     "ru": "Её карьера пошла в гору.",
+     "en": "Her career really took off."
+    },
+    {
+     "ru": "Я беру выходной.",
+     "en": "I'm taking a day off."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu140d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Садись в автобус.",
+     "en": "Get on the bus."
+    },
+    {
+     "ru": "Я выхожу на следующей остановке.",
+     "en": "I get off at the next stop."
+    },
+    {
+     "ru": "Мы вышли из самолёта.",
+     "en": "We got off the plane."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu140e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я пошёл — до завтра!",
+     "en": "I'm off — see you tomorrow!"
+    },
+    {
+     "ru": "На следующей неделе мы уезжаем в Испанию.",
+     "en": "We're off to Spain next week."
+    },
+    {
+     "ru": "У неё сегодня выходной.",
+     "en": "She's off work today."
+    }
+   ],
+   "memory": null
   }
  ]
 }

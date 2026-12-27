@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Довольно неплохо.",
+     "en": "It's pretty good."
+    },
+    {
+     "ru": "Тест был довольно лёгким.",
+     "en": "The test was quite easy."
+    },
+    {
+     "ru": "Она довольно умная.",
+     "en": "She's pretty smart."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu104b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты совершенно прав.",
+     "en": "You're quite right."
+    },
+    {
+     "ru": "Я не совсем уверен.",
+     "en": "I'm not quite sure."
+    },
+    {
+     "ru": "Это совсем другое.",
+     "en": "That's quite different."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu104c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня довольно холодно.",
+     "en": "It's rather cold today."
+    },
+    {
+     "ru": "Фильм был длинноват.",
+     "en": "The film was rather long."
+    },
+    {
+     "ru": "А это неплохая мысль.",
+     "en": "That's rather a good idea."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu104d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я знаю его неплохо.",
+     "en": "I know him fairly well."
+    },
+    {
+     "ru": "Работа довольно простая.",
+     "en": "It's a fairly easy job."
+    },
+    {
+     "ru": "Я почти уверен.",
+     "en": "I'm fairly sure."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "хорошая новая машина",
+     "en": "a nice new car"
+    },
+    {
+     "ru": "красивый старый дом",
+     "en": "a beautiful old house"
+    },
+    {
+     "ru": "вкусный горячий суп",
+     "en": "a delicious hot soup"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu099b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "большой старый деревянный стол",
+     "en": "a big old wooden table"
+    },
+    {
+     "ru": "маленькая круглая чёрная сумка",
+     "en": "a small round black bag"
+    },
+    {
+     "ru": "старая итальянская кожаная куртка",
+     "en": "an old Italian leather jacket"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu099c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты выглядишь усталым.",
+     "en": "You look tired."
+    },
+    {
+     "ru": "Звучит отлично.",
+     "en": "This sounds great."
+    },
+    {
+     "ru": "Суп солёный на вкус.",
+     "en": "The soup tastes salty."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu099d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Комната была большой и светлой.",
+     "en": "The room was big and bright."
+    },
+    {
+     "ru": "Она умная и смешная.",
+     "en": "She's smart and funny."
+    },
+    {
+     "ru": "Погода была холодной и ветреной.",
+     "en": "The weather was cold and windy."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu099e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": "Ошибка: the two first days.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Первые два дня мне не понравились.",
+     "en": "I didn't like the first two days."
+    },
+    {
+     "ru": "Ближайшие несколько недель нас не будет.",
+     "en": "We'll be away for the next few weeks."
+    },
+    {
+     "ru": "Последние десять минут я искал ключи.",
+     "en": "I spent the last ten minutes looking for my keys."
+    }
+   ],
+   "memory": null
   }
  ]
 }

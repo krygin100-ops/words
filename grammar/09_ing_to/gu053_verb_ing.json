@@ -29,7 +29,22 @@
     }
    ],
    "note": "Ошибка: I enjoy to cook.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нравится готовить.",
+     "en": "I enjoy cooking."
+    },
+    {
+     "ru": "Ты доел?",
+     "en": "Have you finished eating?"
+    },
+    {
+     "ru": "Она всё время мне звонит.",
+     "en": "She keeps calling me."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu053b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне нравится не работать по воскресеньям.",
+     "en": "I enjoy not working on Sundays."
+    },
+    {
+     "ru": "Старайся не недосыпать.",
+     "en": "Try to avoid not sleeping enough."
+    },
+    {
+     "ru": "Предлагаю ей не говорить.",
+     "en": "I suggest not telling her."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu053c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он бросил курить.",
+     "en": "He gave up smoking."
+    },
+    {
+     "ru": "Не откладывай звонок врачу.",
+     "en": "Don't put off calling the doctor."
+    },
+    {
+     "ru": "В итоге мы остались дома.",
+     "en": "We ended up staying at home."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu053d",
@@ -101,7 +146,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она призналась, что взяла деньги.",
+     "en": "She admitted having taken the money."
+    },
+    {
+     "ru": "Не помню, чтобы видел его.",
+     "en": "I don't remember having seen him."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu053e",
@@ -125,7 +181,14 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она предложила куда-нибудь выйти.",
+     "en": "She suggested going out."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu053f",
@@ -149,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не могу представить, как он танцует.",
+     "en": "I can't imagine him dancing."
+    },
+    {
+     "ru": "Ты не можешь помешать мне пойти.",
+     "en": "You can't stop me going."
+    },
+    {
+     "ru": "Не помню, чтобы она это говорила.",
+     "en": "I don't remember her saying that."
+    }
+   ],
+   "memory": null
   }
  ]
 }

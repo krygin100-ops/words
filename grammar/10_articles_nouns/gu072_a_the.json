@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я видел мужчину и женщину. Мужчина смеялся.",
+     "en": "I saw a man and a woman. The man was laughing."
+    },
+    {
+     "ru": "Мы остановились в отеле. Отель был хороший.",
+     "en": "We stayed in a hotel. The hotel was nice."
+    },
+    {
+     "ru": "Я купил рубашку, но она оказалась мала.",
+     "en": "I bought a shirt, but the shirt was too small."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/pin.png",
+    "name": "Тот самый",
+    "idea": "мы оба знаем какой",
+    "text": "Сначала один из толпы, потом уже тот самый.",
+    "anchor": {
+     "en": "I saw a man. The man was laughing.",
+     "ru": "Я видел мужчину. Он смеялся."
+    }
+   }
   },
   {
    "id": "gu072b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Закрой дверь.",
+     "en": "Can you close the door?"
+    },
+    {
+     "ru": "Где ванная?",
+     "en": "Where's the bathroom?"
+    },
+    {
+     "ru": "Дети спят.",
+     "en": "The kids are asleep."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/pin.png",
+    "name": "Тот самый",
+    "idea": "мы оба знаем какой",
+    "text": "Дверь тут одна, и оба знаем какая.",
+    "anchor": {
+     "en": "Close the door.",
+     "ru": "Закрой дверь."
+    }
+   }
   },
   {
    "id": "gu072c",
@@ -77,7 +125,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Светит солнце.",
+     "en": "The sun is shining."
+    },
+    {
+     "ru": "Она объездила весь мир.",
+     "en": "She's travelled all over the world."
+    },
+    {
+     "ru": "Я нашёл это в интернете.",
+     "en": "I found it on the internet."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/pin.png",
+    "name": "Тот самый",
+    "idea": "мы оба знаем какой",
+    "text": "Солнце одно на всех.",
+    "anchor": {
+     "en": "The sun is shining.",
+     "ru": "Светит солнце."
+    }
+   }
   },
   {
    "id": "gu072d",
@@ -101,7 +173,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мужчина в красной куртке — мой начальник.",
+     "en": "The man in the red jacket is my boss."
+    },
+    {
+     "ru": "Книга, которую ты мне дал, отличная.",
+     "en": "The book you gave me is great."
+    },
+    {
+     "ru": "Как называется эта улица?",
+     "en": "What's the name of this street?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu072e",
@@ -125,7 +212,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я плаваю два раза в неделю.",
+     "en": "I go swimming twice a week."
+    },
+    {
+     "ru": "Яблоки по 2 доллара за фунт.",
+     "en": "Apples are $2 a pound."
+    },
+    {
+     "ru": "Она зарабатывает 40 долларов в час.",
+     "en": "She earns $40 an hour."
+    }
+   ],
+   "memory": null
   }
  ]
 }

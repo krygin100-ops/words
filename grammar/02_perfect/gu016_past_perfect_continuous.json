@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu016a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu016a.png",
+   "prompts": [
+    {
+     "ru": "Я прождал час, когда он наконец пришёл.",
+     "en": "I'd been waiting for an hour when he finally came."
+    },
+    {
+     "ru": "Мы ехали уже несколько часов, поэтому остановились отдохнуть.",
+     "en": "We'd been driving for hours, so we stopped for a break."
+    },
+    {
+     "ru": "Она много лет работала там, прежде чем её повысили.",
+     "en": "She'd been working there for years before she got promoted."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/rewind.png",
+    "name": "Перемотка",
+    "idea": "ещё на шаг назад в прошлое",
+    "text": "Перемотка плюс секундомер: сколько это тогда уже длилось.",
+    "anchor": {
+     "en": "I'd been waiting for an hour when he came.",
+     "ru": "Я ждал уже час, когда он пришёл."
+    }
+   }
   },
   {
    "id": "gu016b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Одежда у него была грязной — он работал в саду.",
+     "en": "His clothes were dirty — he'd been working in the garden."
+    },
+    {
+     "ru": "Земля была мокрой. Шёл дождь.",
+     "en": "The ground was wet. It had been raining."
+    },
+    {
+     "ru": "Она устала, потому что занималась всю ночь.",
+     "en": "She was tired because she'd been studying all night."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu016c",
@@ -77,7 +116,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда я пришёл, она плакала.",
+     "en": "When I came, she was crying."
+    },
+    {
+     "ru": "Когда я пришёл, было видно, что она плакала. (уже перестала, глаза красные)",
+     "en": "When I came, she'd been crying."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu016d",
@@ -101,7 +151,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы были знакомы много лет.",
+     "en": "We'd known each other for years."
+    },
+    {
+     "ru": "Машина была у меня месяц, когда сломалась.",
+     "en": "I'd had the car for a month when it broke down."
+    },
+    {
+     "ru": "Ей всегда хотелось собаку.",
+     "en": "She'd always wanted a dog."
+    }
+   ],
+   "memory": null
   }
  ]
 }

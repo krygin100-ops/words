@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Приходи как можно скорее.",
+     "en": "Come as soon as possible."
+    },
+    {
+     "ru": "Я бежал изо всех сил.",
+     "en": "I ran as fast as I could."
+    },
+    {
+     "ru": "Сделай как можно короче.",
+     "en": "Keep it as short as possible."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это далеко не так сложно, как кажется.",
+     "en": "It's not nearly as hard as it looks."
+    },
+    {
+     "ru": "Ему далеко до брата.",
+     "en": "He's nowhere near as good as his brother."
+    },
+    {
+     "ru": "Продолжение и близко не такое смешное.",
+     "en": "The sequel isn't nearly as funny."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она ничуть не глупее тебя.",
+     "en": "She's just as smart as you."
+    },
+    {
+     "ru": "Он почти размером с дом.",
+     "en": "It's almost as big as a house."
+    },
+    {
+     "ru": "Новый ничуть не дешевле.",
+     "en": "The new one is just as expensive."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073d",
@@ -101,7 +146,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Комната достаточно большая?",
+     "en": "Is the room big enough?"
+    },
+    {
+     "ru": "Ты недостаточно стараешься.",
+     "en": "You're not trying hard enough."
+    },
+    {
+     "ru": "Сойдёт.",
+     "en": "It's good enough."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073e",
@@ -125,7 +185,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С меня хватит.",
+     "en": "I've had enough."
+    },
+    {
+     "ru": "Хватит, дети!",
+     "en": "That's enough, kids!"
+    },
+    {
+     "ru": "Мы насмотрелись на это место.",
+     "en": "We've seen enough of this place."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073f",
@@ -149,7 +224,22 @@
     }
    ],
    "note": "Не too much expensive.",
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это слишком уж дорого.",
+     "en": "It's far too expensive."
+    },
+    {
+     "ru": "Ты едешь чересчур быстро.",
+     "en": "You're driving way too fast."
+    },
+    {
+     "ru": "Музыка слишком громкая.",
+     "en": "The music is much too loud."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv073g",
@@ -173,7 +263,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он старался жить как можно более нормальной жизнью.",
+     "en": "He tried to live as normal a life as possible."
+    },
+    {
+     "ru": "Это место не такое тихое, как я надеялся.",
+     "en": "It's not as quiet a place as I'd hoped."
+    },
+    {
+     "ru": "Она такая же хорошая повариха, как её мать.",
+     "en": "She's as good a cook as her mother."
+    }
+   ],
+   "memory": null
   }
  ]
 }

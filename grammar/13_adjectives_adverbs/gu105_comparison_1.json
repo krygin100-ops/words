@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Моя машина старше твоей.",
+     "en": "My car is older than yours."
+    },
+    {
+     "ru": "Так проще.",
+     "en": "This is easier."
+    },
+    {
+     "ru": "Это дороже, чем я думал.",
+     "en": "It's more expensive than I thought."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/scales.png",
+    "name": "Весы",
+    "idea": "сравниваю",
+    "text": "Кладём две вещи на весы.",
+    "anchor": {
+     "en": "It's cheaper than I thought.",
+     "ru": "Это дешевле, чем я думал."
+    }
+   }
   },
   {
    "id": "gu105b",
@@ -53,7 +77,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Новая комната больше.",
+     "en": "The new room is bigger."
+    },
+    {
+     "ru": "Сейчас она счастливее.",
+     "en": "She's happier now."
+    },
+    {
+     "ru": "Сегодня жарче.",
+     "en": "It's hotter today."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu105c",
@@ -77,7 +116,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Твой английский лучше моего.",
+     "en": "Your English is better than mine."
+    },
+    {
+     "ru": "Погода становится хуже.",
+     "en": "The weather is getting worse."
+    },
+    {
+     "ru": "Ещё далеко?",
+     "en": "How much further is it?"
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu105d",
@@ -101,7 +155,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она выше меня.",
+     "en": "She's taller than me."
+    },
+    {
+     "ru": "Он старше меня.",
+     "en": "He's older than I am."
+    },
+    {
+     "ru": "Это дешевле, чем выглядит.",
+     "en": "It's cheaper than it looks."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu105e",
@@ -125,7 +194,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Этот подешевле.",
+     "en": "This one is less expensive."
+    },
+    {
+     "ru": "Сейчас я ем меньше мяса.",
+     "en": "I eat less meat now."
+    },
+    {
+     "ru": "В этом году пришло меньше людей.",
+     "en": "Fewer people came this year."
+    }
+   ],
+   "memory": null
   }
  ]
 }

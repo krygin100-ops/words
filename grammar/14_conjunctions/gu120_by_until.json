@@ -29,7 +29,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120a.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120a.png",
+   "prompts": [
+    {
+     "ru": "Пожалуйста, ответьте до пятницы.",
+     "en": "Please reply by Friday."
+    },
+    {
+     "ru": "Я буду дома к шести.",
+     "en": "I'll be home by six."
+    },
+    {
+     "ru": "Работа должна быть сделана к завтрашнему дню.",
+     "en": "The work must be done by tomorrow."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/flag.png",
+    "name": "Финиш",
+    "idea": "к этому сроку",
+    "text": "by — сделай в любой момент до финиша.",
+    "anchor": {
+     "en": "Reply by Friday.",
+     "ru": "Ответь до пятницы."
+    }
+   }
   },
   {
    "id": "gu120b",
@@ -53,7 +77,31 @@
     }
    ],
    "note": null,
-   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120b.png"
+   "image": "https://krygin100-ops.github.io/words/grammar/img/gu120b.png",
+   "prompts": [
+    {
+     "ru": "Я подожду до шести.",
+     "en": "I'll wait until six."
+    },
+    {
+     "ru": "Магазин работает до 9 вечера.",
+     "en": "The shop is open until 9 p.m."
+    },
+    {
+     "ru": "Давай останемся до конца.",
+     "en": "Let's stay until the end."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/timer.png",
+    "name": "Секундомер",
+    "idea": "сколько это уже длится",
+    "text": "until — секундомер идёт до самого конца.",
+    "anchor": {
+     "en": "I'll wait until six.",
+     "ru": "Я подожду до шести."
+    }
+   }
   },
   {
    "id": "gu120c",
@@ -77,7 +125,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я закончу к пяти.",
+     "en": "I'll finish by five."
+    },
+    {
+     "ru": "Я буду работать до пяти.",
+     "en": "I'll work until five."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu120d",
@@ -101,7 +160,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я лёг спать только в полночь.",
+     "en": "I didn't go to bed until midnight."
+    },
+    {
+     "ru": "Она не уйдёт, пока ты не придёшь.",
+     "en": "She won't leave until you come."
+    },
+    {
+     "ru": "Мы узнали только позже.",
+     "en": "We didn't know until later."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu120e",
@@ -125,7 +199,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда мы пришли, фильм уже начался.",
+     "en": "By the time we arrived, the film had started."
+    },
+    {
+     "ru": "Когда ты это получишь, меня уже не будет.",
+     "en": "By the time you get this, I'll be gone."
+    },
+    {
+     "ru": "Когда я нашёл это, было уже поздно.",
+     "en": "By the time I found it, it was too late."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/flag.png",
+    "name": "Финиш",
+    "idea": "к этому сроку",
+    "text": "Пришли к финишу, а там уже всё кончилось.",
+    "anchor": {
+     "en": "By the time we got there, it had closed.",
+     "ru": "Когда мы добрались, там уже закрылось."
+    }
+   }
   }
  ]
 }

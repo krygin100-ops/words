@@ -29,7 +29,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пойдёт дождь? — Надеюсь, нет.",
+     "en": "Is it going to rain? — I hope not."
+    },
+    {
+     "ru": "Она придёт? — Думаю, да.",
+     "en": "Will she come? — I expect so."
+    },
+    {
+     "ru": "Мы опоздали? — Боюсь, что да.",
+     "en": "Are we late? — I'm afraid so."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv062b",
@@ -53,7 +68,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он придёт? — Не думаю.",
+     "en": "Is he coming? — I don't think so."
+    },
+    {
+     "ru": "Открыто? — Вряд ли.",
+     "en": "Is it open? — I don't suppose so."
+    },
+    {
+     "ru": "Не думаю.",
+     "en": "I don't expect so."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "adv062c",
@@ -77,7 +107,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты подстригся. — И правда!",
+     "en": "You've had a haircut. — So I have!"
+    },
+    {
+     "ru": "Они женятся. — Да, я слышал.",
+     "en": "They're getting married. — So I hear."
+    },
+    {
+     "ru": "Мы опоздали. — Похоже на то.",
+     "en": "We're late. — So it seems."
+    }
+   ],
+   "memory": null
   }
  ]
 }

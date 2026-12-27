@@ -29,7 +29,18 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне кофе, пожалуйста (одну чашку).",
+     "en": "I'd like a coffee, please."
+    },
+    {
+     "ru": "Я не пью кофе.",
+     "en": "I don't drink coffee."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu070b",
@@ -53,7 +64,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Есть место для меня?",
+     "en": "Is there room for me?"
+    },
+    {
+     "ru": "Я был там три раза.",
+     "en": "I've been there three times."
+    },
+    {
+     "ru": "Это было потрясающее событие.",
+     "en": "It was an amazing experience."
+    }
+   ],
+   "memory": null
   },
   {
    "id": "gu070c",
@@ -77,7 +103,31 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня для тебя новость.",
+     "en": "I have some news for you."
+    },
+    {
+     "ru": "Сколько у тебя багажа?",
+     "en": "How much luggage do you have?"
+    },
+    {
+     "ru": "Мы купили новую мебель.",
+     "en": "We bought new furniture."
+    }
+   ],
+   "memory": {
+    "icon": "https://krygin100-ops.github.io/words/grammar/icons/drop.png",
+    "name": "Капля",
+    "idea": "не посчитать поштучно",
+    "text": "Совет и новости в английском текут, как вода.",
+    "anchor": {
+     "en": "Can you give me some advice?",
+     "ru": "Дашь совет?"
+    }
+   }
   },
   {
    "id": "gu070d",
@@ -101,7 +151,22 @@
     }
    ],
    "note": null,
-   "image": null
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня сегодня много работы.",
+     "en": "I have a lot of work today."
+    },
+    {
+     "ru": "Она нашла новую работу.",
+     "en": "She got a new job."
+    },
+    {
+     "ru": "Как съездил?",
+     "en": "How was your trip?"
+    }
+   ],
+   "memory": null
   }
  ]
 }
