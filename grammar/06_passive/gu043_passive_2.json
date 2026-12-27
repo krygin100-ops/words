@@ -226,7 +226,7 @@
    "examples": [
     {
      "en": "The room should have been cleaned.",
-     "ru": "Комнату должны были убрать."
+     "ru": "Комнату должны были убрать (а не убрали)."
     },
     {
      "en": "The letter must have been sent to the wrong address.",
@@ -241,7 +241,7 @@
    "image": null,
    "prompts": [
     {
-     "ru": "Комнату должны были убрать.",
+     "ru": "Комнату должны были убрать (а не убрали).",
      "en": "The room should have been cleaned."
     },
     {
