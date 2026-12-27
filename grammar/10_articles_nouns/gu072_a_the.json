@@ -14,11 +14,18 @@
   "idea": "a — какой-то, новый для тебя. the — тот самый, ты понял какой.",
   "rows": [
    {
+    "label": "сначала a",
+    "card": "gu072a",
+    "en": "I bought a shirt, but the shirt was too small.",
+    "marked": "I bought [a] shirt, but [the] shirt was too small.",
+    "ru": "Я купил рубашку, но она оказалась мала."
+   },
+   {
     "label": "понятно",
     "card": "gu072b",
-    "en": "The kids are asleep.",
-    "marked": "[The] kids are asleep.",
-    "ru": "Дети спят."
+    "en": "Can you close the door?",
+    "marked": "Can you close [the] door?",
+    "ru": "Закрой дверь."
    },
    {
     "label": "один такой",
@@ -28,18 +35,11 @@
     "ru": "Светит солнце."
    },
    {
-    "label": "тот, что",
-    "card": "gu072d",
-    "en": "The book you gave me is great.",
-    "marked": "[The] book you gave me is great.",
-    "ru": "Книга, которую ты мне дал, отличная."
-   },
-   {
     "label": "в неделю",
     "card": "gu072e",
-    "en": "Apples are $2 a pound.",
-    "marked": "Apples are $2 [a] pound.",
-    "ru": "Яблоки по 2 доллара за фунт."
+    "en": "I go swimming twice a week.",
+    "marked": "I go swimming twice [a] week.",
+    "ru": "Я плаваю два раза в неделю."
    }
   ],
   "trap": {
