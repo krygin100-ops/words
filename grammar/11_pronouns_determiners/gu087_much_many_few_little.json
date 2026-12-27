@@ -219,6 +219,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu087f",
+   "letter": "F",
+   "title": "only a few, very little",
+   "level": "B1",
+   "form": "only a few / only a little · very few / very little",
+   "rule": "С only всегда есть a, с very — никогда. Оба значат «мало».",
+   "examples": [
+    {
+     "en": "There were only a few people there.",
+     "ru": "Там было всего несколько человек."
+    },
+    {
+     "en": "I speak only a little Spanish.",
+     "ru": "Я лишь немного говорю по-испански."
+    },
+    {
+     "en": "We have very little time.",
+     "ru": "У нас очень мало времени."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Там было всего несколько человек.",
+     "en": "There were only a few people there."
+    },
+    {
+     "ru": "Я лишь немного говорю по-испански.",
+     "en": "I speak only a little Spanish."
+    },
+    {
+     "ru": "У нас очень мало времени.",
+     "en": "We have very little time."
+    }
+   ],
+   "memory": null
   }
  ]
 }

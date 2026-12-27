@@ -240,6 +240,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu139g",
+   "letter": "G",
+   "title": "turn out: оказаться",
+   "level": "B1",
+   "form": "turn out + to be / (that) … / adj",
+   "rule": "В итоге выяснилось или сложилось не так, как думали.",
+   "examples": [
+    {
+     "en": "It turned out that he was right.",
+     "ru": "Оказалось, что он был прав."
+    },
+    {
+     "en": "She turned out to be my neighbour.",
+     "ru": "Она оказалась моей соседкой."
+    },
+    {
+     "en": "Everything turned out fine.",
+     "ru": "Всё закончилось хорошо."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Оказалось, что он был прав.",
+     "en": "It turned out that he was right."
+    },
+    {
+     "ru": "Она оказалась моей соседкой.",
+     "en": "She turned out to be my neighbour."
+    },
+    {
+     "ru": "Всё закончилось хорошо.",
+     "en": "Everything turned out fine."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu139h",
+   "letter": "H",
+   "title": "fall out, try out, hand out, put out",
+   "level": "B1",
+   "form": "fall out (поссориться) · try out (опробовать) · hand out (раздать) · put out (потушить)",
+   "rule": "Ещё четыре частых out.",
+   "examples": [
+    {
+     "en": "They've fallen out again.",
+     "ru": "Они опять поссорились."
+    },
+    {
+     "en": "Let's try it out.",
+     "ru": "Давай опробуем."
+    },
+    {
+     "en": "He was handing out flyers.",
+     "ru": "Он раздавал листовки."
+    },
+    {
+     "en": "It took hours to put out the fire.",
+     "ru": "Пожар тушили несколько часов."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они опять поссорились.",
+     "en": "They've fallen out again."
+    },
+    {
+     "ru": "Давай опробуем.",
+     "en": "Let's try it out."
+    },
+    {
+     "ru": "Он раздавал листовки.",
+     "en": "He was handing out flyers."
+    },
+    {
+     "ru": "Пожар тушили несколько часов.",
+     "en": "It took hours to put out the fire."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -162,6 +162,139 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu144e",
+   "letter": "E",
+   "title": "come up with: придумать",
+   "level": "B1",
+   "form": "come up with + idea / plan / answer",
+   "rule": "Самостоятельно родить идею, решение, отговорку.",
+   "examples": [
+    {
+     "en": "I can't come up with anything.",
+     "ru": "Ничего не могу придумать."
+    },
+    {
+     "en": "Who came up with this idea?",
+     "ru": "Кто это придумал?"
+    },
+    {
+     "en": "We need to come up with a plan.",
+     "ru": "Нам нужно придумать план."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ничего не могу придумать.",
+     "en": "I can't come up with anything."
+    },
+    {
+     "ru": "Кто это придумал?",
+     "en": "Who came up with this idea?"
+    },
+    {
+     "ru": "Нам нужно придумать план.",
+     "en": "We need to come up with a plan."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu144f",
+   "letter": "F",
+   "title": "cheer up, break up, save up, hold up",
+   "level": "B1",
+   "form": "cheer up (не грусти) · break / split up (расстаться) · save up (копить) · hold up (задержать)",
+   "rule": "Ещё набор, без которого не обойтись в разговоре.",
+   "examples": [
+    {
+     "en": "Cheer up! It's not so bad.",
+     "ru": "Не грусти! Всё не так плохо."
+    },
+    {
+     "en": "They broke up last month.",
+     "ru": "Они расстались в прошлом месяце."
+    },
+    {
+     "en": "I'm saving up for a new laptop.",
+     "ru": "Я коплю на новый ноутбук."
+    },
+    {
+     "en": "Sorry, I was held up at work.",
+     "ru": "Извини, меня задержали на работе."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Не грусти! Всё не так плохо.",
+     "en": "Cheer up! It's not so bad."
+    },
+    {
+     "ru": "Они расстались в прошлом месяце.",
+     "en": "They broke up last month."
+    },
+    {
+     "ru": "Я коплю на новый ноутбук.",
+     "en": "I'm saving up for a new laptop."
+    },
+    {
+     "ru": "Извини, меня задержали на работе.",
+     "en": "Sorry, I was held up at work."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu144g",
+   "letter": "G",
+   "title": "tear up, blow up, beat up, do up",
+   "level": "B2",
+   "form": "tear up (порвать) · blow up (взорвать; надуть) · beat up (избить) · do up (застегнуть; отремонтировать)",
+   "rule": "up доводит действие до конца: в клочья, в воздух, на все пуговицы.",
+   "examples": [
+    {
+     "en": "She tore up the letter.",
+     "ru": "Она порвала письмо."
+    },
+    {
+     "en": "The car blew up.",
+     "ru": "Машина взорвалась."
+    },
+    {
+     "en": "Do up your coat.",
+     "ru": "Застегни пальто. (брит.)"
+    },
+    {
+     "en": "Help me blow up the balloons.",
+     "ru": "Помоги мне надуть шарики."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она порвала письмо.",
+     "en": "She tore up the letter."
+    },
+    {
+     "ru": "Машина взорвалась.",
+     "en": "The car blew up."
+    },
+    {
+     "ru": "Застегни пальто. (брит.)",
+     "en": "Do up your coat."
+    },
+    {
+     "ru": "Помоги мне надуть шарики.",
+     "en": "Help me blow up the balloons."
+    }
+   ],
+   "memory": null
   }
  ]
 }

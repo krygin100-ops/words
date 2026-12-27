@@ -28,7 +28,7 @@
      "ru": "Она говорит и по-английски, и по-французски."
     }
    ],
-   "note": null,
+   "note": "Артикль перед both не нужен: both the books или both books (не the both books).",
    "image": null,
    "prompts": [
     {
@@ -180,8 +180,8 @@
      "ru": "Тут много отелей. Можешь остановиться в любом."
     },
     {
-     "en": "Neither of my parents / None of my friends",
-     "ru": "ни один из родителей / никто из друзей"
+     "en": "Neither of my parents smokes. / None of my friends smoke.",
+     "ru": "Ни один из моих родителей не курит. / Никто из моих друзей не курит."
     }
    ],
    "note": null,

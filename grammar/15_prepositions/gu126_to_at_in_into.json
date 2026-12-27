@@ -201,6 +201,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu126f",
+   "letter": "F",
+   "title": "been to, a trip to, welcome to",
+   "level": "A2",
+   "form": "have been to · a trip / visit / journey to · welcome to",
+   "rule": "to остаётся и там, где по-русски «в» без движения.",
+   "examples": [
+    {
+     "en": "Have you ever been to London?",
+     "ru": "Ты когда-нибудь был в Лондоне?"
+    },
+    {
+     "en": "Welcome to Moscow!",
+     "ru": "Добро пожаловать в Москву!"
+    },
+    {
+     "en": "How was your trip to Italy?",
+     "ru": "Как прошла поездка в Италию?"
+    },
+    {
+     "en": "How do I get to the station?",
+     "ru": "Как мне добраться до вокзала?"
+    }
+   ],
+   "note": "Нельзя: I've been in London (= «я жил там какое-то время»). Welcome in — ошибка.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты когда-нибудь был в Лондоне?",
+     "en": "Have you ever been to London?"
+    },
+    {
+     "ru": "Добро пожаловать в Москву!",
+     "en": "Welcome to Moscow!"
+    },
+    {
+     "ru": "Как прошла поездка в Италию?",
+     "en": "How was your trip to Italy?"
+    },
+    {
+     "ru": "Как мне добраться до вокзала?",
+     "en": "How do I get to the station?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

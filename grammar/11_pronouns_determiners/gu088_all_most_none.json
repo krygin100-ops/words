@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu088e",
+   "letter": "E",
+   "title": "half an hour, half the class",
+   "level": "A2",
+   "form": "half + a / an / the / my + сущ. · an hour and a half",
+   "rule": "half стоит перед артиклем, of не нужен.",
+   "examples": [
+    {
+     "en": "I'll be there in half an hour.",
+     "ru": "Буду через полчаса."
+    },
+    {
+     "en": "Half the class is ill.",
+     "ru": "Полкласса болеет."
+    },
+    {
+     "en": "It took an hour and a half.",
+     "ru": "Это заняло полтора часа."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Буду через полчаса.",
+     "en": "I'll be there in half an hour."
+    },
+    {
+     "ru": "Полкласса болеет.",
+     "en": "Half the class is ill."
+    },
+    {
+     "ru": "Это заняло полтора часа.",
+     "en": "It took an hour and a half."
+    }
+   ],
+   "memory": null
   }
  ]
 }

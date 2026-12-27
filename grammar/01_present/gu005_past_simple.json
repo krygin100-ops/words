@@ -310,6 +310,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu005i",
+   "letter": "I",
+   "title": "do как обычный глагол: did … do",
+   "level": "A2",
+   "form": "What do you do? · What did you do? · He doesn't do anything",
+   "rule": "do бывает сразу в двух ролях: первый do / does / did строит вопрос или отрицание, второй do значит «делать».",
+   "examples": [
+    {
+     "en": "What did you do last night?",
+     "ru": "Что ты делал вчера вечером?"
+    },
+    {
+     "en": "I didn't do anything.",
+     "ru": "Я ничего не делал."
+    },
+    {
+     "en": "He doesn't do much at weekends.",
+     "ru": "По выходным он мало что делает."
+    },
+    {
+     "en": "Did you do your homework?",
+     "ru": "Ты сделал уроки?"
+    }
+   ],
+   "note": "Второй do нельзя терять: What did you last night? ✗",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что ты делал вчера вечером?",
+     "en": "What did you do last night?"
+    },
+    {
+     "ru": "Я ничего не делал.",
+     "en": "I didn't do anything."
+    },
+    {
+     "ru": "По выходным он мало что делает.",
+     "en": "He doesn't do much at weekends."
+    },
+    {
+     "ru": "Ты сделал уроки?",
+     "en": "Did you do your homework?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

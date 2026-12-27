@@ -123,6 +123,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu076d",
+   "letter": "D",
+   "title": "Один француз: a Frenchman, a French person",
+   "level": "B1",
+   "form": "a French / English / Chinese person · an American · an Italian · a Russian",
+   "rule": "the French — весь народ. Одного человека назвать a French нельзя, нужно person или особое слово.",
+   "examples": [
+    {
+     "en": "I met a French guy on the train.",
+     "ru": "В поезде я познакомился с французом."
+    },
+    {
+     "en": "She's married to an Italian.",
+     "ru": "Она замужем за итальянцем."
+    },
+    {
+     "en": "I'm Russian.",
+     "ru": "Я русский."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В поезде я познакомился с французом.",
+     "en": "I met a French guy on the train."
+    },
+    {
+     "ru": "Она замужем за итальянцем.",
+     "en": "She's married to an Italian."
+    },
+    {
+     "ru": "Я русский.",
+     "en": "I'm Russian."
+    }
+   ],
+   "memory": null
   }
  ]
 }

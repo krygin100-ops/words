@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu030e",
+   "letter": "E",
+   "title": "might have to, might be able to",
+   "level": "B1",
+   "form": "might + have to + V · might + be able to + V",
+   "rule": "«Может, придётся» и «может, смогу». Двух модальных подряд не бывает: might can — ошибка.",
+   "examples": [
+    {
+     "en": "We might have to wait.",
+     "ru": "Возможно, нам придётся подождать."
+    },
+    {
+     "en": "I might be able to help you.",
+     "ru": "Возможно, я смогу тебе помочь."
+    },
+    {
+     "en": "You might not have to pay.",
+     "ru": "Может быть, платить и не придётся."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возможно, нам придётся подождать.",
+     "en": "We might have to wait."
+    },
+    {
+     "ru": "Возможно, я смогу тебе помочь.",
+     "en": "I might be able to help you."
+    },
+    {
+     "ru": "Может быть, платить и не придётся.",
+     "en": "You might not have to pay."
+    }
+   ],
+   "memory": null
   }
  ]
 }

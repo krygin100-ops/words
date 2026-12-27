@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu056f",
+   "letter": "F",
+   "title": "Don't bother: не трудись",
+   "level": "B1",
+   "form": "don't bother + V-ing / to V · couldn't be bothered to V",
+   "rule": "После bother можно и -ing, и to. couldn't be bothered — «было лень».",
+   "examples": [
+    {
+     "en": "Don't bother calling — I'll be home soon.",
+     "ru": "Можешь не звонить, я скоро буду дома."
+    },
+    {
+     "en": "Don't bother to cook. We'll order pizza.",
+     "ru": "Не возись с готовкой. Закажем пиццу."
+    },
+    {
+     "en": "I couldn't be bothered to go.",
+     "ru": "Мне было лень идти."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можешь не звонить, я скоро буду дома.",
+     "en": "Don't bother calling — I'll be home soon."
+    },
+    {
+     "ru": "Не возись с готовкой. Закажем пиццу.",
+     "en": "Don't bother to cook. We'll order pizza."
+    },
+    {
+     "ru": "Мне было лень идти.",
+     "en": "I couldn't be bothered to go."
+    }
+   ],
+   "memory": null
   }
  ]
 }

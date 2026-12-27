@@ -132,6 +132,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu062d",
+   "letter": "D",
+   "title": "feel like doing: хочется",
+   "level": "B1",
+   "form": "feel like + V-ing · don't feel like + V-ing",
+   "rule": "Самый разговорный способ сказать «хочется / не хочется, нет настроения». После like — только -ing.",
+   "examples": [
+    {
+     "en": "I don't feel like cooking tonight.",
+     "ru": "Мне сегодня не хочется готовить."
+    },
+    {
+     "en": "Do you feel like going for a walk?",
+     "ru": "Не хочешь прогуляться?"
+    },
+    {
+     "en": "I felt like crying.",
+     "ru": "Мне хотелось плакать."
+    }
+   ],
+   "note": "Не путай: I feel like a fool — «чувствую себя дураком».",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне сегодня не хочется готовить.",
+     "en": "I don't feel like cooking tonight."
+    },
+    {
+     "ru": "Не хочешь прогуляться?",
+     "en": "Do you feel like going for a walk?"
+    },
+    {
+     "ru": "Мне хотелось плакать.",
+     "en": "I felt like crying."
+    }
+   ],
+   "memory": null
   }
  ]
 }

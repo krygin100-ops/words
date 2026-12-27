@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu102f",
+   "letter": "F",
+   "title": "There's no such thing",
+   "level": "B1",
+   "form": "There's no such thing / word / place (as …)",
+   "rule": "«Такого не существует». После no such артикля нет.",
+   "examples": [
+    {
+     "en": "There's no such thing as a free lunch.",
+     "ru": "Бесплатный сыр бывает только в мышеловке."
+    },
+    {
+     "en": "There's no such word.",
+     "ru": "Такого слова нет."
+    },
+    {
+     "en": "There's no such thing as ghosts.",
+     "ru": "Привидений не бывает."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Бесплатный сыр бывает только в мышеловке.",
+     "en": "There's no such thing as a free lunch."
+    },
+    {
+     "ru": "Такого слова нет.",
+     "en": "There's no such word."
+    },
+    {
+     "ru": "Привидений не бывает.",
+     "en": "There's no such thing as ghosts."
+    }
+   ],
+   "memory": null
   }
  ]
 }

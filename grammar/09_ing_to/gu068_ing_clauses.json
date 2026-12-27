@@ -197,6 +197,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu068f",
+   "letter": "F",
+   "title": "I cut myself shaving: пока делал",
+   "level": "B1",
+   "form": "… + V-ing (= пока) · while / when + V-ing",
+   "rule": "Короткое событие случилось во время длинного: длинное ставим в -ing. Можно добавить while или when.",
+   "examples": [
+    {
+     "en": "I cut myself shaving.",
+     "ru": "Я порезался, когда брился."
+    },
+    {
+     "en": "She broke her leg skiing.",
+     "ru": "Она сломала ногу, катаясь на лыжах."
+    },
+    {
+     "en": "Be careful when crossing the road.",
+     "ru": "Будь осторожен, переходя дорогу."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я порезался, когда брился.",
+     "en": "I cut myself shaving."
+    },
+    {
+     "ru": "Она сломала ногу, катаясь на лыжах.",
+     "en": "She broke her leg skiing."
+    },
+    {
+     "ru": "Будь осторожен, переходя дорогу.",
+     "en": "Be careful when crossing the road."
+    }
+   ],
+   "memory": null
   }
  ]
 }

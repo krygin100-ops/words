@@ -98,8 +98,8 @@
      "ru": "Мы ехали со скоростью 70 миль в час."
     },
     {
-     "en": "They sold it at a loss.",
-     "ru": "Они продали это в убыток."
+     "en": "Water freezes at 0 degrees.",
+     "ru": "Вода замерзает при нуле градусов."
     }
    ],
    "note": null,
@@ -114,8 +114,8 @@
      "en": "We were driving at 70 mph."
     },
     {
-     "ru": "Они продали это в убыток.",
-     "en": "They sold it at a loss."
+     "ru": "Вода замерзает при нуле градусов.",
+     "en": "Water freezes at 0 degrees."
     }
    ],
    "memory": null
@@ -233,6 +233,92 @@
     {
      "ru": "Я не могу читать в темноте.",
      "en": "I can't read in the dark."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu127g",
+   "letter": "G",
+   "title": "on a diet, on strike, on the whole",
+   "level": "B1",
+   "form": "on a diet · on strike · on the whole · on my mind · on time · on average",
+   "rule": "Ещё устойчивые сочетания с on.",
+   "examples": [
+    {
+     "en": "I'm on a diet.",
+     "ru": "Я на диете."
+    },
+    {
+     "en": "The drivers are on strike.",
+     "ru": "Водители бастуют."
+    },
+    {
+     "en": "On the whole, I like my job.",
+     "ru": "В целом мне нравится моя работа."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я на диете.",
+     "en": "I'm on a diet."
+    },
+    {
+     "ru": "Водители бастуют.",
+     "en": "The drivers are on strike."
+    },
+    {
+     "ru": "В целом мне нравится моя работа.",
+     "en": "On the whole, I like my job."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu127h",
+   "letter": "H",
+   "title": "in love, in my opinion, in a hurry",
+   "level": "A2",
+   "form": "in love (with) · in my opinion · in a hurry · in trouble · in capital letters · in general",
+   "rule": "Ещё устойчивые сочетания с in.",
+   "examples": [
+    {
+     "en": "They're in love.",
+     "ru": "Они влюблены друг в друга."
+    },
+    {
+     "en": "I'm in a hurry.",
+     "ru": "Я спешу."
+    },
+    {
+     "en": "In my opinion, he's right.",
+     "ru": "По-моему, он прав."
+    },
+    {
+     "en": "Write your name in capital letters.",
+     "ru": "Напиши имя печатными буквами."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Они влюблены друг в друга.",
+     "en": "They're in love."
+    },
+    {
+     "ru": "Я спешу.",
+     "en": "I'm in a hurry."
+    },
+    {
+     "ru": "По-моему, он прав.",
+     "en": "In my opinion, he's right."
+    },
+    {
+     "ru": "Напиши имя печатными буквами.",
+     "en": "Write your name in capital letters."
     }
    ],
    "memory": null

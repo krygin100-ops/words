@@ -150,6 +150,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu014e",
+   "letter": "E",
+   "title": "It's been a great evening: итог, пока не разошлись",
+   "level": "B1",
+   "form": "It's been + a / an + сущ. (только что заканчивается) · It was… (уже позади)",
+   "rule": "Подводим итог тому, что заканчивается прямо сейчас, — Present Perfect. Вспоминаем потом — Past Simple.",
+   "examples": [
+    {
+     "en": "It's been a long day. I'm going to bed.",
+     "ru": "День был долгий. Я спать."
+    },
+    {
+     "en": "It's been great talking to you.",
+     "ru": "Было здорово с тобой поболтать."
+    },
+    {
+     "en": "It was a great evening, wasn't it?",
+     "ru": "Отличный тогда был вечер, правда?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "День был долгий. Я спать.",
+     "en": "It's been a long day. I'm going to bed."
+    },
+    {
+     "ru": "Было здорово с тобой поболтать.",
+     "en": "It's been great talking to you."
+    },
+    {
+     "ru": "Отличный тогда был вечер, правда?",
+     "en": "It was a great evening, wasn't it?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

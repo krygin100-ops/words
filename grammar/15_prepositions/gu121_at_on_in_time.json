@@ -267,6 +267,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu121g",
+   "letter": "G",
+   "title": "in: за сколько сделал",
+   "level": "B1",
+   "form": "in + период (= за столько) · in six months' time (= через полгода)",
+   "rule": "in с периодом — ещё и «за какой срок управился».",
+   "examples": [
+    {
+     "en": "I read it in two days.",
+     "ru": "Я прочитал это за два дня."
+    },
+    {
+     "en": "Rome wasn't built in a day.",
+     "ru": "Москва не сразу строилась."
+    },
+    {
+     "en": "They're getting married in six months' time.",
+     "ru": "Они женятся через полгода."
+    }
+   ],
+   "note": "«Работал два дня» (без результата) — for two days.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я прочитал это за два дня.",
+     "en": "I read it in two days."
+    },
+    {
+     "ru": "Москва не сразу строилась.",
+     "en": "Rome wasn't built in a day."
+    },
+    {
+     "ru": "Они женятся через полгода.",
+     "en": "They're getting married in six months' time."
+    }
+   ],
+   "memory": null
   }
  ]
 }

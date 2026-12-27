@@ -201,6 +201,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu037f",
+   "letter": "F",
+   "title": "Do you think you could…? Is it OK if…?",
+   "level": "B1",
+   "form": "Do you think you could + V? · Is it OK / all right if I + V?",
+   "rule": "Ещё два вежливых захода: просим другого и спрашиваем разрешения.",
+   "examples": [
+    {
+     "en": "Do you think you could help me?",
+     "ru": "Ты не мог бы мне помочь?"
+    },
+    {
+     "en": "Is it OK if I sit here?",
+     "ru": "Ничего, если я тут сяду?"
+    },
+    {
+     "en": "Is it all right if I leave early?",
+     "ru": "Можно я уйду пораньше?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты не мог бы мне помочь?",
+     "en": "Do you think you could help me?"
+    },
+    {
+     "ru": "Ничего, если я тут сяду?",
+     "en": "Is it OK if I sit here?"
+    },
+    {
+     "ru": "Можно я уйду пораньше?",
+     "en": "Is it all right if I leave early?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu037g",
+   "letter": "G",
+   "title": "Do you mind if I open… · Would you mind if I opened…",
+   "level": "B2",
+   "form": "Do you mind if I + V? · Would you mind if I + V2?",
+   "rule": "После Would you mind if — прошедшее время, хотя говорим о сейчас. Так ещё вежливее.",
+   "examples": [
+    {
+     "en": "Do you mind if I smoke?",
+     "ru": "Вы не против, если я закурю?"
+    },
+    {
+     "en": "Would you mind if I used your phone?",
+     "ru": "Вы не возражаете, если я воспользуюсь вашим телефоном?"
+    },
+    {
+     "en": "Would you mind if I left a bit early?",
+     "ru": "Вы не будете против, если я уйду чуть раньше?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Вы не против, если я закурю?",
+     "en": "Do you mind if I smoke?"
+    },
+    {
+     "ru": "Вы не возражаете, если я воспользуюсь вашим телефоном?",
+     "en": "Would you mind if I used your phone?"
+    },
+    {
+     "ru": "Вы не будете против, если я уйду чуть раньше?",
+     "en": "Would you mind if I left a bit early?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

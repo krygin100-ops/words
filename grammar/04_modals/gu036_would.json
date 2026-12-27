@@ -293,6 +293,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu036h",
+   "letter": "H",
+   "title": "I wouldn't…: мягкий совет",
+   "level": "B1",
+   "form": "I wouldn't + V (= на твоём месте я бы не)",
+   "rule": "Советуем, не поучая: не you shouldn't, а «я бы не стал».",
+   "examples": [
+    {
+     "en": "I wouldn't worry about it.",
+     "ru": "Я бы на твоём месте не переживал."
+    },
+    {
+     "en": "I wouldn't say anything to her.",
+     "ru": "Я бы ей ничего не говорил."
+    },
+    {
+     "en": "I wouldn't eat that if I were you.",
+     "ru": "Я бы на твоём месте это не ел."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я бы на твоём месте не переживал.",
+     "en": "I wouldn't worry about it."
+    },
+    {
+     "ru": "Я бы ей ничего не говорил.",
+     "en": "I wouldn't say anything to her."
+    },
+    {
+     "ru": "Я бы на твоём месте это не ел.",
+     "en": "I wouldn't eat that if I were you."
+    }
+   ],
+   "memory": null
   }
  ]
 }

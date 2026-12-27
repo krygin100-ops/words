@@ -201,6 +201,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu145f",
+   "letter": "F",
+   "title": "get away with: сойти с рук",
+   "level": "B1",
+   "form": "get away with + сущ. / V-ing",
+   "rule": "Сделал плохое — и ничего за это не было.",
+   "examples": [
+    {
+     "en": "You won't get away with this!",
+     "ru": "Это тебе с рук не сойдёт!"
+    },
+    {
+     "en": "He gets away with everything.",
+     "ru": "Ему всё сходит с рук."
+    },
+    {
+     "en": "She got away with cheating.",
+     "ru": "Она списала, и ей ничего за это не было."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это тебе с рук не сойдёт!",
+     "en": "You won't get away with this!"
+    },
+    {
+     "ru": "Ему всё сходит с рук.",
+     "en": "He gets away with everything."
+    },
+    {
+     "ru": "Она списала, и ей ничего за это не было.",
+     "en": "She got away with cheating."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu145g",
+   "letter": "G",
+   "title": "get back to, look back, take back",
+   "level": "B1",
+   "form": "get back to (ответить позже) · look back (on) (вспоминать) · take back (вернуть; взять слова назад)",
+   "rule": "Ещё три back, которые слышно каждый день.",
+   "examples": [
+    {
+     "en": "I'll get back to you tomorrow.",
+     "ru": "Я вернусь к вам с ответом завтра."
+    },
+    {
+     "en": "Looking back, I was wrong.",
+     "ru": "Оглядываясь назад, я был неправ."
+    },
+    {
+     "en": "I take it back.",
+     "ru": "Беру свои слова назад."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я вернусь к вам с ответом завтра.",
+     "en": "I'll get back to you tomorrow."
+    },
+    {
+     "ru": "Оглядываясь назад, я был неправ.",
+     "en": "Looking back, I was wrong."
+    },
+    {
+     "ru": "Беру свои слова назад.",
+     "en": "I take it back."
+    }
+   ],
+   "memory": null
   }
  ]
 }

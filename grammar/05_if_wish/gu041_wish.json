@@ -258,6 +258,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu041g",
+   "letter": "G",
+   "title": "I wish I could have…: жаль, не получилось",
+   "level": "B2",
+   "form": "I wish I could have + V3",
+   "rule": "Хотел, но в прошлом не смог.",
+   "examples": [
+    {
+     "en": "I wish I could have been there.",
+     "ru": "Жаль, что я не смог там быть."
+    },
+    {
+     "en": "I wish I could have met your dad.",
+     "ru": "Жаль, что мне не довелось познакомиться с твоим папой."
+    },
+    {
+     "en": "I wish we could have stayed longer.",
+     "ru": "Жаль, что мы не смогли остаться подольше."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Жаль, что я не смог там быть.",
+     "en": "I wish I could have been there."
+    },
+    {
+     "ru": "Жаль, что мне не довелось познакомиться с твоим папой.",
+     "en": "I wish I could have met your dad."
+    },
+    {
+     "ru": "Жаль, что мы не смогли остаться подольше.",
+     "en": "I wish we could have stayed longer."
+    }
+   ],
+   "memory": null
   }
  ]
 }

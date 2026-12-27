@@ -201,6 +201,41 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu128f",
+   "letter": "F",
+   "title": "by car, но in my car; с ключом — with",
+   "level": "B1",
+   "form": "by + транспорт без артикля · in / on + my / the / a … · with + инструмент",
+   "rule": "by работает только с «голым» словом. Появились my или the — нужен in / on. Чем сделано — with.",
+   "examples": [
+    {
+     "en": "We went by car. / We went in my car.",
+     "ru": "Мы поехали на машине. / Мы поехали на моей машине."
+    },
+    {
+     "en": "I came on the 6:45 train.",
+     "ru": "Я приехал поездом в 6:45."
+    },
+    {
+     "en": "He opened the door with a key.",
+     "ru": "Он открыл дверь ключом."
+    }
+   ],
+   "note": "by — кто сделал, with — чем: opened by the guard with a key.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я приехал поездом в 6:45.",
+     "en": "I came on the 6:45 train."
+    },
+    {
+     "ru": "Он открыл дверь ключом.",
+     "en": "He opened the door with a key."
+    }
+   ],
+   "memory": null
   }
  ]
 }

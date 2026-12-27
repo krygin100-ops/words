@@ -162,6 +162,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu050e",
+   "letter": "E",
+   "title": "He asked me where I lived: пересказ вопроса",
+   "level": "B1",
+   "form": "asked + (кого) + wh- / if + subject + V (прямой порядок, без do)",
+   "rule": "Вопрос в пересказе перестаёт быть вопросом: порядок слов как в утверждении, время обычно на шаг назад.",
+   "examples": [
+    {
+     "en": "He asked me where I lived.",
+     "ru": "Он спросил, где я живу."
+    },
+    {
+     "en": "She asked if I was hungry.",
+     "ru": "Она спросила, не голоден ли я."
+    },
+    {
+     "en": "They asked me how long I'd been waiting.",
+     "ru": "Они спросили, сколько я уже жду."
+    },
+    {
+     "en": "He wanted to know why I'd left.",
+     "ru": "Он хотел знать, почему я ушёл."
+    }
+   ],
+   "note": "Нельзя: He asked me where did I live.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он спросил, где я живу.",
+     "en": "He asked me where I lived."
+    },
+    {
+     "ru": "Она спросила, не голоден ли я.",
+     "en": "She asked if I was hungry."
+    },
+    {
+     "ru": "Они спросили, сколько я уже жду.",
+     "en": "They asked me how long I'd been waiting."
+    },
+    {
+     "ru": "Он хотел знать, почему я ушёл.",
+     "en": "He wanted to know why I'd left."
+    }
+   ],
+   "memory": null
   }
  ]
 }

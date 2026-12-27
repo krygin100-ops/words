@@ -254,6 +254,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu071g",
+   "letter": "G",
+   "title": "What a day!: восклицания",
+   "level": "A2",
+   "form": "What + a / an + (adj) + ед. ч.! · What + (adj) + мн. ч. / неисч.!",
+   "rule": "«Какой…!» перед предметом в единственном числе — What a. Перед множественным и неисчисляемым — без a.",
+   "examples": [
+    {
+     "en": "What a beautiful day!",
+     "ru": "Какой прекрасный день!"
+    },
+    {
+     "en": "What a pity!",
+     "ru": "Как жаль!"
+    },
+    {
+     "en": "What nice people!",
+     "ru": "Какие приятные люди!"
+    },
+    {
+     "en": "What a mess!",
+     "ru": "Ну и бардак!"
+    }
+   ],
+   "note": "Перед одним прилагательным — How: How strange!",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какой прекрасный день!",
+     "en": "What a beautiful day!"
+    },
+    {
+     "ru": "Как жаль!",
+     "en": "What a pity!"
+    },
+    {
+     "ru": "Какие приятные люди!",
+     "en": "What nice people!"
+    },
+    {
+     "ru": "Ну и бардак!",
+     "en": "What a mess!"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu071h",
+   "letter": "H",
+   "title": "I have a headache: a с болячками и внешностью",
+   "level": "A2",
+   "form": "a headache · a cold · a cough · a temperature · a sore throat · a big nose, но blue eyes",
+   "rule": "Лёгкие недомогания идут с a. Черты лица тоже с a, если их одна, и без артикля во множественном.",
+   "examples": [
+    {
+     "en": "I have a headache.",
+     "ru": "У меня болит голова."
+    },
+    {
+     "en": "I think I'm getting a cold.",
+     "ru": "Кажется, я простужаюсь."
+    },
+    {
+     "en": "He has a big nose and blue eyes.",
+     "ru": "У него большой нос и голубые глаза."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня болит голова.",
+     "en": "I have a headache."
+    },
+    {
+     "ru": "Кажется, я простужаюсь.",
+     "en": "I think I'm getting a cold."
+    },
+    {
+     "ru": "У него большой нос и голубые глаза.",
+     "en": "He has a big nose and blue eyes."
+    }
+   ],
+   "memory": null
   }
  ]
 }

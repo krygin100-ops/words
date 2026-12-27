@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu100e",
+   "letter": "E",
+   "title": "badly injured, well organised: наречие + V3",
+   "level": "B1",
+   "form": "adv + V3 / причастие: badly hurt, highly paid, freshly made",
+   "rule": "Причастие, как и прилагательное, усиливаем наречием на -ly.",
+   "examples": [
+    {
+     "en": "He was badly injured.",
+     "ru": "Он был серьёзно ранен."
+    },
+    {
+     "en": "The trip was perfectly planned.",
+     "ru": "Поездка была отлично спланирована."
+    },
+    {
+     "en": "This is freshly made coffee.",
+     "ru": "Это свежесваренный кофе."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он был серьёзно ранен.",
+     "en": "He was badly injured."
+    },
+    {
+     "ru": "Поездка была отлично спланирована.",
+     "en": "The trip was perfectly planned."
+    },
+    {
+     "ru": "Это свежесваренный кофе.",
+     "en": "This is freshly made coffee."
+    }
+   ],
+   "memory": null
   }
  ]
 }

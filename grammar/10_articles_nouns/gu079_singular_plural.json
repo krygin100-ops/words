@@ -240,6 +240,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu079g",
+   "letter": "G",
+   "title": "a series, a means, a species: форма одна",
+   "level": "B2",
+   "form": "a series / two series · a means / many means · a species / many species",
+   "rule": "Слова на -s, у которых единственное и множественное число выглядят одинаково.",
+   "examples": [
+    {
+     "en": "It's a great TV series.",
+     "ru": "Это отличный сериал."
+    },
+    {
+     "en": "There are two new series on Netflix.",
+     "ru": "На Netflix вышло два новых сериала."
+    },
+    {
+     "en": "A bike is a cheap means of transport.",
+     "ru": "Велосипед — дешёвое средство передвижения."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это отличный сериал.",
+     "en": "It's a great TV series."
+    },
+    {
+     "ru": "На Netflix вышло два новых сериала.",
+     "en": "There are two new series on Netflix."
+    },
+    {
+     "ru": "Велосипед — дешёвое средство передвижения.",
+     "en": "A bike is a cheap means of transport."
+    }
+   ],
+   "memory": null
   }
  ]
 }

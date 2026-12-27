@@ -123,6 +123,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu112d",
+   "letter": "D",
+   "title": "not even, can't even: даже не",
+   "level": "B1",
+   "form": "not even · don't / can't / didn't + even + V",
+   "rule": "even после отрицания показывает, что не сделано даже самое простое.",
+   "examples": [
+    {
+     "en": "He didn't even say goodbye.",
+     "ru": "Он даже не попрощался."
+    },
+    {
+     "en": "I can't even boil an egg.",
+     "ru": "Я даже яйцо сварить не умею."
+    },
+    {
+     "en": "Not even my mum knows.",
+     "ru": "Даже мама не знает."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он даже не попрощался.",
+     "en": "He didn't even say goodbye."
+    },
+    {
+     "ru": "Я даже яйцо сварить не умею.",
+     "en": "I can't even boil an egg."
+    },
+    {
+     "ru": "Даже мама не знает.",
+     "en": "Not even my mum knows."
+    }
+   ],
+   "memory": null
   }
  ]
 }

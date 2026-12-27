@@ -240,6 +240,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu138g",
+   "letter": "G",
+   "title": "get out of: отвертеться",
+   "level": "B1",
+   "form": "get out of + сущ. / V-ing",
+   "rule": "Избежать того, что обещал или обязан.",
+   "examples": [
+    {
+     "en": "I can't get out of it now.",
+     "ru": "Теперь уже не отвертеться."
+    },
+    {
+     "en": "He always gets out of doing the dishes.",
+     "ru": "Он вечно увиливает от мытья посуды."
+    },
+    {
+     "en": "Stop trying to get out of it.",
+     "ru": "Хватит пытаться увильнуть."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Теперь уже не отвертеться.",
+     "en": "I can't get out of it now."
+    },
+    {
+     "ru": "Он вечно увиливает от мытья посуды.",
+     "en": "He always gets out of doing the dishes."
+    },
+    {
+     "ru": "Хватит пытаться увильнуть.",
+     "en": "Stop trying to get out of it."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu138h",
+   "letter": "H",
+   "title": "plug in, let in, lock out, be taken in",
+   "level": "B1",
+   "form": "plug in (включить в сеть) · let in (впустить) · lock out (оставить за дверью) · take in (обмануть)",
+   "rule": "Ещё частые in и out.",
+   "examples": [
+    {
+     "en": "Have you plugged it in?",
+     "ru": "Ты включил его в розетку?"
+    },
+    {
+     "en": "Let me in!",
+     "ru": "Впусти меня!"
+    },
+    {
+     "en": "I've locked myself out.",
+     "ru": "Я захлопнул дверь и не могу войти."
+    },
+    {
+     "en": "Don't be taken in by him.",
+     "ru": "Не дай ему себя провести."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты включил его в розетку?",
+     "en": "Have you plugged it in?"
+    },
+    {
+     "ru": "Впусти меня!",
+     "en": "Let me in!"
+    },
+    {
+     "ru": "Я захлопнул дверь и не могу войти.",
+     "en": "I've locked myself out."
+    },
+    {
+     "ru": "Не дай ему себя провести.",
+     "en": "Don't be taken in by him."
+    }
+   ],
+   "memory": null
   }
  ]
 }

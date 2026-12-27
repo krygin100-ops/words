@@ -219,6 +219,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu021f",
+   "letter": "F",
+   "title": "Shall I…? или Will you…?: кто делает",
+   "level": "B1",
+   "form": "Shall I + V? (сделать мне?) · Will you + V? (сделаешь ты?)",
+   "rule": "Shall I — предлагаю сделать сам. Will you — прошу тебя.",
+   "examples": [
+    {
+     "en": "Shall I shut the door?",
+     "ru": "Мне закрыть дверь?"
+    },
+    {
+     "en": "Will you shut the door, please?",
+     "ru": "Закроешь дверь, пожалуйста?"
+    },
+    {
+     "en": "Will you marry me?",
+     "ru": "Ты выйдешь за меня?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне закрыть дверь?",
+     "en": "Shall I shut the door?"
+    },
+    {
+     "ru": "Закроешь дверь, пожалуйста?",
+     "en": "Will you shut the door, please?"
+    },
+    {
+     "ru": "Ты выйдешь за меня?",
+     "en": "Will you marry me?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu021g",
+   "letter": "G",
+   "title": "I don't think I'll…: пожалуй, не буду",
+   "level": "A2",
+   "form": "I think I'll + V · I don't think I'll + V",
+   "rule": "Мягко сообщаем решение, которое приняли только что.",
+   "examples": [
+    {
+     "en": "I think I'll go home.",
+     "ru": "Пойду-ка я домой."
+    },
+    {
+     "en": "I don't think I'll go out tonight.",
+     "ru": "Пожалуй, я сегодня никуда не пойду."
+    },
+    {
+     "en": "I think I'll have another coffee.",
+     "ru": "Выпью, пожалуй, ещё кофе."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пойду-ка я домой.",
+     "en": "I think I'll go home."
+    },
+    {
+     "ru": "Пожалуй, я сегодня никуда не пойду.",
+     "en": "I don't think I'll go out tonight."
+    },
+    {
+     "ru": "Выпью, пожалуй, ещё кофе.",
+     "en": "I think I'll have another coffee."
+    }
+   ],
+   "memory": null
   }
  ]
 }

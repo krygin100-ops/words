@@ -189,6 +189,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu048f",
+   "letter": "F",
+   "title": "He said not to worry: просьба без адресата",
+   "level": "B1",
+   "form": "said + (not) to + V · told me + (not) to + V",
+   "rule": "Если не говорим, кому сказано, подходит said to. Если говорим, нужен told.",
+   "examples": [
+    {
+     "en": "She said not to worry.",
+     "ru": "Она сказала не волноваться."
+    },
+    {
+     "en": "The doctor said to drink more water.",
+     "ru": "Врач сказал пить больше воды."
+    },
+    {
+     "en": "He told me not to wait.",
+     "ru": "Он сказал мне не ждать."
+    }
+   ],
+   "note": "Нельзя: He said me to wait. С человеком — told me.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она сказала не волноваться.",
+     "en": "She said not to worry."
+    },
+    {
+     "ru": "Врач сказал пить больше воды.",
+     "en": "The doctor said to drink more water."
+    },
+    {
+     "ru": "Он сказал мне не ждать.",
+     "en": "He told me not to wait."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu048g",
+   "letter": "G",
+   "title": "said goodbye to me: say что-то кому-то",
+   "level": "A2",
+   "form": "say hello / goodbye / sorry / thank you + to + кому",
+   "rule": "После say человек появляется только через to.",
+   "examples": [
+    {
+     "en": "He left without saying goodbye to anyone.",
+     "ru": "Он ушёл, ни с кем не попрощавшись."
+    },
+    {
+     "en": "Say hi to your parents.",
+     "ru": "Передавай привет родителям."
+    },
+    {
+     "en": "Say sorry to your sister.",
+     "ru": "Попроси прощения у сестры."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он ушёл, ни с кем не попрощавшись.",
+     "en": "He left without saying goodbye to anyone."
+    },
+    {
+     "ru": "Передавай привет родителям.",
+     "en": "Say hi to your parents."
+    },
+    {
+     "ru": "Попроси прощения у сестры.",
+     "en": "Say sorry to your sister."
+    }
+   ],
+   "memory": null
   }
  ]
 }

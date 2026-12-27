@@ -189,6 +189,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu019e",
+   "letter": "E",
+   "title": "I'm coming! I'm leaving!: прямо сейчас ухожу",
+   "level": "A2",
+   "form": "I'm + coming · going · leaving · off",
+   "rule": "Перед самым движением — Present Continuous: ты уже почти в дверях. Не Present Simple и не will.",
+   "examples": [
+    {
+     "en": "Dinner's ready! — I'm coming!",
+     "ru": "Ужин готов! — Иду!"
+    },
+    {
+     "en": "I'm tired. I'm going to bed.",
+     "ru": "Я устал. Иду спать."
+    },
+    {
+     "en": "I'm leaving now. Do you need anything?",
+     "ru": "Я выхожу. Тебе что-нибудь нужно?"
+    }
+   ],
+   "note": "«Иду!» — I'm coming, а не I go и не I'm going (to going — «ухожу»).",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ужин готов! — Иду!",
+     "en": "Dinner's ready! — I'm coming!"
+    },
+    {
+     "ru": "Я устал. Иду спать.",
+     "en": "I'm tired. I'm going to bed."
+    },
+    {
+     "ru": "Я выхожу. Тебе что-нибудь нужно?",
+     "en": "I'm leaving now. Do you need anything?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu019f",
+   "letter": "F",
+   "title": "I start on Monday: мой график как расписание",
+   "level": "B1",
+   "form": "I / we + V + время (дата назначена не мной)",
+   "rule": "О людях тоже бывает Present Simple, если дата жёстко стоит в графике: работа, учёба, отпуск.",
+   "examples": [
+    {
+     "en": "I start my new job on Monday.",
+     "ru": "В понедельник я выхожу на новую работу."
+    },
+    {
+     "en": "What time do you finish tomorrow?",
+     "ru": "Во сколько ты завтра заканчиваешь?"
+    },
+    {
+     "en": "We go on holiday on the 25th.",
+     "ru": "Мы уходим в отпуск двадцать пятого."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "В понедельник я выхожу на новую работу.",
+     "en": "I start my new job on Monday."
+    },
+    {
+     "ru": "Во сколько ты завтра заканчиваешь?",
+     "en": "What time do you finish tomorrow?"
+    },
+    {
+     "ru": "Мы уходим в отпуск двадцать пятого.",
+     "en": "We go on holiday on the 25th."
+    }
+   ],
+   "memory": null
   }
  ]
 }

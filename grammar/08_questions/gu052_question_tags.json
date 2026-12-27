@@ -219,6 +219,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu052f",
+   "letter": "F",
+   "title": "Хвостик с there и ответ на него",
+   "level": "B1",
+   "form": "There is…, isn't there? · You're not…, are you? — No (= верно, не)",
+   "rule": "there в хвостике остаётся. А ответ смотрит на факт: если «не», то No, даже когда по-русски сказали бы «да».",
+   "examples": [
+    {
+     "en": "There's a lot of traffic today, isn't there?",
+     "ru": "Сегодня много машин, правда?"
+    },
+    {
+     "en": "You're not going out, are you? — No.",
+     "ru": "Ты ведь никуда не идёшь? — Да, не иду."
+    },
+    {
+     "en": "There won't be a problem, will there?",
+     "ru": "Проблем ведь не будет?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Сегодня много машин, правда?",
+     "en": "There's a lot of traffic today, isn't there?"
+    },
+    {
+     "ru": "Ты ведь никуда не идёшь? — Да, не иду.",
+     "en": "You're not going out, are you? — No."
+    },
+    {
+     "ru": "Проблем ведь не будет?",
+     "en": "There won't be a problem, will there?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -197,6 +197,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu101f",
+   "letter": "F",
+   "title": "well-known, well-paid, It's hardly surprising",
+   "level": "B2",
+   "form": "well + V3: well-known, well-paid, well-dressed · hardly = едва ли",
+   "rule": "С причастиями — well, не good. А hardly перед оценкой значит «вряд ли, совсем не».",
+   "examples": [
+    {
+     "en": "She's a well-known writer.",
+     "ru": "Она известная писательница."
+    },
+    {
+     "en": "It's a well-paid job.",
+     "ru": "Это хорошо оплачиваемая работа."
+    },
+    {
+     "en": "It's hardly surprising.",
+     "ru": "Ничего удивительного."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она известная писательница.",
+     "en": "She's a well-known writer."
+    },
+    {
+     "ru": "Это хорошо оплачиваемая работа.",
+     "en": "It's a well-paid job."
+    },
+    {
+     "ru": "Ничего удивительного.",
+     "en": "It's hardly surprising."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -162,6 +162,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu142e",
+   "letter": "E",
+   "title": "knock down, burn down, put up, take down",
+   "level": "B1",
+   "form": "knock down (снести; сбить) · burn down (сгореть) · put up (повесить) · take down (снять)",
+   "rule": "down — до основания, up — поставить или повесить.",
+   "examples": [
+    {
+     "en": "They knocked down the old cinema.",
+     "ru": "Старый кинотеатр снесли."
+    },
+    {
+     "en": "The house burned down.",
+     "ru": "Дом сгорел дотла."
+    },
+    {
+     "en": "Help me put up this picture.",
+     "ru": "Помоги мне повесить эту картину."
+    },
+    {
+     "en": "Take that poster down.",
+     "ru": "Сними этот плакат."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Старый кинотеатр снесли.",
+     "en": "They knocked down the old cinema."
+    },
+    {
+     "ru": "Дом сгорел дотла.",
+     "en": "The house burned down."
+    },
+    {
+     "ru": "Помоги мне повесить эту картину.",
+     "en": "Help me put up this picture."
+    },
+    {
+     "ru": "Сними этот плакат.",
+     "en": "Take that poster down."
+    }
+   ],
+   "memory": null
   }
  ]
 }

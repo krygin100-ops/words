@@ -285,6 +285,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu008g",
+   "letter": "G",
+   "title": "Сколько раз: I've seen it three times",
+   "level": "A2",
+   "form": "have / has + V3 + once / twice / three times",
+   "rule": "Сколько раз что-то случилось до сегодняшнего дня — Present Perfect Simple, не Continuous.",
+   "examples": [
+    {
+     "en": "I've seen this film three times.",
+     "ru": "Я смотрел этот фильм три раза."
+    },
+    {
+     "en": "She's called you twice today.",
+     "ru": "Она звонила тебе сегодня дважды."
+    },
+    {
+     "en": "How many times have I told you?",
+     "ru": "Сколько раз я тебе говорил?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я смотрел этот фильм три раза.",
+     "en": "I've seen this film three times."
+    },
+    {
+     "ru": "Она звонила тебе сегодня дважды.",
+     "en": "She's called you twice today."
+    },
+    {
+     "ru": "Сколько раз я тебе говорил?",
+     "en": "How many times have I told you?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

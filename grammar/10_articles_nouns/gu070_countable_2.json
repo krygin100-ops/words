@@ -167,6 +167,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu070e",
+   "letter": "E",
+   "title": "a hair, a noise, a light: штука или вообще",
+   "level": "B1",
+   "form": "hair (волосы) / a hair (волосинка) · noise (шум) / a noise (звук) · light (свет) / a light (лампа)",
+   "rule": "С a — отдельная штука, без a — вещество или явление целиком.",
+   "examples": [
+    {
+     "en": "There's a hair in my soup!",
+     "ru": "У меня волос в супе!"
+    },
+    {
+     "en": "She has long black hair.",
+     "ru": "У неё длинные чёрные волосы."
+    },
+    {
+     "en": "Did you hear a noise?",
+     "ru": "Ты слышал какой-то звук?"
+    },
+    {
+     "en": "Don't make so much noise.",
+     "ru": "Не шуми так."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня волос в супе!",
+     "en": "There's a hair in my soup!"
+    },
+    {
+     "ru": "У неё длинные чёрные волосы.",
+     "en": "She has long black hair."
+    },
+    {
+     "ru": "Ты слышал какой-то звук?",
+     "en": "Did you hear a noise?"
+    },
+    {
+     "ru": "Не шуми так.",
+     "en": "Don't make so much noise."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu070f",
+   "letter": "F",
+   "title": "weather, traffic, luck, behaviour — без a",
+   "level": "B1",
+   "form": "weather · traffic · luck · behaviour · permission · damage · accommodation · scenery",
+   "rule": "Ещё набор слов, у которых нет ни a, ни множественного числа, даже с прилагательным.",
+   "examples": [
+    {
+     "en": "What terrible weather!",
+     "ru": "Какая ужасная погода!"
+    },
+    {
+     "en": "There's heavy traffic today.",
+     "ru": "Сегодня сильное движение на дорогах."
+    },
+    {
+     "en": "You need permission to take photos.",
+     "ru": "Чтобы фотографировать, нужно разрешение."
+    }
+   ],
+   "note": "Нельзя: a bad weather, a good luck.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Какая ужасная погода!",
+     "en": "What terrible weather!"
+    },
+    {
+     "ru": "Сегодня сильное движение на дорогах.",
+     "en": "There's heavy traffic today."
+    },
+    {
+     "ru": "Чтобы фотографировать, нужно разрешение.",
+     "en": "You need permission to take photos."
+    }
+   ],
+   "memory": null
   }
  ]
 }

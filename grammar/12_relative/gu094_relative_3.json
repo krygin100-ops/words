@@ -171,6 +171,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu094e",
+   "letter": "E",
+   "title": "the last time I…, the way you…: без «который»",
+   "level": "B1",
+   "form": "the last time / the day / the way / the moment + (that) + предложение",
+   "rule": "После time, day, way связку обычно опускают. После the way нельзя how.",
+   "examples": [
+    {
+     "en": "The last time I saw him, he was happy.",
+     "ru": "Когда я видел его в последний раз, он был счастлив."
+    },
+    {
+     "en": "I like the way you smile.",
+     "ru": "Мне нравится, как ты улыбаешься."
+    },
+    {
+     "en": "I'll never forget the day we met.",
+     "ru": "Никогда не забуду день, когда мы встретились."
+    }
+   ],
+   "note": "Нельзя: the way how you smile.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Когда я видел его в последний раз, он был счастлив.",
+     "en": "The last time I saw him, he was happy."
+    },
+    {
+     "ru": "Мне нравится, как ты улыбаешься.",
+     "en": "I like the way you smile."
+    },
+    {
+     "ru": "Никогда не забуду день, когда мы встретились.",
+     "en": "I'll never forget the day we met."
+    }
+   ],
+   "memory": null
   }
  ]
 }

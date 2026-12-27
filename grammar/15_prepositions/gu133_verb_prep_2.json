@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu133f",
+   "letter": "F",
+   "title": "do something about it, leave for",
+   "level": "B1",
+   "form": "do something about · tell … about · leave for + место",
+   "rule": "do something about — «принять меры». leave for — «уехать куда»: перед местом for, не to.",
+   "examples": [
+    {
+     "en": "We have to do something about it.",
+     "ru": "С этим надо что-то делать."
+    },
+    {
+     "en": "There's nothing I can do about it.",
+     "ru": "Я ничего не могу с этим поделать."
+    },
+    {
+     "en": "She left for Paris this morning.",
+     "ru": "Она сегодня утром уехала в Париж."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "С этим надо что-то делать.",
+     "en": "We have to do something about it."
+    },
+    {
+     "ru": "Я ничего не могу с этим поделать.",
+     "en": "There's nothing I can do about it."
+    },
+    {
+     "ru": "Она сегодня утром уехала в Париж.",
+     "en": "She left for Paris this morning."
+    }
+   ],
+   "memory": null
   }
  ]
 }

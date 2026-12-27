@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu110e",
+   "letter": "E",
+   "title": "I never will, He always is: в коротком ответе",
+   "level": "B1",
+   "form": "adv + aux (в конце фразы): I never have. · He always is.",
+   "rule": "Обычно наречие стоит после вспомогательного. Если фраза на нём обрывается, наречие выходит вперёд.",
+   "examples": [
+    {
+     "en": "I've never tried it and I never will.",
+     "ru": "Я никогда этого не пробовал и не буду."
+    },
+    {
+     "en": "Is he late? — He always is.",
+     "ru": "Он опаздывает? — Как всегда."
+    },
+    {
+     "en": "I always have to do everything.",
+     "ru": "Мне вечно приходится всё делать самому."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я никогда этого не пробовал и не буду.",
+     "en": "I've never tried it and I never will."
+    },
+    {
+     "ru": "Он опаздывает? — Как всегда.",
+     "en": "Is he late? — He always is."
+    },
+    {
+     "ru": "Мне вечно приходится всё делать самому.",
+     "en": "I always have to do everything."
+    }
+   ],
+   "memory": null
   }
  ]
 }

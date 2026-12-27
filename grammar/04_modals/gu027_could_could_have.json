@@ -189,8 +189,8 @@
      "ru": "Письмо могло потеряться."
     },
     {
-     "en": "It could have been worse.",
-     "ru": "Могло быть и хуже."
+     "en": "She could have missed the train.",
+     "ru": "Возможно, она опоздала на поезд."
     }
    ],
    "note": null,
@@ -205,8 +205,8 @@
      "en": "The letter could have got lost."
     },
     {
-     "ru": "Могло быть и хуже.",
-     "en": "It could have been worse."
+     "ru": "Возможно, она опоздала на поезд.",
+     "en": "She could have missed the train."
     }
    ],
    "memory": {
@@ -219,6 +219,84 @@
      "ru": "Может, ты оставил его в машине."
     }
    }
+  },
+  {
+   "id": "gu027f",
+   "letter": "F",
+   "title": "could have: чуть не случилось",
+   "level": "B1",
+   "form": "could have + V3 (= могло, но пронесло)",
+   "rule": "Опасность была настоящая, но всё обошлось.",
+   "examples": [
+    {
+     "en": "You could have been killed!",
+     "ru": "Ты мог погибнуть!"
+    },
+    {
+     "en": "Be careful! You could have hurt yourself.",
+     "ru": "Осторожно! Ты же мог пораниться."
+    },
+    {
+     "en": "It could have been worse.",
+     "ru": "Могло быть и хуже."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты мог погибнуть!",
+     "en": "You could have been killed!"
+    },
+    {
+     "ru": "Осторожно! Ты же мог пораниться.",
+     "en": "Be careful! You could have hurt yourself."
+    },
+    {
+     "ru": "Могло быть и хуже.",
+     "en": "It could have been worse."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu027g",
+   "letter": "G",
+   "title": "couldn't be better, couldn't agree more",
+   "level": "B2",
+   "form": "couldn't be + сравнит. · couldn't agree more · couldn't care less",
+   "rule": "Дословно «лучше быть не могло», то есть отлично. Отрицание плюс сравнение даёт максимум.",
+   "examples": [
+    {
+     "en": "How are things? — Couldn't be better!",
+     "ru": "Как дела? — Лучше не бывает!"
+    },
+    {
+     "en": "I couldn't agree more.",
+     "ru": "Полностью согласен."
+    },
+    {
+     "en": "I couldn't care less.",
+     "ru": "Мне совершенно всё равно."
+    }
+   ],
+   "note": "I couldn't live there — «я бы там жить не смог»: couldn't о воображаемом.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как дела? — Лучше не бывает!",
+     "en": "How are things? — Couldn't be better!"
+    },
+    {
+     "ru": "Полностью согласен.",
+     "en": "I couldn't agree more."
+    },
+    {
+     "ru": "Мне совершенно всё равно.",
+     "en": "I couldn't care less."
+    }
+   ],
+   "memory": null
   }
  ]
 }

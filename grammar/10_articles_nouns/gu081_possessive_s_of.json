@@ -162,6 +162,80 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu081e",
+   "letter": "E",
+   "title": "sister's, sisters', children's: где апостроф",
+   "level": "A2",
+   "form": "один: sister's · несколько на -s: sisters' · особое мн. ч.: children's, men's, people's",
+   "rule": "На слух sister's и sisters' одинаковы, разница видна только на письме и из контекста.",
+   "examples": [
+    {
+     "en": "my sister's room / my sisters' room",
+     "ru": "комната моей сестры / комната моих сестёр"
+    },
+    {
+     "en": "The children's toys are everywhere.",
+     "ru": "Детские игрушки повсюду."
+    },
+    {
+     "en": "We went to Jack and Karen's wedding.",
+     "ru": "Мы были на свадьбе Джека и Карен."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Детские игрушки повсюду.",
+     "en": "The children's toys are everywhere."
+    },
+    {
+     "ru": "Мы были на свадьбе Джека и Карен.",
+     "en": "We went to Jack and Karen's wedding."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu081f",
+   "letter": "F",
+   "title": "the name of the woman sitting there",
+   "level": "B1",
+   "form": "the + вещь + of + длинное описание человека",
+   "rule": "Если человек описан целой фразой, 's на неё не вешаем, берём of.",
+   "examples": [
+    {
+     "en": "What's the name of the man who called?",
+     "ru": "Как зовут мужчину, который звонил?"
+    },
+    {
+     "en": "She's the sister of a guy I work with.",
+     "ru": "Она сестра парня, с которым я работаю."
+    },
+    {
+     "en": "What's your friend's name?",
+     "ru": "Как зовут твоего друга?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Как зовут мужчину, который звонил?",
+     "en": "What's the name of the man who called?"
+    },
+    {
+     "ru": "Она сестра парня, с которым я работаю.",
+     "en": "She's the sister of a guy I work with."
+    },
+    {
+     "ru": "Как зовут твоего друга?",
+     "en": "What's your friend's name?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

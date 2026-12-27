@@ -240,6 +240,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu054g",
+   "letter": "G",
+   "title": "Ещё глаголы с to: afford, deserve, tend, threaten",
+   "level": "B1",
+   "form": "can afford · deserve · arrange · fail · threaten · claim · happen + to V",
+   "rule": "afford почти всегда с can: can't afford to — «не могу себе позволить».",
+   "examples": [
+    {
+     "en": "We can't afford to buy a house.",
+     "ru": "Мы не можем себе позволить купить дом."
+    },
+    {
+     "en": "You deserve to be happy.",
+     "ru": "Ты заслуживаешь счастья."
+    },
+    {
+     "en": "He threatened to leave.",
+     "ru": "Он грозился уйти."
+    },
+    {
+     "en": "She claims to know him.",
+     "ru": "Она утверждает, что знает его."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мы не можем себе позволить купить дом.",
+     "en": "We can't afford to buy a house."
+    },
+    {
+     "ru": "Ты заслуживаешь счастья.",
+     "en": "You deserve to be happy."
+    },
+    {
+     "ru": "Он грозился уйти.",
+     "en": "He threatened to leave."
+    },
+    {
+     "ru": "Она утверждает, что знает его.",
+     "en": "She claims to know him."
+    }
+   ],
+   "memory": null
   }
  ]
 }

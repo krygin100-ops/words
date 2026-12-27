@@ -201,6 +201,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu140f",
+   "letter": "F",
+   "title": "try on, put on weight, see off",
+   "level": "B1",
+   "form": "try on (примерить) · put on weight (поправиться) · put on music (включить) · see … off (проводить)",
+   "rule": "Одежда, вес, музыка, проводы.",
+   "examples": [
+    {
+     "en": "Can I try this on?",
+     "ru": "Можно это примерить?"
+    },
+    {
+     "en": "I've put on weight.",
+     "ru": "Я поправился."
+    },
+    {
+     "en": "Put some music on.",
+     "ru": "Включи музыку."
+    },
+    {
+     "en": "We saw her off at the airport.",
+     "ru": "Мы проводили её в аэропорту."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно это примерить?",
+     "en": "Can I try this on?"
+    },
+    {
+     "ru": "Я поправился.",
+     "en": "I've put on weight."
+    },
+    {
+     "ru": "Включи музыку.",
+     "en": "Put some music on."
+    },
+    {
+     "ru": "Мы проводили её в аэропорту.",
+     "en": "We saw her off at the airport."
+    }
+   ],
+   "memory": null
   }
  ]
 }

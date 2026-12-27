@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu073f",
+   "letter": "F",
+   "title": "the environment, но space, nature, society",
+   "level": "B1",
+   "form": "the environment · the sea · the ground · the countryside, но space · nature · society · history",
+   "rule": "Одни «единственные» вещи берут the, другие, более отвлечённые, — ничего.",
+   "examples": [
+    {
+     "en": "We need to protect the environment.",
+     "ru": "Нам нужно беречь окружающую среду."
+    },
+    {
+     "en": "There's no gravity in space.",
+     "ru": "В космосе нет гравитации."
+    },
+    {
+     "en": "I love nature.",
+     "ru": "Я люблю природу."
+    }
+   ],
+   "note": "the space — это место, промежуток: The space was too small to park.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нам нужно беречь окружающую среду.",
+     "en": "We need to protect the environment."
+    },
+    {
+     "ru": "В космосе нет гравитации.",
+     "en": "There's no gravity in space."
+    },
+    {
+     "ru": "Я люблю природу.",
+     "en": "I love nature."
+    }
+   ],
+   "memory": null
   }
  ]
 }

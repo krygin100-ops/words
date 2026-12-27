@@ -1,13 +1,13 @@
 {
  "base": "https://krygin100-ops.github.io/words/grammar/",
- "total": 1133,
+ "total": 1225,
  "sections": [
   {
    "id": "present",
    "folder": "01_present",
    "title": "Настоящее и прошедшее",
    "en": "Present and past",
-   "count": 57,
+   "count": 59,
    "topics": [
     {
      "id": "gu001",
@@ -43,7 +43,7 @@
      "title": "Глаголы состояния и другие тонкости",
      "en": "I am doing / I do (2)",
      "file": "01_present/gu004_present_cont_vs_simple_2.json",
-     "count": 7
+     "count": 8
     },
     {
      "id": "gu005",
@@ -52,7 +52,7 @@
      "title": "Past Simple: что было и закончилось",
      "en": "I did",
      "file": "01_present/gu005_past_simple.json",
-     "count": 8
+     "count": 9
     },
     {
      "id": "gu006",
@@ -97,7 +97,7 @@
    "folder": "02_perfect",
    "title": "Present Perfect и прошедшее",
    "en": "Present perfect and past",
-   "count": 84,
+   "count": 91,
    "topics": [
     {
      "id": "gu007",
@@ -115,7 +115,7 @@
      "title": "Present Perfect: опыт и «до сих пор»",
      "en": "I have done (2)",
      "file": "02_perfect/gu008_present_perfect_2.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "gu009",
@@ -133,7 +133,7 @@
      "title": "have been doing или have done",
      "en": "I have been doing / I have done",
      "file": "02_perfect/gu010_pp_continuous_vs_simple.json",
-     "count": 3
+     "count": 5
     },
     {
      "id": "gu011",
@@ -151,7 +151,7 @@
      "title": "for и since, when и how long",
      "en": "for / since",
      "file": "02_perfect/gu012_for_since.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu013",
@@ -169,7 +169,7 @@
      "title": "Present Perfect или Past Simple (2)",
      "en": "I have done / I did (2)",
      "file": "02_perfect/gu014_pp_vs_past_2.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu015",
@@ -196,7 +196,7 @@
      "title": "have и have got",
      "en": "have / have got",
      "file": "02_perfect/gu017_have_have_got.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu018",
@@ -205,7 +205,7 @@
      "title": "used to: раньше было, теперь нет",
      "en": "used to do",
      "file": "02_perfect/gu018_used_to.json",
-     "count": 7
+     "count": 8
     },
     {
      "id": "adv003",
@@ -268,7 +268,7 @@
    "folder": "03_future",
    "title": "Будущее",
    "en": "Future",
-   "count": 62,
+   "count": 67,
    "topics": [
     {
      "id": "gu019",
@@ -277,7 +277,7 @@
      "title": "Настоящие времена о будущем",
      "en": "present tenses for the future",
      "file": "03_future/gu019_present_for_future.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "gu020",
@@ -295,7 +295,7 @@
      "title": "will / shall: решение сейчас, предложение, обещание",
      "en": "will / shall (1)",
      "file": "03_future/gu021_will_shall_1.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "gu022",
@@ -331,7 +331,7 @@
      "title": "when / if / as soon as + настоящее о будущем",
      "en": "when I do / when I have done",
      "file": "03_future/gu025_when_i_do.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "adv009",
@@ -394,7 +394,7 @@
    "folder": "04_modals",
    "title": "Модальные глаголы",
    "en": "Modals",
-   "count": 81,
+   "count": 90,
    "topics": [
     {
      "id": "gu026",
@@ -412,7 +412,7 @@
      "title": "could do и could have done",
      "en": "could / could have",
      "file": "04_modals/gu027_could_could_have.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "gu028",
@@ -430,7 +430,7 @@
      "title": "may и might: возможно (1)",
      "en": "may / might (1)",
      "file": "04_modals/gu029_may_might_1.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu030",
@@ -439,7 +439,7 @@
      "title": "may и might: возможно (2)",
      "en": "may / might (2)",
      "file": "04_modals/gu030_may_might_2.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu031",
@@ -466,7 +466,7 @@
      "title": "should: совет и ожидание",
      "en": "should (1)",
      "file": "04_modals/gu033_should_1.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "gu034",
@@ -493,7 +493,7 @@
      "title": "would: воображаемое, привычки в прошлом",
      "en": "would",
      "file": "04_modals/gu036_would.json",
-     "count": 7
+     "count": 8
     },
     {
      "id": "gu037",
@@ -502,7 +502,7 @@
      "title": "Просьбы, предложения, разрешение",
      "en": "Can you…? Would you…?",
      "file": "04_modals/gu037_requests_offers.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "adv015",
@@ -556,7 +556,7 @@
    "folder": "05_if_wish",
    "title": "Условные и wish",
    "en": "If and wish",
-   "count": 41,
+   "count": 42,
    "topics": [
     {
      "id": "gu038",
@@ -592,7 +592,7 @@
      "title": "wish: все варианты",
      "en": "wish",
      "file": "05_if_wish/gu041_wish.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "adv083",
@@ -637,7 +637,7 @@
    "folder": "06_passive",
    "title": "Пассив",
    "en": "Passive",
-   "count": 45,
+   "count": 47,
    "topics": [
     {
      "id": "gu042",
@@ -673,7 +673,7 @@
      "title": "It is said that… / He is said to…",
      "en": "it is said / he is said to",
      "file": "06_passive/gu045_it_is_said.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "gu046",
@@ -736,7 +736,7 @@
    "folder": "07_reported",
    "title": "Косвенная речь",
    "en": "Reported speech",
-   "count": 43,
+   "count": 45,
    "topics": [
     {
      "id": "gu047",
@@ -754,7 +754,7 @@
      "title": "Косвенная речь: когда не сдвигаем, tell и say",
      "en": "reported speech (2)",
      "file": "07_reported/gu048_reported_2.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "adv032",
@@ -835,7 +835,7 @@
    "folder": "08_questions",
    "title": "Вопросы и вспомогательные глаголы",
    "en": "Questions and auxiliary verbs",
-   "count": 30,
+   "count": 35,
    "topics": [
     {
      "id": "gu049",
@@ -853,7 +853,7 @@
      "title": "Косвенные вопросы: Do you know where…?",
      "en": "questions (2)",
      "file": "08_questions/gu050_questions_2.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu051",
@@ -862,7 +862,7 @@
      "title": "Вспомогательные: I think so, so do I",
      "en": "auxiliary verbs",
      "file": "08_questions/gu051_auxiliary_so_neither.json",
-     "count": 5
+     "count": 8
     },
     {
      "id": "gu052",
@@ -871,7 +871,7 @@
      "title": "Разделительные вопросы",
      "en": "question tags",
      "file": "08_questions/gu052_question_tags.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "adv026",
@@ -898,7 +898,7 @@
    "folder": "09_ing_to",
    "title": "-ing и инфинитив",
    "en": "-ing and to-infinitive",
-   "count": 100,
+   "count": 108,
    "topics": [
     {
      "id": "gu053",
@@ -907,7 +907,7 @@
      "title": "Глагол + -ing",
      "en": "verb + -ing",
      "file": "09_ing_to/gu053_verb_ing.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "gu054",
@@ -916,7 +916,7 @@
      "title": "Глагол + to …",
      "en": "verb + to",
      "file": "09_ing_to/gu054_verb_to.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "gu055",
@@ -934,7 +934,7 @@
      "title": "-ing или to (1): remember, regret, go on",
      "en": "-ing or to (1)",
      "file": "09_ing_to/gu056_ing_or_to_1.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu057",
@@ -988,7 +988,7 @@
      "title": "Глагол + предлог + -ing",
      "en": "verb + preposition + -ing",
      "file": "09_ing_to/gu062_verb_prep_ing.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "gu063",
@@ -1006,7 +1006,7 @@
      "title": "Цель: to, for, so that",
      "en": "to / for / so that",
      "file": "09_ing_to/gu064_to_for_so_that.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "gu065",
@@ -1033,7 +1033,7 @@
      "title": "see somebody do / doing",
      "en": "see somebody do",
      "file": "09_ing_to/gu067_see_somebody_do.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "gu068",
@@ -1042,7 +1042,7 @@
      "title": "-ing-обороты",
      "en": "-ing clauses",
      "file": "09_ing_to/gu068_ing_clauses.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "adv028",
@@ -1087,7 +1087,7 @@
    "folder": "10_articles_nouns",
    "title": "Артикли и существительные",
    "en": "Articles and nouns",
-   "count": 92,
+   "count": 101,
    "topics": [
     {
      "id": "gu069",
@@ -1105,7 +1105,7 @@
      "title": "Исчисляемые и неисчисляемые (2)",
      "en": "countable / uncountable (2)",
      "file": "10_articles_nouns/gu070_countable_2.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "gu071",
@@ -1114,7 +1114,7 @@
      "title": "a / an и some",
      "en": "a / an / some",
      "file": "10_articles_nouns/gu071_a_an_some.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "gu072",
@@ -1132,7 +1132,7 @@
      "title": "the (1)",
      "en": "the (1)",
      "file": "10_articles_nouns/gu073_the_1.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu074",
@@ -1159,7 +1159,7 @@
      "title": "the (4): the giraffe, the + прилагательное",
      "en": "the (4)",
      "file": "10_articles_nouns/gu076_the_4.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "gu077",
@@ -1186,7 +1186,7 @@
      "title": "Единственное и множественное число",
      "en": "singular / plural",
      "file": "10_articles_nouns/gu079_singular_plural.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "gu080",
@@ -1204,7 +1204,7 @@
      "title": "'s и of",
      "en": "'s / of",
      "file": "10_articles_nouns/gu081_possessive_s_of.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "adv040",
@@ -1285,7 +1285,7 @@
    "folder": "11_pronouns_determiners",
    "title": "Местоимения и определители",
    "en": "Pronouns and determiners",
-   "count": 93,
+   "count": 99,
    "topics": [
     {
      "id": "gu082",
@@ -1312,7 +1312,7 @@
      "title": "there и it",
      "en": "there / it",
      "file": "11_pronouns_determiners/gu084_there_it.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "gu085",
@@ -1321,7 +1321,7 @@
      "title": "some и any",
      "en": "some / any",
      "file": "11_pronouns_determiners/gu085_some_any.json",
-     "count": 7
+     "count": 8
     },
     {
      "id": "gu086",
@@ -1339,7 +1339,7 @@
      "title": "much, many, little, few, a lot",
      "en": "much / many / few / little",
      "file": "11_pronouns_determiners/gu087_much_many_few_little.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu088",
@@ -1348,7 +1348,7 @@
      "title": "all, most, no, none (of)",
      "en": "all / most / none",
      "file": "11_pronouns_determiners/gu088_all_most_none.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu089",
@@ -1366,7 +1366,7 @@
      "title": "all, every, whole",
      "en": "all / every / whole",
      "file": "11_pronouns_determiners/gu090_all_every_whole.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu091",
@@ -1483,7 +1483,7 @@
    "folder": "12_relative",
    "title": "Придаточные: who / which / that",
    "en": "Relative clauses",
-   "count": 56,
+   "count": 57,
    "topics": [
     {
      "id": "gu092",
@@ -1510,7 +1510,7 @@
      "title": "whose, whom, where",
      "en": "relative clauses (3)",
      "file": "12_relative/gu094_relative_3.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu095",
@@ -1609,7 +1609,7 @@
    "folder": "13_adjectives_adverbs",
    "title": "Прилагательные и наречия",
    "en": "Adjectives and adverbs",
-   "count": 119,
+   "count": 126,
    "topics": [
     {
      "id": "gu098",
@@ -1636,7 +1636,7 @@
      "title": "Прилагательное или наречие (1)",
      "en": "quick / quickly",
      "file": "13_adjectives_adverbs/gu100_adj_adv_1.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu101",
@@ -1645,7 +1645,7 @@
      "title": "Прилагательное или наречие (2): well, fast, hard",
      "en": "well / fast / hard",
      "file": "13_adjectives_adverbs/gu101_adj_adv_2.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu102",
@@ -1654,7 +1654,7 @@
      "title": "so и such",
      "en": "so / such",
      "file": "13_adjectives_adverbs/gu102_so_such.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu103",
@@ -1672,7 +1672,7 @@
      "title": "quite, pretty, rather, fairly",
      "en": "quite / rather",
      "file": "13_adjectives_adverbs/gu104_quite_rather.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "gu105",
@@ -1726,7 +1726,7 @@
      "title": "Порядок слов (2): наречия при глаголе",
      "en": "word order (2)",
      "file": "13_adjectives_adverbs/gu110_word_order_2.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu111",
@@ -1744,7 +1744,7 @@
      "title": "even",
      "en": "even",
      "file": "13_adjectives_adverbs/gu112_even.json",
-     "count": 3
+     "count": 4
     },
     {
      "id": "adv066",
@@ -1870,7 +1870,7 @@
    "folder": "14_conjunctions",
    "title": "Союзы и придаточные",
    "en": "Conjunctions",
-   "count": 56,
+   "count": 59,
    "topics": [
     {
      "id": "gu113",
@@ -1906,7 +1906,7 @@
      "title": "as: время и причина",
      "en": "as",
      "file": "14_conjunctions/gu116_as_time_reason.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu117",
@@ -1915,7 +1915,7 @@
      "title": "like и as",
      "en": "like / as",
      "file": "14_conjunctions/gu117_like_as.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu118",
@@ -1942,7 +1942,7 @@
      "title": "by и until; by the time",
      "en": "by / until",
      "file": "14_conjunctions/gu120_by_until.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "adv079",
@@ -1996,7 +1996,7 @@
    "folder": "15_prepositions",
    "title": "Предлоги",
    "en": "Prepositions",
-   "count": 101,
+   "count": 112,
    "topics": [
     {
      "id": "gu121",
@@ -2005,7 +2005,7 @@
      "title": "at / on / in: время",
      "en": "at / on / in (time)",
      "file": "15_prepositions/gu121_at_on_in_time.json",
-     "count": 6
+     "count": 7
     },
     {
      "id": "gu122",
@@ -2050,7 +2050,7 @@
      "title": "to, at, in, into",
      "en": "to / at / in / into",
      "file": "15_prepositions/gu126_to_at_in_into.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu127",
@@ -2059,7 +2059,7 @@
      "title": "in / on / at: другие случаи",
      "en": "in / on / at (other)",
      "file": "15_prepositions/gu127_in_on_at_other.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "gu128",
@@ -2068,7 +2068,7 @@
      "title": "by",
      "en": "by",
      "file": "15_prepositions/gu128_by.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu129",
@@ -2077,7 +2077,7 @@
      "title": "Существительное + предлог",
      "en": "noun + preposition",
      "file": "15_prepositions/gu129_noun_prep.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu130",
@@ -2086,7 +2086,7 @@
      "title": "Прилагательное + предлог (1)",
      "en": "adjective + preposition (1)",
      "file": "15_prepositions/gu130_adj_prep_1.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu131",
@@ -2095,7 +2095,7 @@
      "title": "Прилагательное + предлог (2)",
      "en": "adjective + preposition (2)",
      "file": "15_prepositions/gu131_adj_prep_2.json",
-     "count": 4
+     "count": 6
     },
     {
      "id": "gu132",
@@ -2113,7 +2113,7 @@
      "title": "Глагол + предлог (2): about, for, of, after",
      "en": "verb + preposition (2)",
      "file": "15_prepositions/gu133_verb_prep_2.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu134",
@@ -2131,7 +2131,7 @@
      "title": "Глагол + предлог (4): of, for, from, on",
      "en": "verb + preposition (4)",
      "file": "15_prepositions/gu135_verb_prep_4.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu136",
@@ -2203,7 +2203,7 @@
    "folder": "16_phrasal_verbs",
    "title": "Фразовые глаголы",
    "en": "Phrasal verbs",
-   "count": 50,
+   "count": 64,
    "topics": [
     {
      "id": "gu137",
@@ -2221,7 +2221,7 @@
      "title": "Фразовые: in / out",
      "en": "phrasal verbs (2)",
      "file": "16_phrasal_verbs/gu138_phrasal_2_in_out.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "gu139",
@@ -2230,7 +2230,7 @@
      "title": "Фразовые: out",
      "en": "phrasal verbs (3)",
      "file": "16_phrasal_verbs/gu139_phrasal_3_out.json",
-     "count": 6
+     "count": 8
     },
     {
      "id": "gu140",
@@ -2239,7 +2239,7 @@
      "title": "Фразовые: on / off (1)",
      "en": "phrasal verbs (4)",
      "file": "16_phrasal_verbs/gu140_phrasal_4_on_off.json",
-     "count": 5
+     "count": 6
     },
     {
      "id": "gu141",
@@ -2248,7 +2248,7 @@
      "title": "Фразовые: on / off (2)",
      "en": "phrasal verbs (5)",
      "file": "16_phrasal_verbs/gu141_phrasal_5_on_off.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "gu142",
@@ -2257,7 +2257,7 @@
      "title": "Фразовые: up / down",
      "en": "phrasal verbs (6)",
      "file": "16_phrasal_verbs/gu142_phrasal_6_up_down.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu143",
@@ -2266,7 +2266,7 @@
      "title": "Фразовые: up (1)",
      "en": "phrasal verbs (7)",
      "file": "16_phrasal_verbs/gu143_phrasal_7_up.json",
-     "count": 4
+     "count": 5
     },
     {
      "id": "gu144",
@@ -2275,7 +2275,7 @@
      "title": "Фразовые: up (2)",
      "en": "phrasal verbs (8)",
      "file": "16_phrasal_verbs/gu144_phrasal_8_up.json",
-     "count": 4
+     "count": 7
     },
     {
      "id": "gu145",
@@ -2284,7 +2284,7 @@
      "title": "Фразовые: away / back",
      "en": "phrasal verbs (9)",
      "file": "16_phrasal_verbs/gu145_phrasal_9_away_back.json",
-     "count": 5
+     "count": 7
     },
     {
      "id": "adv094",

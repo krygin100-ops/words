@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu116e",
+   "letter": "E",
+   "title": "just as и when: в тот самый момент",
+   "level": "B1",
+   "form": "just as + предложение (ровно когда) · when (сначала одно, потом другое)",
+   "rule": "as — только одновременно. Если одно идёт после другого, нужно when.",
+   "examples": [
+    {
+     "en": "Just as I sat down, the phone rang.",
+     "ru": "Только я сел, зазвонил телефон."
+    },
+    {
+     "en": "When I got home, I had a shower.",
+     "ru": "Когда я пришёл домой, я принял душ."
+    },
+    {
+     "en": "I saw him as I was getting off the bus.",
+     "ru": "Я увидел его, когда выходил из автобуса."
+    }
+   ],
+   "note": "Нельзя: As I got home, I had a shower.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Только я сел, зазвонил телефон.",
+     "en": "Just as I sat down, the phone rang."
+    },
+    {
+     "ru": "Когда я пришёл домой, я принял душ.",
+     "en": "When I got home, I had a shower."
+    },
+    {
+     "ru": "Я увидел его, когда выходил из автобуса.",
+     "en": "I saw him as I was getting off the bus."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -162,6 +162,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu045e",
+   "letter": "E",
+   "title": "not supposed to: вообще-то нельзя",
+   "level": "B1",
+   "form": "am / is / are not supposed to + V",
+   "rule": "Так не положено, хотя некоторые всё равно делают. Мягче, чем mustn't.",
+   "examples": [
+    {
+     "en": "You're not supposed to park here.",
+     "ru": "Здесь вообще-то нельзя парковаться."
+    },
+    {
+     "en": "I'm not supposed to tell anyone.",
+     "ru": "Мне нельзя никому рассказывать."
+    },
+    {
+     "en": "You weren't supposed to see that.",
+     "ru": "Ты не должен был это увидеть."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Здесь вообще-то нельзя парковаться.",
+     "en": "You're not supposed to park here."
+    },
+    {
+     "ru": "Мне нельзя никому рассказывать.",
+     "en": "I'm not supposed to tell anyone."
+    },
+    {
+     "ru": "Ты не должен был это увидеть.",
+     "en": "You weren't supposed to see that."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu045f",
+   "letter": "F",
+   "title": "supposed to be doing: а должен бы сейчас",
+   "level": "B2",
+   "form": "be supposed to be + V-ing",
+   "rule": "По плану человек сейчас должен заниматься одним, а на деле иначе.",
+   "examples": [
+    {
+     "en": "I'm supposed to be working.",
+     "ru": "Я вообще-то сейчас работать должен."
+    },
+    {
+     "en": "Aren't you supposed to be sleeping?",
+     "ru": "Разве ты не должен сейчас спать?"
+    },
+    {
+     "en": "I'm supposed to be meeting Anna in ten minutes.",
+     "ru": "Через десять минут я должен встретиться с Анной."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я вообще-то сейчас работать должен.",
+     "en": "I'm supposed to be working."
+    },
+    {
+     "ru": "Разве ты не должен сейчас спать?",
+     "en": "Aren't you supposed to be sleeping?"
+    },
+    {
+     "ru": "Через десять минут я должен встретиться с Анной.",
+     "en": "I'm supposed to be meeting Anna in ten minutes."
+    }
+   ],
+   "memory": null
   }
  ]
 }

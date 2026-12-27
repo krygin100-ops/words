@@ -201,6 +201,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu141f",
+   "letter": "F",
+   "title": "go off, doze off, rip off",
+   "level": "B1",
+   "form": "go off (зазвонить; взорваться) · doze / nod off (задремать) · rip off (обобрать)",
+   "rule": "off — «сорвалось»: будильник, сознание, деньги.",
+   "examples": [
+    {
+     "en": "My alarm didn't go off.",
+     "ru": "У меня не сработал будильник."
+    },
+    {
+     "en": "I dozed off in front of the TV.",
+     "ru": "Я задремал перед телевизором."
+    },
+    {
+     "en": "Fifty dollars? What a rip-off!",
+     "ru": "Пятьдесят долларов? Обдираловка!"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У меня не сработал будильник.",
+     "en": "My alarm didn't go off."
+    },
+    {
+     "ru": "Я задремал перед телевизором.",
+     "en": "I dozed off in front of the TV."
+    },
+    {
+     "ru": "Пятьдесят долларов? Обдираловка!",
+     "en": "Fifty dollars? What a rip-off!"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu141g",
+   "letter": "G",
+   "title": "put somebody off: отбить желание",
+   "level": "B2",
+   "form": "put … off (+ V-ing)",
+   "rule": "Не «отложить», а «оттолкнуть, отбить охоту»: дополнение — человек.",
+   "examples": [
+    {
+     "en": "Don't let the price put you off.",
+     "ru": "Пусть тебя не пугает цена."
+    },
+    {
+     "en": "The smell put me off my food.",
+     "ru": "Запах отбил у меня аппетит."
+    },
+    {
+     "en": "His jokes put me off going again.",
+     "ru": "Из-за его шуток мне расхотелось идти туда снова."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Пусть тебя не пугает цена.",
+     "en": "Don't let the price put you off."
+    },
+    {
+     "ru": "Запах отбил у меня аппетит.",
+     "en": "The smell put me off my food."
+    },
+    {
+     "ru": "Из-за его шуток мне расхотелось идти туда снова.",
+     "en": "His jokes put me off going again."
+    }
+   ],
+   "memory": null
   }
  ]
 }

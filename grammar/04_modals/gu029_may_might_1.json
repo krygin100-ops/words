@@ -229,6 +229,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu029f",
+   "letter": "F",
+   "title": "might not have или couldn't have",
+   "level": "B2",
+   "form": "might not have + V3 (может, и не) · couldn't have + V3 (точно не мог)",
+   "rule": "might not have оставляет сомнение, couldn't have закрывает вопрос.",
+   "examples": [
+    {
+     "en": "She might not have got my message.",
+     "ru": "Возможно, она не получила моё сообщение."
+    },
+    {
+     "en": "She couldn't have got my message — I never sent it.",
+     "ru": "Она не могла получить моё сообщение: я его не отправил."
+    },
+    {
+     "en": "He might not have been feeling well.",
+     "ru": "Может быть, он неважно себя чувствовал."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Возможно, она не получила моё сообщение.",
+     "en": "She might not have got my message."
+    },
+    {
+     "ru": "Она не могла получить моё сообщение: я его не отправил.",
+     "en": "She couldn't have got my message — I never sent it."
+    },
+    {
+     "ru": "Может быть, он неважно себя чувствовал.",
+     "en": "He might not have been feeling well."
+    }
+   ],
+   "memory": null
   }
  ]
 }

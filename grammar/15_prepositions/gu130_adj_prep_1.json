@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu130e",
+   "letter": "E",
+   "title": "happy with, impressed by, fed up with",
+   "level": "B1",
+   "form": "pleased / happy / satisfied / disappointed + with · impressed + with / by · bored / fed up + with",
+   "rule": "with — доволен или недоволен результатом, вещью, работой.",
+   "examples": [
+    {
+     "en": "I'm not happy with my new phone.",
+     "ru": "Я недоволен новым телефоном."
+    },
+    {
+     "en": "I'm fed up with this weather.",
+     "ru": "Мне надоела эта погода."
+    },
+    {
+     "en": "I was impressed by her English.",
+     "ru": "Меня впечатлил её английский."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я недоволен новым телефоном.",
+     "en": "I'm not happy with my new phone."
+    },
+    {
+     "ru": "Мне надоела эта погода.",
+     "en": "I'm fed up with this weather."
+    },
+    {
+     "ru": "Меня впечатлил её английский.",
+     "en": "I was impressed by her English."
+    }
+   ],
+   "memory": null
   }
  ]
 }

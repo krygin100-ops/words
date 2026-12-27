@@ -123,6 +123,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu067d",
+   "letter": "D",
+   "title": "notice, smell, find + somebody doing",
+   "level": "B1",
+   "form": "notice / smell / find / catch / leave + кто / что + V-ing",
+   "rule": "Та же схема, что с see и hear: застали или почувствовали действие в процессе.",
+   "examples": [
+    {
+     "en": "Can you smell something burning?",
+     "ru": "Чувствуешь, что-то горит?"
+    },
+    {
+     "en": "I found him sleeping on the sofa.",
+     "ru": "Я обнаружил его спящим на диване."
+    },
+    {
+     "en": "She caught me looking at her phone.",
+     "ru": "Она застукала меня, когда я смотрел в её телефон."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Чувствуешь, что-то горит?",
+     "en": "Can you smell something burning?"
+    },
+    {
+     "ru": "Я обнаружил его спящим на диване.",
+     "en": "I found him sleeping on the sofa."
+    },
+    {
+     "ru": "Она застукала меня, когда я смотрел в её телефон.",
+     "en": "She caught me looking at her phone."
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -258,6 +258,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu064g",
+   "letter": "G",
+   "title": "What … for?: зачем",
+   "level": "A2",
+   "form": "What + … + for? · What's this for?",
+   "rule": "for в конце спрашивает о цели. What for? — короткое «зачем?».",
+   "examples": [
+    {
+     "en": "What's this button for?",
+     "ru": "Для чего эта кнопка?"
+    },
+    {
+     "en": "What did you do that for?",
+     "ru": "Зачем ты это сделал?"
+    },
+    {
+     "en": "I need twenty dollars. — What for?",
+     "ru": "Мне нужно двадцать долларов. — Зачем?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Для чего эта кнопка?",
+     "en": "What's this button for?"
+    },
+    {
+     "ru": "Зачем ты это сделал?",
+     "en": "What did you do that for?"
+    },
+    {
+     "ru": "Мне нужно двадцать долларов. — Зачем?",
+     "en": "I need twenty dollars. — What for?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu064h",
+   "letter": "H",
+   "title": "time to eat, a chance to talk",
+   "level": "A2",
+   "form": "time / money / a chance / a reason / energy + to V",
+   "rule": "После этих слов — to: время, деньги, возможность, силы «на что».",
+   "examples": [
+    {
+     "en": "I didn't have time to eat.",
+     "ru": "Мне некогда было поесть."
+    },
+    {
+     "en": "I never got a chance to thank him.",
+     "ru": "Мне так и не довелось его поблагодарить."
+    },
+    {
+     "en": "I don't have the energy to argue.",
+     "ru": "У меня нет сил спорить."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Мне некогда было поесть.",
+     "en": "I didn't have time to eat."
+    },
+    {
+     "ru": "Мне так и не довелось его поблагодарить.",
+     "en": "I never got a chance to thank him."
+    },
+    {
+     "ru": "У меня нет сил спорить.",
+     "en": "I don't have the energy to argue."
+    }
+   ],
+   "memory": null
   }
  ]
 }

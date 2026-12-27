@@ -201,6 +201,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu084f",
+   "letter": "F",
+   "title": "It takes an hour: сколько времени уходит",
+   "level": "A2",
+   "form": "It takes + (кого) + время + to V · How long does it take…?",
+   "rule": "«Уходит, нужно, занимает» — it takes. Человек, если он нужен, стоит сразу после take.",
+   "examples": [
+    {
+     "en": "It takes me an hour to get to work.",
+     "ru": "Дорога до работы занимает у меня час."
+    },
+    {
+     "en": "How long does it take?",
+     "ru": "Сколько времени это занимает?"
+    },
+    {
+     "en": "It took us all day to clean the house.",
+     "ru": "Мы весь день убирали дом."
+    },
+    {
+     "en": "It won't take long.",
+     "ru": "Это недолго."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Дорога до работы занимает у меня час.",
+     "en": "It takes me an hour to get to work."
+    },
+    {
+     "ru": "Сколько времени это занимает?",
+     "en": "How long does it take?"
+    },
+    {
+     "ru": "Мы весь день убирали дом.",
+     "en": "It took us all day to clean the house."
+    },
+    {
+     "ru": "Это недолго.",
+     "en": "It won't take long."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu084g",
+   "letter": "G",
+   "title": "It's a pity, It's a shame, It's no wonder",
+   "level": "B1",
+   "form": "It's a pity / a shame / no wonder / a good thing + (that) + предложение",
+   "rule": "Оценка целого факта начинается с it, that обычно выпадает.",
+   "examples": [
+    {
+     "en": "It's a shame you can't come.",
+     "ru": "Жаль, что ты не можешь прийти."
+    },
+    {
+     "en": "It's no wonder you're tired.",
+     "ru": "Неудивительно, что ты устал."
+    },
+    {
+     "en": "It's a good thing you called.",
+     "ru": "Хорошо, что ты позвонил."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Жаль, что ты не можешь прийти.",
+     "en": "It's a shame you can't come."
+    },
+    {
+     "ru": "Неудивительно, что ты устал.",
+     "en": "It's no wonder you're tired."
+    },
+    {
+     "ru": "Хорошо, что ты позвонил.",
+     "en": "It's a good thing you called."
+    }
+   ],
+   "memory": null
   }
  ]
 }

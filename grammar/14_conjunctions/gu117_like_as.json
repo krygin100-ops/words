@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu117f",
+   "letter": "F",
+   "title": "It's like walking on ice",
+   "level": "B1",
+   "form": "be / feel / sound like + V-ing · like + кто-то + V-ing",
+   "rule": "like — предлог, поэтому сравнение с действием идёт в -ing.",
+   "examples": [
+    {
+     "en": "It's like talking to a wall.",
+     "ru": "Всё равно что со стенкой разговаривать."
+    },
+    {
+     "en": "It sounds like a baby crying.",
+     "ru": "Похоже на детский плач."
+    },
+    {
+     "en": "Learning a language is like learning to swim.",
+     "ru": "Учить язык — как учиться плавать."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Всё равно что со стенкой разговаривать.",
+     "en": "It's like talking to a wall."
+    },
+    {
+     "ru": "Похоже на детский плач.",
+     "en": "It sounds like a baby crying."
+    },
+    {
+     "ru": "Учить язык — как учиться плавать.",
+     "en": "Learning a language is like learning to swim."
+    }
+   ],
+   "memory": null
   }
  ]
 }

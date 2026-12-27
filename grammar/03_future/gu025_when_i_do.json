@@ -162,6 +162,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu025e",
+   "letter": "E",
+   "title": "while, by the time, next time: тоже без will",
+   "level": "B1",
+   "form": "while / until / by the time / the next time + Present Simple",
+   "rule": "Правило «после when нет will» работает и с этими словами: по-русски будущее, по-английски настоящее.",
+   "examples": [
+    {
+     "en": "What are you going to do while I'm away?",
+     "ru": "Что ты будешь делать, пока меня не будет?"
+    },
+    {
+     "en": "By the time you get here, dinner will be cold.",
+     "ru": "Пока ты сюда доберёшься, ужин остынет."
+    },
+    {
+     "en": "The next time you see her, say hi from me.",
+     "ru": "Когда увидишь её в следующий раз, передай привет."
+    },
+    {
+     "en": "What do you want to be when you grow up?",
+     "ru": "Кем ты хочешь быть, когда вырастешь?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Что ты будешь делать, пока меня не будет?",
+     "en": "What are you going to do while I'm away?"
+    },
+    {
+     "ru": "Пока ты сюда доберёшься, ужин остынет.",
+     "en": "By the time you get here, dinner will be cold."
+    },
+    {
+     "ru": "Когда увидишь её в следующий раз, передай привет.",
+     "en": "The next time you see her, say hi from me."
+    },
+    {
+     "ru": "Кем ты хочешь быть, когда вырастешь?",
+     "en": "What do you want to be when you grow up?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

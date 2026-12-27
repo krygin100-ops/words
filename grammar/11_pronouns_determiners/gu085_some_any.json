@@ -279,6 +279,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu085h",
+   "letter": "H",
+   "title": "without any, hardly any: скрытое отрицание",
+   "level": "B1",
+   "form": "without / never / hardly / refuse + any…",
+   "rule": "Слова not нет, но смысл отрицательный, поэтому any, а не some и не no.",
+   "examples": [
+    {
+     "en": "She left without any money.",
+     "ru": "Она ушла совсем без денег."
+    },
+    {
+     "en": "He never does anything.",
+     "ru": "Он никогда ничего не делает."
+    },
+    {
+     "en": "She refused to eat anything.",
+     "ru": "Она отказалась что-либо есть."
+    }
+   ],
+   "note": "Нельзя: without no money.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она ушла совсем без денег.",
+     "en": "She left without any money."
+    },
+    {
+     "ru": "Он никогда ничего не делает.",
+     "en": "He never does anything."
+    },
+    {
+     "ru": "Она отказалась что-либо есть.",
+     "en": "She refused to eat anything."
+    }
+   ],
+   "memory": null
   }
  ]
 }

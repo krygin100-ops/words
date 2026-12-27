@@ -224,6 +224,45 @@
      "ru": "Когда мы добрались, там уже закрылось."
     }
    }
+  },
+  {
+   "id": "gu120f",
+   "letter": "F",
+   "title": "by now, by then: уже должно было",
+   "level": "B1",
+   "form": "by now · by then · by the end of…",
+   "rule": "by now — «к этому времени уже», by then — «к тому моменту».",
+   "examples": [
+    {
+     "en": "He should be home by now.",
+     "ru": "Он уже должен быть дома."
+    },
+    {
+     "en": "I'll be asleep by then.",
+     "ru": "К тому времени я уже буду спать."
+    },
+    {
+     "en": "By then it was too late.",
+     "ru": "К тому моменту было уже поздно."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он уже должен быть дома.",
+     "en": "He should be home by now."
+    },
+    {
+     "ru": "К тому времени я уже буду спать.",
+     "en": "I'll be asleep by then."
+    },
+    {
+     "ru": "К тому моменту было уже поздно.",
+     "en": "By then it was too late."
+    }
+   ],
+   "memory": null
   }
  ]
 }

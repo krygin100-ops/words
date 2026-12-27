@@ -298,6 +298,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu018h",
+   "letter": "H",
+   "title": "I never used to… и короткое I used to",
+   "level": "A2",
+   "form": "never used to + V · Not now, but I used to.",
+   "rule": "never used to — «раньше никогда не». В коротком ответе to остаётся, глагол уходит.",
+   "examples": [
+    {
+     "en": "I never used to worry about money.",
+     "ru": "Раньше я никогда не переживал из-за денег."
+    },
+    {
+     "en": "Do you smoke? — Not now, but I used to.",
+     "ru": "Ты куришь? — Сейчас нет, но раньше курил."
+    },
+    {
+     "en": "I don't play as much as I used to.",
+     "ru": "Я играю не так много, как раньше."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Раньше я никогда не переживал из-за денег.",
+     "en": "I never used to worry about money."
+    },
+    {
+     "ru": "Ты куришь? — Сейчас нет, но раньше курил.",
+     "en": "Do you smoke? — Not now, but I used to."
+    },
+    {
+     "ru": "Я играю не так много, как раньше.",
+     "en": "I don't play as much as I used to."
+    }
+   ],
+   "memory": null
   }
  ]
 }

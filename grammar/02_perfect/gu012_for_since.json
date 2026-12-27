@@ -210,6 +210,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu012f",
+   "letter": "F",
+   "title": "I haven't eaten in two days: in вместо for",
+   "level": "B1",
+   "form": "haven't + V3 + in / for + период",
+   "rule": "В отрицаниях американцы вместо for часто говорят in. Смысл один: «уже столько времени не…». В утверждении остаётся for.",
+   "examples": [
+    {
+     "en": "I haven't seen her in years.",
+     "ru": "Я не видел её много лет."
+    },
+    {
+     "en": "He hasn't slept in two days.",
+     "ru": "Он не спал двое суток."
+    },
+    {
+     "en": "I haven't been there for ages.",
+     "ru": "Я сто лет там не был."
+    }
+   ],
+   "note": "Утверждение: I've lived here for ten years (не in ten years).",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я не видел её много лет.",
+     "en": "I haven't seen her in years."
+    },
+    {
+     "ru": "Он не спал двое суток.",
+     "en": "He hasn't slept in two days."
+    },
+    {
+     "ru": "Я сто лет там не был.",
+     "en": "I haven't been there for ages."
+    }
+   ],
+   "memory": null
   }
  ]
 }

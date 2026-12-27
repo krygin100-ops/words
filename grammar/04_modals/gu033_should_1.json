@@ -219,6 +219,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu033f",
+   "letter": "F",
+   "title": "should: что-то не так",
+   "level": "B1",
+   "form": "should + V / be (а на деле иначе)",
+   "rule": "Реальность не совпадает с тем, как положено.",
+   "examples": [
+    {
+     "en": "Where's Tina? She should be here by now.",
+     "ru": "Где Тина? Она уже должна быть здесь."
+    },
+    {
+     "en": "This can't be right. It should be ten dollars, not twenty.",
+     "ru": "Тут ошибка. Должно быть десять долларов, а не двадцать."
+    },
+    {
+     "en": "The light should be green.",
+     "ru": "Лампочка должна гореть зелёным."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Где Тина? Она уже должна быть здесь.",
+     "en": "Where's Tina? She should be here by now."
+    },
+    {
+     "ru": "Тут ошибка. Должно быть десять долларов, а не двадцать.",
+     "en": "This can't be right. It should be ten dollars, not twenty."
+    },
+    {
+     "ru": "Лампочка должна гореть зелёным.",
+     "en": "The light should be green."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu033g",
+   "letter": "G",
+   "title": "should be doing, should have been doing",
+   "level": "B2",
+   "form": "should be + V-ing (сейчас) · should have been + V-ing (тогда)",
+   "rule": "Человек занят не тем, чем надо, — сейчас или в тот момент.",
+   "examples": [
+    {
+     "en": "You should be sleeping!",
+     "ru": "Ты уже спать должен!"
+    },
+    {
+     "en": "He should have been watching the road.",
+     "ru": "Ему надо было следить за дорогой."
+    },
+    {
+     "en": "You shouldn't be driving. You're too tired.",
+     "ru": "Тебе нельзя за руль. Ты слишком устал."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты уже спать должен!",
+     "en": "You should be sleeping!"
+    },
+    {
+     "ru": "Ему надо было следить за дорогой.",
+     "en": "He should have been watching the road."
+    },
+    {
+     "ru": "Тебе нельзя за руль. Ты слишком устал.",
+     "en": "You shouldn't be driving. You're too tired."
+    }
+   ],
+   "memory": null
   }
  ]
 }

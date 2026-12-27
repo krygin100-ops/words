@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu129e",
+   "letter": "E",
+   "title": "invitation to, damage to, key to",
+   "level": "B1",
+   "form": "invitation to · damage to · key to · reply to · visit to",
+   "rule": "По-русски «ключ от», «ущерб чему», «приглашение на» — по-английски везде to.",
+   "examples": [
+    {
+     "en": "Did you get an invitation to the wedding?",
+     "ru": "Ты получил приглашение на свадьбу?"
+    },
+    {
+     "en": "Where's the key to the garage?",
+     "ru": "Где ключ от гаража?"
+    },
+    {
+     "en": "The storm did a lot of damage to the roof.",
+     "ru": "Ураган сильно повредил крышу."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты получил приглашение на свадьбу?",
+     "en": "Did you get an invitation to the wedding?"
+    },
+    {
+     "ru": "Где ключ от гаража?",
+     "en": "Where's the key to the garage?"
+    },
+    {
+     "ru": "Ураган сильно повредил крышу.",
+     "en": "The storm did a lot of damage to the roof."
+    }
+   ],
+   "memory": null
   }
  ]
 }

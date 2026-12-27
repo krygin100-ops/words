@@ -193,6 +193,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu017f",
+   "letter": "F",
+   "title": "have a look, have a rest: одно действие",
+   "level": "A2",
+   "form": "have + a + look · rest · chat · drink · break · think · dream · fight",
+   "rule": "Вместо глагола часто говорят have a + существительное: так звучит легче и короче, «разок, немножко».",
+   "examples": [
+    {
+     "en": "Can I have a look?",
+     "ru": "Можно взглянуть?"
+    },
+    {
+     "en": "Let's have a break.",
+     "ru": "Давай сделаем перерыв."
+    },
+    {
+     "en": "I had a strange dream last night.",
+     "ru": "Мне сегодня приснился странный сон."
+    },
+    {
+     "en": "We had a chat about it.",
+     "ru": "Мы поболтали об этом."
+    }
+   ],
+   "note": "В США с look, break, nap, shower чаще take: take a look, take a break.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Можно взглянуть?",
+     "en": "Can I have a look?"
+    },
+    {
+     "ru": "Давай сделаем перерыв.",
+     "en": "Let's have a break."
+    },
+    {
+     "ru": "Мне сегодня приснился странный сон.",
+     "en": "I had a strange dream last night."
+    },
+    {
+     "ru": "Мы поболтали об этом.",
+     "en": "We had a chat about it."
+    }
+   ],
+   "memory": null
   }
  ]
 }

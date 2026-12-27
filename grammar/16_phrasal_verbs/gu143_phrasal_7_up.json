@@ -162,6 +162,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu143e",
+   "letter": "E",
+   "title": "Keep it up! tidy up, take up space",
+   "level": "B1",
+   "form": "keep it up (так держать) · tidy up (прибрать) · take up (занимать место, время) · wash up (мыть посуду, брит.)",
+   "rule": "Ещё частые up из повседневной речи.",
+   "examples": [
+    {
+     "en": "You're doing great. Keep it up!",
+     "ru": "У тебя отлично получается. Так держать!"
+    },
+    {
+     "en": "Tidy up your room.",
+     "ru": "Прибери в комнате."
+    },
+    {
+     "en": "The table takes up too much space.",
+     "ru": "Стол занимает слишком много места."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "У тебя отлично получается. Так держать!",
+     "en": "You're doing great. Keep it up!"
+    },
+    {
+     "ru": "Прибери в комнате.",
+     "en": "Tidy up your room."
+    },
+    {
+     "ru": "Стол занимает слишком много места.",
+     "en": "The table takes up too much space."
+    }
+   ],
+   "memory": null
   }
  ]
 }

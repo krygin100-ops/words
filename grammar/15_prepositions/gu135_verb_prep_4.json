@@ -201,6 +201,45 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu135f",
+   "letter": "F",
+   "title": "live on, congratulate on, blame it on",
+   "level": "B1",
+   "form": "live on · congratulate … on · blame … on · compliment … on",
+   "rule": "Ещё on: жить на что, поздравить с чем, свалить на кого.",
+   "examples": [
+    {
+     "en": "You can't live on coffee.",
+     "ru": "Нельзя питаться одним кофе."
+    },
+    {
+     "en": "Congratulations on your new job!",
+     "ru": "Поздравляю с новой работой!"
+    },
+    {
+     "en": "Don't blame it on me.",
+     "ru": "Не сваливай это на меня."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Нельзя питаться одним кофе.",
+     "en": "You can't live on coffee."
+    },
+    {
+     "ru": "Поздравляю с новой работой!",
+     "en": "Congratulations on your new job!"
+    },
+    {
+     "ru": "Не сваливай это на меня.",
+     "en": "Don't blame it on me."
+    }
+   ],
+   "memory": null
   }
  ]
 }

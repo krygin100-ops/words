@@ -137,6 +137,84 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu010d",
+   "letter": "D",
+   "title": "I've been meaning to…: давно собираюсь",
+   "level": "B1",
+   "form": "I've been meaning to + V · I've been wanting to + V · I've been thinking about…",
+   "rule": "want и mean (= собираться) обычно не любят -ing, но в этой форме звучат совершенно естественно.",
+   "examples": [
+    {
+     "en": "I've been meaning to call you.",
+     "ru": "Я всё собираюсь тебе позвонить."
+    },
+    {
+     "en": "I've been wanting to try this place.",
+     "ru": "Я давно хочу сходить в это место."
+    },
+    {
+     "en": "I've been thinking about what you said.",
+     "ru": "Я всё думаю о том, что ты сказал."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я всё собираюсь тебе позвонить.",
+     "en": "I've been meaning to call you."
+    },
+    {
+     "ru": "Я давно хочу сходить в это место.",
+     "en": "I've been wanting to try this place."
+    },
+    {
+     "ru": "Я всё думаю о том, что ты сказал.",
+     "en": "I've been thinking about what you said."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu010e",
+   "letter": "E",
+   "title": "What have you done with…?: куда ты дел",
+   "level": "B1",
+   "form": "have done with (= куда дел) · have been doing with (= чем занимался)",
+   "rule": "Похожие вопросы, разный смысл: где вещь сейчас или чем человек занимался.",
+   "examples": [
+    {
+     "en": "What have you done with my keys?",
+     "ru": "Куда ты дел мои ключи?"
+    },
+    {
+     "en": "What have you done to your hair?",
+     "ru": "Что ты сделал со своими волосами?"
+    },
+    {
+     "en": "What have you been doing with yourself?",
+     "ru": "Чем ты всё это время занимался?"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Куда ты дел мои ключи?",
+     "en": "What have you done with my keys?"
+    },
+    {
+     "ru": "Что ты сделал со своими волосами?",
+     "en": "What have you done to your hair?"
+    },
+    {
+     "ru": "Чем ты всё это время занимался?",
+     "en": "What have you been doing with yourself?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

@@ -223,7 +223,7 @@
      "ru": "Как спина? Получше?"
     }
    ],
-   "note": null,
+   "note": "С usually, always — только Simple: I usually feel tired in the evening.",
    "image": null,
    "prompts": [
     {
@@ -268,6 +268,53 @@
     {
      "ru": "Как тебе новая работа?",
      "en": "How are you liking your new job?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu004h",
+   "letter": "H",
+   "title": "Ещё глаголы без Continuous: depend, matter, cost",
+   "level": "A2",
+   "form": "depend · matter · cost · contain · consist · fit · deserve · suppose · realise",
+   "rule": "Их тоже не ставим в -ing, даже если речь о «сейчас».",
+   "examples": [
+    {
+     "en": "It depends.",
+     "ru": "Зависит от обстоятельств."
+    },
+    {
+     "en": "It doesn't matter.",
+     "ru": "Это неважно."
+    },
+    {
+     "en": "How much does it cost?",
+     "ru": "Сколько это стоит?"
+    },
+    {
+     "en": "These shoes don't fit me.",
+     "ru": "Эти туфли мне не подходят по размеру."
+    }
+   ],
+   "note": "Русское «зависит» легко превратить в It's depending. Правильно только It depends.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Зависит от обстоятельств.",
+     "en": "It depends."
+    },
+    {
+     "ru": "Это неважно.",
+     "en": "It doesn't matter."
+    },
+    {
+     "ru": "Сколько это стоит?",
+     "en": "How much does it cost?"
+    },
+    {
+     "ru": "Эти туфли мне не подходят по размеру.",
+     "en": "These shoes don't fit me."
     }
    ],
    "memory": null

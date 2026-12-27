@@ -210,6 +210,123 @@
      "ru": "Мне правда нравится!"
     }
    }
+  },
+  {
+   "id": "gu051f",
+   "letter": "F",
+   "title": "Yes, I did! No, I'm not!: спорим одним словом",
+   "level": "A2",
+   "form": "Yes, I did. · No, I'm not. · Yes, it is.",
+   "rule": "Возражаем вспомогательным глаголом с противоположным знаком. На русское «Да нет же!» хватит двух слов.",
+   "examples": [
+    {
+     "en": "You didn't lock the door. — Yes, I did!",
+     "ru": "Ты не запер дверь. — Запер!"
+    },
+    {
+     "en": "You're late. — No, I'm not!",
+     "ru": "Ты опоздал. — Нет, не опоздал!"
+    },
+    {
+     "en": "You don't love me. — Of course I do!",
+     "ru": "Ты меня не любишь. — Конечно, люблю!"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты не запер дверь. — Запер!",
+     "en": "You didn't lock the door. — Yes, I did!"
+    },
+    {
+     "ru": "Ты опоздал. — Нет, не опоздал!",
+     "en": "You're late. — No, I'm not!"
+    },
+    {
+     "ru": "Ты меня не любишь. — Конечно, люблю!",
+     "en": "You don't love me. — Of course I do!"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu051g",
+   "letter": "G",
+   "title": "so did Paul, I don't either",
+   "level": "B1",
+   "form": "so + aux + кто · neither + aux + кто · not … either",
+   "rule": "so и neither работают о любом человеке. С either порядок обычный, глагол с not.",
+   "examples": [
+    {
+     "en": "I passed the exam and so did Paul.",
+     "ru": "Я сдал экзамен, и Пол тоже."
+    },
+    {
+     "en": "She can't swim and neither can her brother.",
+     "ru": "Она не умеет плавать, и её брат тоже."
+    },
+    {
+     "en": "I don't know. — I don't either.",
+     "ru": "Я не знаю. — Я тоже."
+    }
+   ],
+   "note": "Нельзя: so Paul did.",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Я сдал экзамен, и Пол тоже.",
+     "en": "I passed the exam and so did Paul."
+    },
+    {
+     "ru": "Она не умеет плавать, и её брат тоже.",
+     "en": "She can't swim and neither can her brother."
+    },
+    {
+     "ru": "Я не знаю. — Я тоже.",
+     "en": "I don't know. — I don't either."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu051h",
+   "letter": "H",
+   "title": "I'm afraid so, I suppose so, I guess not",
+   "level": "B1",
+   "form": "I'm afraid so / not · I suppose so / not · I guess so / not · I hope so / not",
+   "rule": "Короткий ответ с оттенком: сожаление, неохота, неуверенность. Отрицание здесь not в конце.",
+   "examples": [
+    {
+     "en": "Is it broken? — I'm afraid so.",
+     "ru": "Он сломан? — Боюсь, что да."
+    },
+    {
+     "en": "Can we park here? — I'm afraid not.",
+     "ru": "Тут можно парковаться? — К сожалению, нет."
+    },
+    {
+     "en": "Can I borrow your car? — I suppose so.",
+     "ru": "Можно взять твою машину? — Ну ладно уж."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Он сломан? — Боюсь, что да.",
+     "en": "Is it broken? — I'm afraid so."
+    },
+    {
+     "ru": "Тут можно парковаться? — К сожалению, нет.",
+     "en": "Can we park here? — I'm afraid not."
+    },
+    {
+     "ru": "Можно взять твою машину? — Ну ладно уж.",
+     "en": "Can I borrow your car? — I suppose so."
+    }
+   ],
+   "memory": null
   }
  ]
 }

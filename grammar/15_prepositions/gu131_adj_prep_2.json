@@ -162,6 +162,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu131e",
+   "letter": "E",
+   "title": "married to, engaged to",
+   "level": "A2",
+   "form": "married to · engaged to · related to",
+   "rule": "«Женат на, замужем за» — только to, не with.",
+   "examples": [
+    {
+     "en": "She's married to a doctor.",
+     "ru": "Она замужем за врачом."
+    },
+    {
+     "en": "He's engaged to my cousin.",
+     "ru": "Он помолвлен с моей двоюродной сестрой."
+    },
+    {
+     "en": "Are you related to him?",
+     "ru": "Ты ему родственник?"
+    }
+   ],
+   "note": "married with two kids — «женат, двое детей».",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Она замужем за врачом.",
+     "en": "She's married to a doctor."
+    },
+    {
+     "ru": "Он помолвлен с моей двоюродной сестрой.",
+     "en": "He's engaged to my cousin."
+    },
+    {
+     "ru": "Ты ему родственник?",
+     "en": "Are you related to him?"
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu131f",
+   "letter": "F",
+   "title": "jealous of, typical of, full of, crowded with",
+   "level": "B1",
+   "form": "jealous · typical · capable · short · full · ashamed + of · crowded + with",
+   "rule": "Ещё прилагательные с of. crowded — исключение, с with.",
+   "examples": [
+    {
+     "en": "Are you jealous of me?",
+     "ru": "Ты мне завидуешь?"
+    },
+    {
+     "en": "That's typical of him.",
+     "ru": "Это на него похоже."
+    },
+    {
+     "en": "I'm a bit short of money.",
+     "ru": "У меня туго с деньгами."
+    },
+    {
+     "en": "The streets were crowded with tourists.",
+     "ru": "Улицы были забиты туристами."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Ты мне завидуешь?",
+     "en": "Are you jealous of me?"
+    },
+    {
+     "ru": "Это на него похоже.",
+     "en": "That's typical of him."
+    },
+    {
+     "ru": "У меня туго с деньгами.",
+     "en": "I'm a bit short of money."
+    },
+    {
+     "ru": "Улицы были забиты туристами.",
+     "en": "The streets were crowded with tourists."
+    }
+   ],
+   "memory": null
   }
  ]
 }

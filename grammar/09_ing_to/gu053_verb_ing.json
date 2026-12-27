@@ -59,8 +59,8 @@
      "ru": "Мне нравится не работать по воскресеньям."
     },
     {
-     "en": "Try to avoid not sleeping enough.",
-     "ru": "Старайся не недосыпать."
+     "en": "Imagine not having to work.",
+     "ru": "Представь, что не нужно работать."
     },
     {
      "en": "I suggest not telling her.",
@@ -75,8 +75,8 @@
      "en": "I enjoy not working on Sundays."
     },
     {
-     "ru": "Старайся не недосыпать.",
-     "en": "Try to avoid not sleeping enough."
+     "ru": "Представь, что не нужно работать.",
+     "en": "Imagine not having to work."
     },
     {
      "ru": "Предлагаю ей не говорить.",
@@ -225,6 +225,53 @@
     {
      "ru": "Не помню, чтобы она это говорила.",
      "en": "I don't remember her saying that."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu053g",
+   "letter": "G",
+   "title": "Ещё глаголы с -ing: risk, admit, deny, fancy",
+   "level": "B1",
+   "form": "risk · admit · deny · postpone · delay · involve · recommend · can't stand · fancy + V-ing",
+   "rule": "fancy — британское «охота, хочется». can't stand — «терпеть не могу».",
+   "examples": [
+    {
+     "en": "I can't stand waiting.",
+     "ru": "Терпеть не могу ждать."
+    },
+    {
+     "en": "Don't risk losing your job.",
+     "ru": "Не рискуй потерять работу."
+    },
+    {
+     "en": "My job involves talking to people.",
+     "ru": "Моя работа связана с общением с людьми."
+    },
+    {
+     "en": "Do you fancy going out tonight?",
+     "ru": "Не хочешь сходить куда-нибудь сегодня? (брит.)"
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Терпеть не могу ждать.",
+     "en": "I can't stand waiting."
+    },
+    {
+     "ru": "Не рискуй потерять работу.",
+     "en": "Don't risk losing your job."
+    },
+    {
+     "ru": "Моя работа связана с общением с людьми.",
+     "en": "My job involves talking to people."
+    },
+    {
+     "ru": "Не хочешь сходить куда-нибудь сегодня? (брит.)",
+     "en": "Do you fancy going out tonight?"
     }
    ],
    "memory": null

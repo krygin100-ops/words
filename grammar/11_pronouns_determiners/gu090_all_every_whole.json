@@ -197,6 +197,53 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu090f",
+   "letter": "F",
+   "title": "Everybody laughed: «все», а не all",
+   "level": "A2",
+   "form": "everybody / everyone + глагол в ед. ч. · all of us / you / them",
+   "rule": "Одно слово all в значении «все люди» почти не говорят. Нужно everybody или all of us.",
+   "examples": [
+    {
+     "en": "Everybody laughed.",
+     "ru": "Все засмеялись."
+    },
+    {
+     "en": "Everyone has gone home.",
+     "ru": "Все ушли домой."
+    },
+    {
+     "en": "All of us were tired.",
+     "ru": "Мы все устали."
+    },
+    {
+     "en": "Is everybody ready?",
+     "ru": "Все готовы?"
+    }
+   ],
+   "note": "Глагол в единственном числе: everybody is (не are).",
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Все засмеялись.",
+     "en": "Everybody laughed."
+    },
+    {
+     "ru": "Все ушли домой.",
+     "en": "Everyone has gone home."
+    },
+    {
+     "ru": "Мы все устали.",
+     "en": "All of us were tired."
+    },
+    {
+     "ru": "Все готовы?",
+     "en": "Is everybody ready?"
+    }
+   ],
+   "memory": null
   }
  ]
 }

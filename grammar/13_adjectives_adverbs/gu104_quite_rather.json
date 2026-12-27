@@ -162,6 +162,92 @@
     }
    ],
    "memory": null
+  },
+  {
+   "id": "gu104e",
+   "letter": "E",
+   "title": "quite a good job, quite a lot, quite like",
+   "level": "B1",
+   "form": "quite + a / an + (adj) + сущ. · a pretty good + сущ. · quite a lot / a few",
+   "rule": "quite стоит перед артиклем, pretty — после него.",
+   "examples": [
+    {
+     "en": "It's quite a big city.",
+     "ru": "Это довольно большой город."
+    },
+    {
+     "en": "He has a pretty good job.",
+     "ru": "У него довольно хорошая работа."
+    },
+    {
+     "en": "That was quite a surprise!",
+     "ru": "Вот это был сюрприз!"
+    },
+    {
+     "en": "There were quite a lot of people.",
+     "ru": "Народу было довольно много."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Это довольно большой город.",
+     "en": "It's quite a big city."
+    },
+    {
+     "ru": "У него довольно хорошая работа.",
+     "en": "He has a pretty good job."
+    },
+    {
+     "ru": "Вот это был сюрприз!",
+     "en": "That was quite a surprise!"
+    },
+    {
+     "ru": "Народу было довольно много.",
+     "en": "There were quite a lot of people."
+    }
+   ],
+   "memory": null
+  },
+  {
+   "id": "gu104f",
+   "letter": "F",
+   "title": "not quite: не совсем",
+   "level": "B1",
+   "form": "not quite + adj / V · I quite like…",
+   "rule": "not quite — «не совсем, чуть-чуть не». А quite перед like и enjoy — «в общем-то, вполне».",
+   "examples": [
+    {
+     "en": "Are you ready? — Not quite.",
+     "ru": "Готов? — Не совсем."
+    },
+    {
+     "en": "I don't quite understand.",
+     "ru": "Я не совсем понимаю."
+    },
+    {
+     "en": "I quite like it.",
+     "ru": "Мне в общем-то нравится."
+    }
+   ],
+   "note": null,
+   "image": null,
+   "prompts": [
+    {
+     "ru": "Готов? — Не совсем.",
+     "en": "Are you ready? — Not quite."
+    },
+    {
+     "ru": "Я не совсем понимаю.",
+     "en": "I don't quite understand."
+    },
+    {
+     "ru": "Мне в общем-то нравится.",
+     "en": "I quite like it."
+    }
+   ],
+   "memory": null
   }
  ]
 }
